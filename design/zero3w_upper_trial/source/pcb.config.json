@@ -1,0 +1,1516 @@
+{
+  "schemaVersion": 1,
+  "manufacturing": {
+    "name": "4-layer FR-4, 1.0 mm, 1 oz outer / 0.5 oz inner",
+    "layers": 4,
+    "copperThicknessOz": {
+      "outer": 1,
+      "inner": 0.5
+    },
+    "finishedThicknessMm": 1,
+    "defaultTraceWidthMm": 0.2,
+    "absoluteMinimumTraceWidthMm": 0.127,
+    "absoluteMinimumCopperClearanceMm": 0.127,
+    "preferredRoutingClearanceMm": 0.15,
+    "copperToBoardEdgeMm": 0.5,
+    "via": {
+      "diameterMm": 0.66,
+      "drillMm": 0.38
+    },
+    "waveSolderVia": {
+      "diameterMm": 0.8,
+      "drillMm": 0.4
+    }
+  },
+  "netClasses": {
+    "signal": {
+      "nominalWidthMm": 0.2,
+      "minimumWidthMm": 0.127,
+      "clearanceMm": 0.15
+    },
+    "cpu_io": {
+      "nominalWidthMm": 0.2,
+      "minimumWidthMm": 0.127,
+      "clearanceMm": 0.15
+    },
+    "power": {
+      "nominalWidthMm": 0.3,
+      "minimumWidthMm": 0.2,
+      "clearanceMm": 0.15
+    },
+    "high_current": {
+      "nominalWidthMm": 0.5,
+      "minimumWidthMm": 0.4572,
+      "clearanceMm": 0.25
+    },
+    "ground": {
+      "nominalWidthMm": 0.25,
+      "minimumWidthMm": 0.127,
+      "clearanceMm": 0.15
+    },
+    "sensitive_analog": {
+      "nominalWidthMm": 0.2,
+      "minimumWidthMm": 0.127,
+      "clearanceMm": 0.15
+    },
+    "clock_high_speed": {
+      "nominalWidthMm": 0.2,
+      "minimumWidthMm": 0.127,
+      "clearanceMm": 0.15
+    },
+    "differential_pair": {
+      "nominalWidthMm": 0.2,
+      "minimumWidthMm": 0.127,
+      "clearanceMm": 0.15
+    }
+  },
+  "nets": {
+    "AMP_DIN": {
+      "class": "signal"
+    },
+    "AMP_GAIN": {
+      "class": "signal"
+    },
+    "BAT_RAW": {
+      "class": "high_current",
+      "nominalWidthMm": 0.87,
+      "minimumWidthMm": 0.79,
+      "clearanceMm": 0.15,
+      "layers": [
+        "top",
+        "bottom"
+      ],
+      "currentCapacity": {
+        "currentA": 2,
+        "copperThicknessOz": 1,
+        "maxTemperatureRiseC": 10,
+        "requiredWidthMm": 0.79,
+        "calculationMethod": "IPC-2221 external trace estimate",
+        "rationale": "Protected pack rated 2 A. Use wide copper for the battery lead, selector, and common return."
+      },
+      "escape": {
+        "widthMm": 0.19,
+        "clearanceMm": 0.127,
+        "maxLengthMm": 1.45,
+        "componentRefs": [
+          "U_MUX",
+          "U_CHG"
+        ],
+        "rationale": "Local breakout of fine-pitch plated terminal to the power trunk."
+      },
+      "lowCurrentBranches": [
+        {
+          "pins": [
+            "U_CHG-10",
+            "L_CHG-2",
+            "C_BAT-1"
+          ],
+          "widthMm": 0.35,
+          "rationale": "Standalone 0.5 A charge branch and battery voltage sense."
+        },
+        {
+          "pins": [
+            "C_MUX_BAT-1"
+          ],
+          "widthMm": 0.28,
+          "rationale": "Near-pin bypass capacitor branch. Main current flows into the selector power pin."
+        }
+      ],
+      "rationale": "Protected pack rated 2 A. Use wide copper for the battery lead, selector, and common return."
+    },
+    "BCLK": {
+      "class": "signal"
+    },
+    "CHG_BOOT": {
+      "class": "signal"
+    },
+    "CHG_ISET": {
+      "class": "signal"
+    },
+    "CHG_PMID": {
+      "class": "power"
+    },
+    "CHG_REGN": {
+      "class": "power"
+    },
+    "CHG_STAT_N": {
+      "class": "signal"
+    },
+    "CHG_SW": {
+      "class": "power"
+    },
+    "CHG_TS": {
+      "class": "signal"
+    },
+    "DC_DM": {
+      "class": "signal"
+    },
+    "DC_DP": {
+      "class": "signal"
+    },
+    "DC_ISET": {
+      "class": "signal"
+    },
+    "DC_VSET": {
+      "class": "signal"
+    },
+    "DISP_CMD": {
+      "class": "signal"
+    },
+    "EXT_ILIM": {
+      "class": "signal"
+    },
+    "EXT_SELECTED": {
+      "class": "signal"
+    },
+    "GND": {
+      "class": "ground",
+      "clearanceMm": 0.127,
+      "rationale": "0.5 mm pitch QFN/TQFN ground pad escape (U_AMP, U_CHG, U_MUX, U_SYS) within the 0.127 mm 4-layer fabrication limit."
+    },
+    "HOST_5V": {
+      "class": "high_current",
+      "nominalWidthMm": 1.1,
+      "minimumWidthMm": 1.01,
+      "clearanceMm": 0.15,
+      "layers": [
+        "top",
+        "bottom"
+      ],
+      "currentCapacity": {
+        "currentA": 2.4,
+        "copperThicknessOz": 1,
+        "maxTemperatureRiseC": 10,
+        "requiredWidthMm": 1.01,
+        "calculationMethod": "IPC-2221 external trace estimate",
+        "rationale": "Host up to 2 A plus display and audio budget of 0.4 A."
+      },
+      "escape": {
+        "widthMm": 0.19,
+        "clearanceMm": 0.127,
+        "maxLengthMm": 1.45,
+        "componentRefs": [
+          "U_SYS",
+          "J_HOST"
+        ],
+        "rationale": "Local breakout of fine-pitch plated terminal to the power trunk."
+      },
+      "lowCurrentBranches": [
+        {
+          "pins": [
+            "C_HOST-1",
+            "C_LCD_A-1",
+            "C_LCD_D-1",
+            "J_LCD-3",
+            "J_LCD-4",
+            "J_LCD-5"
+          ],
+          "widthMm": 0.32,
+          "rationale": "Display branch and reservoir bypass."
+        },
+        {
+          "pins": [
+            "U_AMP-4",
+            "R_GAIN-1",
+            "R_FB_T-1",
+            "U_SYS-12",
+            "U_SYS-13"
+          ],
+          "widthMm": 0.25,
+          "rationale": "Logic straps and feedback/sense."
+        },
+        {
+          "pins": [
+            "U_AMP-7",
+            "U_AMP-8",
+            "C_AMP_BULK-1",
+            "C_AMP_HF-1"
+          ],
+          "widthMm": 0.42,
+          "rationale": "Local 0.4 A audio branch."
+        }
+      ],
+      "rationale": "Host up to 2 A plus display and audio budget of 0.4 A."
+    },
+    "ILIM_SW": {
+      "class": "signal"
+    },
+    "KEY_N": {
+      "class": "signal"
+    },
+    "LCD_COM": {
+      "class": "signal"
+    },
+    "MIC_SD": {
+      "class": "signal"
+    },
+    "MUX_ILIM": {
+      "class": "signal"
+    },
+    "MUX_SS": {
+      "class": "signal"
+    },
+    "NRST": {
+      "class": "signal"
+    },
+    "OUTN": {
+      "class": "signal"
+    },
+    "OUTP": {
+      "class": "signal"
+    },
+    "PD_INHIBIT": {
+      "class": "signal"
+    },
+    "PD_SENSE": {
+      "class": "signal",
+      "clearanceMm": 0.127,
+      "rationale": "Local SOT-23-6 pad escape adjacent to U_QUAL-2 GND within the 0.127 mm 4-layer fabrication limit."
+    },
+    "RDY": {
+      "class": "signal"
+    },
+    "REAR_CC1": {
+      "class": "signal"
+    },
+    "REAR_CC2": {
+      "class": "signal"
+    },
+    "REAR_VBUS": {
+      "class": "high_current",
+      "nominalWidthMm": 0.99,
+      "minimumWidthMm": 0.91,
+      "clearanceMm": 0.15,
+      "layers": [
+        "top",
+        "bottom"
+      ],
+      "currentCapacity": {
+        "currentA": 2.2,
+        "copperThicknessOz": 1,
+        "maxTemperatureRiseC": 10,
+        "requiredWidthMm": 0.91,
+        "calculationMethod": "IPC-2221 external trace estimate",
+        "rationale": "Budget for total input at 9 V under 2.4 A rail load plus 0.5 A battery charging."
+      },
+      "escape": {
+        "widthMm": 0.19,
+        "clearanceMm": 0.127,
+        "maxLengthMm": 1.45,
+        "componentRefs": [
+          "J_DC_IN",
+          "U_MUX",
+          "U_CHG",
+          "U_DC_PD",
+          "U_QUAL"
+        ],
+        "rationale": "Local breakout of fine-pitch plated terminal to the power trunk."
+      },
+      "lowCurrentBranches": [
+        {
+          "pins": [
+            "U_DC_PD-1",
+            "U_QUAL-5",
+            "R_QUAL_T-1",
+            "R_QUAL_O1-1",
+            "R_QUAL_PU-1",
+            "C_DC_PD-1",
+            "C_QUAL-1"
+          ],
+          "widthMm": 0.25,
+          "rationale": "PD demodulation, sensing and local bias bypass."
+        },
+        {
+          "pins": [
+            "U_CHG-1",
+            "C_CHG_IN-1"
+          ],
+          "widthMm": 0.35,
+          "rationale": "Standalone charging branch draws less than 0.5 A at the qualified input."
+        },
+        {
+          "pins": [
+            "C_MUX_EXT-1"
+          ],
+          "widthMm": 0.28,
+          "rationale": "Near-pin bypass capacitor branch. Main current flows into the selector power pin."
+        }
+      ],
+      "rationale": "Budget for total input at 9 V under 2.4 A rail load plus 0.5 A battery charging."
+    },
+    "SCL": {
+      "class": "signal"
+    },
+    "SDA": {
+      "class": "signal"
+    },
+    "SPI3_CLK": {
+      "class": "signal"
+    },
+    "SPI3_CS0": {
+      "class": "signal"
+    },
+    "SPI3_MOSI": {
+      "class": "signal"
+    },
+    "SPK_N": {
+      "class": "signal"
+    },
+    "SPK_P": {
+      "class": "signal"
+    },
+    "SYS_BOOT1": {
+      "class": "signal"
+    },
+    "SYS_BOOT2": {
+      "class": "signal"
+    },
+    "SYS_COMP": {
+      "class": "signal"
+    },
+    "SYS_COMP_RC": {
+      "class": "signal"
+    },
+    "SYS_FB": {
+      "class": "signal"
+    },
+    "SYS_FSW": {
+      "class": "signal"
+    },
+    "SYS_IN": {
+      "class": "high_current",
+      "nominalWidthMm": 0.99,
+      "minimumWidthMm": 0.91,
+      "clearanceMm": 0.15,
+      "layers": [
+        "top",
+        "bottom"
+      ],
+      "currentCapacity": {
+        "currentA": 2.2,
+        "copperThicknessOz": 1,
+        "maxTemperatureRiseC": 10,
+        "requiredWidthMm": 0.91,
+        "calculationMethod": "IPC-2221 external trace estimate",
+        "rationale": "Buck-boost input at the qualified adapter voltage or battery voltage."
+      },
+      "escape": {
+        "widthMm": 0.19,
+        "clearanceMm": 0.127,
+        "maxLengthMm": 1.45,
+        "componentRefs": [
+          "U_MUX",
+          "U_SYS"
+        ],
+        "rationale": "Local breakout of fine-pitch plated terminal to the power trunk."
+      },
+      "lowCurrentBranches": [
+        {
+          "pins": [
+            "C_SYS_HF-1",
+            "R_UV_T-1"
+          ],
+          "widthMm": 0.25,
+          "rationale": "Local HF bypass and converter voltage sense."
+        }
+      ],
+      "rationale": "Buck-boost input at the qualified adapter voltage or battery voltage."
+    },
+    "SYS_PG": {
+      "class": "signal"
+    },
+    "SYS_SW1": {
+      "class": "high_current",
+      "nominalWidthMm": 1.09,
+      "minimumWidthMm": 1.01,
+      "clearanceMm": 0.15,
+      "layers": [
+        "top"
+      ],
+      "currentCapacity": {
+        "currentA": 2.4,
+        "copperThicknessOz": 1,
+        "maxTemperatureRiseC": 10,
+        "requiredWidthMm": 1.01,
+        "calculationMethod": "IPC-2221 external trace estimate",
+        "rationale": "Switch node inductor loop, compact copper on component side."
+      },
+      "escape": {
+        "widthMm": 0.19,
+        "clearanceMm": 0.127,
+        "maxLengthMm": 1.45,
+        "componentRefs": [
+          "U_SYS",
+          "L_SYS"
+        ],
+        "rationale": "Local breakout of fine-pitch plated terminal to the power trunk."
+      },
+      "lowCurrentBranches": [
+        {
+          "pins": [
+            "C_SYS_BOOT1-2"
+          ],
+          "widthMm": 0.23,
+          "rationale": "Bootstrap return."
+        }
+      ],
+      "rationale": "Switch node inductor loop, compact copper on component side."
+    },
+    "SYS_SW2": {
+      "class": "high_current",
+      "nominalWidthMm": 1.09,
+      "minimumWidthMm": 1.01,
+      "clearanceMm": 0.15,
+      "layers": [
+        "top"
+      ],
+      "currentCapacity": {
+        "currentA": 2.4,
+        "copperThicknessOz": 1,
+        "maxTemperatureRiseC": 10,
+        "requiredWidthMm": 1.01,
+        "calculationMethod": "IPC-2221 external trace estimate",
+        "rationale": "Switch node inductor loop, compact copper on component side."
+      },
+      "escape": {
+        "widthMm": 0.19,
+        "clearanceMm": 0.127,
+        "maxLengthMm": 1.45,
+        "componentRefs": [
+          "U_SYS",
+          "L_SYS"
+        ],
+        "rationale": "Local breakout of fine-pitch plated terminal to the power trunk."
+      },
+      "lowCurrentBranches": [
+        {
+          "pins": [
+            "C_SYS_BOOT2-2"
+          ],
+          "widthMm": 0.23,
+          "rationale": "Bootstrap return."
+        }
+      ],
+      "rationale": "Switch node inductor loop, compact copper on component side."
+    },
+    "SYS_UVLO": {
+      "class": "signal"
+    },
+    "SYS_VCC": {
+      "class": "power"
+    },
+    "V3V3_PI": {
+      "class": "power"
+    },
+    "WS": {
+      "class": "signal"
+    }
+  },
+  "copperPours": {
+    "enabled": true,
+    "groundLayers": [
+      "inner1"
+    ],
+    "clearanceMm": 0.15,
+    "padMarginMm": 0.15,
+    "traceMarginMm": 0.15,
+    "boardEdgeMarginMm": 0.525,
+    "cutoutMarginMm": 0.5,
+    "removeIslands": true,
+    "planeLayers": [
+      "inner1",
+      "inner2"
+    ],
+    "powerPlanes": [
+      {
+        "layer": "inner2",
+        "nets": [
+          "HOST_5V",
+          "REAR_VBUS",
+          "BAT_RAW",
+          "SYS_IN"
+        ],
+        "clearanceMm": 0.25,
+        "rationale": "Distribute DC rails inside the board. Keep inner1 continuous ground and both switch nodes local to the top layer."
+      }
+    ]
+  },
+  "title": "Zero 3W upper board — integrated power",
+  "keepouts": [
+    {
+      "name": "H1_CLEARANCE",
+      "purpose": "mounting_hole",
+      "shape": "circle",
+      "xMm": 30,
+      "yMm": 2.5,
+      "radiusMm": 2.5,
+      "layers": [
+        "top",
+        "bottom"
+      ],
+      "rationale": "The M2 screw head and standoff bear on the board faces. Keep the full 5 mm diameter clear of exposed copper on both faces."
+    },
+    {
+      "name": "H1_INTERNAL_DRILL_CLEARANCE",
+      "purpose": "mounting_hole",
+      "shape": "circle",
+      "xMm": 30,
+      "yMm": 2.5,
+      "radiusMm": 1.65,
+      "layers": [
+        "inner1",
+        "inner2"
+      ],
+      "rationale": "The 2.4 mm unplated hole has 0.45 mm drill-to-copper setback on every buried layer. JLCPCB publishes 0.20 mm NPTH-to-track. The screw-head exclusion remains on both outer faces. https://jlcpcb.com/capabilities/Capabilities"
+    },
+    {
+      "name": "H2_CLEARANCE",
+      "purpose": "mounting_hole",
+      "shape": "circle",
+      "xMm": -32.2,
+      "yMm": 3.5,
+      "radiusMm": 2.5,
+      "layers": [
+        "top",
+        "inner1",
+        "inner2",
+        "bottom"
+      ],
+      "rationale": "M2 fixing through a 2.4 mm unplated hole. Reserve the fastener head and copper clearance on all layers."
+    },
+    {
+      "name": "H3_CLEARANCE",
+      "purpose": "mounting_hole",
+      "shape": "circle",
+      "xMm": -29,
+      "yMm": 46,
+      "radiusMm": 2.5,
+      "layers": [
+        "top",
+        "inner1",
+        "inner2",
+        "bottom"
+      ],
+      "rationale": "M2 fixing through a 2.4 mm unplated hole. Reserve the fastener head and copper clearance on all layers."
+    },
+    {
+      "name": "H4_CLEARANCE",
+      "purpose": "mounting_hole",
+      "shape": "circle",
+      "xMm": 29,
+      "yMm": 46,
+      "radiusMm": 2.5,
+      "layers": [
+        "top",
+        "inner1",
+        "inner2",
+        "bottom"
+      ],
+      "rationale": "M2 fixing through a 2.4 mm unplated hole. Reserve the fastener head and copper clearance on all layers."
+    }
+  ],
+  "componentOrientations": [
+    {
+      "componentRef": "J_HOST",
+      "vertical": true,
+      "rationale": "Bottom-mounted 2x20 stacking socket mating vertically onto Orange Pi Zero 3W JP4 from below."
+    },
+    {
+      "componentRef": "J_DC_IN",
+      "nativeOpening": "down",
+      "targetOpening": "up",
+      "expectedLayer": "top",
+      "rationale": "Dedicated USB-C charging receptacle rotated 180 deg so its cable opening faces the rear (+Y) enclosure wall."
+    },
+    {
+      "componentRef": "J_LCD",
+      "nativeOpening": "down",
+      "targetOpening": "down",
+      "expectedLayer": "top",
+      "rationale": "SHOU HAN C5373447 top-contact 10-pin FPC socket; native/target opening faces forward (-Y) for the folded Sharp tail."
+    },
+    {
+      "componentRef": "J_TP",
+      "nativeOpening": "down",
+      "targetOpening": "down",
+      "expectedLayer": "top",
+      "rationale": "Hirose FH12-6S touch FPC socket facing forward (-Y) toward the front-deck touch module."
+    },
+    {
+      "componentRef": "J_SPK",
+      "nativeOpening": "down",
+      "targetOpening": "right",
+      "expectedLayer": "top",
+      "rationale": "JST SH 2-pin speaker header rotated 90 deg so the internal harness exits inward (+X) clear of the microphone and left wall."
+    },
+    {
+      "componentRef": "J_BAT_WIRE",
+      "vertical": true,
+      "rationale": "Through-hole battery lead solder pads; wires enter vertically from the pack bay."
+    },
+    {
+      "componentRef": "J_CHG_NTC",
+      "vertical": true,
+      "rationale": "Through-hole charger thermistor solder pads; lead wires enter vertically."
+    },
+    {
+      "componentRef": "J_KEY",
+      "vertical": true,
+      "rationale": "Through-hole power/user button solder pads; lead wires enter vertically."
+    }
+  ],
+  "bomBindings": [
+    {
+      "bomItemId": "gpio_dock",
+      "designators": [
+        "J_HOST"
+      ],
+      "populate": true
+    },
+    {
+      "bomItemId": "usb_c",
+      "designators": [
+        "J_DC_IN"
+      ],
+      "populate": true
+    },
+    {
+      "bomItemId": "dc_pd",
+      "designators": [
+        "U_DC_PD"
+      ],
+      "populate": true
+    },
+    {
+      "bomItemId": "dc_vset",
+      "designators": [
+        "R_DC_VSET"
+      ],
+      "populate": true
+    },
+    {
+      "bomItemId": "dc_iset",
+      "designators": [
+        "R_DC_ISET"
+      ],
+      "populate": true
+    },
+    {
+      "bomItemId": "upper_c15849",
+      "designators": [
+        "C_DC_PD",
+        "C_MUX_EXT",
+        "C_MUX_BAT"
+      ],
+      "populate": true
+    },
+    {
+      "bomItemId": "pd_voltage_qualifier",
+      "designators": [
+        "U_QUAL"
+      ],
+      "populate": true
+    },
+    {
+      "bomItemId": "input_limit_select",
+      "designators": [
+        "Q_ILIM"
+      ],
+      "populate": true
+    },
+    {
+      "bomItemId": "source_mux",
+      "designators": [
+        "U_MUX"
+      ],
+      "populate": true
+    },
+    {
+      "bomItemId": "charger",
+      "designators": [
+        "U_CHG"
+      ],
+      "populate": true
+    },
+    {
+      "bomItemId": "charger_inductor",
+      "designators": [
+        "L_CHG"
+      ],
+      "populate": true
+    },
+    {
+      "bomItemId": "system_regulator",
+      "designators": [
+        "U_SYS"
+      ],
+      "populate": true
+    },
+    {
+      "bomItemId": "system_inductor",
+      "designators": [
+        "L_SYS"
+      ],
+      "populate": true
+    },
+    {
+      "bomItemId": "upper_c22896",
+      "designators": [
+        "R_QUAL_T"
+      ],
+      "populate": true
+    },
+    {
+      "bomItemId": "upper_c98220",
+      "designators": [
+        "R_QUAL_B",
+        "R_QUAL_PU",
+        "R_EXT_PU",
+        "R_STAT_PU",
+        "R_PG_PU",
+        "R_KEY_PU",
+        "R_TP_RST",
+        "R_TP_RDY"
+      ],
+      "populate": true
+    },
+    {
+      "bomItemId": "upper_c23003",
+      "designators": [
+        "R_QUAL_O1"
+      ],
+      "populate": true
+    },
+    {
+      "bomItemId": "upper_c25961",
+      "designators": [
+        "R_QUAL_O2"
+      ],
+      "populate": true
+    },
+    {
+      "bomItemId": "upper_c25803",
+      "designators": [
+        "R_GATE_PD",
+        "R_ILIM_EXT",
+        "R_FB_T",
+        "R_OFF_DISP",
+        "R_GAIN",
+        "R_MIC_SD"
+      ],
+      "populate": true
+    },
+    {
+      "bomItemId": "upper_c23129",
+      "designators": [
+        "R_ILIM_BAT"
+      ],
+      "populate": true
+    },
+    {
+      "bomItemId": "upper_c23109",
+      "designators": [
+        "R_CHG_I"
+      ],
+      "populate": true
+    },
+    {
+      "bomItemId": "upper_c23158",
+      "designators": [
+        "R_TS_T"
+      ],
+      "populate": true
+    },
+    {
+      "bomItemId": "upper_c22956",
+      "designators": [
+        "R_TS_B"
+      ],
+      "populate": true
+    },
+    {
+      "bomItemId": "upper_c23184",
+      "designators": [
+        "R_FSW"
+      ],
+      "populate": true
+    },
+    {
+      "bomItemId": "upper_c23196",
+      "designators": [
+        "R_UV_T"
+      ],
+      "populate": true
+    },
+    {
+      "bomItemId": "upper_c22928",
+      "designators": [
+        "R_UV_B"
+      ],
+      "populate": true
+    },
+    {
+      "bomItemId": "upper_c23022",
+      "designators": [
+        "R_FB_B"
+      ],
+      "populate": true
+    },
+    {
+      "bomItemId": "upper_c22797",
+      "designators": [
+        "R_COMP"
+      ],
+      "populate": true
+    },
+    {
+      "bomItemId": "upper_c14663",
+      "designators": [
+        "C_QUAL",
+        "C_MUX_SS",
+        "C_LCD_A",
+        "C_MIC",
+        "C_AMP_HF"
+      ],
+      "populate": true
+    },
+    {
+      "bomItemId": "upper_c377773",
+      "designators": [
+        "C_CHG_IN",
+        "C_CHG_REGN",
+        "C_LCD_D"
+      ],
+      "populate": true
+    },
+    {
+      "bomItemId": "upper_c15850",
+      "designators": [
+        "C_CHG_PM",
+        "C_BAT",
+        "C_SYS_VCC"
+      ],
+      "populate": true
+    },
+    {
+      "bomItemId": "upper_c1622",
+      "designators": [
+        "C_CHG_BOOT"
+      ],
+      "populate": true
+    },
+    {
+      "bomItemId": "upper_c309062",
+      "designators": [
+        "C_SYS1",
+        "C_SYS2",
+        "C_OUT1",
+        "C_OUT2",
+        "C_OUT3",
+        "C_HOST"
+      ],
+      "populate": true
+    },
+    {
+      "bomItemId": "upper_c100042",
+      "designators": [
+        "C_COMP",
+        "C_UV"
+      ],
+      "populate": true
+    },
+    {
+      "bomItemId": "upper_c107035",
+      "designators": [
+        "C_COMP_HF"
+      ],
+      "populate": true
+    },
+    {
+      "bomItemId": "display_fpc",
+      "designators": [
+        "J_LCD"
+      ],
+      "populate": true
+    },
+    {
+      "bomItemId": "touch_host_zif",
+      "designators": [
+        "J_TP"
+      ],
+      "populate": true
+    },
+    {
+      "bomItemId": "microphone",
+      "designators": [
+        "U_MIC"
+      ],
+      "populate": true
+    },
+    {
+      "bomItemId": "spk_header",
+      "designators": [
+        "J_SPK"
+      ],
+      "populate": true
+    },
+    {
+      "bomItemId": "speaker_amp",
+      "designators": [
+        "U_AMP"
+      ],
+      "populate": true
+    },
+    {
+      "bomItemId": "upper_c47971",
+      "designators": [
+        "C_AMP_BULK"
+      ],
+      "populate": true
+    },
+    {
+      "bomItemId": "spk_limit",
+      "designators": [
+        "R_SPK_P",
+        "R_SPK_N"
+      ],
+      "populate": true
+    },
+    {
+      "bomItemId": "upper_c23162",
+      "designators": [
+        "R_TP_SDA",
+        "R_TP_SCL"
+      ],
+      "populate": true
+    },
+    {
+      "bomItemId": "lcd_bias_array",
+      "designators": [
+        "RN_LCD"
+      ],
+      "populate": true
+    },
+    {
+      "bomItemId": "regulator_hf_cap",
+      "designators": [
+        "C_SYS_BOOT1",
+        "C_SYS_BOOT2",
+        "C_SYS_HF",
+        "C_OUT_HF"
+      ],
+      "populate": true
+    }
+  ],
+  "copperAreas": [
+    {
+      "name": "SYS_SWITCH_1",
+      "net": "SYS_SW1",
+      "layer": "top",
+      "pins": [
+        "U_SYS-8",
+        "L_SYS-1"
+      ],
+      "marginMm": 0.2,
+      "clearanceMm": 0.127,
+      "priority": 2,
+      "rationale": "Short continuous switching copper between the converter and its inductor, widened immediately outside the QFN pad array."
+    },
+    {
+      "name": "SYS_SWITCH_2",
+      "net": "SYS_SW2",
+      "layer": "top",
+      "pins": [
+        "U_SYS-10",
+        "L_SYS-2"
+      ],
+      "marginMm": 0.2,
+      "clearanceMm": 0.127,
+      "priority": 2,
+      "rationale": "Compact component-side return leg for the boost half-bridge, widened outside the QFN pad array."
+    },
+    {
+      "name": "SYS_VIN_LANDING",
+      "net": "SYS_IN",
+      "layer": "top",
+      "pins": [
+        "U_SYS-7",
+        "C_SYS_HF-1"
+      ],
+      "marginMm": 0.3,
+      "clearanceMm": 0.127,
+      "priority": 2,
+      "rationale": "Widen the regulator input pad immediately beyond the package beside the HF bypass capacitor."
+    },
+    {
+      "name": "SYS_VOUT_LANDING",
+      "net": "HOST_5V",
+      "layer": "top",
+      "clearanceMm": 0.15,
+      "priority": 2,
+      "rationale": "Collect U_SYS VOUT at the package edge and widen into a continuous top-side output bus to C_OUT1. The sense pads and the HF capacitor tap the bus beside the IC.",
+      "polygonMm": [
+        [
+          19.415,
+          40.38
+        ],
+        [
+          20.665,
+          40.38
+        ],
+        [
+          20.665,
+          40.1
+        ],
+        [
+          21.51,
+          39.255
+        ],
+        [
+          23.2,
+          39.255
+        ],
+        [
+          23.71,
+          38.745
+        ],
+        [
+          23.71,
+          36.2
+        ],
+        [
+          22.63,
+          36.2
+        ],
+        [
+          22.63,
+          38
+        ],
+        [
+          22.46,
+          38.17
+        ],
+        [
+          21.1,
+          38.17
+        ],
+        [
+          20.51,
+          38.44
+        ],
+        [
+          19.95,
+          38.44
+        ],
+        [
+          19.95,
+          38.97
+        ],
+        [
+          19.415,
+          39.505
+        ]
+      ]
+    },
+    {
+      "name": "CHARGER_SW_LOOP",
+      "net": "CHG_SW",
+      "layer": "top",
+      "pins": [
+        "U_CHG-13",
+        "U_CHG-14",
+        "L_CHG-1"
+      ],
+      "marginMm": 0.24,
+      "clearanceMm": 0.127,
+      "priority": 2,
+      "rationale": "Join both power switch pins to the adjacent inductor on the component side and keep the high di/dt loop local."
+    },
+    {
+      "name": "U_AMP_5V_BRIDGE",
+      "net": "HOST_5V",
+      "layer": "top",
+      "pins": [
+        "U_AMP-7",
+        "U_AMP-8"
+      ],
+      "marginMm": 0.08,
+      "clearanceMm": 0.127,
+      "priority": 2,
+      "rationale": "Bridge the two adjacent 0.5 mm-pitch VDD pads on MAX98357A directly on F.Cu without a narrow taper kink."
+    },
+    {
+      "name": "J_LCD_5V_BRIDGE",
+      "net": "HOST_5V",
+      "layer": "top",
+      "pins": [
+        "J_LCD-3",
+        "J_LCD-4",
+        "J_LCD-5"
+      ],
+      "marginMm": 0.08,
+      "clearanceMm": 0.127,
+      "priority": 2,
+      "rationale": "Bridge the three adjacent 0.5 mm-pitch HOST_5V contacts on J_LCD directly on F.Cu without an extra bottom-side via loop."
+    },
+    {
+      "name": "MUX_OUT_LANDING",
+      "net": "SYS_IN",
+      "layer": "top",
+      "pins": [
+        "U_MUX-1",
+        "U_MUX-8"
+      ],
+      "marginMm": 0.08,
+      "clearanceMm": 0.127,
+      "priority": 2,
+      "rationale": "Join both TPS2121 power output pins locally on F.Cu so the SYS_IN trunk widens immediately outside the QFN package."
+    }
+  ],
+  "traces": [
+    {
+      "name": "USB2_DP_FLIP_BRIDGE",
+      "net": "DC_DP",
+      "layer": "top",
+      "widthMm": 0.16,
+      "points": [
+        "J_DC_IN-6",
+        [
+          -8.75,
+          49.84
+        ],
+        [
+          -8.95,
+          50.04
+        ],
+        [
+          -9.55,
+          50.04
+        ],
+        [
+          -9.75,
+          49.84
+        ],
+        "J_DC_IN-8"
+      ],
+      "rationale": "Join both reversible USB D+ contacts on the cable side of the pad row so the opposite D- branch can escape toward the PD sink."
+    },
+    {
+      "name": "MODE_DITH_RETURN_TAP",
+      "net": "GND",
+      "layer": "top",
+      "widthMm": 0.15,
+      "points": [
+        "U_SYS-5",
+        "MODE_DITH_RETURN"
+      ],
+      "rationale": "Short straight return from the signal or strap pad to its ground via."
+    },
+    {
+      "name": "MUX_PRIORITY_RETURN_TAP",
+      "net": "GND",
+      "layer": "top",
+      "widthMm": 0.15,
+      "points": [
+        "U_MUX-6",
+        "MUX_PRIORITY_RETURN"
+      ],
+      "rationale": "Short straight return from the signal or strap pad to its ground via."
+    },
+    {
+      "name": "TOUCH_RETURN_TAP",
+      "net": "GND",
+      "layer": "top",
+      "widthMm": 0.15,
+      "points": [
+        "J_TP-4",
+        "TOUCH_RETURN"
+      ],
+      "rationale": "Short straight return from the signal or strap pad to its ground via."
+    },
+    {
+      "name": "AUDIO_RETURN_TAP",
+      "net": "GND",
+      "layer": "top",
+      "widthMm": 0.25,
+      "points": [
+        "C_AMP_HF-2",
+        "AUDIO_HF_RETURN"
+      ],
+      "rationale": "Short direct bypass return."
+    },
+    {
+      "name": "FREQUENCY_SET",
+      "net": "SYS_FSW",
+      "layer": "top",
+      "widthMm": 0.16,
+      "points": [
+        "U_SYS-6",
+        [
+          16.96,
+          39.95
+        ],
+        [
+          15.96,
+          38.95
+        ],
+        "R_FSW-1"
+      ],
+      "rationale": "Dedicated short programming trace from FSW to its timing resistor."
+    },
+    {
+      "name": "REGULATOR_AGND",
+      "net": "GND",
+      "layer": "top",
+      "widthMm": 0.17,
+      "points": [
+        "U_SYS-17",
+        "REGULATOR_ANALOG_RETURN"
+      ],
+      "rationale": "Short analog return to the adjacent ground via."
+    },
+    {
+      "name": "COMP_PIN_EXIT",
+      "net": "SYS_COMP",
+      "layer": "top",
+      "widthMm": 0.18,
+      "points": [
+        "U_SYS-15",
+        [
+          21.7,
+          41.5
+        ],
+        [
+          21.9,
+          41.7
+        ],
+        "C_COMP_HF-1"
+      ],
+      "rationale": "Short analog connection to the parallel high-frequency compensation capacitor."
+    },
+    {
+      "name": "LCD_ARRAY_RETURN_TAP",
+      "net": "GND",
+      "layer": "top",
+      "widthMm": 0.22,
+      "points": [
+        "RN_LCD-8",
+        "LCD_ARRAY_RETURN"
+      ],
+      "rationale": "Direct ground return beside the display interface."
+    },
+    {
+      "name": "LCD_BYPASS_RETURN_TAP",
+      "net": "GND",
+      "layer": "top",
+      "widthMm": 0.22,
+      "points": [
+        "C_LCD_D-2",
+        "LCD_BYPASS_RETURN"
+      ],
+      "rationale": "Direct ground return beside the display interface."
+    },
+    {
+      "name": "USB_DM_TO_SINK",
+      "net": "DC_DM",
+      "layer": "top",
+      "widthMm": 0.16,
+      "points": [
+        "U_DC_PD-3",
+        [
+          -11,
+          46.55
+        ],
+        [
+          -9.25,
+          48.3
+        ],
+        "J_DC_IN-7"
+      ],
+      "rationale": "Direct D− escape from the PD controller to the connector pair."
+    },
+    {
+      "name": "LCD_ANALOG_RETURN_TAP",
+      "net": "GND",
+      "layer": "top",
+      "widthMm": 0.25,
+      "points": [
+        "C_LCD_A-2",
+        "LCD_ANALOG_RETURN"
+      ],
+      "rationale": "Short radial connection to the ground plane."
+    },
+    {
+      "name": "CHARGER_BAT_OUTPUT",
+      "net": "BAT_RAW",
+      "layer": "top",
+      "widthMm": 0.87,
+      "points": [
+        "C_BAT-1",
+        [
+          0.45,
+          42.95
+        ],
+        [
+          1.4,
+          42
+        ],
+        [
+          3.5,
+          42
+        ],
+        [
+          3.9,
+          42.4
+        ],
+        [
+          8.4,
+          42.4
+        ],
+        "L_CHG-2"
+      ],
+      "rationale": "Join the post-inductor filter capacitor and inductor output on a single wide branch. Leave a straight battery connection at the inductor."
+    },
+    {
+      "name": "LCD_COM_LCD_FANOUT",
+      "net": "LCD_COM",
+      "layer": "top",
+      "widthMm": 0.18,
+      "points": [
+        "J_LCD-7",
+        [
+          0.75,
+          11.5
+        ],
+        [
+          0.3,
+          11.95
+        ],
+        "RN_LCD-1"
+      ],
+      "rationale": "Route the display contact directly to its pull-down, in connector pin order."
+    },
+    {
+      "name": "SPI3_CS0_LCD_FANOUT",
+      "net": "SPI3_CS0",
+      "layer": "top",
+      "widthMm": 0.18,
+      "points": [
+        "J_LCD-8",
+        [
+          1.25,
+          11.5
+        ],
+        [
+          1.1,
+          11.65
+        ],
+        "RN_LCD-2"
+      ],
+      "rationale": "Route the display contact directly to its pull-down, in connector pin order."
+    },
+    {
+      "name": "SPI3_MOSI_LCD_FANOUT",
+      "net": "SPI3_MOSI",
+      "layer": "top",
+      "widthMm": 0.18,
+      "points": [
+        "J_LCD-9",
+        [
+          1.75,
+          11.5
+        ],
+        [
+          1.9,
+          11.65
+        ],
+        "RN_LCD-3"
+      ],
+      "rationale": "Route the display contact directly to its pull-down, in connector pin order."
+    },
+    {
+      "name": "SPI3_CLK_LCD_FANOUT",
+      "net": "SPI3_CLK",
+      "layer": "top",
+      "widthMm": 0.18,
+      "points": [
+        "J_LCD-10",
+        [
+          2.25,
+          11.5
+        ],
+        [
+          2.7,
+          11.95
+        ],
+        "RN_LCD-4"
+      ],
+      "rationale": "Route the display contact directly to its pull-down, in connector pin order."
+    }
+  ],
+  "stitchingVias": [
+    {
+      "name": "MODE_DITH_RETURN",
+      "net": "GND",
+      "xMm": 15.62,
+      "yMm": 39.975,
+      "rationale": "Dedicated inner ground connection for U_SYS-5"
+    },
+    {
+      "name": "MUX_PRIORITY_RETURN",
+      "net": "GND",
+      "xMm": 7.5,
+      "yMm": 35.5,
+      "rationale": "Dedicated inner ground connection for U_MUX-6"
+    },
+    {
+      "name": "TOUCH_RETURN",
+      "net": "GND",
+      "xMm": -20.75,
+      "yMm": 13.15,
+      "rationale": "Dedicated inner ground connection for J_TP-4"
+    },
+    {
+      "name": "AUDIO_HF_RETURN",
+      "net": "GND",
+      "xMm": -17.05,
+      "yMm": 14.7,
+      "rationale": "Bypass return from MAX98357A decoupling to ground plane."
+    },
+    {
+      "name": "REGULATOR_ANALOG_RETURN",
+      "net": "GND",
+      "xMm": 21.81,
+      "yMm": 42.5,
+      "rationale": "Local return for the converter analog ground outside the QFN lands."
+    },
+    {
+      "name": "MIC_BYPASS_RETURN",
+      "net": "GND",
+      "xMm": -30.5,
+      "yMm": 18.3,
+      "rationale": "Ground the microphone bypass capacitor immediately at its return pad."
+    },
+    {
+      "name": "LCD_ARRAY_RETURN",
+      "net": "GND",
+      "xMm": 0.3,
+      "yMm": 15.85,
+      "rationale": "Local connection to the continuous ground plane."
+    },
+    {
+      "name": "LCD_BYPASS_RETURN",
+      "net": "GND",
+      "xMm": -4.55,
+      "yMm": 16.8,
+      "rationale": "Local connection to the continuous ground plane."
+    },
+    {
+      "name": "LCD_ANALOG_RETURN",
+      "net": "GND",
+      "xMm": -4.25,
+      "yMm": 11.95,
+      "rationale": "Ground the display analog bypass at the capacitor."
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "releases": [
+    {
+      "releaseId": "675b9f3991a65042af3342bddd5a37ccd31a41294dcad815b944d286dca7b1d7",
+      "designId": "zero3w_upper_trial",
+      "buildId": "7363ba991de3f5f0b8136338f6740a08a84ffeee1402272c4087d1fa25b35d04",
+      "candidateId": "67ea98da4d4e71c4d711521b487fb5584e2f93b6116b64530427680a2b46fada",
+      "approvedAt": "2026-12-01T21:39:00.814Z"
+    }
+  ]
+}
