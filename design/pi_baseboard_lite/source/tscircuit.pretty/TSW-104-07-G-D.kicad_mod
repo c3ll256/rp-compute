@@ -1,0 +1,249 @@
+(footprint
+  "TSW-104-07-G-D"
+  (version 20240108)
+  (generator pcbnew)
+  (generator_version "8.0")
+  (layer F.Cu)
+  (at 0 0 0)
+  (descr "")
+  (tags "")
+  (attr through_hole)
+  (embedded_fonts no)
+  (property "Reference" "REF**"
+    (at 0 -5.16 0)
+    (layer F.SilkS)
+    (uuid 6869fb60-0df9-bd7f-4c76-8062591941bd)
+    (effects
+      (font
+        (size 1.27 1.27)
+        (thickness 0.15)
+      )
+    )
+  )
+  (property "Value" "Val**"
+    (at 0 5.16 0)
+    (layer F.Fab)
+    (uuid 1903efa0-6683-297f-4bfd-9ca201819d3d)
+    (effects
+      (font
+        (size 1.27 1.27)
+        (thickness 0.15)
+      )
+    )
+  )
+  (property "Datasheet" ""
+    (at 0 0 0)
+    (layer F.Fab)
+    (hide yes)
+    (uuid 792f38a0-1ebe-fabf-3bb1-432269de7efd)
+    (effects
+      (font
+        (size 1.27 1.27)
+        (thickness 0.15)
+      )
+    )
+  )
+  (property "Description" ""
+    (at 0 0 0)
+    (layer F.Fab)
+    (hide yes)
+    (uuid 14f8af80-6baf-0abf-13a9-3b026cfe7f3d)
+    (effects
+      (font
+        (size 1.27 1.27)
+        (thickness 0.15)
+      )
+    )
+  )
+  (fp_line
+    (start -2.650000000000006 -5.1899999999999995)
+    (end -1.2700000000000033 -5.1899999999999995)
+    (stroke
+      (width 0.15)
+      (type default)
+    )
+    (layer F.SilkS)
+  )
+  (fp_line
+    (start -2.650000000000006 -3.81)
+    (end -2.650000000000006 -5.1899999999999995)
+    (stroke
+      (width 0.15)
+      (type default)
+    )
+    (layer F.SilkS)
+  )
+  (fp_line
+    (start -2.6500000000000057 -2.54)
+    (end -2.6500000000000052 5.1899999999999995)
+    (stroke
+      (width 0.15)
+      (type default)
+    )
+    (layer F.SilkS)
+  )
+  (fp_line
+    (start -2.6500000000000057 -2.54)
+    (end -1.5553014349171386e-16 -2.54)
+    (stroke
+      (width 0.15)
+      (type default)
+    )
+    (layer F.SilkS)
+  )
+  (fp_line
+    (start -2.6500000000000052 5.1899999999999995)
+    (end 2.6499999999999955 5.1899999999999995)
+    (stroke
+      (width 0.15)
+      (type default)
+    )
+    (layer F.SilkS)
+  )
+  (fp_line
+    (start -3.1779584437873813e-16 -5.1899999999999995)
+    (end 2.649999999999998 -5.1899999999999995)
+    (stroke
+      (width 0.15)
+      (type default)
+    )
+    (layer F.SilkS)
+  )
+  (fp_line
+    (start -1.5553014349171386e-16 -2.54)
+    (end -3.1779584437873813e-16 -5.1899999999999995)
+    (stroke
+      (width 0.15)
+      (type default)
+    )
+    (layer F.SilkS)
+  )
+  (fp_line
+    (start 2.649999999999998 -5.1899999999999995)
+    (end 2.6499999999999955 5.1899999999999995)
+    (stroke
+      (width 0.15)
+      (type default)
+    )
+    (layer F.SilkS)
+  )
+  (fp_line
+    (start -2.5400000000000067 -3.81)
+    (end -1.2700000000000033 -5.08)
+    (stroke
+      (width 0.1)
+      (type default)
+    )
+    (layer F.Fab)
+  )
+  (fp_line
+    (start -2.540000000000006 5.08)
+    (end -2.5400000000000067 -3.81)
+    (stroke
+      (width 0.1)
+      (type default)
+    )
+    (layer F.Fab)
+  )
+  (fp_line
+    (start -1.2700000000000033 -5.08)
+    (end 2.539999999999995 -5.08)
+    (stroke
+      (width 0.1)
+      (type default)
+    )
+    (layer F.Fab)
+  )
+  (fp_line
+    (start 2.539999999999995 -5.08)
+    (end 2.539999999999996 5.08)
+    (stroke
+      (width 0.1)
+      (type default)
+    )
+    (layer F.Fab)
+  )
+  (fp_line
+    (start 2.539999999999996 5.08)
+    (end -2.540000000000006 5.08)
+    (stroke
+      (width 0.1)
+      (type default)
+    )
+    (layer F.Fab)
+  )
+  (fp_rect
+    (start -3.0449999999999995 -5.5849999999999955)
+    (end 3.0450000000000004 5.575000000000005)
+    (layer F.CrtYd)
+    (stroke
+      (width 0.05)
+      (type default)
+    )
+    (fill no)
+  )
+  (pad "1" thru_hole rect
+    (at -1.2700000000000033 -3.81 90)
+    (size 1.7 1.7)
+    (drill 1)
+    (layers *.Cu *.Mask)
+    (uuid 2d1e5722-797f-b79e-201d-c65e39442ae2)
+  )
+  (pad "2" thru_hole circle
+    (at 1.2699999999999958 -3.81 0)
+    (size 1.7 1.7)
+    (drill 1)
+    (layers *.Cu *.Mask)
+    (uuid 208561a0-79e7-52e0-2cb6-bbe02cab3560)
+  )
+  (pad "3" thru_hole circle
+    (at -1.2700000000000031 -1.27 0)
+    (size 1.7 1.7)
+    (drill 1)
+    (layers *.Cu *.Mask)
+    (uuid 13ec6c1e-6d4e-5d5e-394f-b16220123fde)
+  )
+  (pad "4" thru_hole circle
+    (at 1.269999999999996 -1.27 0)
+    (size 1.7 1.7)
+    (drill 1)
+    (layers *.Cu *.Mask)
+    (uuid 0753769c-60b5-67dc-45e8-a6e413794a5c)
+  )
+  (pad "5" thru_hole circle
+    (at -1.2700000000000031 1.27 0)
+    (size 1.7 1.7)
+    (drill 1)
+    (layers *.Cu *.Mask)
+    (uuid 05457ee6-541c-725a-5281-9c6606e054da)
+  )
+  (pad "6" thru_hole circle
+    (at 1.269999999999996 1.27 0)
+    (size 1.7 1.7)
+    (drill 1)
+    (layers *.Cu *.Mask)
+    (uuid 11de7468-4783-7cd8-5f1a-91e805b8a0a8)
+  )
+  (pad "7" thru_hole circle
+    (at -1.270000000000003 3.81 0)
+    (size 1.7 1.7)
+    (drill 1)
+    (layers *.Cu *.Mask)
+    (uuid 1e7769ea-3aea-8756-6bb3-876a1251962a)
+  )
+  (pad "8" thru_hole circle
+    (at 1.2699999999999962 3.81 0)
+    (size 1.7 1.7)
+    (drill 1)
+    (layers *.Cu *.Mask)
+    (uuid 2b105f6c-2e51-91d4-784c-7cec1eea8bac)
+  )
+  (model "../../3dmodels/tscircuit.3dshapes/PinHeader_2x04_P2.54mm_Vertical.step"
+    (offset
+      (xyz 0 0 0)
+    )
+    (rotate
+      (xyz 0 0 0)
+    )
+  )
+)

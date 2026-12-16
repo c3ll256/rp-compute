@@ -1,0 +1,110 @@
+(footprint "CC0603KRX7R9BB104"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 0 -0.899999 0)
+		(layer "F.SilkS")
+		(uuid "3c647b26-1ce0-4da8-9bee-6848d9c9d924")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "Val**"
+		(at 0 0.899999 0)
+		(layer "F.Fab")
+		(uuid "e6e8441c-b763-4672-932b-e72d80f302b9")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "09b3b2a0-2889-4008-8622-57e685d41e97")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "9819a2eb-7def-4335-b380-078600074f30")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -1.389913 0.399745)
+		(end -1.389913 -0.400304)
+		(stroke
+			(width 0.254)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "366b92c5-fdf1-49fa-99e2-88c2abd4fdb5")
+	)
+	(fp_line
+		(start 1.390015 -0.399771)
+		(end 1.390015 0.400253)
+		(stroke
+			(width 0.254)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "1238e203-ae70-43de-97a0-823df57c8bb0")
+	)
+	(fp_poly
+		(pts
+			(xy -1.350023 -0.699999) (xy 1.350023 -0.699999) (xy 1.350023 0.699999) (xy -1.350023 0.699999) (xy -1.350023 -0.699999)
+		)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "6c495fdf-5037-4f73-bbcd-e7c292aaaa2d")
+	)
+	(pad "1" smd rect
+		(at -0.700024 0 270)
+		(size 0.899998 0.799998)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "095c3947-2ffd-47d5-9015-083c0869f725")
+	)
+	(pad "2" smd rect
+		(at 0.700024 0 270)
+		(size 0.899998 0.799998)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "1e2ce188-88a7-4622-adf9-ae68c3bf35bf")
+	)
+	(embedded_fonts no)
+	(model "../../3dmodels/tscircuit.3dshapes/ac9b32e974bc448eab36b1293f859dcb"
+		(offset
+			(xyz 0 0 0.4)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

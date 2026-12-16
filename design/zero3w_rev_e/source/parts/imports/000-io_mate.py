@@ -1,0 +1,1 @@
+publish("io_mate", asset("design/zero3w_rev_e/source/assets/69953fb59551d21683244a14c14d7b0fd9aa551f2f25f51a7e28374268fb60f7.step"), "杜邦线排母 · 原件")

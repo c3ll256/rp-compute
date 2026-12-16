@@ -1,17 +1,5 @@
 {
   "requirements": {
-    "product_class": {
-      "value": "bring_your_own_pi_gpio_baseboard_terminal_kit",
-      "source": "user"
-    },
-    "compute_family": {
-      "value": "Raspberry Pi 4",
-      "source": "user"
-    },
-    "compute_variant": {
-      "value": "Raspberry Pi 4 Model B",
-      "source": "user"
-    },
     "display_model": {
       "value": "Sharp LS027B7DH01",
       "source": "user"
@@ -21,7 +9,7 @@
       "source": "user"
     },
     "usb_a_required": {
-      "value": true,
+      "value": false,
       "source": "user"
     },
     "usb_c_required": {
@@ -32,17 +20,8 @@
       "value": true,
       "source": "user"
     },
-    "usb_a_role": {
-      "value": {
-        "quantity_for_budget": 1,
-        "implementation": "Pi native USB-A, no baseboard socket, hub or extension cable",
-        "role": "keyboard, mouse or storage",
-        "phone_fast_charging": false
-      },
-      "source": "default"
-    },
     "usb_c_role": {
-      "value": "charging and power input only; peripherals use USB-A",
+      "value": "保留机身外形和后壁三个接口的功能，允许按上下板位置重排开孔及图标。香橙派置于下层，板载 USB-C 提供原生 DisplayPort 视频及 USB 数据，Mini HDMI 提供视频输出。上层基板的独立 USB-C 用于整机受电和电池充电。",
       "source": "user"
     },
     "primary_use": {
@@ -50,7 +29,7 @@
       "source": "user"
     },
     "local_input": {
-      "value": "屏幕下方绿圈区域为二维触控板，外接 USB 键盘输入文字。",
+      "value": "前部二维触控，键盘通过 USB-C 转接器输入文字。",
       "source": "user"
     },
     "battery_runtime_hours": {
@@ -62,15 +41,14 @@
       "source": "default"
     },
     "battery_architecture": {
-      "value": "Internal factory-protected 1S Li-ion pack, nominal 3.7V/3300mAh, user-supplied against the baseboard battery interface specification; not an arbitrary bare cell.",
+      "value": "Internal factory-protected 1S Li-ion pack, nominal 3.7V/3000mAh, user-supplied against the baseboard battery interface specification; not an arbitrary bare cell.",
       "source": "default"
     },
     "power_behavior": {
       "value": [
-        "operate while charging",
-        "no reboot on external power insertion or removal",
-        "battery status and low-battery warning",
-        "controlled Linux shutdown before battery cutoff"
+        "外电支持 5 V／2 A 主机满载同时充电",
+        "在电池支持的负载内验证外电插拔连续工作",
+        "稳压器欠压截止；Linux 软件关机，自动提前关机须另有电量信息"
       ],
       "source": "default"
     },
@@ -80,15 +58,6 @@
     },
     "screen_mount": {
       "value": "fixed-angle raised rear screen housing on horizontal base; no hinge",
-      "source": "default"
-    },
-    "initial_layout_envelope_mm": {
-      "value": {
-        "width": 76,
-        "depth": 115,
-        "max_height": 60,
-        "status": "provisional corrected styling envelope, not verified hardware fit"
-      },
       "source": "default"
     },
     "prototype_process": {
@@ -141,21 +110,6 @@
       "value": "10-terminal serial interface with COM inversion; not HDMI; GPIO electrical compatibility and power sequencing require implementation verification",
       "source": "research"
     },
-    "acceptance": {
-      "value": [
-        "With all power disconnected, user mates their Pi4B to the baseboard GPIO socket and mechanically secures it; baseboard powers Pi and LS027B7DH01 (or accepted alternative LS027B7DH01A) terminal operates without an internal USB-C power cable.",
-        "Use external keyboard on Pi native USB for navigation and shell commands; no added navigation keys or baseboard USB-A.",
-        "demonstrate an SSH session over Wi-Fi",
-        "measure and report actual runtime in the defined no-USB-peripheral light-use baseline and separately with a USB keyboard; no fixed minimum-hour pass/fail threshold",
-        "operate and charge concurrently without reboot on power transition",
-        "recognize keyboard and storage on USB-A within a declared power budget; USB-C carries input power only",
-        "verify display clamping, FPC routing, battery clearance, thermals and desktop stability",
-        "Verify GPIO docking orientation, contact current/temperature, reverse-current protection and PiUSB-C cover interlock preventing simultaneous source connection; no hot-plug or multi-model compatibility claim.",
-        "User installs Pi without soldering or individual jumper wiring; verify enclosure openings and real plug/cable insertion, release and bend clearance for accessible native ports other than coveredPiUSB-C, plus microSD service access. Ports accessible does not certify concurrent powered use.",
-        "ValidatePiUSB-Ccover interlock: coveropenorwirebreak musthardware-inhibitGPIOsource; portcannotacceptplugwhileGPIOsourceenabled; verifybreak-before-access/discharge timing and noautomaticrestartaftercoverclosure. Normalservice requiresLinuxshutdown andbatteryisolation first."
-      ],
-      "source": "default"
-    },
     "local_button_default": {
       "value": "Current lite enclosure has no side power/shutdown button, button cap or corresponding opening; use software shutdown.",
       "source": "user"
@@ -169,7 +123,7 @@
       "source": "user"
     },
     "battery_nominal_capacity_mah": {
-      "value": 3300,
+      "value": 3000,
       "source": "user"
     },
     "battery_chemistry": {
@@ -184,44 +138,12 @@
       "value": 4,
       "source": "default"
     },
-    "compute_supply_model": {
-      "value": "User supplies Raspberry Pi; product is our custom baseboard and peripherals, not a bundled Raspberry Pi",
-      "source": "user"
-    },
-    "compute_attachment": {
-      "value": "Simple installation of user-owned Pi4B onto our baseboard by GPIO docking and minimal mechanical fastening; no separate internal Pi power cable",
-      "source": "user"
-    },
-    "supported_compute_scope": {
-      "value": "Initial compatibility target Raspberry Pi 4 Model B,4GB reference configuration; other Raspberry Pi models not qualified by header similarity alone",
-      "source": "default"
-    },
-    "pi_power_interface": {
-      "value": "Baseboard regulated and protected5V to Pi via40-pin header power contacts; SPI/control via3.3V-domain signal contacts; cold-plug only",
-      "source": "default"
-    },
-    "baseboard_extension_scope": {
-      "value": [
-        "显示接口",
-        "前置触控板",
-        "内置播放与拾音"
-      ],
-      "source": "user"
-    },
     "additional_usb_a_on_baseboard": {
       "value": false,
       "source": "user"
     },
     "pi_native_port_access": {
-      "value": "Enclosure exposesPi nativeinterfaces forplugaccess exceptPi ownUSB-C,which hasaninterlockedcoverwhiledocked. UsePi nativeUSB-A,notaddedbaseboardUSB-A.",
-      "source": "user"
-    },
-    "installation_default": {
-      "value": "Preassembledbaseboard: userinstallsPiwithsystemmicroSD,cold-plugsGPIOsocket,fastensPiandclosesinterlockedcover/case; no soldering orindividualjumperwiring. Nativeboard-edgeports accessibleexceptcoveredPiUSB-C; microSDserviceaccess. No CSI/DSIbreakouts. Accessdoesnotexpandexisting500mAperipheralbudget.",
-      "source": "default"
-    },
-    "pi_usb_c_docked_use": {
-      "value": "Lite variant: Pi native USB-C is the sole power input and must be accessible when docked. Full variant: original interlocked cover and baseboard USB-C input remain required.",
+      "value": "板载数据 USB-C 正对后壳，插座口与后壳外表面齐平。",
       "source": "user"
     },
     "battery_supply_model": {
@@ -236,41 +158,13 @@
       "value": "First CAD delivery is an editable exterior visual study, not final hardware fit or a printable production enclosure; preserve final electrical/assembly requirements for subsequent integration.",
       "source": "default"
     },
-    "cad_styling_defaults": {
-      "value": {
-        "base_height_mm": 27,
-        "screen_angle_deg_from_horizontal": 13,
-        "screen_pod_width_mm": 76,
-        "screen_face_depth_mm": 59,
-        "front_groove": "触控区与周围暖白上壳由同一种材料一体成形，整片前平台为连续平面。",
-        "power_button": "none; continuous right-side wall"
-      },
-      "source": "default"
-    },
     "screen_angle_direction": {
       "value": "按绿色侧视轮廓抬高屏幕后端、增大固定倾角，保持可用结构；精确角度由设计选择。",
       "source": "user"
     },
     "external_port_location": {
-      "value": "All external cable interfaces on rear or sides, none on front; reserve openings for Pi native USB and RJ45.",
+      "value": "保留机身外形和后壁三个接口的功能，允许按上下板位置重排开孔及图标。香橙派置于下层，板载 USB-C 提供原生 DisplayPort 视频及 USB 数据，Mini HDMI 提供视频输出。上层基板的独立 USB-C 用于整机受电和电池充电。下壳允许略微加深。",
       "source": "user"
-    },
-    "cad_port_layout_defaults": {
-      "value": {
-        "rear": [
-          "Pi 4 USB-A sockets in two stacks",
-          "RJ45"
-        ],
-        "right": [
-          "Pi native USB-C supply input",
-          "2 micro-HDMI",
-          "3.5mm native AV"
-        ],
-        "left": [],
-        "pi_own_usb_c": "accessible supply input in active lite variant; full variant interlock remains separate",
-        "microSD": "internal service after removal of bottom and isolation of all power"
-      },
-      "source": "default"
     },
     "screen_pod_front_rise_mm": {
       "value": 1.67,
@@ -300,20 +194,12 @@
       ],
       "source": "user"
     },
-    "variant_scope_policy": {
-      "value": "精简版包括显示、触控及音频。电池、充电与电源联锁属于历史完整版。",
-      "source": "default"
-    },
     "lite_supply_entry": {
       "value": "Pi 原生 USB-C 供电，精简基板从 Pi GPIO 取电。",
       "source": "user"
     },
-    "active_baseboard_variant": {
-      "value": "pi_baseboard_lite",
-      "source": "user"
-    },
     "lite_fpc_placement": {
-      "value": "Horizontal side-entry FPC on top of compact PCB; opening toward down/front (-Y in top view). Native tail folds behind panel with exposed copper upward; use top contacts and verify installation access.",
+      "value": "保留屏幕和十芯基板屏座，香橙派依原生数据口朝后安装。上置四层试版使用原生尾线直接插入基板屏座。",
       "source": "user"
     },
     "lite_compact_connectors": {
@@ -354,14 +240,6 @@
       "value": "Raise the compact PCB toward the screen and fasten it to the upper enclosure; its support must not rely on the bottom cover or touch sensor.",
       "source": "user"
     },
-    "lite_baseboard_raised_datum_mm": {
-      "value": {
-        "bottom_world_z": 21.0,
-        "pi_lift_mm": 1.3,
-        "note": "Agent-selected socket stack: retain27mm deck, lower PCB0.8mm from the prior21.8mm pose and raise Pi/sink1.3mm; generic socket tolerances and native-tail seating need prototype."
-      },
-      "source": "default"
-    },
     "lite_upper_shell_thermal_space": {
       "value": "Avoid upper-shell contact by PCB and connectors; leave air space above electronics while PCB remains fixed to upper shell.",
       "source": "user"
@@ -373,40 +251,9 @@
       },
       "source": "default"
     },
-    "processor_memory_cooling": {
-      "value": "删除内部风扇，保留Pi4B的Geekworm P165-B被动散热片。",
-      "source": "user"
-    },
-    "compact_cooling_defaults": {
-      "value": {
-        "heatsink": "Geekworm P165-B standalone,65x55x11mm, four M2.5 threaded mounting corners",
-        "mounting": "Four ISO7046 M2.5x6 screws through the separate Pi carrier and unchanged Pi holes into P165-B metal threads; three independent M2.5x6 carrier-to-upper-shell screws. Bottom cover carries no Pi load.",
-        "geometry_evidence": "Heatsink overall size and mounting pattern manufacturer-backed; reliefs and undersurface are explicit photo-derived references, not vendor STEP.",
-        "thermal_validation": "Fanless prototype load-temperature test required; no cooling performance claim.",
-        "airflow": "No forced airflow. Existing left-side slots remain for passive ventilation; temperatures unmeasured.",
-        "mode": "passive_only"
-      },
-      "source": "default"
-    },
-    "compact_cooling_enclosure_priority": {
-      "value": "Prioritize keeping the current compact enclosure while retaining the passive heatsink and removing the internal fan.",
-      "source": "user"
-    },
-    "compute_board_corner_mounting": {
-      "value": "树莓派通过四个原装安装孔固定到独立支架，支架固定在上壳；底盖只负责封闭，拆底盖不拔GPIO。尽量保持现有主板及接口位置。",
-      "source": "user"
-    },
     "flush_fasteners": {
       "value": "Use M3 countersunk screws for most enclosure fasteners where the available geometry permits, prioritizing user-owned M3x6, M3x10 and M3x12 lengths. Use M2.5 for the smaller screen-retainer, front-pod and carrier fasteners. The already-ordered baseboard and its two M2x3 mounting screws remain unchanged through the original2.2mm holes; preserve the original Pi and heatsink metal threads.",
       "source": "user"
-    },
-    "cooler_mounting": {
-      "value": "Use the user-selected Pi4B passive heatsink directly on the compute board, without a separate upper-shell heatsink bracket or internal fan.",
-      "source": "user"
-    },
-    "pcb_fastener_seat_policy": {
-      "value": "Preserve Pi cylindrical mounting holes and P165-B M2.5 metal threads. Four ISO7046 M2.5x6 screws seat in the independent upper-shell carrier at Z4.6, nominal metal engagement2mm. Preserve the ordered baseboard2.2mm holes and two ISO4762 M2x3 socket-cap screws without spacers. Other printed receivers use screwjoint; matched M2.5 kit seats carry0.2mm head recess.",
-      "source": "default"
     },
     "lite_left_charging_opening": {
       "value": "Remove the unused left-side baseboard charging opening; active lite enclosure has a continuous left wall at the former fan area. Pi native USB-C remains the supply entrance.",
@@ -456,20 +303,6 @@
       "value": "左前侧保留的四个通风孔采用圆角长孔。",
       "source": "user"
     },
-    "enclosure_flush_outline_implementation": {
-      "value": {
-        "case_width_mm": 76,
-        "screen_housing_width_mm": 76,
-        "rear_world_y_mm": 57.5,
-        "approach": "Narrow the case and pod together to76mm. Pi/heatsink move5mm left; re-layout J_PI while retaining the LCD FPC datum. Front screen retainer screws move toX+/-27mm.",
-        "vent_slot_mm": [
-          2.4,
-          4.5
-        ],
-        "vent_end_radius_mm": 1.2
-      },
-      "source": "default"
-    },
     "enclosure_rear_wall_profile": {
       "value": "屏幕凸起的后壁按上传侧视图紫线向前倾斜，上端内收、下端接齐机身后壁。",
       "source": "user"
@@ -482,29 +315,8 @@
       "value": "收窄fascia屏幕边框并缩小机身；接受为此修改定制基板。",
       "source": "user"
     },
-    "compact_layout_defaults": {
-      "value": {
-        "case_width_mm": 76,
-        "case_depth_mm": 115,
-        "pi_offset_x_mm": -5,
-        "front_retainer_screw_x_mm": 27,
-        "pcb_envelope_mm": [
-          44.5,
-          83.5
-        ],
-        "screen_window_mm": [
-          69.4,
-          45.88
-        ],
-        "outer_side_frame_mm": 3.3,
-        "front_retainer_screw_y_mm": -26.25,
-        "outer_top_bottom_frame_mm": 3.3,
-        "window_to_line_inner_band_all_sides_mm": 4.5
-      },
-      "source": "default"
-    },
     "screen_pod_equal_border": {
-      "value": "屏框细线内缘到显示窗口的间距四边相等，包括圆角；细线外缘到屏舱正面外缘也四边相等。保持四边等宽、玻璃夹持及固定主板上的FPC插座基准，屏幕按绿色轮廓抬高，并保持结构可用性。",
+      "value": "屏框细线内缘到显示窗口的间距四边相等，包括圆角；细线外缘到屏舱正面外缘也四边相等。保留现有屏幕高度和玻璃夹持。上置四层试版的屏座朝向原生尾线，支持直插。",
       "source": "user"
     },
     "screen_pod_equal_border_defaults": {
@@ -586,27 +398,6 @@
     },
     "pcb_screw_spacer_quantity": {
       "value": 0,
-      "source": "user"
-    },
-    "pi_independent_carrier_defaults": {
-      "value": {
-        "printed_material": "PLA prototype",
-        "shell_attachment": "3 x ISO7046 M2.5x6, self-forming printed receivers, nominal3.6mm engagement",
-        "pi_attachment": "4 x ISO7046 M2.5x6 into existing metal heatsink threads",
-        "board_bottom_z_mm": 6.6,
-        "frame_bottom_z_mm": 3.0,
-        "rail_thickness_mm": 2.0,
-        "bottom_cover_gap_mm": 0.4,
-        "pi_pad_bottom_z_mm": 4.6,
-        "qualification": "Nominal geometry; print fit, strength, fastener life and physical assembly require prototype.",
-        "floor_gap_mm": 0.6,
-        "shape": "Three flat mounting ears share the frame bed plane; no raised overhanging ears",
-        "shell_receiver_bottom_z_mm": 5.4
-      },
-      "source": "default"
-    },
-    "pi_carrier_printability": {
-      "value": "树莓派独立托架应避免悬空结构，便于打印。",
       "source": "user"
     },
     "fan_installed": {
@@ -743,10 +534,272 @@
       "source": "user"
     },
     "side_port_recessed_surround": {
-      "value": "右侧接口采用内凹空间给插头留位，周围封闭，只保留匹配接口的小开口，避免大通孔直接露出内部。保持接口可用和主板可拆装。",
+      "value": "后壳直接开孔，板载视频和数据口齐平，充电口在其正上方。两只 USB-C 左右中心对齐，从机身背面正视时，各自在开孔左侧用浮雕图标标注功能。原侧壁充电孔封闭，主板可拆装。",
       "source": "user"
     },
-    "side_port_recess_defaults": {
+    "screen_front_skirt_no_ramp": {
+      "value": "取消屏舱前沿向前铺开的斜面，采用短直立前沿；保持等宽边框与屏幕结构可用。",
+      "source": "user"
+    },
+    "lower_body_more_inset": {
+      "value": "整个机身底部周边进一步内收，让视觉更薄，同时保持结构可用性。",
+      "source": "user"
+    },
+    "screen_front_capture_defaults": {
+      "value": {
+        "front_wall": "vertical in world Y; no broad front ramp",
+        "front_wall_y_world_mm": -5.04626901696457,
+        "front_edge_radius_mm": 0.6,
+        "front_capture_x_screen_mm": [
+          -28.5,
+          28.5
+        ],
+        "front_tongue_tip_y_screen_mm": -26.4,
+        "capture_overlap_mm": 1.5,
+        "capture_floor_mm": 1.2,
+        "capture_side_wall_mm": 1.5,
+        "slot_top_and_side_air_mm": 0.5,
+        "retainer_base_mm": 2,
+        "pressure_rail_mm": 1.38,
+        "rear_screws": "two ISO7046 M2.5x4 at screen(±20,22.65)",
+        "release": "remove rear screws6mm along negative screen normal, lower retainer rear12deg about front capture, slide rearward1.7mm in screen plane, withdraw3mm along negative screen normal, then10mm vertically downward",
+        "clamp_gap_mm": 2.16,
+        "qualification": "Rigid captured tongues, no flex snap; nominal bearing fixes the same pressure plane. Print variation, retention force and glass pressure require trial assembly.",
+        "rear_head_service_depth_mm": 6,
+        "rear_service_closing_skin_mm": 1.25
+      },
+      "source": "default"
+    },
+    "side_port_panel_printability": {
+      "value": "优化可拆侧接口围板的打印可行性，改善贴床和凹舱支撑，保持接口遮蔽、插头空间及可拆装。",
+      "source": "user"
+    },
+    "side_port_panel_existing_shell_reuse": {
+      "value": "优化侧接口围板不得要求重新打印整壳；保留已经打印的上壳安装座和孔位，只更换围板。",
+      "source": "user"
+    },
+    "rear_branding": {
+      "value": {
+        "text": "Makit Compute",
+        "logo_reference": "product/references/uploads/20261116T193239198Z-1-icon.svg",
+        "location": "rear of device"
+      },
+      "source": "user"
+    },
+    "rear_branding_defaults": {
+      "value": {
+        "host_print": "fascia",
+        "layout": "logo left, Makit Compute right, centered one-line group on orange rear screen-pod wall",
+        "logo_svg_path_id": "mM",
+        "logo_width_mm": 12,
+        "font": "Arial Bold",
+        "font_size_mm": 6,
+        "gap_mm": 3,
+        "raised_height_mm": 0.45,
+        "finish": "optional warm-white paint on raised tops, nominal0.02mm visual reference only",
+        "reuse": "Main shell, base, side panel, PCB, retainer and all mounting interfaces unchanged. Branding is integral to screen frame; no separate badge."
+      },
+      "source": "default"
+    },
+    "side_port_panel_change_scope": {
+      "value": "本次打印改良仅修改侧接口面板，不修改任何其他部件；保留原安装座、螺丝和孔位。",
+      "source": "user"
+    },
+    "side_port_panel_concealment": {
+      "value": "侧接口面板应更多遮盖内部，避免透过大开口露出主板；同时保留可贴床平面，其他部件不变。",
+      "source": "user"
+    },
+    "side_port_panel_no_suspended_closure": {
+      "value": "侧接口面板在保留遮挡和贴床平面的同时，避免接口凹舱缩到小孔时产生悬空封口的打印问题。",
+      "source": "user"
+    },
+    "replacement_compute_board_budget_cny": {
+      "value": 200,
+      "source": "user"
+    },
+    "lite_expansion_contacts": {
+      "value": 0,
+      "source": "user"
+    },
+    "integrated_audio": {
+      "value": [
+        "内置喇叭",
+        "内置麦克风"
+      ],
+      "source": "user"
+    },
+    "touch_audio_acceptance": {
+      "value": [
+        "Linux 收到水平、垂直滑动与轻触单击事件",
+        "通过内置喇叭播放提示音",
+        "从内置麦克风录制一句话并回放验证清晰度"
+      ],
+      "source": "default"
+    },
+    "front_touchpad_selection": {
+      "source": "user",
+      "value": "屏幕下方使用成品触控板，上壳按成品外形调整。"
+    },
+    "front_touch_center_rise_mm": {
+      "value": 0,
+      "source": "user"
+    },
+    "baseboard_outline_corners": {
+      "value": "定制主基板的四个外角均采用圆角。",
+      "source": "user"
+    },
+    "pi4_reference_compute_family": {
+      "value": "Raspberry Pi 4",
+      "source": "user"
+    },
+    "pi4_reference_compute_variant": {
+      "value": "Raspberry Pi 4 Model B",
+      "source": "user"
+    },
+    "pi4_reference_product_class": {
+      "value": "bring_your_own_pi_gpio_baseboard_terminal_kit",
+      "source": "user"
+    },
+    "pi4_reference_compute_supply_model": {
+      "value": "User supplies Raspberry Pi; product is our custom baseboard and peripherals, not a bundled Raspberry Pi",
+      "source": "user"
+    },
+    "pi4_reference_active_baseboard_variant": {
+      "value": "pi_baseboard_lite",
+      "source": "user"
+    },
+    "pi4_reference_compute_attachment": {
+      "value": "Simple installation of user-owned Pi4B onto our baseboard by GPIO docking and minimal mechanical fastening; no separate internal Pi power cable",
+      "source": "user"
+    },
+    "pi4_reference_pi_power_interface": {
+      "value": "Baseboard regulated and protected5V to Pi via40-pin header power contacts; SPI/control via3.3V-domain signal contacts; cold-plug only",
+      "source": "default"
+    },
+    "pi4_reference_supported_compute_scope": {
+      "value": "Initial compatibility target Raspberry Pi 4 Model B,4GB reference configuration; other Raspberry Pi models not qualified by header similarity alone",
+      "source": "default"
+    },
+    "pi4_reference_processor_memory_cooling": {
+      "value": "删除内部风扇，保留Pi4B的Geekworm P165-B被动散热片。",
+      "source": "user"
+    },
+    "pi4_reference_cooler_mounting": {
+      "value": "Use the user-selected Pi4B passive heatsink directly on the compute board, without a separate upper-shell heatsink bracket or internal fan.",
+      "source": "user"
+    },
+    "pi4_reference_compute_board_corner_mounting": {
+      "value": "树莓派通过四个原装安装孔固定到独立支架，支架固定在上壳；底盖只负责封闭，拆底盖不拔GPIO。尽量保持现有主板及接口位置。",
+      "source": "user"
+    },
+    "pi4_reference_variant_scope_policy": {
+      "value": "精简版包括显示、触控及音频。电池、充电与电源联锁属于历史完整版。",
+      "source": "default"
+    },
+    "pi4_reference_installation_default": {
+      "value": "Preassembledbaseboard: userinstallsPiwithsystemmicroSD,cold-plugsGPIOsocket,fastensPiandclosesinterlockedcover/case; no soldering orindividualjumperwiring. Nativeboard-edgeports accessibleexceptcoveredPiUSB-C; microSDserviceaccess. No CSI/DSIbreakouts. Accessdoesnotexpandexisting500mAperipheralbudget.",
+      "source": "default"
+    },
+    "pi4_reference_acceptance": {
+      "value": [
+        "With all power disconnected, user mates their Pi4B to the baseboard GPIO socket and mechanically secures it; baseboard powers Pi and LS027B7DH01 (or accepted alternative LS027B7DH01A) terminal operates without an internal USB-C power cable.",
+        "Use external keyboard on Pi native USB for navigation and shell commands; no added navigation keys or baseboard USB-A.",
+        "demonstrate an SSH session over Wi-Fi",
+        "measure and report actual runtime in the defined no-USB-peripheral light-use baseline and separately with a USB keyboard; no fixed minimum-hour pass/fail threshold",
+        "operate and charge concurrently without reboot on power transition",
+        "recognize keyboard and storage on USB-A within a declared power budget; USB-C carries input power only",
+        "verify display clamping, FPC routing, battery clearance, thermals and desktop stability",
+        "Verify GPIO docking orientation, contact current/temperature, reverse-current protection and PiUSB-C cover interlock preventing simultaneous source connection; no hot-plug or multi-model compatibility claim.",
+        "User installs Pi without soldering or individual jumper wiring; verify enclosure openings and real plug/cable insertion, release and bend clearance for accessible native ports other than coveredPiUSB-C, plus microSD service access. Ports accessible does not certify concurrent powered use.",
+        "ValidatePiUSB-Ccover interlock: coveropenorwirebreak musthardware-inhibitGPIOsource; portcannotacceptplugwhileGPIOsourceenabled; verifybreak-before-access/discharge timing and noautomaticrestartaftercoverclosure. Normalservice requiresLinuxshutdown andbatteryisolation first."
+      ],
+      "source": "default"
+    },
+    "pi4_reference_usb_a_role": {
+      "value": {
+        "quantity_for_budget": 1,
+        "implementation": "Pi native USB-A, no baseboard socket, hub or extension cable",
+        "role": "keyboard, mouse or storage",
+        "phone_fast_charging": false
+      },
+      "source": "default"
+    },
+    "pi4_reference_cad_port_layout_defaults": {
+      "value": {
+        "rear": [
+          "Pi 4 USB-A sockets in two stacks",
+          "RJ45"
+        ],
+        "right": [
+          "Pi native USB-C supply input",
+          "2 micro-HDMI",
+          "3.5mm native AV"
+        ],
+        "left": [],
+        "pi_own_usb_c": "accessible supply input in active lite variant; full variant interlock remains separate",
+        "microSD": "internal service after removal of bottom and isolation of all power"
+      },
+      "source": "default"
+    },
+    "pi4_reference_baseboard_extension_scope": {
+      "value": [
+        "显示接口",
+        "前置触控板",
+        "内置播放与拾音"
+      ],
+      "source": "user"
+    },
+    "pi4_reference_compact_cooling_enclosure_priority": {
+      "value": "Prioritize keeping the current compact enclosure while retaining the passive heatsink and removing the internal fan.",
+      "source": "user"
+    },
+    "pi4_reference_pi_usb_c_docked_use": {
+      "value": "Lite variant: Pi native USB-C is the sole power input and must be accessible when docked. Full variant: original interlocked cover and baseboard USB-C input remain required.",
+      "source": "user"
+    },
+    "pi4_reference_initial_layout_envelope_mm": {
+      "value": {
+        "width": 76,
+        "depth": 115,
+        "max_height": 60,
+        "status": "provisional corrected styling envelope, not verified hardware fit"
+      },
+      "source": "default"
+    },
+    "pi4_reference_cad_styling_defaults": {
+      "value": {
+        "base_height_mm": 27,
+        "screen_angle_deg_from_horizontal": 13,
+        "screen_pod_width_mm": 76,
+        "screen_face_depth_mm": 59,
+        "front_groove": "触控区与周围暖白上壳由同一种材料一体成形，整片前平台为连续平面。",
+        "power_button": "none; continuous right-side wall"
+      },
+      "source": "default"
+    },
+    "pi4_reference_raised_screen_pose_defaults": {
+      "value": {
+        "angle_from_horizontal_deg": 25,
+        "screen_frame_center_world_mm": [
+          0,
+          18.735247314877125,
+          39.75950318807595
+        ],
+        "front_edge_forward_shift_mm": 1,
+        "front_rise_above_deck_mm": 1.67,
+        "actual_highest_z_mm": 50.6839216822922,
+        "rear_sharp_top_z_mm": 50.8490063761519,
+        "rear_wall_lean_from_vertical_deg": 32.4668713941779,
+        "replacement_prints": [
+          "fascia",
+          "retainer"
+        ],
+        "reuse": "Screen mounting axes, bottom cover, Pi carrier, side panel and board datums retained.",
+        "qualification": "Default25deg based on user green sketch; native13.7±0.5mm tail length remains an unmeasured estimate; physical seating and print fit require trial."
+      },
+      "source": "default"
+    },
+    "pi4_reference_side_port_recess_defaults": {
       "value": {
         "panel_mm": [
           72,
@@ -850,134 +903,364 @@
       },
       "source": "default"
     },
-    "screen_front_skirt_no_ramp": {
-      "value": "取消屏舱前沿向前铺开的斜面，采用短直立前沿；保持等宽边框与屏幕结构可用。",
-      "source": "user"
-    },
-    "lower_body_more_inset": {
-      "value": "整个机身底部周边进一步内收，让视觉更薄，同时保持结构可用性。",
-      "source": "user"
-    },
-    "screen_front_capture_defaults": {
+    "pi4_reference_compact_layout_defaults": {
       "value": {
-        "front_wall": "vertical in world Y; no broad front ramp",
-        "front_wall_y_world_mm": -5.04626901696457,
-        "front_edge_radius_mm": 0.6,
-        "front_capture_x_screen_mm": [
-          -28.5,
-          28.5
+        "case_width_mm": 76,
+        "case_depth_mm": 115,
+        "pi_offset_x_mm": -5,
+        "front_retainer_screw_x_mm": 27,
+        "pcb_envelope_mm": [
+          44.5,
+          83.5
         ],
-        "front_tongue_tip_y_screen_mm": -26.4,
-        "capture_overlap_mm": 1.5,
-        "capture_floor_mm": 1.2,
-        "capture_side_wall_mm": 1.5,
-        "slot_top_and_side_air_mm": 0.5,
-        "retainer_base_mm": 2,
-        "pressure_rail_mm": 1.38,
-        "rear_screws": "two ISO7046 M2.5x4 at screen(±20,22.65)",
-        "release": "remove rear screws6mm along negative screen normal, lower retainer rear12deg about front capture, slide rearward1.7mm in screen plane, withdraw3mm along negative screen normal, then10mm vertically downward",
-        "clamp_gap_mm": 2.16,
-        "qualification": "Rigid captured tongues, no flex snap; nominal bearing fixes the same pressure plane. Print variation, retention force and glass pressure require trial assembly.",
-        "rear_head_service_depth_mm": 6,
-        "rear_service_closing_skin_mm": 1.25
+        "screen_window_mm": [
+          69.4,
+          45.88
+        ],
+        "outer_side_frame_mm": 3.3,
+        "front_retainer_screw_y_mm": -26.25,
+        "outer_top_bottom_frame_mm": 3.3,
+        "window_to_line_inner_band_all_sides_mm": 4.5
       },
       "source": "default"
     },
-    "side_port_panel_printability": {
-      "value": "优化可拆侧接口围板的打印可行性，改善贴床和凹舱支撑，保持接口遮蔽、插头空间及可拆装。",
-      "source": "user"
-    },
-    "side_port_panel_existing_shell_reuse": {
-      "value": "优化侧接口围板不得要求重新打印整壳；保留已经打印的上壳安装座和孔位，只更换围板。",
-      "source": "user"
-    },
-    "raised_screen_pose_defaults": {
+    "pi4_reference_lite_baseboard_raised_datum_mm": {
       "value": {
-        "angle_from_horizontal_deg": 25,
-        "screen_frame_center_world_mm": [
-          0,
-          18.735247314877125,
-          39.75950318807595
-        ],
-        "front_edge_forward_shift_mm": 1,
-        "front_rise_above_deck_mm": 1.67,
-        "actual_highest_z_mm": 50.6839216822922,
-        "rear_sharp_top_z_mm": 50.8490063761519,
-        "rear_wall_lean_from_vertical_deg": 32.4668713941779,
-        "replacement_prints": [
-          "fascia",
-          "retainer"
-        ],
-        "reuse": "Screen mounting axes, bottom cover, Pi carrier, side panel and board datums retained.",
-        "qualification": "Default25deg based on user green sketch; native13.7±0.5mm tail length remains an unmeasured estimate; physical seating and print fit require trial."
+        "bottom_world_z": 21.0,
+        "pi_lift_mm": 1.3,
+        "note": "Agent-selected socket stack: retain27mm deck, lower PCB0.8mm from the prior21.8mm pose and raise Pi/sink1.3mm; generic socket tolerances and native-tail seating need prototype."
       },
       "source": "default"
     },
-    "rear_branding": {
+    "pi4_reference_compact_cooling_defaults": {
       "value": {
-        "text": "Makit Compute",
-        "logo_reference": "product/references/uploads/20261116T193239198Z-1-icon.svg",
-        "location": "rear of device"
-      },
-      "source": "user"
-    },
-    "rear_branding_defaults": {
-      "value": {
-        "host_print": "fascia",
-        "layout": "logo left, Makit Compute right, centered one-line group on orange rear screen-pod wall",
-        "logo_svg_path_id": "mM",
-        "logo_width_mm": 12,
-        "font": "Arial Bold",
-        "font_size_mm": 6,
-        "gap_mm": 3,
-        "raised_height_mm": 0.45,
-        "finish": "optional warm-white paint on raised tops, nominal0.02mm visual reference only",
-        "reuse": "Main shell, base, side panel, PCB, retainer and all mounting interfaces unchanged. Branding is integral to screen frame; no separate badge."
+        "heatsink": "Geekworm P165-B standalone,65x55x11mm, four M2.5 threaded mounting corners",
+        "mounting": "Four ISO7046 M2.5x6 screws through the separate Pi carrier and unchanged Pi holes into P165-B metal threads; three independent M2.5x6 carrier-to-upper-shell screws. Bottom cover carries no Pi load.",
+        "geometry_evidence": "Heatsink overall size and mounting pattern manufacturer-backed; reliefs and undersurface are explicit photo-derived references, not vendor STEP.",
+        "thermal_validation": "Fanless prototype load-temperature test required; no cooling performance claim.",
+        "airflow": "No forced airflow. Existing left-side slots remain for passive ventilation; temperatures unmeasured.",
+        "mode": "passive_only"
       },
       "source": "default"
     },
-    "side_port_panel_change_scope": {
-      "value": "本次打印改良仅修改侧接口面板，不修改任何其他部件；保留原安装座、螺丝和孔位。",
+    "pi4_reference_pcb_fastener_seat_policy": {
+      "value": "Preserve Pi cylindrical mounting holes and P165-B M2.5 metal threads. Four ISO7046 M2.5x6 screws seat in the independent upper-shell carrier at Z4.6, nominal metal engagement2mm. Preserve the ordered baseboard2.2mm holes and two ISO4762 M2x3 socket-cap screws without spacers. Other printed receivers use screwjoint; matched M2.5 kit seats carry0.2mm head recess.",
+      "source": "default"
+    },
+    "pi4_reference_enclosure_flush_outline_implementation": {
+      "value": {
+        "case_width_mm": 76,
+        "screen_housing_width_mm": 76,
+        "rear_world_y_mm": 57.5,
+        "approach": "Narrow the case and pod together to76mm. Pi/heatsink move5mm left; re-layout J_PI while retaining the LCD FPC datum. Front screen retainer screws move toX+/-27mm.",
+        "vent_slot_mm": [
+          2.4,
+          4.5
+        ],
+        "vent_end_radius_mm": 1.2
+      },
+      "source": "default"
+    },
+    "pi4_reference_pi_independent_carrier_defaults": {
+      "value": {
+        "printed_material": "PLA prototype",
+        "shell_attachment": "3 x ISO7046 M2.5x6, self-forming printed receivers, nominal3.6mm engagement",
+        "pi_attachment": "4 x ISO7046 M2.5x6 into existing metal heatsink threads",
+        "board_bottom_z_mm": 6.6,
+        "frame_bottom_z_mm": 3.0,
+        "rail_thickness_mm": 2.0,
+        "bottom_cover_gap_mm": 0.4,
+        "pi_pad_bottom_z_mm": 4.6,
+        "qualification": "Nominal geometry; print fit, strength, fastener life and physical assembly require prototype.",
+        "floor_gap_mm": 0.6,
+        "shape": "Three flat mounting ears share the frame bed plane; no raised overhanging ears",
+        "shell_receiver_bottom_z_mm": 5.4
+      },
+      "source": "default"
+    },
+    "pi4_reference_pi_carrier_printability": {
+      "value": "树莓派独立托架应避免悬空结构，便于打印。",
       "source": "user"
     },
-    "side_port_panel_concealment": {
-      "value": "侧接口面板应更多遮盖内部，避免透过大开口露出主板；同时保留可贴床平面，其他部件不变。",
+    "compute_family": {
+      "value": "Orange Pi",
       "source": "user"
     },
-    "side_port_panel_no_suspended_closure": {
-      "value": "侧接口面板在保留遮挡和贴床平面的同时，避免接口凹舱缩到小孔时产生悬空封口的打印问题。",
+    "compute_variant": {
+      "value": "Orange Pi Zero 3W",
       "source": "user"
     },
-    "replacement_compute_board_budget_cny": {
-      "value": 200,
+    "product_class": {
+      "value": "可独立供电的手持 Linux 终端",
       "source": "user"
     },
-    "lite_expansion_contacts": {
-      "value": 0,
+    "active_baseboard_variant": {
+      "value": "orangepi_zero3w_battery",
       "source": "user"
     },
-    "integrated_audio": {
+    "thickness_priority": {
+      "value": "换小主板，显著减小前部机身的实际厚度，电池安装在机身内。",
+      "source": "user"
+    },
+    "supported_compute_scope": {
+      "value": "Zero 3W（全志 A733）",
+      "source": "default"
+    },
+    "compute_supply_model": {
+      "value": "用户自备计算板及电池包。",
+      "source": "default"
+    },
+    "processor_memory_cooling": {
+      "value": "无风扇，按新板热源设计低矮被动散热并验证。",
+      "source": "default"
+    },
+    "variant_scope_policy": {
+      "value": "Pi 4B、Lite 名下的固定件、按键、接插与安装尺寸仅适用于既有样机。Zero 3W 电池版采用一块重新适配的定制基板。",
+      "source": "default"
+    },
+    "baseboard_extension_scope": {
       "value": [
-        "内置喇叭",
-        "内置麦克风"
-      ],
-      "source": "user"
-    },
-    "touch_audio_acceptance": {
-      "value": [
-        "Linux 收到水平、垂直滑动与轻触单击事件",
-        "通过内置喇叭播放提示音",
-        "从内置麦克风录制一句话并回放验证清晰度"
+        "Sharp 显示",
+        "前触控",
+        "喇叭和麦克风",
+        "电池充电、供电切换、稳压和关机管理"
       ],
       "source": "default"
     },
-    "front_touchpad_selection": {
+    "battery_layout": {
+      "source": "default",
+      "value": "原款电池在前舱横放，66 mm 长边横跨机身，平贴底盖。电源与显示等电路布置在电池后方，左壁窄板段接通前部音频区，两个 USB-C 均在后壁。"
+    },
+    "acceptance": {
+      "value": [
+        "测试电池冷启动和轻载 Wi-Fi SSH 续航，记录实际可用范围。",
+        "在电池支持的负载下测试插拔外电、连续显示及 SSH，验证正常低电关机。",
+        "验收屏幕显示及 COM、触控、录放音、外设端口；持续负载测试主板和电池温升。",
+        "以机底到水平前平台的垂直距离和含斜屏最高点的总高分别与旧机比较。",
+        "分别以两个插向测试板载数据口的原生 DisplayPort 外接显示、USB 外设和兼容扩展坞的显示与数据并用。独立电源接入时验证整机电压、电池净充电电流及低电冷启动，拔掉外电后验证电池接管。"
+      ],
+      "source": "default"
+    },
+    "integral_rj45_required": {
+      "value": false,
+      "source": "user"
+    },
+    "external_peripheral_connection": {
+      "value": "键盘和网线均通过外接 USB-C 转接器连接，优先减薄机身。",
+      "source": "user"
+    },
+    "front_deck_height_priority_mm": {
+      "value": 20,
+      "source": "default"
+    },
+    "zero3w_screen_frame_alignment": {
       "source": "user",
-      "value": "屏幕下方使用成品触控板，上壳按成品外形调整。"
+      "value": "屏框两侧底边对齐机身上沿圆角与平台的交线。"
     },
-    "front_touch_center_rise_mm": {
-      "value": 0,
+    "battery_full_charge_voltage_v": {
+      "value": 4.2,
       "source": "user"
+    },
+    "battery_reported_size_mm": {
+      "value": {
+        "width": 35,
+        "length": 66,
+        "thickness": 10
+      },
+      "source": "user"
+    },
+    "operating_power_modes": {
+      "value": "电池模式限载，接外电时主板及其 USB 外设合计最多 2 A。电池冷启动及键盘网卡同时使用以实测为准。",
+      "source": "user"
+    },
+    "zero3w_internal_power_clearance": {
+      "value": "在原上置基板重做选件、布局和走线，板形与面积可调整。保留 76 × 115 mm 外壳、安装和对外接口基准、外电边充边用、原电池及主机 5 V／2 A 供电。",
+      "source": "user"
+    },
+    "zero3w_host_supply": {
+      "value": "基板通过现有 40 针排针的第 2、4 脚供应稳压 5 V，香橙派及其 USB 外设合计最多 2 A。",
+      "source": "user"
+    },
+    "zero3w_power_layout_envelope": {
+      "value": {
+        "case_width_mm": 76,
+        "case_depth_mm": 115,
+        "baseboard_width_mm": 71.1,
+        "baseboard_depth_mm": 59.8
+      },
+      "source": "default"
+    },
+    "lower_shell_clearance": {
+      "value": "下壳允许略微加厚，首要目的是让上排充电 USB-C 与上方屏框留有间隙，开孔上方保留连续壳壁。",
+      "source": "user"
+    },
+    "battery_protection_rating_a": {
+      "value": 2,
+      "source": "user"
+    },
+    "pcb_layers": {
+      "value": 4,
+      "source": "user"
+    },
+    "side_grove_count": {
+      "value": 1,
+      "source": "user"
+    },
+    "side_dupont_positions": {
+      "value": 8,
+      "source": "user"
+    },
+    "click_feedback": {
+      "value": "一枚线性马达，触控板单击时提供干脆的短振。",
+      "source": "user"
+    },
+    "hardware_approach": {
+      "value": "单块定制上层基板，直接连接计算板和内置模块。",
+      "source": "user"
+    },
+    "side_connectors": {
+      "value": "左侧 2×4 2.54 mm 卧式排母接公头杜邦线，右侧 Grove I²C。两个口均为 3.3 V，外设电流合计预算 100 mA，断电接线。",
+      "source": "default"
+    },
+    "dupont_functions": {
+      "value": [
+        "3V3",
+        "GND",
+        "PE12 / TX1",
+        "PE13 / RX1",
+        "PL5",
+        "PL4",
+        "PD3",
+        "PD1"
+      ],
+      "source": "default"
+    },
+    "haptic_gesture": {
+      "value": "松手确认单击才触发一次，滑动不振。",
+      "source": "default"
+    },
+    "pcb_thickness_mm": {
+      "value": 1,
+      "source": "default"
+    },
+    "pcb_assembly_sides": {
+      "value": "one",
+      "source": "default"
+    },
+    "side_port_assembly": {
+      "value": "顶面机贴，底面 Grove 和两组排母手焊，马达引线从板底焊接。",
+      "source": "default"
+    },
+    "zero2w_slim_base_board": {
+      "value": "Raspberry Pi Zero 2 W",
+      "source": "user"
+    },
+    "zero2w_slim_design_direction": {
+      "value": "保留 Rev E 的 76 × 115 mm 占地、25° 橙色屏舱和暖白触控前台，Slim 前台 14 mm。",
+      "source": "user"
+    },
+    "zero2w_slim_front_height_mm": {
+      "value": 14,
+      "source": "user"
+    },
+    "zero2w_slim_footprint_mm": {
+      "value": [
+        76,
+        115
+      ],
+      "source": "user"
+    },
+    "zero2w_slim_display_tilt_deg": {
+      "value": 25,
+      "source": "user"
+    },
+    "zero2w_slim_hardware_approach": {
+      "source": "user",
+      "value": "Raspberry Pi Zero 2 W 和独立定制基板，保留另一版香橙派 Rev E。"
+    },
+    "zero2w_slim_battery_target_mah": {
+      "value": 2200,
+      "source": "user"
+    },
+    "zero2w_slim_pack_allowance_mm": {
+      "value": [
+        63,
+        40,
+        7
+      ],
+      "source": "user"
+    },
+    "zero2w_slim_io": {
+      "value": "独立 USB-C 充电、Mini HDMI、Micro USB OTG。左右预留八位扩展和 Grove，保留触控、录放音和触觉反馈。",
+      "source": "default"
+    },
+    "zero2w_slim_pcb_layers": {
+      "value": 4,
+      "source": "user"
+    },
+    "zero2w_slim_pcb_thickness_mm": {
+      "value": 1.0,
+      "source": "user"
+    },
+    "zero2w_slim_pcb_assembly_sides": {
+      "value": "one",
+      "source": "default"
+    },
+    "zero2w_slim_layout": {
+      "value": "定制板抬至屏舱下，保留原生屏尾线，后部局部跨过主机连接区，独立充电口在后壁。",
+      "source": "default"
+    },
+    "zero2w_slim_pack_min_continuous_discharge_a": {
+      "value": 3,
+      "source": "user"
+    },
+    "zero2w_slim_pack_sourcing": {
+      "value": "用户自备带保护整包，最大外形包括保护板与外包材",
+      "source": "user"
+    },
+    "zero2w_slim_pack_chemistry": {
+      "value": "1S 3.7 V 锂聚合物，满充 4.20 V，允许充电电流至少 0.60 A",
+      "source": "default"
+    },
+    "zero2w_slim_power": {
+      "value": "USB-C PD 9 V / 3 A，0.50 A 典型充电，电池模式 5.08 V 总负载目标 0.8 A，验证启动及低电量余量",
+      "source": "default"
+    },
+    "zero2w_slim_pack_mount": {
+      "value": "两条 12 × 32 × 0.6 mm 可移除胶条，保护端绝缘引线接基板，外贴 103AT-2 温度探头",
+      "source": "default"
+    },
+    "zero2w_slim_gpio_mount": {
+      "value": "2×20 排针，板间净距 4.47 mm，两板焊接，焊后剪脚，低位固定",
+      "source": "default"
+    },
+    "zero2w_slim_pcb_finish": {
+      "value": "无铅喷锡，顶面机贴，底面接口手焊",
+      "source": "default"
+    },
+    "zero2w_slim_retain_features": {
+      "value": "保留显示、触控、音频、触觉、全部左侧扩展、Grove、后置视频、数据和充电功能。",
+      "source": "user"
+    },
+    "zero2w_slim_board_room": {
+      "source": "user",
+      "value": "基板不必追求最小面积，可以适当增大。"
+    },
+    "zero2w_slim_board_shoulder_extension_mm": {
+      "source": "default",
+      "value": 8
+    },
+    "zero2w_slim_screen_retention": {
+      "source": "default",
+      "value": "两面泡棉夹持，粘接式背压框，屏舱以 0.1 mm 双面胶固定在上壳两条浅槽内。"
+    },
+    "zero2w_slim_repair": {
+      "source": "user",
+      "value": "修复整板复核提出的问题，包括电量监测和低电关机、屏幕上电电平、焊接、时钟回流、接口防护、按键、调试和装配余量。"
+    },
+    "zero2w_slim_s2_defaults": {
+      "source": "default",
+      "value": "电池模式轮询电量和端电压，提供低电预警和 Linux 关机。默认用 15% 或 3.60 V 提醒，10% 或 3.50 V 持续 5 秒请求关机，≤3.40 V 快速处理。以电池实测校准。保留现有测温保护和限流。KEY 为 GPIO7 低有效干接点输入。屏幕片选启动保持低电平。充电和两侧接口增加静电防护。设置六处电源测试点，改进时钟回流、散热焊盘分窗及填孔盖铜，触控座离壳目标至少 0.40 mm。"
     }
   },
   "open_questions": []

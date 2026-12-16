@@ -1,0 +1,1 @@
+publish("side_grove", asset("design/zero3w_rev_e/source/assets/eabdddb21e4f8e7312ce836d13a194eee175259b59956f326853185b04fad679.step"), "Grove 侧座 · 原件")

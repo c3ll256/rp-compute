@@ -1,0 +1,7 @@
+b=part("bottom")
+w=param("mated_body_width",6.1)
+length=param("mated_body_length",21.2)
+h=param("standing_height",10.8)
+shell=Pos(b.joint_x,b.joint_y,part("body").floor_top+h/2)*Box(length,w,h)
+shell.color=srgb("#c49637")
+publish("xt_pair",shell,"电池 XT30U 插合包络",role="reference")

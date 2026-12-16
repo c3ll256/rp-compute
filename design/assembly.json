@@ -1,7 +1,47 @@
 {
   "schemaVersion": 2,
   "coordinateFrame": "makit-world-z-up",
-  "placements": {},
+  "placements": {
+    "zero3w_handheld": {
+      "positionMm": [
+        115,
+        0,
+        0
+      ],
+      "rotationDeg": [
+        0,
+        0,
+        0
+      ],
+      "rotationOrder": "XYZ"
+    },
+    "zero3w_rev_e": {
+      "positionMm": [
+        230,
+        0,
+        0
+      ],
+      "rotationDeg": [
+        0,
+        0,
+        0
+      ],
+      "rotationOrder": "XYZ"
+    },
+    "zero2w_slim": {
+      "positionMm": [
+        332,
+        0,
+        -2
+      ],
+      "rotationDeg": [
+        0,
+        0,
+        0
+      ],
+      "rotationOrder": "XYZ"
+    }
+  },
   "fits": [],
   "steps": [
     {
@@ -170,7 +210,224 @@
         "handheld_computer:side_port_panel_screw_2"
       ],
       "from": "+x"
+    },
+    {
+      "title": "准备上壳并安装前部器件",
+      "note": "接好触控和扬声器线，屏舱暂时单独托放。 侧口版目前仅供试配，原版电路板不能装新增元件。",
+      "parts": [
+        "zero3w_rev_e:upper",
+        "zero3w_rev_e:touch_module",
+        "zero3w_rev_e:speaker",
+        "zero3w_rev_e:speaker_seal"
+      ]
+    },
+    {
+      "title": "试贴触控板右侧的线性马达",
+      "note": "先干装，出线朝屏幕一侧。若原线不够装拆，先在机外做好柔性延长和独立绝缘。确认上壳能与底盖分离后再贴牢。红线接 J_HAP 的 1 脚，蓝线接 2 脚。",
+      "parts": [
+        "zero3w_rev_e:haptic"
+      ],
+      "from": "-z"
+    },
+    {
+      "title": "在底盖承台上放置计算板",
+      "note": "端口朝后，元件与散热片朝上，四个原孔对齐底盖承台。",
+      "parts": [
+        "zero3w_rev_e:base",
+        "zero3w_rev_e:opi_pcb",
+        "zero3w_rev_e:opi_cpu",
+        "zero3w_rev_e:opi_ram",
+        "zero3w_rev_e:opi_gpio",
+        "zero3w_rev_e:opi_usb",
+        "zero3w_rev_e:opi_hdmi",
+        "zero3w_rev_e:cooler",
+        "zero3w_rev_e:thermal_tape"
+      ]
+    },
+    {
+      "title": "固定两侧板间支架",
+      "note": "从底部穿入四颗 M2.5 × 10 十字沉头螺钉，将底盖、计算板与支架夹紧。",
+      "parts": [
+        "zero3w_rev_e:host_front_bar",
+        "zero3w_rev_e:host_rear_bar",
+        "zero3w_rev_e:stack_fix_l0",
+        "zero3w_rev_e:stack_fix_l1",
+        "zero3w_rev_e:stack_fix_r0",
+        "zero3w_rev_e:stack_fix_r1"
+      ],
+      "from": "+z"
+    },
+    {
+      "title": "插合并固定 Rev E 上层板",
+      "note": "仅在改版基板通过检查并制成后操作。右侧 Grove 和左侧排母预先从板底手焊，检查排母脚长、左侧软导音件与侧口。预接马达引线，托住上壳，勿拉扯线束。断开电池。排母对准 JP4，四颗 M2 × 4 盘头分别拧入前立柱和后支架。预接扬声器，检查插头和出线不顶屏幕后泡棉。",
+      "parts": [
+        "zero3w_rev_e:upper_rev_e",
+        "zero3w_rev_e:rev_e_components",
+        "zero3w_rev_e:charge_usb",
+        "zero3w_rev_e:lcd_socket",
+        "zero3w_rev_e:lcd_latch",
+        "zero3w_rev_e:c_chg_pm",
+        "zero3w_rev_e:r_comp",
+        "zero3w_rev_e:c_sys2",
+        "zero3w_rev_e:c_comp_hf",
+        "zero3w_rev_e:l_chg",
+        "zero3w_rev_e:l_sys",
+        "zero3w_rev_e:u_sys",
+        "zero3w_rev_e:pcb_front_fix_0",
+        "zero3w_rev_e:pcb_front_fix_1",
+        "zero3w_rev_e:rear_pcb_left_fix",
+        "zero3w_rev_e:rear_pcb_right_fix",
+        "zero3w_rev_e:io_mate",
+        "zero3w_rev_e:side_grove"
+      ],
+      "from": "+z"
+    },
+    {
+      "title": "装电池并将总成送入上壳",
+      "note": "保护电池按原位置固定，先断开电池。以前缘略低的姿态送入底盖总成，向后约 3.8 mm，再回正并向后约 0.3 mm。托住总成，三个端口对正后壁。 先拔两侧外设，确认两侧座与孔居中，检查马达引线留有松弛量且不压电池。",
+      "parts": [
+        "zero3w_rev_e:pack_gauge",
+        "zero3w_rev_e:xt_pair"
+      ],
+      "from": "-z"
+    },
+    {
+      "title": "固定底盖",
+      "note": "四颗 M2 × 6 沉头螺钉闭合上下壳，确认线束避开夹缝。",
+      "parts": [
+        "zero3w_rev_e:floor_screw_1",
+        "zero3w_rev_e:floor_screw_2",
+        "zero3w_rev_e:floor_screw_3",
+        "zero3w_rev_e:floor_screw_4"
+      ],
+      "from": "-z"
+    },
+    {
+      "title": "装屏幕并直插原生尾线",
+      "note": "托住屏舱，检查压框加宽的缺口对准扬声器座。均匀拉开两端滑锁，原生尾线金手指朝上直插，轻推两端锁紧，再就位屏舱。若有阻力，退出检查，不要靠压框螺钉强压。断电逐芯核对极性。",
+      "parts": [
+        "zero3w_rev_e:hood",
+        "zero3w_rev_e:glass",
+        "zero3w_rev_e:glass_tail",
+        "zero3w_rev_e:screen_retainer",
+        "zero3w_rev_e:screen_foam_front",
+        "zero3w_rev_e:screen_foam_rear",
+        "zero3w_rev_e:ret_screw_l",
+        "zero3w_rev_e:ret_screw_r",
+        "zero3w_rev_e:border",
+        "zero3w_rev_e:badge"
+      ],
+      "from": "+z"
+    },
+    {
+      "title": "单独试配 Slim 上壳",
+      "note": "Slim 与 Rev E 独立装配。先断电试配，各接口用无源量规核对。",
+      "parts": [
+        "zero2w_slim:shell"
+      ]
+    },
+    {
+      "title": "定位触控和前声道",
+      "note": "贴合触控板，排线预留至基板。将扬声器和密封垫对准格栅，核对底盖避空。",
+      "parts": [
+        "zero2w_slim:touch",
+        "zero2w_slim:sound_mesh",
+        "zero2w_slim:gasket",
+        "zero2w_slim:speaker"
+      ],
+      "from": "-z"
+    },
+    {
+      "title": "准备 Slim 底盖",
+      "note": "底盖和两板先在壳外组装，再整体装入。",
+      "parts": [
+        "zero2w_slim:base"
+      ],
+      "from": "-z"
+    },
+    {
+      "title": "固定树莓派",
+      "note": "保持主机与基板净距 4.47 mm，两板焊接前去掉排针第 27、28 脚。先用夹具在壳外试配，检查焊点、背面卡座和M2×3螺丝可达性。",
+      "parts": [
+        "zero2w_slim:pi_board",
+        "zero2w_slim:gpio",
+        "zero2w_slim:port_mouths",
+        "zero2w_slim:pi_bolt1",
+        "zero2w_slim:pi_bolt2",
+        "zero2w_slim:pi_bolt3",
+        "zero2w_slim:pi_bolt4",
+        "zero2w_slim:pins",
+        "zero2w_slim:comb"
+      ],
+      "from": "+z"
+    },
+    {
+      "title": "对位 Slim 基板",
+      "note": "检查 S2 顶面 95 个贴装件和盘中孔填平情况。六处测试点不贴件。底面 USB-C、Grove、喇叭座和八位排母另焊，排针先去掉 27、28。基板四颗 M2×4。先确认电池线焊点不顶屏幕短排线，移走电池再焊接。",
+      "parts": [
+        "zero2w_slim:ctrl",
+        "zero2w_slim:dc",
+        "zero2w_slim:zif",
+        "zero2w_slim:dupont",
+        "zero2w_slim:grove",
+        "zero2w_slim:carrier_bolt1",
+        "zero2w_slim:carrier_bolt2",
+        "zero2w_slim:carrier_bolt3",
+        "zero2w_slim:carrier_bolt4",
+        "zero2w_slim:touch_zif",
+        "zero2w_slim:audio_jack",
+        "zero2w_slim:boost_coil",
+        "zero2w_slim:charge_coil",
+        "zero2w_slim:active",
+        "zero2w_slim:caps",
+        "zero2w_slim:resistors"
+      ],
+      "from": "+z"
+    },
+    {
+      "title": "试放电池量规和马达",
+      "note": "马达固定在底盖，随下部总成一起移动。用 63 × 40 × 7 mm 绝缘块试装，胶条厚 0.6 mm。两根引线由长边中间向基板，保护输出 P+ 接电池焊盘 1，P− 接焊盘 2。实电池待核对温度探头、保护参数与极性。先让机头低 5.8°，向上送入后向后推 2.15 mm 再回正。测温探头贴左侧，中心距底面 5.02 mm，方脚留直 6 mm，再分别绝缘接线，绝缘引线接 J_CHG_NTC，避开扬声器线束。",
+      "parts": [
+        "zero2w_slim:pack",
+        "zero2w_slim:motor",
+        "zero2w_slim:strip1",
+        "zero2w_slim:strip2",
+        "zero2w_slim:lead1",
+        "zero2w_slim:lead2",
+        "zero2w_slim:sensor",
+        "zero2w_slim:insulator",
+        "zero2w_slim:temp1",
+        "zero2w_slim:temp2"
+      ],
+      "from": "+z"
+    },
+    {
+      "title": "试合底盖",
+      "note": "检查插口、声道和线束后再合盖，四颗 M2×6 沉头螺钉从底部安装。",
+      "parts": [
+        "zero2w_slim:lid_screw1",
+        "zero2w_slim:lid_screw2",
+        "zero2w_slim:lid_screw3",
+        "zero2w_slim:lid_screw4"
+      ],
+      "from": "-z"
+    },
+    {
+      "title": "试装斜屏总成",
+      "note": "屏舱面朝下，先放前垫、屏幕、后垫。压框开口朝屏线，两条限高边用 0.10 mm 双面胶固定，勿压玻璃。托住总成，短排线折回，触点向上，屏 1 对座 10。先验证锁扣和短排线行程，勿强拉。确认无干涉后，在上壳两条浅槽内各贴一条 1.3 × 40 × 0.1 mm 双面胶，再合上屏舱。",
+      "parts": [
+        "zero2w_slim:hood",
+        "zero2w_slim:panel",
+        "zero2w_slim:trim",
+        "zero2w_slim:pixels",
+        "zero2w_slim:badge",
+        "zero2w_slim:flex",
+        "zero2w_slim:foam",
+        "zero2w_slim:retainer",
+        "zero2w_slim:rear_pad"
+      ],
+      "from": "+z"
     }
   ],
-  "updatedAt": "2026-11-23T21:11:00.646Z"
+  "updatedAt": "2026-12-16T04:21:49.848Z"
 }

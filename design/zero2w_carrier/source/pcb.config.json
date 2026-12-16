@@ -1,0 +1,3177 @@
+{
+  "schemaVersion": 1,
+  "title": "Zero 2 W Slim",
+  "manufacturing": {
+    "name": "4-layer FR-4, 1.0 mm, 1 oz outer / 0.5 oz inner",
+    "layers": 4,
+    "copperThicknessOz": {
+      "outer": 1,
+      "inner": 0.5
+    },
+    "finishedThicknessMm": 1,
+    "defaultTraceWidthMm": 0.2,
+    "absoluteMinimumTraceWidthMm": 0.127,
+    "absoluteMinimumCopperClearanceMm": 0.127,
+    "preferredRoutingClearanceMm": 0.15,
+    "copperToBoardEdgeMm": 0.5,
+    "via": {
+      "diameterMm": 0.5,
+      "drillMm": 0.25
+    },
+    "waveSolderVia": {
+      "diameterMm": 0.8,
+      "drillMm": 0.4
+    },
+    "surfaceFinish": "HASL_LF"
+  },
+  "netClasses": {
+    "signal": {
+      "nominalWidthMm": 0.2,
+      "minimumWidthMm": 0.127,
+      "clearanceMm": 0.15
+    },
+    "cpu_io": {
+      "nominalWidthMm": 0.2,
+      "minimumWidthMm": 0.127,
+      "clearanceMm": 0.15
+    },
+    "power": {
+      "nominalWidthMm": 0.3,
+      "minimumWidthMm": 0.2,
+      "clearanceMm": 0.15
+    },
+    "high_current": {
+      "nominalWidthMm": 0.5,
+      "minimumWidthMm": 0.4572,
+      "clearanceMm": 0.25,
+      "via": {
+        "diameterMm": 0.72,
+        "drillMm": 0.4
+      }
+    },
+    "ground": {
+      "nominalWidthMm": 0.25,
+      "minimumWidthMm": 0.127,
+      "clearanceMm": 0.15
+    },
+    "sensitive_analog": {
+      "nominalWidthMm": 0.2,
+      "minimumWidthMm": 0.127,
+      "clearanceMm": 0.15
+    },
+    "clock_high_speed": {
+      "nominalWidthMm": 0.2,
+      "minimumWidthMm": 0.127,
+      "clearanceMm": 0.15
+    },
+    "differential_pair": {
+      "nominalWidthMm": 0.2,
+      "minimumWidthMm": 0.127,
+      "clearanceMm": 0.15
+    }
+  },
+  "nets": {
+    "AMP_DIN": {
+      "class": "signal",
+      "layers": [
+        "top",
+        "bottom"
+      ],
+      "nominalWidthMm": 0.15,
+      "minimumWidthMm": 0.15
+    },
+    "AMP_GAIN": {
+      "class": "signal"
+    },
+    "BAT_RAW": {
+      "class": "high_current",
+      "nominalWidthMm": 0.95,
+      "minimumWidthMm": 0.79,
+      "clearanceMm": 0.15,
+      "rationale": "2 A operating path, nominal 1.91 A selector limit. Protected pack rated at least 3 A.",
+      "currentCapacity": {
+        "currentA": 2,
+        "copperThicknessOz": 1,
+        "maxTemperatureRiseC": 10,
+        "requiredWidthMm": 0.95,
+        "calculationMethod": "IPC-2152 external, rounded up",
+        "rationale": "2 A operating path, nominal 1.91 A selector limit. Protected pack rated at least 3 A."
+      },
+      "lowCurrentBranches": [
+        {
+          "pins": [
+            "U_CHG-10",
+            "L_CHG-2",
+            "C_BAT-1"
+          ],
+          "widthMm": 0.35,
+          "rationale": "Standalone 0.5 A charge branch and battery voltage sense."
+        },
+        {
+          "pins": [
+            "C_MUX_BAT-1"
+          ],
+          "widthMm": 0.28,
+          "rationale": "Near-pin bypass capacitor branch. Main current flows into the selector power pin."
+        },
+        {
+          "pins": [
+            "R_CP2_H-1"
+          ],
+          "widthMm": 0.2,
+          "rationale": "High impedance source selection divider, below 0.3 mA."
+        },
+        {
+          "pins": [
+            "U1-2",
+            "U1-3",
+            "C1-1",
+            "TP1-1"
+          ],
+          "widthMm": 0.2,
+          "rationale": "Short monitor and probe taps only. The input TVS uses a separate path to the nearby VBUS plane."
+        }
+      ],
+      "escape": {
+        "widthMm": 0.19,
+        "clearanceMm": 0.127,
+        "maxLengthMm": 1.45,
+        "componentRefs": [
+          "U_MUX",
+          "U_CHG"
+        ],
+        "rationale": "Local breakout of fine-pitch plated terminal to the power trunk."
+      },
+      "via": {
+        "diameterMm": 0.72,
+        "drillMm": 0.4
+      }
+    },
+    "BCLK": {
+      "class": "signal",
+      "layers": [
+        "top",
+        "bottom"
+      ],
+      "nominalWidthMm": 0.15,
+      "minimumWidthMm": 0.15
+    },
+    "CHG_BOOT": {
+      "class": "signal"
+    },
+    "CHG_ISET": {
+      "class": "signal"
+    },
+    "CHG_PMID": {
+      "class": "power"
+    },
+    "CHG_REGN": {
+      "class": "power",
+      "layers": [
+        "top",
+        "bottom"
+      ]
+    },
+    "CHG_STAT_N": {
+      "class": "signal",
+      "nominalWidthMm": 0.15,
+      "minimumWidthMm": 0.15
+    },
+    "CHG_SW": {
+      "class": "power",
+      "layers": [
+        "top"
+      ]
+    },
+    "CHG_TS": {
+      "class": "signal",
+      "layers": [
+        "top",
+        "bottom"
+      ]
+    },
+    "DC_DM": {
+      "class": "signal",
+      "layers": [
+        "top",
+        "bottom"
+      ],
+      "nominalWidthMm": 0.15,
+      "minimumWidthMm": 0.15
+    },
+    "DC_DP": {
+      "class": "signal",
+      "layers": [
+        "top",
+        "bottom"
+      ],
+      "nominalWidthMm": 0.15,
+      "minimumWidthMm": 0.15
+    },
+    "DC_ISET": {
+      "class": "signal"
+    },
+    "DC_VSET": {
+      "class": "signal"
+    },
+    "DISP_CMD": {
+      "class": "signal",
+      "layers": [
+        "top",
+        "bottom"
+      ],
+      "nominalWidthMm": 0.15,
+      "minimumWidthMm": 0.15
+    },
+    "EXT_ILIM": {
+      "class": "signal",
+      "nominalWidthMm": 0.15,
+      "minimumWidthMm": 0.15
+    },
+    "EXT_SELECTED": {
+      "class": "signal",
+      "nominalWidthMm": 0.15,
+      "minimumWidthMm": 0.15
+    },
+    "GND": {
+      "class": "ground",
+      "clearanceMm": 0.127,
+      "rationale": "0.5 mm pitch QFN/TQFN ground pad escape (U_AMP, U_CHG, U_MUX, U_SYS) within the 0.127 mm 4-layer fabrication limit."
+    },
+    "HOST_5V": {
+      "class": "high_current",
+      "nominalWidthMm": 1.3,
+      "minimumWidthMm": 1.01,
+      "clearanceMm": 0.15,
+      "via": {
+        "diameterMm": 0.8,
+        "drillMm": 0.46
+      },
+      "rationale": "Host up to 2 A plus display and audio budget of 0.4 A.",
+      "currentCapacity": {
+        "currentA": 2.4,
+        "copperThicknessOz": 1,
+        "maxTemperatureRiseC": 10,
+        "requiredWidthMm": 1.3,
+        "calculationMethod": "IPC-2152 external, rounded up",
+        "rationale": "Host up to 2 A plus display and audio budget of 0.4 A."
+      },
+      "lowCurrentBranches": [
+        {
+          "pins": [
+            "C_HOST-1",
+            "C_LCD_A-1",
+            "C_LCD_D-1",
+            "J_LCD-3",
+            "J_LCD-4",
+            "J_LCD-5"
+          ],
+          "widthMm": 0.32,
+          "rationale": "Display branch and reservoir bypass."
+        },
+        {
+          "pins": [
+            "U_AMP-4",
+            "R_GAIN-1",
+            "R_FB_T-1",
+            "U_SYS-12",
+            "U_SYS-13"
+          ],
+          "widthMm": 0.25,
+          "rationale": "Logic straps and feedback/sense."
+        },
+        {
+          "pins": [
+            "C_AMP_BULK-1",
+            "C_AMP_HF-1"
+          ],
+          "widthMm": 0.42,
+          "rationale": "Local 0.4 A audio branch."
+        },
+        {
+          "pins": [
+            "U_AMP-7",
+            "U_AMP-8"
+          ],
+          "widthMm": 0.25,
+          "rationale": "Two parallel 0.25 mm amplifier VDD lead-ins to the shared local bypass, sized per terminal."
+        },
+        {
+          "pins": [
+            "C_OUT_HF-1"
+          ],
+          "widthMm": 0.25,
+          "rationale": "High-frequency capacitor branch beside the regulator. The power trunk runs in the adjacent top copper area."
+        },
+        {
+          "pins": [
+            "U_IO-1",
+            "C_IO_IN-1"
+          ],
+          "widthMm": 0.3,
+          "rationale": "External port LDO, 100 mA aggregate load within the 400 mA carrier budget."
+        },
+        {
+          "pins": [
+            "TP4-1"
+          ],
+          "widthMm": 0.3,
+          "rationale": "Short monitor and probe taps only. The input TVS uses a separate path to the nearby VBUS plane."
+        }
+      ],
+      "escape": {
+        "widthMm": 0.19,
+        "clearanceMm": 0.127,
+        "maxLengthMm": 1.45,
+        "componentRefs": [
+          "U_SYS",
+          "J_HOST",
+          "U_AMP"
+        ],
+        "rationale": "Short fanout only for the controller power terminals, host pads and 0.25 mm amp pins. Maintain full width on supply trunks."
+      }
+    },
+    "ILIM_SW": {
+      "class": "signal"
+    },
+    "KEY_N": {
+      "class": "signal"
+    },
+    "LCD_COM": {
+      "class": "signal",
+      "layers": [
+        "top",
+        "bottom"
+      ],
+      "nominalWidthMm": 0.15,
+      "minimumWidthMm": 0.15
+    },
+    "MIC_SD": {
+      "class": "signal",
+      "layers": [
+        "top",
+        "bottom"
+      ],
+      "nominalWidthMm": 0.15,
+      "minimumWidthMm": 0.15
+    },
+    "MUX_ILIM": {
+      "class": "signal"
+    },
+    "MUX_SS": {
+      "class": "signal"
+    },
+    "NRST": {
+      "class": "signal",
+      "nominalWidthMm": 0.15,
+      "minimumWidthMm": 0.15
+    },
+    "OUTN": {
+      "class": "signal",
+      "nominalWidthMm": 0.25,
+      "minimumWidthMm": 0.2
+    },
+    "OUTP": {
+      "class": "signal",
+      "nominalWidthMm": 0.25,
+      "minimumWidthMm": 0.2
+    },
+    "PD_INHIBIT": {
+      "class": "signal"
+    },
+    "PD_SENSE": {
+      "class": "signal",
+      "clearanceMm": 0.127,
+      "rationale": "Local SOT-23-6 pad escape adjacent to U_QUAL-2 GND within the 0.127 mm 4-layer fabrication limit."
+    },
+    "RDY": {
+      "class": "signal",
+      "layers": [
+        "top",
+        "bottom"
+      ],
+      "nominalWidthMm": 0.15,
+      "minimumWidthMm": 0.15
+    },
+    "REAR_CC1": {
+      "class": "signal",
+      "nominalWidthMm": 0.15,
+      "minimumWidthMm": 0.15
+    },
+    "REAR_CC2": {
+      "class": "signal",
+      "nominalWidthMm": 0.15,
+      "minimumWidthMm": 0.15
+    },
+    "REAR_VBUS": {
+      "class": "high_current",
+      "nominalWidthMm": 1.12,
+      "minimumWidthMm": 0.91,
+      "clearanceMm": 0.15,
+      "rationale": "Budget for total input at 9 V under 2.4 A rail load plus 0.5 A battery charging.",
+      "currentCapacity": {
+        "currentA": 2.2,
+        "copperThicknessOz": 1,
+        "maxTemperatureRiseC": 10,
+        "requiredWidthMm": 1.12,
+        "calculationMethod": "IPC-2152 external, rounded up",
+        "rationale": "Budget for total input at 9 V under 2.4 A rail load plus 0.5 A battery charging."
+      },
+      "lowCurrentBranches": [
+        {
+          "pins": [
+            "U_DC_PD-1",
+            "U_QUAL-5",
+            "R_QUAL_T-1",
+            "R_QUAL_O1-1",
+            "R_QUAL_PU-1",
+            "C_DC_PD-1",
+            "C_QUAL-1"
+          ],
+          "widthMm": 0.25,
+          "rationale": "PD demodulation, sensing and local bias bypass."
+        },
+        {
+          "pins": [
+            "U_CHG-1",
+            "C_CHG_IN-1"
+          ],
+          "widthMm": 0.35,
+          "rationale": "Standalone charging branch draws less than 0.5 A at the qualified input."
+        },
+        {
+          "pins": [
+            "C_MUX_EXT-1"
+          ],
+          "widthMm": 0.28,
+          "rationale": "Near-pin bypass capacitor branch. Main current flows into the selector power pin."
+        },
+        {
+          "pins": [
+            "R_PR1_H-1"
+          ],
+          "widthMm": 0.2,
+          "rationale": "High impedance source selection divider, below 0.3 mA."
+        },
+        {
+          "pins": [
+            "D5-1",
+            "TP2-1"
+          ],
+          "widthMm": 0.32,
+          "rationale": "Short monitor and probe taps only. The input TVS uses a separate path to the nearby VBUS plane."
+        }
+      ],
+      "escape": {
+        "widthMm": 0.19,
+        "clearanceMm": 0.127,
+        "maxLengthMm": 1.45,
+        "componentRefs": [
+          "J_DC_IN",
+          "U_MUX",
+          "U_CHG",
+          "U_DC_PD",
+          "U_QUAL"
+        ],
+        "rationale": "Local breakout of fine-pitch plated terminal to the power trunk."
+      },
+      "via": {
+        "diameterMm": 0.72,
+        "drillMm": 0.4
+      }
+    },
+    "SCL": {
+      "class": "signal",
+      "layers": [
+        "top",
+        "bottom"
+      ],
+      "nominalWidthMm": 0.15,
+      "minimumWidthMm": 0.15
+    },
+    "SDA": {
+      "class": "signal",
+      "layers": [
+        "top",
+        "bottom"
+      ],
+      "nominalWidthMm": 0.15,
+      "minimumWidthMm": 0.15
+    },
+    "SPI0_CLK": {
+      "class": "signal",
+      "layers": [
+        "top",
+        "bottom"
+      ],
+      "nominalWidthMm": 0.15,
+      "minimumWidthMm": 0.15
+    },
+    "SPI0_CS0": {
+      "class": "signal",
+      "layers": [
+        "top",
+        "bottom"
+      ],
+      "nominalWidthMm": 0.15,
+      "minimumWidthMm": 0.15
+    },
+    "SPI0_MOSI": {
+      "class": "signal",
+      "layers": [
+        "top",
+        "bottom"
+      ],
+      "nominalWidthMm": 0.15,
+      "minimumWidthMm": 0.15
+    },
+    "SPK_N": {
+      "class": "signal",
+      "nominalWidthMm": 0.45,
+      "minimumWidthMm": 0.4,
+      "rationale": "Short paired BTL output leads from the series parts to the speaker socket."
+    },
+    "SPK_P": {
+      "class": "signal",
+      "nominalWidthMm": 0.45,
+      "minimumWidthMm": 0.4,
+      "rationale": "Short paired BTL output leads from the series parts to the speaker socket."
+    },
+    "SYS_BOOT1": {
+      "class": "signal"
+    },
+    "SYS_BOOT2": {
+      "class": "signal"
+    },
+    "SYS_COMP": {
+      "class": "signal"
+    },
+    "/SYS_COMP_RC": {
+      "class": "signal"
+    },
+    "SYS_FB": {
+      "class": "signal",
+      "nominalWidthMm": 0.15,
+      "minimumWidthMm": 0.15,
+      "layers": [
+        "top"
+      ]
+    },
+    "SYS_FSW": {
+      "class": "signal"
+    },
+    "SYS_IN": {
+      "class": "high_current",
+      "nominalWidthMm": 1.12,
+      "minimumWidthMm": 0.91,
+      "clearanceMm": 0.15,
+      "rationale": "Buck-boost input at the qualified adapter voltage or battery voltage.",
+      "currentCapacity": {
+        "currentA": 2.2,
+        "copperThicknessOz": 1,
+        "maxTemperatureRiseC": 10,
+        "requiredWidthMm": 1.12,
+        "calculationMethod": "IPC-2152 external, rounded up",
+        "rationale": "Buck-boost input at the qualified adapter voltage or battery voltage."
+      },
+      "lowCurrentBranches": [
+        {
+          "pins": [
+            "C_SYS_HF-1",
+            "R_UV_T-1"
+          ],
+          "widthMm": 0.25,
+          "rationale": "Local HF bypass and converter voltage sense."
+        },
+        {
+          "pins": [
+            "TP3-1"
+          ],
+          "widthMm": 0.3,
+          "rationale": "Short monitor and probe taps only. The input TVS uses a separate path to the nearby VBUS plane."
+        }
+      ],
+      "escape": {
+        "widthMm": 0.19,
+        "clearanceMm": 0.127,
+        "maxLengthMm": 1.45,
+        "componentRefs": [
+          "U_MUX",
+          "U_SYS"
+        ],
+        "rationale": "Local breakout of fine-pitch plated terminal to the power trunk."
+      },
+      "via": {
+        "diameterMm": 0.72,
+        "drillMm": 0.4
+      }
+    },
+    "SYS_PG": {
+      "class": "signal",
+      "layers": [
+        "top",
+        "bottom"
+      ],
+      "nominalWidthMm": 0.15,
+      "minimumWidthMm": 0.15
+    },
+    "SYS_SW1": {
+      "class": "high_current",
+      "nominalWidthMm": 1.3,
+      "minimumWidthMm": 1.01,
+      "clearanceMm": 0.15,
+      "rationale": "Switch node inductor loop, compact copper on component side.",
+      "layers": [
+        "top"
+      ],
+      "currentCapacity": {
+        "currentA": 2.4,
+        "copperThicknessOz": 1,
+        "maxTemperatureRiseC": 10,
+        "requiredWidthMm": 1.3,
+        "calculationMethod": "IPC-2152 external, rounded up",
+        "rationale": "Switch node inductor loop, compact copper on component side."
+      },
+      "lowCurrentBranches": [
+        {
+          "pins": [
+            "C_SYS_BOOT1-2"
+          ],
+          "widthMm": 0.23,
+          "rationale": "Bootstrap return."
+        }
+      ],
+      "escape": {
+        "widthMm": 0.19,
+        "clearanceMm": 0.127,
+        "maxLengthMm": 1.45,
+        "componentRefs": [
+          "U_SYS",
+          "L_SYS"
+        ],
+        "rationale": "Local breakout of fine-pitch plated terminal to the power trunk."
+      }
+    },
+    "SYS_SW2": {
+      "class": "high_current",
+      "nominalWidthMm": 1.3,
+      "minimumWidthMm": 1.01,
+      "clearanceMm": 0.15,
+      "rationale": "Switch node inductor loop, compact copper on component side.",
+      "layers": [
+        "top"
+      ],
+      "currentCapacity": {
+        "currentA": 2.4,
+        "copperThicknessOz": 1,
+        "maxTemperatureRiseC": 10,
+        "requiredWidthMm": 1.3,
+        "calculationMethod": "IPC-2152 external, rounded up",
+        "rationale": "Switch node inductor loop, compact copper on component side."
+      },
+      "lowCurrentBranches": [
+        {
+          "pins": [
+            "C_SYS_BOOT2-2"
+          ],
+          "widthMm": 0.23,
+          "rationale": "Bootstrap return."
+        }
+      ],
+      "escape": {
+        "widthMm": 0.19,
+        "clearanceMm": 0.127,
+        "maxLengthMm": 1.45,
+        "componentRefs": [
+          "U_SYS",
+          "L_SYS"
+        ],
+        "rationale": "Local breakout of fine-pitch plated terminal to the power trunk."
+      }
+    },
+    "SYS_UVLO": {
+      "class": "signal"
+    },
+    "SYS_VCC": {
+      "class": "power"
+    },
+    "V3V3_PI": {
+      "class": "power",
+      "layers": [
+        "top",
+        "bottom"
+      ],
+      "nominalWidthMm": 0.25
+    },
+    "WS": {
+      "class": "signal",
+      "layers": [
+        "top",
+        "bottom"
+      ],
+      "nominalWidthMm": 0.15,
+      "minimumWidthMm": 0.15
+    },
+    "MUX_PR1": {
+      "class": "sensitive_analog"
+    },
+    "MUX_CP2": {
+      "class": "sensitive_analog"
+    },
+    "IO_3V3": {
+      "class": "power",
+      "layers": [
+        "top",
+        "bottom"
+      ]
+    },
+    "HAP_P": {
+      "class": "signal",
+      "layers": [
+        "top",
+        "bottom"
+      ]
+    },
+    "HAP_N": {
+      "class": "signal",
+      "layers": [
+        "top",
+        "bottom"
+      ]
+    },
+    "HAP_REG": {
+      "class": "signal",
+      "layers": [
+        "top",
+        "bottom"
+      ]
+    },
+    "G_SCL": {
+      "class": "signal",
+      "layers": [
+        "top",
+        "bottom"
+      ],
+      "nominalWidthMm": 0.15,
+      "minimumWidthMm": 0.15
+    },
+    "G_SDA": {
+      "class": "signal",
+      "layers": [
+        "top",
+        "bottom"
+      ],
+      "nominalWidthMm": 0.15,
+      "minimumWidthMm": 0.15
+    },
+    "TXD0": {
+      "class": "signal",
+      "layers": [
+        "top",
+        "bottom"
+      ],
+      "nominalWidthMm": 0.15,
+      "minimumWidthMm": 0.15
+    },
+    "RXD0": {
+      "class": "signal",
+      "layers": [
+        "top",
+        "bottom"
+      ],
+      "nominalWidthMm": 0.15,
+      "minimumWidthMm": 0.15
+    },
+    "GPIO5": {
+      "class": "signal",
+      "layers": [
+        "top",
+        "bottom"
+      ],
+      "nominalWidthMm": 0.15,
+      "minimumWidthMm": 0.15
+    },
+    "GPIO6": {
+      "class": "signal",
+      "layers": [
+        "top",
+        "bottom"
+      ],
+      "nominalWidthMm": 0.15,
+      "minimumWidthMm": 0.15
+    },
+    "GPIO13": {
+      "class": "signal",
+      "layers": [
+        "top",
+        "bottom"
+      ],
+      "nominalWidthMm": 0.15,
+      "minimumWidthMm": 0.15
+    },
+    "GPIO12": {
+      "class": "signal",
+      "layers": [
+        "top",
+        "bottom"
+      ],
+      "nominalWidthMm": 0.15,
+      "minimumWidthMm": 0.15
+    }
+  },
+  "footprintExceptions": [],
+  "copperPours": {
+    "enabled": true,
+    "groundLayers": [
+      "inner1",
+      "top",
+      "bottom"
+    ],
+    "planeLayers": [
+      "inner1",
+      "inner2"
+    ],
+    "powerPlanes": [
+      {
+        "layer": "inner2",
+        "nets": [
+          "HOST_5V",
+          "REAR_VBUS",
+          "SYS_IN"
+        ],
+        "clearanceMm": 0.25,
+        "rationale": "Separate the DC power paths on L3, with L2 reserved for continuous ground under the top-side switching loops."
+      }
+    ],
+    "clearanceMm": 0.15,
+    "padMarginMm": 0.15,
+    "traceMarginMm": 0.15,
+    "boardEdgeMarginMm": 0.525,
+    "cutoutMarginMm": 0.5,
+    "removeIslands": true,
+    "groundStitching": {
+      "enabled": true
+    }
+  },
+  "stitchingVias": [
+    {
+      "name": "PD_FEED0",
+      "net": "REAR_VBUS",
+      "xMm": -9.23,
+      "yMm": -5.15,
+      "diameterMm": 0.66,
+      "drillMm": 0.38,
+      "rationale": "Parallel feed into the charger input bank in the host header gap."
+    },
+    {
+      "name": "PD_FEED1",
+      "net": "REAR_VBUS",
+      "xMm": -8.38,
+      "yMm": -5.15,
+      "diameterMm": 0.66,
+      "drillMm": 0.38,
+      "rationale": "Parallel feed into the charger input bank in the host header gap."
+    },
+    {
+      "name": "MUX_TAP",
+      "net": "SYS_IN",
+      "xMm": -18.15,
+      "yMm": -5.42,
+      "diameterMm": 0.72,
+      "drillMm": 0.4,
+      "rationale": "Direct path to the inner power region at C_MUX_OUT."
+    },
+    {
+      "name": "USB_FEED",
+      "net": "REAR_VBUS",
+      "xMm": 3.15,
+      "yMm": 23.53,
+      "diameterMm": 0.72,
+      "drillMm": 0.4,
+      "rationale": "Tie left VBUS to the plane immediately at J_DC_IN."
+    },
+    {
+      "name": "ADAPTER_TAP",
+      "net": "REAR_VBUS",
+      "xMm": -21.4,
+      "yMm": -2.82,
+      "diameterMm": 0.72,
+      "drillMm": 0.4,
+      "rationale": "Connect IN1 directly into the dedicated inner supply, preventing the control trace from crossing the bypass."
+    },
+    {
+      "name": "VCC_G1",
+      "net": "GND",
+      "xMm": 16.05,
+      "yMm": -1.25,
+      "diameterMm": 0.5,
+      "drillMm": 0.25,
+      "rationale": "Local VCC decoupling return to L2"
+    },
+    {
+      "name": "VCC_G2",
+      "net": "GND",
+      "xMm": 14.05,
+      "yMm": -3.15,
+      "diameterMm": 0.5,
+      "drillMm": 0.25,
+      "rationale": "Local VCC decoupling return to L2"
+    },
+    {
+      "name": "MUX_PAIR",
+      "net": "SYS_IN",
+      "xMm": -18.1,
+      "yMm": -4.45,
+      "diameterMm": 0.72,
+      "drillMm": 0.4,
+      "rationale": "Second L3 DC transfer near the converter or selector to share current."
+    },
+    {
+      "name": "SYS_PAIR",
+      "net": "SYS_IN",
+      "xMm": 22.05,
+      "yMm": -10.25,
+      "diameterMm": 0.72,
+      "drillMm": 0.4,
+      "rationale": "Second L3 DC transfer near the converter or selector to share current."
+    }
+  ],
+  "copperAreas": [
+    {
+      "name": "SYS_SWITCH_1",
+      "net": "SYS_SW1",
+      "layer": "top",
+      "priority": 2,
+      "clearanceMm": 0.127,
+      "rationale": "Short symmetric switch land from the exposed side of the 0.25 mm QFN bar to its inductor terminal and bootstrap return. Keep VIN and VOUT on the opposite side.",
+      "polygonMm": [
+        [
+          16.2,
+          -9.125
+        ],
+        [
+          14.61,
+          -9.125
+        ],
+        [
+          14.35,
+          -8.865
+        ],
+        [
+          8.73,
+          -8.865
+        ],
+        [
+          8.73,
+          -9.725
+        ],
+        [
+          7.95,
+          -9.725
+        ],
+        [
+          7.95,
+          -12.125
+        ],
+        [
+          10.15,
+          -12.125
+        ],
+        [
+          10.15,
+          -10.745
+        ],
+        [
+          12.36,
+          -10.745
+        ],
+        [
+          12.83,
+          -10.275
+        ],
+        [
+          14.49,
+          -10.275
+        ],
+        [
+          14.97,
+          -9.795
+        ],
+        [
+          15.06,
+          -9.405
+        ],
+        [
+          16.2,
+          -9.405
+        ]
+      ]
+    },
+    {
+      "name": "SYS_SWITCH_2",
+      "net": "SYS_SW2",
+      "layer": "top",
+      "priority": 2,
+      "clearanceMm": 0.127,
+      "rationale": "Short symmetric switch land from the exposed side of the 0.25 mm QFN bar to its inductor terminal and bootstrap return. Keep VIN and VOUT on the opposite side.",
+      "polygonMm": [
+        [
+          16.2,
+          -8.325
+        ],
+        [
+          14.61,
+          -8.325
+        ],
+        [
+          14.35,
+          -8.585
+        ],
+        [
+          8.73,
+          -8.585
+        ],
+        [
+          8.73,
+          -7.725
+        ],
+        [
+          7.95,
+          -7.725
+        ],
+        [
+          7.95,
+          -5.325
+        ],
+        [
+          10.15,
+          -5.325
+        ],
+        [
+          10.15,
+          -6.705
+        ],
+        [
+          12.36,
+          -6.705
+        ],
+        [
+          12.83,
+          -7.175
+        ],
+        [
+          14.49,
+          -7.175
+        ],
+        [
+          14.97,
+          -7.655
+        ],
+        [
+          15.06,
+          -8.045
+        ],
+        [
+          16.2,
+          -8.045
+        ]
+      ]
+    },
+    {
+      "name": "SYS_5V_EXIT",
+      "net": "HOST_5V",
+      "layer": "top",
+      "priority": 3,
+      "clearanceMm": 0.127,
+      "rationale": "VOUT bar feeds the output bypass, dual plane vias and bulk bank on the same face.",
+      "polygonMm": [
+        [
+          18.3,
+          -7.825
+        ],
+        [
+          19.05,
+          -7.825
+        ],
+        [
+          19.5,
+          -7.735
+        ],
+        [
+          21.01,
+          -7.735
+        ],
+        [
+          21.5,
+          -8.285
+        ],
+        [
+          25.15,
+          -8.285
+        ],
+        [
+          25.15,
+          2.625
+        ],
+        [
+          23.21,
+          2.625
+        ],
+        [
+          23.21,
+          -6.615
+        ],
+        [
+          19.82,
+          -6.615
+        ],
+        [
+          19.07,
+          -7.545
+        ],
+        [
+          18.3,
+          -7.545
+        ]
+      ]
+    },
+    {
+      "name": "SYS_DC_ENTRY",
+      "net": "SYS_IN",
+      "layer": "top",
+      "priority": 3,
+      "clearanceMm": 0.127,
+      "rationale": "VIN enters directly from the reservoir and input bypass on the right, keeping the switch terminal unobstructed.",
+      "polygonMm": [
+        [
+          18.3,
+          -9.625
+        ],
+        [
+          19.07,
+          -9.625
+        ],
+        [
+          19.47,
+          -9.715
+        ],
+        [
+          20.98,
+          -9.715
+        ],
+        [
+          21.5,
+          -8.905
+        ],
+        [
+          25.15,
+          -8.905
+        ],
+        [
+          25.15,
+          -14.775
+        ],
+        [
+          23.21,
+          -14.775
+        ],
+        [
+          23.21,
+          -10.825
+        ],
+        [
+          19.87,
+          -10.825
+        ],
+        [
+          19.27,
+          -9.905
+        ],
+        [
+          18.3,
+          -9.905
+        ]
+      ]
+    },
+    {
+      "name": "CHARGER_SW_LOOP",
+      "net": "CHG_SW",
+      "layer": "top",
+      "priority": 2,
+      "clearanceMm": 0.127,
+      "rationale": "Collect the two individual switch pads before joining the inductor around the 0603 bootstrap capacitor.",
+      "polygonMm": [
+        [
+          -3.39,
+          -5.8
+        ],
+        [
+          -2.61,
+          -5.8
+        ],
+        [
+          -2.61,
+          -4.62
+        ],
+        [
+          -2.15,
+          -4.16
+        ],
+        [
+          -2.15,
+          -2.1
+        ],
+        [
+          -3.45,
+          -2.1
+        ],
+        [
+          -3.45,
+          -4.19
+        ],
+        [
+          -3.39,
+          -4.35
+        ]
+      ]
+    },
+    {
+      "name": "CHARGER_PMID",
+      "net": "CHG_PMID",
+      "layer": "top",
+      "priority": 4,
+      "clearanceMm": 0.15,
+      "rationale": "Flare from PMID pin 16 to the rotated local 10 uF bypass without crossing the bootstrap pad.",
+      "pins": [
+        "U_CHG-16",
+        "C_CHG_PM-1"
+      ],
+      "marginMm": 0.04
+    },
+    {
+      "name": "J_LCD_5V_BRIDGE",
+      "net": "HOST_5V",
+      "layer": "top",
+      "pins": [
+        "J_LCD-3",
+        "J_LCD-4",
+        "J_LCD-5"
+      ],
+      "marginMm": 0.08,
+      "priority": 2,
+      "clearanceMm": 0.127,
+      "rationale": "Bridge the three adjacent 0.5 mm-pitch HOST_5V contacts on J_LCD directly on F.Cu without an extra bottom-side via loop."
+    },
+    {
+      "name": "AMP_VDD_BRIDGE",
+      "net": "HOST_5V",
+      "layer": "top",
+      "priority": 3,
+      "clearanceMm": 0.15,
+      "rationale": "Bridge amplifier VDD terminals directly to the HF bypass.",
+      "pins": [
+        "U_AMP-7",
+        "U_AMP-8",
+        "C_AMP_HF-1",
+        "C_AMP_BULK-1"
+      ],
+      "marginMm": 0.04
+    },
+    {
+      "name": "MUX_OUT_LANDING",
+      "net": "SYS_IN",
+      "layer": "top",
+      "priority": 2,
+      "clearanceMm": 0.127,
+      "rationale": "Join the selector output escape to the input plane via and local reservoir.",
+      "polygonMm": [
+        [
+          -20.62,
+          -3.78
+        ],
+        [
+          -18.28,
+          -3.78
+        ],
+        [
+          -17.96,
+          -4.1
+        ],
+        [
+          -16.45,
+          -4.1
+        ],
+        [
+          -16.45,
+          -6.48
+        ],
+        [
+          -18.46,
+          -6.48
+        ],
+        [
+          -18.46,
+          -4.48
+        ],
+        [
+          -18.76,
+          -4.18
+        ],
+        [
+          -20.62,
+          -4.18
+        ]
+      ]
+    },
+    {
+      "name": "PD_SPINE",
+      "layer": "bottom",
+      "net": "REAR_VBUS",
+      "priority": 3,
+      "clearanceMm": 0.16,
+      "polygonMm": [
+        [
+          2.82,
+          25.22
+        ],
+        [
+          3.58,
+          25.22
+        ],
+        [
+          3.58,
+          10.4
+        ],
+        [
+          2.04,
+          8.86
+        ],
+        [
+          -7.34,
+          8.86
+        ],
+        [
+          -8.07,
+          8.13
+        ],
+        [
+          -8.07,
+          -5.8
+        ],
+        [
+          -9.71,
+          -5.8
+        ],
+        [
+          -9.71,
+          8.88
+        ],
+        [
+          -8.15,
+          10.44
+        ],
+        [
+          1.33,
+          10.44
+        ],
+        [
+          2.15,
+          11.26
+        ],
+        [
+          2.15,
+          23.58
+        ],
+        [
+          2.82,
+          24.25
+        ]
+      ],
+      "rationale": "Rear USB-C pin 2 down the rear tongue, 1.64 mm through unused physical positions 27 and 28, to the charger input via pair. Opposite side reserved for return."
+    },
+    {
+      "name": "MUX_ADAPTER_FEED",
+      "layer": "top",
+      "net": "REAR_VBUS",
+      "priority": 4,
+      "clearanceMm": 0.127,
+      "polygonMm": [
+        [
+          -20.24,
+          -3.08
+        ],
+        [
+          -20.91,
+          -3.08
+        ],
+        [
+          -21.47,
+          -2.52
+        ],
+        [
+          -22.68,
+          -2.52
+        ],
+        [
+          -22.68,
+          -3.72
+        ],
+        [
+          -21.48,
+          -3.72
+        ],
+        [
+          -21.15,
+          -3.47
+        ],
+        [
+          -20.24,
+          -3.47
+        ]
+      ],
+      "rationale": "Narrow contact at first input then fan into local capacitor bank."
+    },
+    {
+      "name": "CHG_INPUT",
+      "layer": "top",
+      "net": "REAR_VBUS",
+      "priority": 4,
+      "clearanceMm": 0.127,
+      "polygonMm": [
+        [
+          -4.98,
+          -6.29
+        ],
+        [
+          -5.52,
+          -6.29
+        ],
+        [
+          -5.78,
+          -6.03
+        ],
+        [
+          -8.5,
+          -6.03
+        ],
+        [
+          -8.5,
+          -7.25
+        ],
+        [
+          -6.28,
+          -7.25
+        ],
+        [
+          -5.58,
+          -6.55
+        ],
+        [
+          -4.98,
+          -6.55
+        ]
+      ],
+      "rationale": "0.5 mm pitch VBUS to ceramic input bypass."
+    },
+    {
+      "name": "MUX_PACK",
+      "net": "BAT_RAW",
+      "layer": "top",
+      "priority": 4,
+      "clearanceMm": 0.127,
+      "rationale": "Spread BAT_RAW from the selector terminal into its bypass and wide battery feed.",
+      "polygonMm": [
+        [
+          -19.2,
+          -3.08
+        ],
+        [
+          -18.73,
+          -3.08
+        ],
+        [
+          -18.1,
+          -2.45
+        ],
+        [
+          -16.9,
+          -2.45
+        ],
+        [
+          -16.9,
+          -3.66
+        ],
+        [
+          -18.3,
+          -3.66
+        ],
+        [
+          -18.49,
+          -3.47
+        ],
+        [
+          -19.2,
+          -3.47
+        ]
+      ]
+    },
+    {
+      "name": "AMP_MODE",
+      "net": "HOST_5V",
+      "layer": "top",
+      "priority": 5,
+      "clearanceMm": 0.127,
+      "rationale": "Fan out mode select away from the adjacent GND terminal to the 5 V reservoir.",
+      "polygonMm": [
+        [
+          -14.23,
+          -12.45
+        ],
+        [
+          -14.23,
+          -12.72
+        ],
+        [
+          -15.87,
+          -12.72
+        ],
+        [
+          -16.65,
+          -12.12
+        ],
+        [
+          -17.2,
+          -12.12
+        ],
+        [
+          -17.2,
+          -11.4
+        ],
+        [
+          -16.34,
+          -11.4
+        ],
+        [
+          -15.29,
+          -12.45
+        ]
+      ]
+    },
+    {
+      "name": "MUX_SYS_BUS",
+      "net": "SYS_IN",
+      "layer": "inner2",
+      "priority": 9,
+      "clearanceMm": 0.25,
+      "rationale": "Continuous 3.6 mm corridor and wide fan-out overlapping the two selector exit vias and DC input cluster on L3.",
+      "polygonMm": [
+        [
+          -20.65,
+          -3.65
+        ],
+        [
+          -15.05,
+          -3.65
+        ],
+        [
+          -11.3,
+          -7.4
+        ],
+        [
+          16.5,
+          -7.4
+        ],
+        [
+          18.2,
+          -9.1
+        ],
+        [
+          24.2,
+          -9.1
+        ],
+        [
+          24.2,
+          -12.6
+        ],
+        [
+          16.45,
+          -12.6
+        ],
+        [
+          14.85,
+          -11
+        ],
+        [
+          -13.4,
+          -11
+        ],
+        [
+          -20.65,
+          -5.7
+        ]
+      ]
+    }
+  ],
+  "traces": [
+    {
+      "name": "BAT_SENSE",
+      "net": "BAT_RAW",
+      "layer": "top",
+      "widthMm": 0.35,
+      "points": [
+        "U_CHG-10",
+        [
+          -1.3,
+          -7.425
+        ],
+        [
+          -1.25,
+          -7.475
+        ],
+        "C_BAT-1"
+      ],
+      "rationale": "Reserve the straight charging feedback connection to the bypass cap before MOSI fanout."
+    },
+    {
+      "name": "MUX_DRAIN",
+      "net": "SYS_IN",
+      "layer": "top",
+      "widthMm": 0.4,
+      "points": [
+        "U_MUX-1",
+        [
+          -18.08,
+          -3.975
+        ]
+      ],
+      "rationale": "Keep the selector terminal connected inside the output polygon, clear of the signal fanout."
+    }
+  ],
+  "lengthMatchGroups": [],
+  "keepouts": [
+    {
+      "name": "H1_CLEARANCE",
+      "purpose": "mounting_hole",
+      "shape": "circle",
+      "xMm": -19,
+      "yMm": -22.925,
+      "radiusMm": 2.5,
+      "layers": [
+        "top",
+        "bottom"
+      ],
+      "rationale": "M2 bearing face and margin on both sides of carrier."
+    },
+    {
+      "name": "H2_CLEARANCE",
+      "purpose": "mounting_hole",
+      "shape": "circle",
+      "xMm": 19,
+      "yMm": -22.925,
+      "radiusMm": 2.5,
+      "layers": [
+        "top",
+        "bottom"
+      ],
+      "rationale": "M2 bearing face and margin on both sides of carrier."
+    },
+    {
+      "name": "H3_CLEARANCE",
+      "purpose": "mounting_hole",
+      "shape": "circle",
+      "xMm": -30,
+      "yMm": -4.525,
+      "radiusMm": 2.5,
+      "layers": [
+        "top",
+        "bottom"
+      ],
+      "rationale": "M2 bearing face and margin on both sides of carrier."
+    },
+    {
+      "name": "H4_CLEARANCE",
+      "purpose": "mounting_hole",
+      "shape": "circle",
+      "xMm": 30,
+      "yMm": -4.525,
+      "radiusMm": 2.5,
+      "layers": [
+        "top",
+        "bottom"
+      ],
+      "rationale": "M2 bearing face and margin on both sides of carrier."
+    }
+  ],
+  "allowedOverlaps": [],
+  "allowedViaInPadComponents": [
+    "D1",
+    "D2",
+    "J_GROVE",
+    "U_CHG",
+    "U_DC_PD",
+    "U_AMP",
+    "C_HOST"
+  ],
+  "pcbRuleExceptions": [],
+  "componentOrientations": [
+    {
+      "componentRef": "J_HOST",
+      "vertical": true,
+      "rationale": "Low profile soldered through pins, Pi Zero 2 W below carrier."
+    },
+    {
+      "componentRef": "J_DC_IN",
+      "nativeOpening": "down",
+      "targetOpening": "up",
+      "expectedLayer": "bottom",
+      "rationale": "Rear-facing USB-C charging socket assembled on bottom."
+    },
+    {
+      "componentRef": "J_LCD",
+      "nativeOpening": "down",
+      "targetOpening": "down",
+      "expectedLayer": "top",
+      "rationale": "SHOU HAN C5373447 top-contact 10-pin FPC socket; native/target opening faces forward (-Y) for the folded Sharp tail."
+    },
+    {
+      "componentRef": "J_TP",
+      "nativeOpening": "down",
+      "targetOpening": "down",
+      "expectedLayer": "top",
+      "rationale": "Hirose FH12-6S touch FPC socket facing forward (-Y) toward the front-deck touch module."
+    },
+    {
+      "componentRef": "J_SPK",
+      "nativeOpening": "down",
+      "targetOpening": "down",
+      "expectedLayer": "bottom",
+      "rationale": "Forward-facing manual underside connector, clear of top series resistors."
+    },
+    {
+      "componentRef": "J_BAT_WIRE",
+      "vertical": true,
+      "rationale": "Through-hole battery lead solder pads; wires enter vertically from the pack bay."
+    },
+    {
+      "componentRef": "J_CHG_NTC",
+      "vertical": true,
+      "rationale": "Through-hole charger thermistor solder pads; lead wires enter vertically."
+    },
+    {
+      "componentRef": "J_KEY",
+      "vertical": true,
+      "rationale": "Through-hole power/user button solder pads; lead wires enter vertically."
+    },
+    {
+      "componentRef": "J_GROVE",
+      "nativeOpening": "down",
+      "targetOpening": "right",
+      "expectedLayer": "bottom",
+      "rationale": "Side-entry, mounted on underside, accessible through right wall."
+    },
+    {
+      "componentRef": "J_IO",
+      "nativeOpening": "down",
+      "targetOpening": "left",
+      "expectedLayer": "bottom",
+      "rationale": "Side-entry, mounted on underside, accessible through left wall."
+    },
+    {
+      "componentRef": "J_HAP",
+      "vertical": true,
+      "rationale": "LRA wire pair enters through the underside."
+    }
+  ],
+  "bomBindings": [
+    {
+      "bomItemId": "gpio_dock",
+      "designators": [
+        "J_HOST"
+      ],
+      "populate": true
+    },
+    {
+      "bomItemId": "usb_c",
+      "designators": [
+        "J_DC_IN"
+      ],
+      "populate": true
+    },
+    {
+      "bomItemId": "dc_pd",
+      "designators": [
+        "U_DC_PD"
+      ],
+      "populate": true
+    },
+    {
+      "bomItemId": "dc_vset",
+      "designators": [
+        "R_DC_VSET"
+      ],
+      "populate": true
+    },
+    {
+      "bomItemId": "dc_iset",
+      "designators": [
+        "R_DC_ISET"
+      ],
+      "populate": true
+    },
+    {
+      "bomItemId": "upper_c15849",
+      "designators": [
+        "C_DC_PD",
+        "C_MUX_EXT",
+        "C_MUX_BAT",
+        "C_HAP",
+        "C_REG"
+      ],
+      "populate": true
+    },
+    {
+      "bomItemId": "pd_voltage_qualifier",
+      "designators": [
+        "U_QUAL"
+      ],
+      "populate": true
+    },
+    {
+      "bomItemId": "input_limit_select",
+      "designators": [
+        "Q_ILIM"
+      ],
+      "populate": true
+    },
+    {
+      "bomItemId": "source_mux",
+      "designators": [
+        "U_MUX"
+      ],
+      "populate": true
+    },
+    {
+      "bomItemId": "charger",
+      "designators": [
+        "U_CHG"
+      ],
+      "populate": true
+    },
+    {
+      "bomItemId": "charger_inductor",
+      "designators": [
+        "L_CHG"
+      ],
+      "populate": true
+    },
+    {
+      "bomItemId": "system_regulator",
+      "designators": [
+        "U_SYS"
+      ],
+      "populate": true
+    },
+    {
+      "bomItemId": "system_inductor",
+      "designators": [
+        "L_SYS"
+      ],
+      "populate": true
+    },
+    {
+      "bomItemId": "upper_c165762",
+      "designators": [
+        "R_QUAL_T",
+        "R_ILIM_EXT"
+      ],
+      "populate": true
+    },
+    {
+      "bomItemId": "upper_c98220",
+      "designators": [
+        "R_QUAL_B",
+        "R_QUAL_PU",
+        "R_EXT_PU",
+        "R_STAT_PU",
+        "R_PG_PU",
+        "R_KEY_PU",
+        "R_TP_RST",
+        "R_TP_RDY",
+        "R_PR1_L"
+      ],
+      "populate": true
+    },
+    {
+      "bomItemId": "upper_c23003",
+      "designators": [
+        "R_QUAL_O1"
+      ],
+      "populate": true
+    },
+    {
+      "bomItemId": "upper_c25961",
+      "designators": [
+        "R_QUAL_O2"
+      ],
+      "populate": true
+    },
+    {
+      "bomItemId": "upper_c25803",
+      "designators": [
+        "R_GATE_PD",
+        "R_FB_T",
+        "R_OFF_DISP",
+        "R_GAIN",
+        "R_MIC_SD",
+        "R_CP2_H",
+        "R_IO_EN"
+      ],
+      "populate": true
+    },
+    {
+      "bomItemId": "slim_ilim",
+      "designators": [
+        "R_ILIM_BAT"
+      ],
+      "populate": true
+    },
+    {
+      "bomItemId": "upper_c23109",
+      "designators": [
+        "R_CHG_I",
+        "R_CP2_L"
+      ],
+      "populate": true
+    },
+    {
+      "bomItemId": "upper_c23260",
+      "designators": [
+        "R_TS_T"
+      ],
+      "populate": true
+    },
+    {
+      "bomItemId": "upper_c23184",
+      "designators": [
+        "R_FSW"
+      ],
+      "populate": true
+    },
+    {
+      "bomItemId": "upper_c23196",
+      "designators": [
+        "R_UV_T"
+      ],
+      "populate": true
+    },
+    {
+      "bomItemId": "upper_c22928",
+      "designators": [
+        "R_UV_B"
+      ],
+      "populate": true
+    },
+    {
+      "bomItemId": "upper_c23022",
+      "designators": [
+        "R_FB_B",
+        "R_PR1_H"
+      ],
+      "populate": true
+    },
+    {
+      "bomItemId": "upper_c14663",
+      "designators": [
+        "C_QUAL",
+        "C_MUX_SS",
+        "C_LCD_A",
+        "C_MIC",
+        "C_AMP_HF",
+        "C1"
+      ],
+      "populate": true
+    },
+    {
+      "bomItemId": "upper_c377773",
+      "designators": [
+        "C_CHG_IN",
+        "C_CHG_REGN",
+        "C_LCD_D",
+        "C_IO_IN",
+        "C_IO_OUT"
+      ],
+      "populate": true
+    },
+    {
+      "bomItemId": "upper_c15850",
+      "designators": [
+        "C_CHG_PM",
+        "C_BAT",
+        "C_SYS_VCC"
+      ],
+      "populate": true
+    },
+    {
+      "bomItemId": "upper_c1622",
+      "designators": [
+        "C_CHG_BOOT",
+        "C_COMP"
+      ],
+      "populate": true
+    },
+    {
+      "bomItemId": "upper_c309062",
+      "designators": [
+        "C_SYS1",
+        "C_SYS2",
+        "C_OUT1",
+        "C_OUT2",
+        "C_OUT3",
+        "C_HOST",
+        "C_MUX_OUT"
+      ],
+      "populate": true
+    },
+    {
+      "bomItemId": "upper_c100042",
+      "designators": [
+        "C_UV"
+      ],
+      "populate": true
+    },
+    {
+      "bomItemId": "upper_c107035",
+      "designators": [
+        "C_COMP_HF"
+      ],
+      "populate": true
+    },
+    {
+      "bomItemId": "display_fpc",
+      "designators": [
+        "J_LCD"
+      ],
+      "populate": true
+    },
+    {
+      "bomItemId": "touch_host_zif",
+      "designators": [
+        "J_TP"
+      ],
+      "populate": true
+    },
+    {
+      "bomItemId": "microphone",
+      "designators": [
+        "U_MIC"
+      ],
+      "populate": true
+    },
+    {
+      "bomItemId": "spk_header",
+      "designators": [
+        "J_SPK"
+      ],
+      "populate": true
+    },
+    {
+      "bomItemId": "speaker_amp",
+      "designators": [
+        "U_AMP"
+      ],
+      "populate": true
+    },
+    {
+      "bomItemId": "upper_c47971",
+      "designators": [
+        "C_AMP_BULK"
+      ],
+      "populate": true
+    },
+    {
+      "bomItemId": "spk_limit",
+      "designators": [
+        "R_SPK_P",
+        "R_SPK_N"
+      ],
+      "populate": true
+    },
+    {
+      "bomItemId": "upper_c23162",
+      "designators": [
+        "R_TP_SDA",
+        "R_TP_SCL",
+        "R_COMP",
+        "R_G_SCL",
+        "R_G_SDA"
+      ],
+      "populate": true
+    },
+    {
+      "bomItemId": "lcd_bias_array",
+      "designators": [
+        "RN_LCD"
+      ],
+      "populate": true
+    },
+    {
+      "bomItemId": "regulator_hf_cap",
+      "designators": [
+        "C_SYS_BOOT1",
+        "C_SYS_BOOT2",
+        "C_SYS_HF",
+        "C_OUT_HF"
+      ],
+      "populate": true
+    },
+    {
+      "bomItemId": "grove_port",
+      "designators": [
+        "J_GROVE"
+      ],
+      "populate": true
+    },
+    {
+      "bomItemId": "dupont_port",
+      "designators": [
+        "J_IO"
+      ],
+      "populate": true
+    },
+    {
+      "bomItemId": "io_supply",
+      "designators": [
+        "U_IO"
+      ],
+      "populate": true
+    },
+    {
+      "bomItemId": "click_driver",
+      "designators": [
+        "U_HAP"
+      ],
+      "populate": true
+    },
+    {
+      "bomItemId": "pack_gauge",
+      "designators": [
+        "U1"
+      ],
+      "populate": true
+    },
+    {
+      "bomItemId": "port_esd",
+      "designators": [
+        "D1",
+        "D2",
+        "D3",
+        "D4"
+      ],
+      "populate": true
+    },
+    {
+      "bomItemId": "pd_esd",
+      "designators": [
+        "D5"
+      ],
+      "populate": true
+    },
+    {
+      "bomItemId": "scs_bias",
+      "designators": [
+        "R1"
+      ],
+      "populate": true
+    }
+  ],
+  "lockedNets": ["SYS_IN"],
+  "thermal": {
+    "scenarios": [
+      {
+        "id": "battery-800mA-25C",
+        "autoRun": false,
+        "ambientC": 25,
+        "resolutionMm": 0.5,
+        "refineToMm": 0.25,
+        "electricalPitchMm": 0.1,
+        "electricalRefineToMm": 0.025,
+        "components": {
+          "U_SYS": {
+            "powerW": 0.58217,
+            "source": "Estimate at 5.08 V × 0.80 A total. 85% stage efficiency boost stress assumption from Slim board notes, 3.7 V pack. Subtract L_SYS and estimated 10 mΩ switching copper budget to avoid double counting.",
+            "package": {
+              "kind": "2r",
+              "rJbKPerW": 7.4,
+              "rJcKPerW": 22.3,
+              "caseAreaMm2": 15,
+              "source": "TI TPS552892 §§6.3–6.4 RYQ standard board RθJB and RθJC(top), nominal top area mm². Estimated compact model."
+            },
+            "maxJunctionC": 125
+          },
+          "L_SYS": {
+            "powerW": 0.11673,
+            "source": "Estimate 54 mΩ warm winding at 1.35215 A RMS plus 18 mW core, included in stage efficiency."
+          },
+          "U_MUX": {
+            "loss": {
+              "kind": "resistive",
+              "rmsA": 1.34681,
+              "ohms": 0.085
+            },
+            "source": "Estimate from TI TPS2121 §7.5, 56 mΩ typ at 25 C above 5 V. Warm path allowance, extrapolated at battery voltage. No matching RUX two-resistor model used."
+          },
+          "U_IO": {
+            "loss": {
+              "kind": "linear",
+              "vinV": 5.08,
+              "voutV": 3.3,
+              "outputA": 0.1,
+              "quiescentA": 0.00003
+            },
+            "source": "User 100 mA aggregate port load within 800 mA total. Estimated 30 µA bias.",
+            "package": {
+              "kind": "2r",
+              "rJbKPerW": 64.4,
+              "rJcKPerW": 118.4,
+              "caseAreaMm2": 4.64,
+              "source": "TI TLV755P §§5.3–5.4 DBV JEDEC RθJB and RθJC(top), approximate body top. Two-resistor estimate."
+            },
+            "maxJunctionC": 125
+          },
+          "J_HOST": {
+            "powerW": 0.00423,
+            "source": "Estimate 10 mΩ round trip pin and joint allowance, Pi at 650 mA."
+          },
+          "J_BAT_WIRE": {
+            "powerW": 0.00907,
+            "source": "Estimate 5 mΩ loop in solder joints, excludes cell and external leads."
+          },
+          "U_AMP": {
+            "powerW": 0.04572,
+            "source": "Estimate 45 mA average audio supply and 80% efficiency. Output goes to two series resistors and 8 Ω speaker."
+          },
+          "R_SPK_P": {
+            "powerW": 0.0494,
+            "source": "Estimated continuous audio equivalent, 4.7 Ω share of 17.4 Ω nominal series load."
+          },
+          "R_SPK_N": {
+            "powerW": 0.0494,
+            "source": "Estimated continuous audio equivalent, 4.7 Ω share of 17.4 Ω nominal series load."
+          },
+          "U_HAP": {
+            "powerW": 0.005,
+            "source": "Estimated driver average with intermittent clicks, no continuous motor drive."
+          },
+          "U_MIC": {
+            "powerW": 0.002,
+            "source": "Estimate active mic at 3.3 V."
+          },
+          "U1": {
+            "powerW": 0.0003,
+            "source": "Estimated fuel gauge monitoring power."
+          },
+          "R1": {
+            "powerW": 0.00726,
+            "source": "Estimate 3.3 V across 1.5 kΩ during display activity, high duty bound."
+          }
+        },
+        "excluded": {
+          "U_CHG": "No USB power in battery mode. Reverse leakage and standby neglected.",
+          "U_QUAL": "No USB power in battery mode. Reverse leakage and standby neglected.",
+          "U_DC_PD": "No USB power in battery mode. Reverse leakage and standby neglected.",
+          "L_CHG": "No USB power in battery mode. Reverse leakage and standby neglected.",
+          "J_DC_IN": "No USB power in battery mode. Reverse leakage and standby neglected.",
+          "C1": "Bypass or compensation, negligible DC. ESR ripple not resolved separately.",
+          "C_AMP_BULK": "Bypass or compensation, negligible DC. ESR ripple not resolved separately.",
+          "C_AMP_HF": "Bypass or compensation, negligible DC. ESR ripple not resolved separately.",
+          "C_BAT": "Bypass or compensation, negligible DC. ESR ripple not resolved separately.",
+          "C_CHG_BOOT": "Bypass or compensation, negligible DC. ESR ripple not resolved separately.",
+          "C_CHG_IN": "Bypass or compensation, negligible DC. ESR ripple not resolved separately.",
+          "C_CHG_PM": "Bypass or compensation, negligible DC. ESR ripple not resolved separately.",
+          "C_CHG_REGN": "Bypass or compensation, negligible DC. ESR ripple not resolved separately.",
+          "C_COMP": "Bypass or compensation, negligible DC. ESR ripple not resolved separately.",
+          "C_COMP_HF": "Bypass or compensation, negligible DC. ESR ripple not resolved separately.",
+          "C_DC_PD": "Bypass or compensation, negligible DC. ESR ripple not resolved separately.",
+          "C_HAP": "Bypass or compensation, negligible DC. ESR ripple not resolved separately.",
+          "C_HOST": "Bypass or compensation, negligible DC. ESR ripple not resolved separately.",
+          "C_IO_IN": "Bypass or compensation, negligible DC. ESR ripple not resolved separately.",
+          "C_IO_OUT": "Bypass or compensation, negligible DC. ESR ripple not resolved separately.",
+          "C_LCD_A": "Bypass or compensation, negligible DC. ESR ripple not resolved separately.",
+          "C_LCD_D": "Bypass or compensation, negligible DC. ESR ripple not resolved separately.",
+          "C_MIC": "Bypass or compensation, negligible DC. ESR ripple not resolved separately.",
+          "C_MUX_BAT": "Bypass or compensation, negligible DC. ESR ripple not resolved separately.",
+          "C_MUX_EXT": "Bypass or compensation, negligible DC. ESR ripple not resolved separately.",
+          "C_MUX_OUT": "Bypass or compensation, negligible DC. ESR ripple not resolved separately.",
+          "C_MUX_SS": "Bypass or compensation, negligible DC. ESR ripple not resolved separately.",
+          "C_OUT1": "Bypass or compensation, negligible DC. ESR ripple not resolved separately.",
+          "C_OUT2": "Bypass or compensation, negligible DC. ESR ripple not resolved separately.",
+          "C_OUT3": "Bypass or compensation, negligible DC. ESR ripple not resolved separately.",
+          "C_OUT_HF": "Bypass or compensation, negligible DC. ESR ripple not resolved separately.",
+          "C_QUAL": "Bypass or compensation, negligible DC. ESR ripple not resolved separately.",
+          "C_REG": "Bypass or compensation, negligible DC. ESR ripple not resolved separately.",
+          "C_SYS1": "Bypass or compensation, negligible DC. ESR ripple not resolved separately.",
+          "C_SYS2": "Bypass or compensation, negligible DC. ESR ripple not resolved separately.",
+          "C_SYS_BOOT1": "Bypass or compensation, negligible DC. ESR ripple not resolved separately.",
+          "C_SYS_BOOT2": "Bypass or compensation, negligible DC. ESR ripple not resolved separately.",
+          "C_SYS_HF": "Bypass or compensation, negligible DC. ESR ripple not resolved separately.",
+          "C_SYS_VCC": "Bypass or compensation, negligible DC. ESR ripple not resolved separately.",
+          "C_UV": "Bypass or compensation, negligible DC. ESR ripple not resolved separately.",
+          "D1": "Protection inactive in normal steady operation.",
+          "D2": "Protection inactive in normal steady operation.",
+          "D3": "Protection inactive in normal steady operation.",
+          "D4": "Protection inactive in normal steady operation.",
+          "D5": "Protection inactive in normal steady operation.",
+          "J_CHG_NTC": "Low current or signal connection. Contact heating neglected.",
+          "J_GROVE": "Low current or signal connection. Contact heating neglected.",
+          "J_HAP": "Low current or signal connection. Contact heating neglected.",
+          "J_IO": "Low current or signal connection. Contact heating neglected.",
+          "J_KEY": "Low current or signal connection. Contact heating neglected.",
+          "J_LCD": "Low current or signal connection. Contact heating neglected.",
+          "J_SPK": "Low current or signal connection. Contact heating neglected.",
+          "J_TP": "Low current or signal connection. Contact heating neglected.",
+          "Q_ILIM": "Static current-limit selection, negligible gate and divider current.",
+          "RN_LCD": "High impedance signal, divider or bias. Small mW or intermittent loss neglected.",
+          "R_CHG_I": "High impedance signal, divider or bias. Small mW or intermittent loss neglected.",
+          "R_COMP": "High impedance signal, divider or bias. Small mW or intermittent loss neglected.",
+          "R_CP2_H": "High impedance signal, divider or bias. Small mW or intermittent loss neglected.",
+          "R_CP2_L": "High impedance signal, divider or bias. Small mW or intermittent loss neglected.",
+          "R_DC_ISET": "High impedance signal, divider or bias. Small mW or intermittent loss neglected.",
+          "R_DC_VSET": "High impedance signal, divider or bias. Small mW or intermittent loss neglected.",
+          "R_EXT_PU": "High impedance signal, divider or bias. Small mW or intermittent loss neglected.",
+          "R_FB_B": "High impedance signal, divider or bias. Small mW or intermittent loss neglected.",
+          "R_FB_T": "High impedance signal, divider or bias. Small mW or intermittent loss neglected.",
+          "R_FSW": "High impedance signal, divider or bias. Small mW or intermittent loss neglected.",
+          "R_GAIN": "High impedance signal, divider or bias. Small mW or intermittent loss neglected.",
+          "R_GATE_PD": "High impedance signal, divider or bias. Small mW or intermittent loss neglected.",
+          "R_G_SCL": "High impedance signal, divider or bias. Small mW or intermittent loss neglected.",
+          "R_G_SDA": "High impedance signal, divider or bias. Small mW or intermittent loss neglected.",
+          "R_ILIM_BAT": "High impedance signal, divider or bias. Small mW or intermittent loss neglected.",
+          "R_ILIM_EXT": "High impedance signal, divider or bias. Small mW or intermittent loss neglected.",
+          "R_IO_EN": "High impedance signal, divider or bias. Small mW or intermittent loss neglected.",
+          "R_KEY_PU": "High impedance signal, divider or bias. Small mW or intermittent loss neglected.",
+          "R_MIC_SD": "High impedance signal, divider or bias. Small mW or intermittent loss neglected.",
+          "R_OFF_DISP": "High impedance signal, divider or bias. Small mW or intermittent loss neglected.",
+          "R_PG_PU": "High impedance signal, divider or bias. Small mW or intermittent loss neglected.",
+          "R_PR1_H": "High impedance signal, divider or bias. Small mW or intermittent loss neglected.",
+          "R_PR1_L": "High impedance signal, divider or bias. Small mW or intermittent loss neglected.",
+          "R_QUAL_B": "High impedance signal, divider or bias. Small mW or intermittent loss neglected.",
+          "R_QUAL_O1": "High impedance signal, divider or bias. Small mW or intermittent loss neglected.",
+          "R_QUAL_O2": "High impedance signal, divider or bias. Small mW or intermittent loss neglected.",
+          "R_QUAL_PU": "High impedance signal, divider or bias. Small mW or intermittent loss neglected.",
+          "R_QUAL_T": "High impedance signal, divider or bias. Small mW or intermittent loss neglected.",
+          "R_STAT_PU": "High impedance signal, divider or bias. Small mW or intermittent loss neglected.",
+          "R_TP_RDY": "High impedance signal, divider or bias. Small mW or intermittent loss neglected.",
+          "R_TP_RST": "High impedance signal, divider or bias. Small mW or intermittent loss neglected.",
+          "R_TP_SCL": "High impedance signal, divider or bias. Small mW or intermittent loss neglected.",
+          "R_TP_SDA": "High impedance signal, divider or bias. Small mW or intermittent loss neglected.",
+          "R_TS_T": "High impedance signal, divider or bias. Small mW or intermittent loss neglected.",
+          "R_UV_B": "High impedance signal, divider or bias. Small mW or intermittent loss neglected.",
+          "R_UV_T": "High impedance signal, divider or bias. Small mW or intermittent loss neglected.",
+          "TP1": "Open test point.",
+          "TP2": "Open test point.",
+          "TP3": "Open test point.",
+          "TP4": "Open test point.",
+          "TP5": "Open test point.",
+          "TP6": "Open test point."
+        },
+        "rails": {
+          "BAT_RAW": {
+            "sources": [
+              "J_BAT_WIRE.1"
+            ],
+            "loadsA": {
+              "U_MUX.2": 1.34681
+            },
+            "source": "3.70 V nominal pack, estimated 3.55 V at converter after source selection and routing."
+          },
+          "SYS_IN": {
+            "sources": [
+              "U_MUX.1",
+              "U_MUX.8"
+            ],
+            "loadsA": {
+              "U_SYS.7": 1.34681
+            },
+            "source": "Estimated stage input current using 4.064 W output and 85% efficiency."
+          },
+          "SYS_SW1": {
+            "sources": [
+              "U_SYS.8"
+            ],
+            "loadsA": {
+              "L_SYS.1": 1.35215
+            },
+            "source": "Estimated inductor RMS equivalent for DC copper only."
+          },
+          "SYS_SW2": {
+            "sources": [
+              "L_SYS.2"
+            ],
+            "loadsA": {
+              "U_SYS.10": 1.35215
+            },
+            "source": "Estimated inductor RMS equivalent for DC copper only."
+          },
+          "HOST_5V": {
+            "sources": [
+              "U_SYS.11",
+              "U_SYS.12",
+              "U_SYS.13"
+            ],
+            "loadsA": {
+              "J_HOST.2": 0.325,
+              "J_HOST.4": 0.325,
+              "U_IO.1": 0.1,
+              "U_AMP.7": 0.0225,
+              "U_AMP.8": 0.0225,
+              "J_LCD.3": 0.0025,
+              "J_LCD.4": 0.0025
+            },
+            "source": "User 800 mA total including ports. Estimate 650 mA Pi, 45 mA audio, 5 mA display, equal pin splits."
+          },
+          "IO_3V3": {
+            "sources": [
+              "U_IO.5"
+            ],
+            "loadsA": {
+              "J_IO.1": 0.05,
+              "J_GROVE.2": 0.05
+            },
+            "source": "User 100 mA total split equally as an estimate."
+          },
+          "V3V3_PI": {
+            "sources": [
+              "J_HOST.1",
+              "J_HOST.17"
+            ],
+            "loadsA": {
+              "J_TP.3": 0.005,
+              "U_MIC.5": 0.0006,
+              "U_HAP.10": 0.0044
+            },
+            "source": "Estimated 10 mA low power peripherals within Pi budget."
+          },
+          "GND": {
+            "sources": [
+              "J_BAT_WIRE.2"
+            ],
+            "loadsA": {
+              "J_IO.2": 0.05,
+              "J_GROVE.1": 0.05,
+              "U_AMP.3": 0.0225,
+              "U_AMP.11": 0.0225,
+              "J_LCD.1": 0.005,
+              "J_TP.4": 0.005,
+              "U_MIC.2": 0.0006,
+              "U_HAP.4": 0.0044,
+              "J_HOST.6": 0.08,
+              "J_HOST.9": 0.08,
+              "J_HOST.14": 0.08,
+              "J_HOST.20": 0.08,
+              "J_HOST.25": 0.08,
+              "J_HOST.30": 0.08,
+              "J_HOST.34": 0.08,
+              "J_HOST.39": 0.08,
+              "U_SYS.9": 0.54681
+            },
+            "source": "Load returns plus boost difference to battery negative. Estimated equal split among host grounds, no switching ripple."
+          }
+        },
+        "enclosure": {
+          "source": "User closed horizontal Slim on desk at 25 °C, steady. Approximate sealed rear electronics bay only. CAD width 76 mm, variable height, 1.7 mm wall, Pi below. Estimated effective gaps and uniform outside film 8 W/m²K, no direct desk contact or front battery compartment. Battery, speaker, display heat outside bay omitted. No airflow credit. Approximate 3 mm effective Pi thickness includes components. Auxiliary bias and bootstrap copper omitted (SYS_VCC, CHG_REGN, CHG_PMID).",
+          "sideGapMm": 3,
+          "topGapMm": 9,
+          "bottomGapMm": 9,
+          "cellMm": 1.75,
+          "wallThicknessMm": 1.7,
+          "wallConductivityWmK": 0.18,
+          "externalFilmWm2K": 8,
+          "wallEmissivity": 0.9,
+          "devices": [
+            {
+              "id": "pi",
+              "source": "Estimate 650 mA host at 5.08 V less ~35 mW 3.3 V peripherals. Simplified 65 × 30 Pi moved ~2 mm inward to fit air mesh. Uniform equivalent block without GPIO conduction. Not CPU temperature.",
+              "powerW": 3.26,
+              "xMm": 0,
+              "yMm": 14,
+              "zMm": -5.25,
+              "widthMm": 63,
+              "depthMm": 28,
+              "heightMm": 3,
+              "conductivityWmK": 5
+            }
+          ]
+        },
+        "crossCheck": {
+          "cellMm": 0.78,
+          "toleranceC": 3
+        }
+      },
+      {
+        "id": "pd9-charge-800mA-25C",
+        "autoRun": false,
+        "ambientC": 25,
+        "resolutionMm": 0.5,
+        "refineToMm": 0.25,
+        "electricalPitchMm": 0.1,
+        "electricalRefineToMm": 0.025,
+        "components": {
+          "U_SYS": {
+            "powerW": 0.3884,
+            "source": "Estimate at 5.08 V × 0.80 A total. 90% stage efficiency buck estimate from 9 V PD. Subtract L_SYS and estimated 10 mΩ switching copper budget to avoid double counting.",
+            "package": {
+              "kind": "2r",
+              "rJbKPerW": 7.4,
+              "rJcKPerW": 22.3,
+              "caseAreaMm2": 15,
+              "source": "TI TPS552892 §§6.3–6.4 RYQ standard board RθJB and RθJC(top), nominal top area mm². Estimated compact model."
+            },
+            "maxJunctionC": 125
+          },
+          "L_SYS": {
+            "powerW": 0.0561,
+            "source": "Estimate 54 mΩ warm winding at 0.84 A RMS plus 18 mW core, included in stage efficiency."
+          },
+          "U_MUX": {
+            "loss": {
+              "kind": "resistive",
+              "rmsA": 0.50737,
+              "ohms": 0.07
+            },
+            "source": "Estimate from TI TPS2121 §7.5, 56 mΩ typ at 25 C above 5 V. Warm path allowance, extrapolated at battery voltage. No matching RUX two-resistor model used."
+          },
+          "U_IO": {
+            "loss": {
+              "kind": "linear",
+              "vinV": 5.08,
+              "voutV": 3.3,
+              "outputA": 0.1,
+              "quiescentA": 0.00003
+            },
+            "source": "User 100 mA aggregate port load within 800 mA total. Estimated 30 µA bias.",
+            "package": {
+              "kind": "2r",
+              "rJbKPerW": 64.4,
+              "rJcKPerW": 118.4,
+              "caseAreaMm2": 4.64,
+              "source": "TI TLV755P §§5.3–5.4 DBV JEDEC RθJB and RθJC(top), approximate body top. Two-resistor estimate."
+            },
+            "maxJunctionC": 125
+          },
+          "U_CHG": {
+            "powerW": 0.23009,
+            "source": "Estimate, Slim 0.5 A constant charge at 3.8 V, 88% stage efficiency less 25 mW L_CHG and ~4 mW switch routing. Fixed load, no TS or taper feedback.",
+            "package": {
+              "kind": "2r",
+              "rJbKPerW": 19,
+              "rJcKPerW": 48.5,
+              "caseAreaMm2": 9,
+              "source": "TI BQ25303J §§8.4–8.5, RTE RθJB and RθJC(top). Limit represents lower edge of charge thermal regulation, 111 C, not damage."
+            },
+            "maxJunctionC": 111
+          },
+          "L_CHG": {
+            "powerW": 0.025,
+            "source": "Estimated 0.55 A RMS, 50 mΩ plus ~10 mW ripple and core loss."
+          },
+          "U_DC_PD": {
+            "powerW": 0.009,
+            "source": "Estimate PD controller steady draw 1 mA at 9 V."
+          },
+          "U_QUAL": {
+            "powerW": 0.001,
+            "source": "Estimate including external qualification bias."
+          },
+          "J_DC_IN": {
+            "powerW": 0.01121,
+            "source": "Estimated 20 mΩ total mated loop contacts excluding PCB copper."
+          },
+          "J_HOST": {
+            "powerW": 0.00423,
+            "source": "Estimate 10 mΩ round trip pin and joint allowance, Pi at 650 mA."
+          },
+          "J_BAT_WIRE": {
+            "powerW": 0.00125,
+            "source": "Estimate 5 mΩ loop in solder joints, excludes cell and external leads."
+          },
+          "U_AMP": {
+            "powerW": 0.04572,
+            "source": "Estimate 45 mA average audio supply and 80% efficiency. Output goes to two series resistors and 8 Ω speaker."
+          },
+          "R_SPK_P": {
+            "powerW": 0.0494,
+            "source": "Estimated continuous audio equivalent, 4.7 Ω share of 17.4 Ω nominal series load."
+          },
+          "R_SPK_N": {
+            "powerW": 0.0494,
+            "source": "Estimated continuous audio equivalent, 4.7 Ω share of 17.4 Ω nominal series load."
+          },
+          "U_HAP": {
+            "powerW": 0.005,
+            "source": "Estimated driver average with intermittent clicks, no continuous motor drive."
+          },
+          "U_MIC": {
+            "powerW": 0.002,
+            "source": "Estimate active mic at 3.3 V."
+          },
+          "U1": {
+            "powerW": 0.0003,
+            "source": "Estimated fuel gauge monitoring power."
+          },
+          "R1": {
+            "powerW": 0.00726,
+            "source": "Estimate 3.3 V across 1.5 kΩ during display activity, high duty bound."
+          }
+        },
+        "excluded": {
+          "C1": "Bypass or compensation, negligible DC. ESR ripple not resolved separately.",
+          "C_AMP_BULK": "Bypass or compensation, negligible DC. ESR ripple not resolved separately.",
+          "C_AMP_HF": "Bypass or compensation, negligible DC. ESR ripple not resolved separately.",
+          "C_BAT": "Bypass or compensation, negligible DC. ESR ripple not resolved separately.",
+          "C_CHG_BOOT": "Bypass or compensation, negligible DC. ESR ripple not resolved separately.",
+          "C_CHG_IN": "Bypass or compensation, negligible DC. ESR ripple not resolved separately.",
+          "C_CHG_PM": "Bypass or compensation, negligible DC. ESR ripple not resolved separately.",
+          "C_CHG_REGN": "Bypass or compensation, negligible DC. ESR ripple not resolved separately.",
+          "C_COMP": "Bypass or compensation, negligible DC. ESR ripple not resolved separately.",
+          "C_COMP_HF": "Bypass or compensation, negligible DC. ESR ripple not resolved separately.",
+          "C_DC_PD": "Bypass or compensation, negligible DC. ESR ripple not resolved separately.",
+          "C_HAP": "Bypass or compensation, negligible DC. ESR ripple not resolved separately.",
+          "C_HOST": "Bypass or compensation, negligible DC. ESR ripple not resolved separately.",
+          "C_IO_IN": "Bypass or compensation, negligible DC. ESR ripple not resolved separately.",
+          "C_IO_OUT": "Bypass or compensation, negligible DC. ESR ripple not resolved separately.",
+          "C_LCD_A": "Bypass or compensation, negligible DC. ESR ripple not resolved separately.",
+          "C_LCD_D": "Bypass or compensation, negligible DC. ESR ripple not resolved separately.",
+          "C_MIC": "Bypass or compensation, negligible DC. ESR ripple not resolved separately.",
+          "C_MUX_BAT": "Bypass or compensation, negligible DC. ESR ripple not resolved separately.",
+          "C_MUX_EXT": "Bypass or compensation, negligible DC. ESR ripple not resolved separately.",
+          "C_MUX_OUT": "Bypass or compensation, negligible DC. ESR ripple not resolved separately.",
+          "C_MUX_SS": "Bypass or compensation, negligible DC. ESR ripple not resolved separately.",
+          "C_OUT1": "Bypass or compensation, negligible DC. ESR ripple not resolved separately.",
+          "C_OUT2": "Bypass or compensation, negligible DC. ESR ripple not resolved separately.",
+          "C_OUT3": "Bypass or compensation, negligible DC. ESR ripple not resolved separately.",
+          "C_OUT_HF": "Bypass or compensation, negligible DC. ESR ripple not resolved separately.",
+          "C_QUAL": "Bypass or compensation, negligible DC. ESR ripple not resolved separately.",
+          "C_REG": "Bypass or compensation, negligible DC. ESR ripple not resolved separately.",
+          "C_SYS1": "Bypass or compensation, negligible DC. ESR ripple not resolved separately.",
+          "C_SYS2": "Bypass or compensation, negligible DC. ESR ripple not resolved separately.",
+          "C_SYS_BOOT1": "Bypass or compensation, negligible DC. ESR ripple not resolved separately.",
+          "C_SYS_BOOT2": "Bypass or compensation, negligible DC. ESR ripple not resolved separately.",
+          "C_SYS_HF": "Bypass or compensation, negligible DC. ESR ripple not resolved separately.",
+          "C_SYS_VCC": "Bypass or compensation, negligible DC. ESR ripple not resolved separately.",
+          "C_UV": "Bypass or compensation, negligible DC. ESR ripple not resolved separately.",
+          "D1": "Protection inactive in normal steady operation.",
+          "D2": "Protection inactive in normal steady operation.",
+          "D3": "Protection inactive in normal steady operation.",
+          "D4": "Protection inactive in normal steady operation.",
+          "D5": "Protection inactive in normal steady operation.",
+          "J_CHG_NTC": "Low current or signal connection. Contact heating neglected.",
+          "J_GROVE": "Low current or signal connection. Contact heating neglected.",
+          "J_HAP": "Low current or signal connection. Contact heating neglected.",
+          "J_IO": "Low current or signal connection. Contact heating neglected.",
+          "J_KEY": "Low current or signal connection. Contact heating neglected.",
+          "J_LCD": "Low current or signal connection. Contact heating neglected.",
+          "J_SPK": "Low current or signal connection. Contact heating neglected.",
+          "J_TP": "Low current or signal connection. Contact heating neglected.",
+          "Q_ILIM": "Static current-limit selection, negligible gate and divider current.",
+          "RN_LCD": "High impedance signal, divider or bias. Small mW or intermittent loss neglected.",
+          "R_CHG_I": "High impedance signal, divider or bias. Small mW or intermittent loss neglected.",
+          "R_COMP": "High impedance signal, divider or bias. Small mW or intermittent loss neglected.",
+          "R_CP2_H": "High impedance signal, divider or bias. Small mW or intermittent loss neglected.",
+          "R_CP2_L": "High impedance signal, divider or bias. Small mW or intermittent loss neglected.",
+          "R_DC_ISET": "High impedance signal, divider or bias. Small mW or intermittent loss neglected.",
+          "R_DC_VSET": "High impedance signal, divider or bias. Small mW or intermittent loss neglected.",
+          "R_EXT_PU": "High impedance signal, divider or bias. Small mW or intermittent loss neglected.",
+          "R_FB_B": "High impedance signal, divider or bias. Small mW or intermittent loss neglected.",
+          "R_FB_T": "High impedance signal, divider or bias. Small mW or intermittent loss neglected.",
+          "R_FSW": "High impedance signal, divider or bias. Small mW or intermittent loss neglected.",
+          "R_GAIN": "High impedance signal, divider or bias. Small mW or intermittent loss neglected.",
+          "R_GATE_PD": "High impedance signal, divider or bias. Small mW or intermittent loss neglected.",
+          "R_G_SCL": "High impedance signal, divider or bias. Small mW or intermittent loss neglected.",
+          "R_G_SDA": "High impedance signal, divider or bias. Small mW or intermittent loss neglected.",
+          "R_ILIM_BAT": "High impedance signal, divider or bias. Small mW or intermittent loss neglected.",
+          "R_ILIM_EXT": "High impedance signal, divider or bias. Small mW or intermittent loss neglected.",
+          "R_IO_EN": "High impedance signal, divider or bias. Small mW or intermittent loss neglected.",
+          "R_KEY_PU": "High impedance signal, divider or bias. Small mW or intermittent loss neglected.",
+          "R_MIC_SD": "High impedance signal, divider or bias. Small mW or intermittent loss neglected.",
+          "R_OFF_DISP": "High impedance signal, divider or bias. Small mW or intermittent loss neglected.",
+          "R_PG_PU": "High impedance signal, divider or bias. Small mW or intermittent loss neglected.",
+          "R_PR1_H": "High impedance signal, divider or bias. Small mW or intermittent loss neglected.",
+          "R_PR1_L": "High impedance signal, divider or bias. Small mW or intermittent loss neglected.",
+          "R_QUAL_B": "High impedance signal, divider or bias. Small mW or intermittent loss neglected.",
+          "R_QUAL_O1": "High impedance signal, divider or bias. Small mW or intermittent loss neglected.",
+          "R_QUAL_O2": "High impedance signal, divider or bias. Small mW or intermittent loss neglected.",
+          "R_QUAL_PU": "High impedance signal, divider or bias. Small mW or intermittent loss neglected.",
+          "R_QUAL_T": "High impedance signal, divider or bias. Small mW or intermittent loss neglected.",
+          "R_STAT_PU": "High impedance signal, divider or bias. Small mW or intermittent loss neglected.",
+          "R_TP_RDY": "High impedance signal, divider or bias. Small mW or intermittent loss neglected.",
+          "R_TP_RST": "High impedance signal, divider or bias. Small mW or intermittent loss neglected.",
+          "R_TP_SCL": "High impedance signal, divider or bias. Small mW or intermittent loss neglected.",
+          "R_TP_SDA": "High impedance signal, divider or bias. Small mW or intermittent loss neglected.",
+          "R_TS_T": "High impedance signal, divider or bias. Small mW or intermittent loss neglected.",
+          "R_UV_B": "High impedance signal, divider or bias. Small mW or intermittent loss neglected.",
+          "R_UV_T": "High impedance signal, divider or bias. Small mW or intermittent loss neglected.",
+          "TP1": "Open test point.",
+          "TP2": "Open test point.",
+          "TP3": "Open test point.",
+          "TP4": "Open test point.",
+          "TP5": "Open test point.",
+          "TP6": "Open test point."
+        },
+        "rails": {
+          "REAR_VBUS": {
+            "sources": [
+              "J_DC_IN.2",
+              "J_DC_IN.11"
+            ],
+            "loadsA": {
+              "U_MUX.7": 0.50737,
+              "U_CHG.1": 0.24124,
+              "U_DC_PD.1": 0.001
+            },
+            "source": "9 V PD. Estimated 8.90 V after selection and 8.95 V charger input from estimated conversion losses."
+          },
+          "CHG_SW": {
+            "sources": [
+              "U_CHG.13",
+              "U_CHG.14"
+            ],
+            "loadsA": {
+              "L_CHG.1": 0.55
+            },
+            "source": "Estimated RMS equivalent for copper at 500 mA charge. AC crowding omitted."
+          },
+          "BAT_RAW": {
+            "sources": [
+              "L_CHG.2"
+            ],
+            "loadsA": {
+              "J_BAT_WIRE.1": 0.5
+            },
+            "source": "Slim charge setting, no battery-to-system load on PD."
+          },
+          "SYS_IN": {
+            "sources": [
+              "U_MUX.1",
+              "U_MUX.8"
+            ],
+            "loadsA": {
+              "U_SYS.7": 0.50737
+            },
+            "source": "Estimated stage input current using 4.064 W output and 90% efficiency."
+          },
+          "SYS_SW1": {
+            "sources": [
+              "U_SYS.8"
+            ],
+            "loadsA": {
+              "L_SYS.1": 0.84
+            },
+            "source": "Estimated inductor RMS equivalent for DC copper only."
+          },
+          "SYS_SW2": {
+            "sources": [
+              "L_SYS.2"
+            ],
+            "loadsA": {
+              "U_SYS.10": 0.84
+            },
+            "source": "Estimated inductor RMS equivalent for DC copper only."
+          },
+          "HOST_5V": {
+            "sources": [
+              "U_SYS.11",
+              "U_SYS.12",
+              "U_SYS.13"
+            ],
+            "loadsA": {
+              "J_HOST.2": 0.325,
+              "J_HOST.4": 0.325,
+              "U_IO.1": 0.1,
+              "U_AMP.7": 0.0225,
+              "U_AMP.8": 0.0225,
+              "J_LCD.3": 0.0025,
+              "J_LCD.4": 0.0025
+            },
+            "source": "User 800 mA total including ports. Estimate 650 mA Pi, 45 mA audio, 5 mA display, equal pin splits."
+          },
+          "IO_3V3": {
+            "sources": [
+              "U_IO.5"
+            ],
+            "loadsA": {
+              "J_IO.1": 0.05,
+              "J_GROVE.2": 0.05
+            },
+            "source": "User 100 mA total split equally as an estimate."
+          },
+          "V3V3_PI": {
+            "sources": [
+              "J_HOST.1",
+              "J_HOST.17"
+            ],
+            "loadsA": {
+              "J_TP.3": 0.005,
+              "U_MIC.5": 0.0006,
+              "U_HAP.10": 0.0044
+            },
+            "source": "Estimated 10 mA low power peripherals within Pi budget."
+          },
+          "GND": {
+            "sources": [
+              "J_DC_IN.1",
+              "J_DC_IN.12",
+              "U_CHG.11",
+              "U_CHG.12",
+              "U_SYS.9"
+            ],
+            "loadsA": {
+              "J_IO.2": 0.05,
+              "J_GROVE.1": 0.05,
+              "U_AMP.3": 0.0225,
+              "U_AMP.11": 0.0225,
+              "J_LCD.1": 0.005,
+              "J_TP.4": 0.005,
+              "U_MIC.2": 0.0006,
+              "U_HAP.4": 0.0044,
+              "J_HOST.6": 0.08,
+              "J_HOST.9": 0.08,
+              "J_HOST.14": 0.08,
+              "J_HOST.20": 0.08,
+              "J_HOST.25": 0.08,
+              "J_HOST.30": 0.08,
+              "J_HOST.34": 0.08,
+              "J_HOST.39": 0.08,
+              "J_BAT_WIRE.2": 0.5,
+              "U_DC_PD.11": 0.001
+            },
+            "source": "Estimated shared plane return. Buck stages and USB grounds treated as equipotential sinks, current partition approximate. Includes charger and load returns."
+          }
+        },
+        "enclosure": {
+          "source": "User closed horizontal Slim on desk at 25 °C, steady. Approximate sealed rear electronics bay only. CAD width 76 mm, variable height, 1.7 mm wall, Pi below. Estimated effective gaps and uniform outside film 8 W/m²K, no direct desk contact or front battery compartment. Battery, speaker, display heat outside bay omitted. No airflow credit. Approximate 3 mm effective Pi thickness includes components. Auxiliary bias and bootstrap copper omitted (SYS_VCC, CHG_REGN, CHG_PMID).",
+          "sideGapMm": 3,
+          "topGapMm": 9,
+          "bottomGapMm": 9,
+          "cellMm": 1.75,
+          "wallThicknessMm": 1.7,
+          "wallConductivityWmK": 0.18,
+          "externalFilmWm2K": 8,
+          "wallEmissivity": 0.9,
+          "devices": [
+            {
+              "id": "pi",
+              "source": "Estimate 650 mA host at 5.08 V less ~35 mW 3.3 V peripherals. Simplified 65 × 30 Pi moved ~2 mm inward to fit air mesh. Uniform equivalent block without GPIO conduction. Not CPU temperature.",
+              "powerW": 3.26,
+              "xMm": 0,
+              "yMm": 14,
+              "zMm": -5.25,
+              "widthMm": 63,
+              "depthMm": 28,
+              "heightMm": 3,
+              "conductivityWmK": 5
+            }
+          ]
+        },
+        "crossCheck": {
+          "cellMm": 0.78,
+          "toleranceC": 3
+        }
+      },
+      {
+        "id": "battery-800mA-25C-open",
+        "autoRun": false,
+        "ambientC": 25,
+        "resolutionMm": 0.5,
+        "refineToMm": 0.25,
+        "electricalPitchMm": 0.1,
+        "electricalRefineToMm": 0.025,
+        "components": {
+          "U_SYS": {
+            "powerW": 0.58217,
+            "source": "Estimate at 5.08 V × 0.80 A total. 85% stage efficiency boost stress assumption from Slim board notes, 3.7 V pack. Subtract L_SYS and estimated 10 mΩ switching copper budget to avoid double counting. Open carrier diagnostic at 25 C, still air, top face up. Same electrical loads as battery-800mA-25C with host heat remote and both faces unobstructed. Omits SYS_VCC bypass current, unpowered USB and charger. Not an assembled unit.",
+            "package": {
+              "kind": "2r",
+              "rJbKPerW": 7.4,
+              "rJcKPerW": 22.3,
+              "caseAreaMm2": 15,
+              "source": "TI TPS552892 §§6.3–6.4 RYQ standard board RθJB and RθJC(top), nominal top area mm². Estimated compact model."
+            },
+            "maxJunctionC": 125
+          },
+          "L_SYS": {
+            "powerW": 0.11673,
+            "source": "Estimate 54 mΩ warm winding at 1.35215 A RMS plus 18 mW core, included in stage efficiency."
+          },
+          "U_MUX": {
+            "loss": {
+              "kind": "resistive",
+              "rmsA": 1.34681,
+              "ohms": 0.085
+            },
+            "source": "Estimate from TI TPS2121 §7.5, 56 mΩ typ at 25 C above 5 V. Warm path allowance, extrapolated at battery voltage. No matching RUX two-resistor model used."
+          },
+          "U_IO": {
+            "loss": {
+              "kind": "linear",
+              "vinV": 5.08,
+              "voutV": 3.3,
+              "outputA": 0.1,
+              "quiescentA": 3e-05
+            },
+            "source": "User 100 mA aggregate port load within 800 mA total. Estimated 30 µA bias.",
+            "package": {
+              "kind": "2r",
+              "rJbKPerW": 64.4,
+              "rJcKPerW": 118.4,
+              "caseAreaMm2": 4.64,
+              "source": "TI TLV755P §§5.3–5.4 DBV JEDEC RθJB and RθJC(top), approximate body top. Two-resistor estimate."
+            },
+            "maxJunctionC": 125
+          },
+          "J_HOST": {
+            "powerW": 0.00423,
+            "source": "Estimate 10 mΩ round trip pin and joint allowance, Pi at 650 mA."
+          },
+          "J_BAT_WIRE": {
+            "powerW": 0.00907,
+            "source": "Estimate 5 mΩ loop in solder joints, excludes cell and external leads."
+          },
+          "U_AMP": {
+            "powerW": 0.04572,
+            "source": "Estimate 45 mA average audio supply and 80% efficiency. Output goes to two series resistors and 8 Ω speaker."
+          },
+          "R_SPK_P": {
+            "powerW": 0.0494,
+            "source": "Estimated continuous audio equivalent, 4.7 Ω share of 17.4 Ω nominal series load."
+          },
+          "R_SPK_N": {
+            "powerW": 0.0494,
+            "source": "Estimated continuous audio equivalent, 4.7 Ω share of 17.4 Ω nominal series load."
+          },
+          "U_HAP": {
+            "powerW": 0.005,
+            "source": "Estimated driver average with intermittent clicks, no continuous motor drive."
+          },
+          "U_MIC": {
+            "powerW": 0.002,
+            "source": "Estimate active mic at 3.3 V."
+          },
+          "U1": {
+            "powerW": 0.0003,
+            "source": "Estimated fuel gauge monitoring power."
+          },
+          "R1": {
+            "powerW": 0.00726,
+            "source": "Estimate 3.3 V across 1.5 kΩ during display activity, high duty bound."
+          }
+        },
+        "excluded": {
+          "U_CHG": "No USB power in battery mode. Reverse leakage and standby neglected.",
+          "U_QUAL": "No USB power in battery mode. Reverse leakage and standby neglected.",
+          "U_DC_PD": "No USB power in battery mode. Reverse leakage and standby neglected.",
+          "L_CHG": "No USB power in battery mode. Reverse leakage and standby neglected.",
+          "J_DC_IN": "No USB power in battery mode. Reverse leakage and standby neglected.",
+          "C1": "Bypass or compensation, negligible DC. ESR ripple not resolved separately.",
+          "C_AMP_BULK": "Bypass or compensation, negligible DC. ESR ripple not resolved separately.",
+          "C_AMP_HF": "Bypass or compensation, negligible DC. ESR ripple not resolved separately.",
+          "C_BAT": "Bypass or compensation, negligible DC. ESR ripple not resolved separately.",
+          "C_CHG_BOOT": "Bypass or compensation, negligible DC. ESR ripple not resolved separately.",
+          "C_CHG_IN": "Bypass or compensation, negligible DC. ESR ripple not resolved separately.",
+          "C_CHG_PM": "Bypass or compensation, negligible DC. ESR ripple not resolved separately.",
+          "C_CHG_REGN": "Bypass or compensation, negligible DC. ESR ripple not resolved separately.",
+          "C_COMP": "Bypass or compensation, negligible DC. ESR ripple not resolved separately.",
+          "C_COMP_HF": "Bypass or compensation, negligible DC. ESR ripple not resolved separately.",
+          "C_DC_PD": "Bypass or compensation, negligible DC. ESR ripple not resolved separately.",
+          "C_HAP": "Bypass or compensation, negligible DC. ESR ripple not resolved separately.",
+          "C_HOST": "Bypass or compensation, negligible DC. ESR ripple not resolved separately.",
+          "C_IO_IN": "Bypass or compensation, negligible DC. ESR ripple not resolved separately.",
+          "C_IO_OUT": "Bypass or compensation, negligible DC. ESR ripple not resolved separately.",
+          "C_LCD_A": "Bypass or compensation, negligible DC. ESR ripple not resolved separately.",
+          "C_LCD_D": "Bypass or compensation, negligible DC. ESR ripple not resolved separately.",
+          "C_MIC": "Bypass or compensation, negligible DC. ESR ripple not resolved separately.",
+          "C_MUX_BAT": "Bypass or compensation, negligible DC. ESR ripple not resolved separately.",
+          "C_MUX_EXT": "Bypass or compensation, negligible DC. ESR ripple not resolved separately.",
+          "C_MUX_OUT": "Bypass or compensation, negligible DC. ESR ripple not resolved separately.",
+          "C_MUX_SS": "Bypass or compensation, negligible DC. ESR ripple not resolved separately.",
+          "C_OUT1": "Bypass or compensation, negligible DC. ESR ripple not resolved separately.",
+          "C_OUT2": "Bypass or compensation, negligible DC. ESR ripple not resolved separately.",
+          "C_OUT3": "Bypass or compensation, negligible DC. ESR ripple not resolved separately.",
+          "C_OUT_HF": "Bypass or compensation, negligible DC. ESR ripple not resolved separately.",
+          "C_QUAL": "Bypass or compensation, negligible DC. ESR ripple not resolved separately.",
+          "C_REG": "Bypass or compensation, negligible DC. ESR ripple not resolved separately.",
+          "C_SYS1": "Bypass or compensation, negligible DC. ESR ripple not resolved separately.",
+          "C_SYS2": "Bypass or compensation, negligible DC. ESR ripple not resolved separately.",
+          "C_SYS_BOOT1": "Bypass or compensation, negligible DC. ESR ripple not resolved separately.",
+          "C_SYS_BOOT2": "Bypass or compensation, negligible DC. ESR ripple not resolved separately.",
+          "C_SYS_HF": "Bypass or compensation, negligible DC. ESR ripple not resolved separately.",
+          "C_SYS_VCC": "Bypass or compensation, negligible DC. ESR ripple not resolved separately.",
+          "C_UV": "Bypass or compensation, negligible DC. ESR ripple not resolved separately.",
+          "D1": "Protection inactive in normal steady operation.",
+          "D2": "Protection inactive in normal steady operation.",
+          "D3": "Protection inactive in normal steady operation.",
+          "D4": "Protection inactive in normal steady operation.",
+          "D5": "Protection inactive in normal steady operation.",
+          "J_CHG_NTC": "Low current or signal connection. Contact heating neglected.",
+          "J_GROVE": "Low current or signal connection. Contact heating neglected.",
+          "J_HAP": "Low current or signal connection. Contact heating neglected.",
+          "J_IO": "Low current or signal connection. Contact heating neglected.",
+          "J_KEY": "Low current or signal connection. Contact heating neglected.",
+          "J_LCD": "Low current or signal connection. Contact heating neglected.",
+          "J_SPK": "Low current or signal connection. Contact heating neglected.",
+          "J_TP": "Low current or signal connection. Contact heating neglected.",
+          "Q_ILIM": "Static current-limit selection, negligible gate and divider current.",
+          "RN_LCD": "High impedance signal, divider or bias. Small mW or intermittent loss neglected.",
+          "R_CHG_I": "High impedance signal, divider or bias. Small mW or intermittent loss neglected.",
+          "R_COMP": "High impedance signal, divider or bias. Small mW or intermittent loss neglected.",
+          "R_CP2_H": "High impedance signal, divider or bias. Small mW or intermittent loss neglected.",
+          "R_CP2_L": "High impedance signal, divider or bias. Small mW or intermittent loss neglected.",
+          "R_DC_ISET": "High impedance signal, divider or bias. Small mW or intermittent loss neglected.",
+          "R_DC_VSET": "High impedance signal, divider or bias. Small mW or intermittent loss neglected.",
+          "R_EXT_PU": "High impedance signal, divider or bias. Small mW or intermittent loss neglected.",
+          "R_FB_B": "High impedance signal, divider or bias. Small mW or intermittent loss neglected.",
+          "R_FB_T": "High impedance signal, divider or bias. Small mW or intermittent loss neglected.",
+          "R_FSW": "High impedance signal, divider or bias. Small mW or intermittent loss neglected.",
+          "R_GAIN": "High impedance signal, divider or bias. Small mW or intermittent loss neglected.",
+          "R_GATE_PD": "High impedance signal, divider or bias. Small mW or intermittent loss neglected.",
+          "R_G_SCL": "High impedance signal, divider or bias. Small mW or intermittent loss neglected.",
+          "R_G_SDA": "High impedance signal, divider or bias. Small mW or intermittent loss neglected.",
+          "R_ILIM_BAT": "High impedance signal, divider or bias. Small mW or intermittent loss neglected.",
+          "R_ILIM_EXT": "High impedance signal, divider or bias. Small mW or intermittent loss neglected.",
+          "R_IO_EN": "High impedance signal, divider or bias. Small mW or intermittent loss neglected.",
+          "R_KEY_PU": "High impedance signal, divider or bias. Small mW or intermittent loss neglected.",
+          "R_MIC_SD": "High impedance signal, divider or bias. Small mW or intermittent loss neglected.",
+          "R_OFF_DISP": "High impedance signal, divider or bias. Small mW or intermittent loss neglected.",
+          "R_PG_PU": "High impedance signal, divider or bias. Small mW or intermittent loss neglected.",
+          "R_PR1_H": "High impedance signal, divider or bias. Small mW or intermittent loss neglected.",
+          "R_PR1_L": "High impedance signal, divider or bias. Small mW or intermittent loss neglected.",
+          "R_QUAL_B": "High impedance signal, divider or bias. Small mW or intermittent loss neglected.",
+          "R_QUAL_O1": "High impedance signal, divider or bias. Small mW or intermittent loss neglected.",
+          "R_QUAL_O2": "High impedance signal, divider or bias. Small mW or intermittent loss neglected.",
+          "R_QUAL_PU": "High impedance signal, divider or bias. Small mW or intermittent loss neglected.",
+          "R_QUAL_T": "High impedance signal, divider or bias. Small mW or intermittent loss neglected.",
+          "R_STAT_PU": "High impedance signal, divider or bias. Small mW or intermittent loss neglected.",
+          "R_TP_RDY": "High impedance signal, divider or bias. Small mW or intermittent loss neglected.",
+          "R_TP_RST": "High impedance signal, divider or bias. Small mW or intermittent loss neglected.",
+          "R_TP_SCL": "High impedance signal, divider or bias. Small mW or intermittent loss neglected.",
+          "R_TP_SDA": "High impedance signal, divider or bias. Small mW or intermittent loss neglected.",
+          "R_TS_T": "High impedance signal, divider or bias. Small mW or intermittent loss neglected.",
+          "R_UV_B": "High impedance signal, divider or bias. Small mW or intermittent loss neglected.",
+          "R_UV_T": "High impedance signal, divider or bias. Small mW or intermittent loss neglected.",
+          "TP1": "Open test point.",
+          "TP2": "Open test point.",
+          "TP3": "Open test point.",
+          "TP4": "Open test point.",
+          "TP5": "Open test point.",
+          "TP6": "Open test point."
+        },
+        "rails": {
+          "BAT_RAW": {
+            "sources": [
+              "J_BAT_WIRE.1"
+            ],
+            "loadsA": {
+              "U_MUX.2": 1.34681
+            },
+            "source": "3.70 V nominal pack, estimated 3.55 V at converter after source selection and routing."
+          },
+          "SYS_IN": {
+            "sources": [
+              "U_MUX.1",
+              "U_MUX.8"
+            ],
+            "loadsA": {
+              "U_SYS.7": 1.34681
+            },
+            "source": "Estimated stage input current using 4.064 W output and 85% efficiency."
+          },
+          "SYS_SW1": {
+            "sources": [
+              "U_SYS.8"
+            ],
+            "loadsA": {
+              "L_SYS.1": 1.35215
+            },
+            "source": "Estimated inductor RMS equivalent for DC copper only."
+          },
+          "SYS_SW2": {
+            "sources": [
+              "L_SYS.2"
+            ],
+            "loadsA": {
+              "U_SYS.10": 1.35215
+            },
+            "source": "Estimated inductor RMS equivalent for DC copper only."
+          },
+          "HOST_5V": {
+            "sources": [
+              "U_SYS.11",
+              "U_SYS.12",
+              "U_SYS.13"
+            ],
+            "loadsA": {
+              "J_HOST.2": 0.325,
+              "J_HOST.4": 0.325,
+              "U_IO.1": 0.1,
+              "U_AMP.7": 0.0225,
+              "U_AMP.8": 0.0225,
+              "J_LCD.3": 0.0025,
+              "J_LCD.4": 0.0025
+            },
+            "source": "User 800 mA total including ports. Estimate 650 mA Pi, 45 mA audio, 5 mA display, equal pin splits."
+          },
+          "IO_3V3": {
+            "sources": [
+              "U_IO.5"
+            ],
+            "loadsA": {
+              "J_IO.1": 0.05,
+              "J_GROVE.2": 0.05
+            },
+            "source": "User 100 mA total split equally as an estimate."
+          },
+          "V3V3_PI": {
+            "sources": [
+              "J_HOST.1",
+              "J_HOST.17"
+            ],
+            "loadsA": {
+              "J_TP.3": 0.005,
+              "U_MIC.5": 0.0006,
+              "U_HAP.10": 0.0044
+            },
+            "source": "Estimated 10 mA low power peripherals within Pi budget."
+          },
+          "GND": {
+            "sources": [
+              "J_BAT_WIRE.2"
+            ],
+            "loadsA": {
+              "J_IO.2": 0.05,
+              "J_GROVE.1": 0.05,
+              "U_AMP.3": 0.0225,
+              "U_AMP.11": 0.0225,
+              "J_LCD.1": 0.005,
+              "J_TP.4": 0.005,
+              "U_MIC.2": 0.0006,
+              "U_HAP.4": 0.0044,
+              "J_HOST.6": 0.08,
+              "J_HOST.9": 0.08,
+              "J_HOST.14": 0.08,
+              "J_HOST.20": 0.08,
+              "J_HOST.25": 0.08,
+              "J_HOST.30": 0.08,
+              "J_HOST.34": 0.08,
+              "J_HOST.39": 0.08,
+              "U_SYS.9": 0.54681
+            },
+            "source": "Load returns plus boost difference to battery negative. Estimated equal split among host grounds, no switching ripple."
+          }
+        },
+        "crossCheck": {
+          "cellMm": 0.78,
+          "toleranceC": 3
+        }
+      }
+    ]
+  }
+}

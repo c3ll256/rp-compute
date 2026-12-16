@@ -1,23 +1,8 @@
 {
   "schema_version": 1,
-  "status": "front_interfaces_defined_pending_layout",
+  "status": "ready",
   "bom_ready": true,
-  "requirements_digest": "7e65ea2e17667ada4903642f3da4fe6efe6799d152318550640a33cb9a7a654e",
-  "architecture": {
-    "compute": "Customer-supplied Pi4B,4GB reference; our custom baseboard accepts40-pinGPIO, notCM",
-    "display": "LS027B7DH01 serial Memory LCD; LS027B7DH01A accepted one-for-one alternative, prototype verification required",
-    "battery": "User-supplied factory-protected1S3.7V3300mAh; interface fixed, exact MPN excluded from procurement.",
-    "power_path": "USB-C -> TPS259531 -> BQ25622; BAT accepts user pack; SYS -> TPS61088 -> TPS22990 -> independent TPS259470L Pi/LCD branches. AON3.3V reset/latch supervises start. Circuit not authored.",
-    "usb_a": "NativePiUSB-A only. No baseboardUSB-A socket, hub or data extension. Enclosure must expose native ports; existing500mA peripheral budget remains and is not per-port simultaneous capacity.",
-    "usb_c": "BaseboardUSB-Csole dailyinput;PiownUSB-Cmechanicallycovered/interlockedwhiledocked,userselected. Noactive dualinputadapter.",
-    "baseboard_scope": {
-      "value": [
-        "power",
-        "display"
-      ],
-      "source": "user"
-    }
-  },
+  "requirements_digest": "ce7126b87db178269f1a7594cfc2a5e27fdf4418adcea8f6b483495fd063c22d",
   "display": {
     "module_body_mm": [
       62.8,
@@ -47,9 +32,9 @@
       "connector_depth_mm": 5.3,
       "connector_height_mm": 2.01,
       "connector_dim_evidence": "C5373447 supplier PDF1 nominal closed depth5.2, height2.0; downloaded closed STEP bbox10.6x5.3x2.01. Open depth6.7 is reference, not certified motion.",
-      "assembly_configuration": "Active PCB uses SHOU HAN C5373447 horizontal top-contact sliding latch, top side, entry-Y; retained copper-up folded tail and physical pin mapping verified. Physical seating remains prototype check.",
-      "insertion_note": "Fully insert 0.30mm stiffened tail, close latch, inspect continuity. Do not add a generic FFC as if it were the panel tail.",
-      "mechanical_route_ref": "design/handheld_computer/fpc-route.json",
+      "assembly_configuration": "上置基板十芯上接触屏座开口朝前，原生尾线在屏幕后折回直接插入。",
+      "insertion_note": "断电核对屏幕第 n 脚对应基板第 11−n 脚，导体朝上并锁紧。对已上板共电源和共地脚按网络核对。",
+      "mechanical_route_ref": "design/zero3w_rev_e",
       "open_latch_reference_depth_mm": 6.7
     },
     "source": "research",
@@ -59,7 +44,6 @@
         5.5
       ],
       "logic_v": 3.3,
-      "buffer": "2 x SN74AHC125PWR, supplied from dedicated switched 3.3V LDO",
       "pins": {
         "1": "SCLK",
         "2": "SI",
@@ -72,18 +56,19 @@
         "9": "VSS",
         "10": "VSSA"
       },
-      "extmode": "Tie EXTMODE to switched LCD VDD for hardware inversion; NOT MCU 3.3V logic.",
-      "logic_margin": "AHC VOL<=0.1V at 50uA at 3V supply test; screen VIL<=0.15V. VOH>=2.9V at 50uA vs VIH>=2.7V. Keep total static output load <=50uA, no strong pullups or LEDs; verify edges and ground drop at FPC.",
+      "extmode": "屏幕 EXTMODE 随屏幕 VDD，共用 5.08 V。",
+      "logic_margin": "Sharp 数据表 VIH>=2.70 V，VIL<=0.15 V。验证主机实际输出低电平、边沿和 FPC 地回流。",
       "timing_default": {
         "spi_clock_hz": 1000000,
         "extcomin_hz": 2,
-        "owner": "MCU hardware timer",
-        "note": "Datasheet fEXTCOMIN 1-20Hz, frame 1-20Hz. Maintain COM when Linux stalls; assert DISP low on failure before stopping COM."
+        "owner": "Orange Pi Zero 3W",
+        "note": "验证主机稳定产生 COM。停止 COM 前拉低 DISP。"
       },
-      "decoupling": "Sharp example: VDDA >=0.1uF, VDD >=1uF, DISP-GND 0.1uF. Review DISP edge and sequencing with that capacitor; do not blindly add equivalent capacitance to SPI/COM. Each IC bypass 100nF, LDO input/output >=1uF effective.",
-      "sequencing": "DISP low and all signal outputs benign until LCD rails valid. Start COM, clear/update panel, then DISP high. On shutdown blank/clear per Sharp timing, DISP low, isolate buffers, then remove main power. LCD input overshoot must stay within absolute limits."
+      "decoupling": "VDDA 100 nF 与 VDD 2.2 µF，各自靠近屏座。",
+      "sequencing": "DISP 默认低。5 V 稳定后配置 GPIO，先启动 COM、清屏，再将 DISP 拉高；关机先关闭显示再停止 COM。",
+      "input_drive": "Zero 3W 3.3 V GPIO 直连五条控制线，每线 100 kΩ 默认下拉，屏模组供电为共用 5.08 V。"
     },
-    "host_integration_status": "Pi 4B 40-pin GPIO/SPI signals to retained LCD interface; exact pins, driver and shutdown sequencing pending. Not HDMI; no CM carrier.",
+    "host_integration_status": "SPI3 和 DISP/COM 直连主机；主机时序、信号电平和屏幕 5 V 瞬态待样机测试。",
     "mechanical_cad": {
       "status": "rear_retention_and_route_prototype",
       "source": "default",
@@ -163,28 +148,7 @@
       "note": "Measured sample supersedes1.64mm nominal drawing for this enclosure fit."
     }
   },
-  "unresolved_items": [
-    {
-      "id": "battery_acceptance_before_use",
-      "owner": "user",
-      "target_stage": "prototype_integration",
-      "design_critical": false,
-      "component_refs": [
-        "battery"
-      ],
-      "resolution": "Supply factory-protected compatible pack per battery-interface.md; engineer checks actual evidence before charging/operation. No purchase-link requirement now."
-    },
-    {
-      "id": "battery_final_enclosure_envelope",
-      "owner": "user",
-      "target_stage": "cad_fit_check",
-      "design_critical": false,
-      "component_refs": [
-        "battery"
-      ],
-      "resolution": "Actual complete-pack dimensions/outlet required before final enclosure fit; not needed for board-side electrical design. Do not publish a battery-fit pass without them."
-    }
-  ],
+  "unresolved_items": [],
   "supply_risks": [
     {
       "id": "screen_supply",
@@ -410,132 +374,6 @@
       "description": "No qualified alternate to SN74LVC1G74DCUR/TPS3808G33DBVR/SN74LVC2G17DCKR; preserve packages. Initial DCUR lookup for2G17 returned only wrong2G157 and was rejected; exactDCKR selected after package correction."
     }
   ],
-  "power": {
-    "source": "default",
-    "selection_status": "conditional_budget_defined_not_electrically_validated",
-    "usb_a_available_current_ma": {
-      "value": 500,
-      "source": "user"
-    },
-    "pi_allocation_a": 3,
-    "total_design_target_a": 3.2,
-    "battery_path_a": 5.625429,
-    "charger_cc_a": null,
-    "note": "Functional selection complete against defined external battery interface. Budget is conditional, not measured3A atPi. power-interface-design.md specifies downstream acceptance and no hotplug.",
-    "board_supply_reference": {
-      "voltage_v": 5,
-      "current_a": 3,
-      "source": "research",
-      "evidence": "pi4b-product-brief.pdf pp3,5",
-      "note": "Supply recommendation including downstream USB, not measured board draw; no double-counting of native 500mA port."
-    },
-    "output_v": 5.1,
-    "output_tolerance_fraction": 0.02,
-    "pi_allocation_includes": [
-      "Pi4B",
-      "one nativeUSB peripheral up to500mA"
-    ],
-    "display_logic_reserve_a": 0.1,
-    "additional_margin_a": 0.1,
-    "min_sys_v_for_full_budget": 3.5,
-    "assumed_min_efficiency": 0.85,
-    "aon_budget_a": 0.03,
-    "charger_batfet_continuous_limit_a": 6,
-    "charge_current_proposal_a": 0.48,
-    "charge_voltage_proposal_v": 4.2,
-    "nominal_boost_loss_w": 2.88,
-    "limits": "Archived full-power arithmetic is not a measured system rating. Active lite variant uses Pi nativeUSB-C for Pi plus display/module baseboard, with no fan load. Measure actual operating and startup current; no runtime qualification implied.",
-    "charging": "Default configured target480mA (ICHG6 x80mA),4.2V (VREG420 x10mV), only after compatible pack and sensors accepted. CE external default-disabled; POR1040mA must never reach unidentified pack. Watchdog/register reset/CC downshift fail-safe network remains schematic task.",
-    "input": "5V3A Type-C source target; existing conservative2.6A input limit for3A advertisement,1.2A for1.5A; unknown<=100mA/no charging. Even13W input before conversion cannot sustain16.32W design output; battery supplements, charging reduces/stops. No indefinite peak operation on external power or batteryless claim.",
-    "thermal": "At nominal16.32W output and85% efficiency boost dissipates2.88W, before charger, switch, wiring and input losses. Needs board copper/thermal design separate from Pi heatsink; no thermal pass.",
-    "gpio_output_protection": "Selected TPS259470LRPWR Pi branch afterTPS22990, with independentLCD branch and selected hardware latch/POR/Schmitt interlock. Reverse blocking is Pi->baseboard only; cover excludes simultaneousPiUSB-C input. Actual circuit and mechanical timing not validated.",
-    "gpio_efuse": {
-      "source": "research",
-      "mpn": "TPS259470LRPWR",
-      "variant": "adjustableOVLO/activecurrentlimit/latchoff",
-      "reference": "product/references/tps25947-ti-2026.pdf",
-      "ron_max_ohm_at_3a": 0.045,
-      "drop_at_3a_v": 0.135,
-      "dissipation_at_3a_w": 0.405,
-      "placement_intent": "boost -> existingTPS22990candidate -> GPIOeFuse -> GPIO5V; do not connectLCD toexternallydrivablePi5Vnode",
-      "externals": "Exact supporting network remains circuit implementation: RILM,EN/UVLO,OVLO,CdVdt,CITIMER,FLT,decoupling and transient suppression. Do not infer6A upstream safety from nominal3A branch threshold. manufacturer minimumIN0.1uF/OUT1uF,ILMparasitic<50pF; fullcornerreview required.",
-      "fault_recovery": "Faultlatch reset underAONsupervisorcontrol afterfaultremoved; not repeatedautomaticrestart.",
-      "qualification": "ActualminimumPi voltage,sumofswitch/contactdrops,limit tolerances,thermalandstartupnotverified.5.6254Abudget remainsregulator-side conditionalbound,not proof3A arrivesatPi."
-    },
-    "static_pi_drop_budget": {
-      "source": "default",
-      "other_loop_resistance_max_ohm": 0.035,
-      "includes": "TPS22990, copper, both supply contacts and all ground returns; excludes45mOhm eFuse already budgeted",
-      "v_min_calculated": 4.758,
-      "v_target_min": 4.75,
-      "note": "Only8mV static headroom; not transient/no-undervoltage proof. Layout and prototype must improve or meet bound without changing500mA external budget."
-    },
-    "lcd_protection": {
-      "source": "default",
-      "component_ref": "lcd_efuse",
-      "ovlo_top_ohm": 34400,
-      "ovlo_bottom_ohm": 10000,
-      "resistor_tolerance": 0.001,
-      "ilm_ohm": 6650,
-      "qualification": "Static trip calculation in power-interface-design.md; resistor/leakage/threshold corners checked locally. Dynamic fault voltage still unverified; no LCD protection-pass claim."
-    }
-  },
-  "runtime_budget": {
-    "source": "default",
-    "nominal_wh": 12.21,
-    "calculation": "t=12.21Wh*usable_fraction/(total_regulated_load_W/efficiency+0.1W); scenario load includes Pi+display+any USB peripheral; no fan load.",
-    "target_hours": null,
-    "usable_fraction": null,
-    "efficiency": null,
-    "calculated_hours": null,
-    "status": "No actual runtime claimed; scenario loads4/6/9/16.32W are hypothetical, not assigned as measured light/typical/heavyPi power. Baseline and USB-keyboard tests still required; no minimum duration. GPIOdocking protection loss is not characterized; sensitivity table unchanged, not actual runtime.",
-    "runtime_policy": {
-      "value": "No fixed minimum duration; report actual results under declared conditions.",
-      "source": "user"
-    },
-    "scenario_assumptions": {
-      "usable_energy_fraction": [
-        0.65,
-        0.85
-      ],
-      "conversion_efficiency": [
-        0.85,
-        0.92
-      ],
-      "aon_battery_w": 0.1,
-      "qualification": "Sensitivity assumptions, not pack data or measured efficiency. Early voltage shutdown may yield less than65% energy; results may be below table."
-    },
-    "scenarios": [
-      {
-        "total_regulated_load_w": 4,
-        "hours_range": [
-          1.65,
-          2.33
-        ]
-      },
-      {
-        "total_regulated_load_w": 6,
-        "hours_range": [
-          1.11,
-          1.57
-        ]
-      },
-      {
-        "total_regulated_load_w": 9,
-        "hours_range": [
-          0.74,
-          1.05
-        ]
-      },
-      {
-        "total_regulated_load_w": 16.32,
-        "hours_range": [
-          0.41,
-          0.58
-        ]
-      }
-    ]
-  },
   "front_module": {
     "source": "user",
     "reference_image": "product/references/uploads/20261123T095003696Z-1-mark-1.png",
@@ -656,257 +494,71 @@
   "battery": {
     "source": "user",
     "nominal_v": 3.7,
-    "nominal_mah": 3300,
+    "nominal_mah": 3000,
     "chemistry": "Li-ion",
-    "candidate": null,
-    "selection_status": "user_supplied_interface_defined",
+    "candidate": {
+      "source": "user",
+      "full_charge_voltage_v": 4.2,
+      "capacity_mah": 3000,
+      "reported_dimensions_mm": {
+        "width": 35,
+        "length": 66,
+        "thickness": 10
+      },
+      "manufacturer": null,
+      "model": null,
+      "whole_protected_pack_dimensions_confirmed": false,
+      "continuous_pack_discharge_a": null,
+      "status": "user_selected_limited_load",
+      "reported_protection_current_a": 2,
+      "reported_ov_cutoff_v": 4.25,
+      "reported_uv_cutoff_v": 2.75,
+      "lead_area_mm2": 0.1,
+      "lead_length_mm": [
+        30,
+        50
+      ],
+      "protection_features": [
+        "overcharge",
+        "overdischarge",
+        "short circuit"
+      ]
+    },
+    "selection_status": "user_selected_limited_load",
     "protection": {
       "value": "factory protected single-cell pack",
       "source": "default"
     },
     "max_body_mm": null,
     "continuous_discharge_a": null,
-    "actual_lead_wire": null,
+    "actual_lead_wire": {
+      "source": "user",
+      "area_mm2": 0.1,
+      "length_mm": [
+        30,
+        50
+      ]
+    },
     "actual_connector": null,
-    "charge_voltage_v": null,
-    "note": "Exact pack not selected. Default baseboard mating interface XT30U-M / factory pack XT30U-F; user sourcing no longer gates schematic. Actual whole-pack acceptance precedes charging. Final battery-fit CAD requires actual envelope.",
+    "charge_voltage_v": 4.2,
+    "note": "商家称内置保护板允许 2 A。尚无独立的电芯持续电流和保护板动作容差资料，设计按更低限值留余量。",
     "procurement_target": {
       "source": "default",
-      "min_pack_continuous_a": 8,
-      "charge_proposal_a": 0.48,
+      "charge_proposal_a": 0.5,
       "charge_proposal_v": 4.2,
-      "note": "Default acceptance target for whole factory pack, not a rating claimed for an existing product.0.48A is programmable BQ current below prior0.5A proposal; full tolerance must remain inside pack limits."
+      "note": "0.40–0.60 A 和 4.179–4.221 V 充电容差须在用户自备整包允许范围内。"
     },
-    "candidate_leads": [
-      {
-        "role": "battery",
-        "manufacturer": "LiPol Battery Co., Ltd.",
-        "mpn": "LP446598",
-        "status": "inquiry_candidate_not_approved",
-        "source": "research",
-        "product_url": "https://www.lipolbattery.com/LiPo-Battery-3000mAh+.html",
-        "image_url": "https://www.lipolbattery.com/image/lipo-battery-lp446598-3300mah.jpg",
-        "reported_nominal_v": 3.7,
-        "reported_capacity_mah": 3300,
-        "reported_dimensions_mm": [
-          4.4,
-          65,
-          99
-        ],
-        "reported_configuration": "Protection Circuit and wires",
-        "continuous_pack_current_a": null,
-        "reason": "Manufacturer explicitly names3300mAhprotectedvariant. NoPCMcurrent,leadwiregauge,connector,chargeconditions orfulltolerancedassemblydrawing. Not approved for5.6254A budget; no exactLCSCmatch. Reportedbodyenvelope not finalCADmaximum."
-      },
-      {
-        "role": "battery",
-        "manufacturer": "LiPol Battery Co., Ltd.",
-        "mpn": "LPHD7859098",
-        "status": "high_rate_cell_inquiry_only",
-        "source": "research",
-        "product_url": "https://www.lipolbattery.com/high%20rate%20discharge%20lithium%20polymer%20battery.html",
-        "reported_nominal_v": 3.7,
-        "reported_capacity_mah": 3300,
-        "reported_dimensions_mm": [
-          7.8,
-          59,
-          98
-        ],
-        "reported_c_rate": 25,
-        "reason": "Catalog3300mAhhighratecell row, not evidence ofcompleteprotectedpack. NoPCM/connector, fullassembly envelope ordischargeconditions. Never treat25Ccatalogline as protectionboard/currentrating. Ask manufacturer forfactoryprotectedassembly; no fabricatedpackMPN."
-      }
-    ],
     "supply_model": {
       "value": "user_supplied",
       "source": "user"
     },
-    "interface_document": "product/battery-interface.md"
+    "interface_document": "product/battery-interface.md",
+    "reported_body_mm": [
+      35,
+      66,
+      10
+    ]
   },
-  "compute": {
-    "source": "research",
-    "model": "Raspberry Pi 4 Model B",
-    "selection_status": "byop_pi4b_reference_socket_selected_fit_pending",
-    "ram_gb": {
-      "value": 4,
-      "source": "default"
-    },
-    "outline_mm": [
-      85,
-      56
-    ],
-    "mount_centers_mm": [
-      [
-        3.5,
-        3.5
-      ],
-      [
-        61.5,
-        3.5
-      ],
-      [
-        3.5,
-        52.5
-      ],
-      [
-        61.5,
-        52.5
-      ]
-    ],
-    "hole_diameter_mm": 2.7,
-    "frame": "Top view in official brief p5: USB/Ethernet toward +X, GPIO along +Y; origin lower-left nominal board edge. Hole centers derived from 3.5mm edge offset and 58x49mm spacing.",
-    "geometry_qualification": "Brief p5 explicitly approximate, reference-only, NOT production data; connector protrusions and component/thermal/cable heights not included. Validate against exact board revision and model before CAD/fabrication.",
-    "port_positions_mm": null,
-    "gpio_header_pins": 40,
-    "native_usb": {
-      "usb_2_type_a": 2,
-      "usb_3_type_a": 2
-    },
-    "storage": "microSD; 32GB A1/Class10 accessory target retained, exact card unselected",
-    "power_input": "Baseboard regulated/protected5V via GPIOpowercontacts, not internalUSB-C; retainPi3A supply reference, includingUSBload. Exact protection/header-rating design pending.",
-    "cooling": "Geekworm P165-B passive heatsink retained; no internal fan.",
-    "evidence": "product/references/pi4b-product-brief.pdf pp3,5; p5 visually inspected",
-    "board_model_reference": {
-      "id": "raspberry_pi_4_model_b",
-      "provider": "step.parts",
-      "source_version": "c6113328a5695b976a010a203a90fe86191769bf",
-      "source_url": "https://www.step.parts/parts/raspberry_pi_4_model_b",
-      "sha256": "1906d615405ba20aaaf5b4bdcd41f19fe49b8e82a87ab1387e0f1d1abfe6bbbe",
-      "status": "downloaded checksum verified and imported into Workbench as pi4b; RAM not mechanically distinguished",
-      "license": "not returned by provider; do not infer the license of the different FreeCAD seed asset",
-      "asset_note": "Bundled exact FreeCAD STEP missing at installation; exact-model fallback, not a Pi5/Pico substitution."
-    },
-    "supply_model": "customer_supplied_not_in_product_purchase",
-    "cad_placement": {
-      "source": "default",
-      "position_mm": [
-        39,
-        -30.5,
-        7
-      ],
-      "rotation_deg": [
-        90,
-        90,
-        0
-      ],
-      "mapping": "world X=asset Z+39; world Y=asset X-30.5; world Z=asset Y+7",
-      "qualification": "Port-layout reference only; no final GPIO socket or mounting constraints implied"
-    },
-    "independent_carrier": {
-      "source": "user",
-      "attachment": "Four original Pi holes to independent carrier, three carrier screws to upper shell",
-      "bottom_cover": "Closure only; no Pi support posts or screw holes",
-      "retain_pi_and_port_placement": true,
-      "defaults": {
-        "printed_material": "PLA prototype",
-        "shell_attachment": "3 x ISO7046 M2.5x6, self-forming printed receivers, nominal3.6mm engagement",
-        "pi_attachment": "4 x ISO7046 M2.5x6 into existing metal heatsink threads",
-        "board_bottom_z_mm": 5.3,
-        "frame_bottom_z_mm": 3,
-        "rail_thickness_mm": 2,
-        "bottom_cover_gap_mm": 0.4,
-        "pi_pad_bottom_z_mm": 3.3,
-        "qualification": "Nominal geometry; print fit, strength, fastener life and physical assembly require prototype.",
-        "floor_gap_mm": 0.6,
-        "shape": "Three flat mounting ears share the frame bed plane; no raised overhanging ears",
-        "shell_receiver_bottom_z_mm": 5.4
-      },
-      "default_mount_centers_mm": [
-        [
-          -29,
-          -22
-        ],
-        [
-          -29,
-          40
-        ],
-        [
-          24,
-          -50
-        ]
-      ],
-      "printability": {
-        "source": "default",
-        "bed_plane_z_mm": 3,
-        "flat_ears": true,
-        "receiver_bottom_z_mm": 5.4,
-        "nominal_rail_top_z_mm": 5,
-        "board_bottom_z_mm": 5.3,
-        "support_strategy": "Flat underside on bed; designed without support under mounting ears; confirm slicer and prototype."
-      },
-      "nominal_cad_checks": {
-        "carrier_to_base_min_gap_mm": 0.4,
-        "frame_to_floor_vertical_gap_mm": 0.6,
-        "carrier_shell_screw_to_base_min_gap_mm": 0.8,
-        "bottom_removal_mm": 20,
-        "pi_carrier_removal_mm": 25,
-        "mesh_tolerance_mm": 0.02,
-        "path_step_mm": 0.5,
-        "downward_horizontal_faces_z_mm": [
-          3
-        ],
-        "bed_area_mm2": 989.76688,
-        "countersink_slope_deg": 45,
-        "actual_print_or_fit_test": false
-      }
-    }
-  },
-  "ports": [
-    {
-      "id": "usb_c",
-      "mpn": "USB4105-GF-A",
-      "body_mm": [
-        8.94,
-        7.35,
-        3.31
-      ],
-      "shell_stake_length_mm": 0.95,
-      "drawing": "product/references/usb4105.pdf p1",
-      "connections": "Baseboardexternalsinktocharger;sole dailyinput. PiownUSB-Ccovered/interlockedwhileGPIOdocked. No internalUSB-Ccable.",
-      "cutout_candidate_mm": {
-        "value": [
-          9.6,
-          3.8
-        ],
-        "source": "default"
-      },
-      "footprint_on_face_mm": {
-        "w": 13.6,
-        "h": 7.8
-      },
-      "selection_status": "candidate_revalidate"
-    },
-    {
-      "id": "usb_a",
-      "implementation": "native Pi 4B USB 2.0 Type-A connector",
-      "component_ref": "compute",
-      "selection_status": "native_port_selected_layout_pending",
-      "quantity_for_product_use": 1,
-      "available_current_ma": 500,
-      "connections": "Keyboard/storage directly into selected native Type-A; no Zero micro-B data harness, custom socket, added hub or separate external VBUS feed. Existing other Pi ports are not removed.",
-      "cutout_candidate_mm": null,
-      "note": "Pi nativeUSB sockets must remain accessible through enclosure. Physical access is not an increase of500mA productperipheralbudget. Use actualPi geometry, not retiredcustomUSBsocket drawing."
-    }
-  ],
-  "controls": {
-    "source": "user",
-    "quantity": 0,
-    "functions": [],
-    "button_centers": [],
-    "note": "Active lite variant: side button, cap and hole removed; no switch or GPIO connection. Historical full-power variant source is separate."
-  },
-  "supervisor": {
-    "source": "default",
-    "mpn": "ATTINY1616-SN",
-    "selection_status": "selected_candidate_interface_allocated",
-    "note": "ATtiny1616 AON retained. Pi BCM17 shutdown request/BCM27 acknowledgement and UART14/15 reserved, GPIO12 is LCD COM in active lite variant; no fan. Wait for Linux safe shutdown, not fixed delay alone. ADC loaded-voltage thresholds await exact pack discharge/sag; no validated state-of-charge estimate.",
-    "user_controls": "Historical full-power variant only; current lite variant has no supervisor or side power button."
-  },
-  "pcb_handoff_tasks": [
-    "Implement defined BYOP/BYOB power/display schematic; no repeat battery supplier hunt. Add every support passive, transient clamp and exact footprint to manufacturing BOM.",
-    "Implement interlock/POR/Schmitt/latch netlist and power-up/reset/shutdown sequencing from power-interface-design.md; do not use firmware-only interlock.",
-    "Engineer current limits/inrush so6A BAT continuous limit is not exceeded; verify low-voltage shutdown reserve and Type-C downshift; retain500mA external budget.",
-    "Verify LCD fault overshoot and minimum supply across tolerance/load before fabrication.",
-    "Use Samtec source drawing for2x20footprint; mechanical stack and actual battery envelope are CAD/prototype acceptance. Do not assert fit now."
-  ],
   "superseded_zero_reference": {
     "status": "historical_only_not_for_new_design",
     "reason": "User changed host family and battery capacity; original research facts kept unchanged.",
@@ -1071,155 +723,6 @@
       "selection_status": "candidate_revalidate"
     }
   },
-  "cooling": {
-    "source": "user",
-    "mode": "passive_only",
-    "fan_installed": false,
-    "heatsink": "Geekworm P165-B",
-    "heatsink_outline_mm": [
-      55,
-      65,
-      11
-    ],
-    "mounting": "Pi and P165-B share four M2.5x6 screws through the separate upper-shell carrier; no separate heatsink bracket.",
-    "geometry_limits": "P165-B outline/pitch verified; undersurface, fins and port reliefs photo-derived, not exact vendor STEP. TIM gap and four tapped depths need actual kit check.",
-    "thermal_status": "fanless_unmeasured",
-    "fan_load_ma": 0,
-    "left_slots": "Retained as passive ventilation at existing centers; no replacement intake added.",
-    "unused_board_connector": "J_FAN removed from PCB, footprint, copper branches, BOM and assembly per user request; no fan harness.",
-    "rear_left_inlet_removed": {
-      "value": true,
-      "source": "user",
-      "wall_thickness_mm": 2.4,
-      "former_slot_centers_y_mm": [
-        29.4,
-        33.8,
-        38.2,
-        42.6
-      ],
-      "former_slot_center_z_mm": 19,
-      "former_slot_size_mm": [
-        2.4,
-        6
-      ],
-      "cad_revision": "f7a2881b16c8992e6aef26389e47548bad0c4b7db00c64a95b19a198af783eeb",
-      "closed_wall_volume_mm3": 224.64,
-      "hardware_shared_volume_mm3": 0,
-      "geometry_check_scope": "Restored wall only; exact committed geometry, all published hardware, physical PCB children excluding copper/pad/via visualization. Retained exhaust probes have zero shell volume."
-    }
-  },
-  "interconnect": {
-    "gpio_docking": {
-      "status": "selected_socket_manufacturer_drawing_verified_pcb_binding_pending",
-      "kind": "2x20femaleGPIOsocket",
-      "pitch_mm": 2.54,
-      "contacts": 40,
-      "mating_board": "User-owned RaspberryPi4ModelB",
-      "power_contacts": {
-        "5V": [
-          2,
-          4
-        ],
-        "GND": [
-          6,
-          9,
-          14,
-          20,
-          25,
-          30,
-          34,
-          39
-        ]
-      },
-      "signal_reservations": {
-        "SPI0_MOSI": {
-          "bcm": 10,
-          "physical": 19
-        },
-        "SPI0_SCLK": {
-          "bcm": 11,
-          "physical": 23
-        },
-        "SPI0_CE0": {
-          "bcm": 8,
-          "physical": 24
-        },
-        "supervisor_UART_TX": {
-          "bcm": 14,
-          "physical": 8
-        },
-        "supervisor_UART_RX": {
-          "bcm": 15,
-          "physical": 10
-        },
-        "shutdown_request": {
-          "bcm": 17,
-          "physical": 11
-        },
-        "shutdown_ack": {
-          "bcm": 27,
-          "physical": 13
-        },
-        "fan_PWM": {
-          "bcm": 12,
-          "physical": 32
-        }
-      },
-      "pi3v3_contacts": [
-        1,
-        17
-      ],
-      "pi3v3_rule": "Do not feed external3.3V intoPi rail; keep separate frombaseboardAON3.3V. Exact pin-direction/domain mapping required before circuit implementation.",
-      "header_current_target_a": 3,
-      "stack_height_mm": null,
-      "mpn": "SSQ-120-02-G-D",
-      "electrical_qualification": "5V supply pins are notGPIO logic outputs. Connector contact sharing/drop/heat unverified, no hot-plug. Power circuit must independently protect output and prevent backfeed/dual-source damage.",
-      "mechanical_qualification": "SupportPi on mounting posts, not socket alone. Pin1 clear marking plus guides to preventrotation or row offset. Keep heatsink, USB/Ethernet, microSD and extraction access clear. NoHAT certification or allPi compatibility claim.",
-      "installation": "Preassembled baseboard; cold-plugPi into socket then fasten independent supports. No soldering or per-signal jumpers by user. Do not promise tool-free or hot-swap.",
-      "socket_housing_height_mm": 8.51,
-      "socket_tail_length_mm": 4.93,
-      "allowed_insertion_depth_mm": [
-        3.68,
-        6.35
-      ],
-      "socket_current_evidence": {
-        "rating_a_per_contact": 6.3,
-        "tested_pair": "SSQ/TSW",
-        "powered_contact_count": 2,
-        "note": "Not ratingofPi headerorfull40contactconfiguration; donotmultiplyby40"
-      },
-      "production_footprint_verified": false,
-      "socket_body_length_mm": 51.31,
-      "socket_body_width_mm": 4.95,
-      "production_footprint_evidence": "product/references/ssq-footprint.pdf p1 Fig1:2rows2.54mm,20positions,1.02mmhole. ActualPCB footprint has not been built.",
-      "production_hole_diameter_mm": 1.02,
-      "manufacturer_hole_pattern_verified": true
-    },
-    "pi_port_cover_interlock": {
-      "source": "default",
-      "switch_mpn": "D2F-01L",
-      "user_policy": "Baseboardinputonly;PiUSB-Ccoveredwhiledocked",
-      "signal_only": true,
-      "contact_current_rating_a": 0.1,
-      "contact_voltage_rating_v": 30,
-      "lever_operating_force_max_n": 0.78,
-      "lever_operating_position_mm": {
-        "nominal": 6.8,
-        "tolerance": 1.5
-      },
-      "free_position_max_mm": 10,
-      "overtravel_min_mm": 0.55,
-      "hardware_intent": "COM/NOpathallowsenableonlywhenblockedportcoverlatched;fixedpull-downforcesoffonopen/brokenwire. BothMCUpermissionandphysicalclosure required. Choosecontactbiasresistorsfromwetting/contactreliabilityreview,notassumedzerocurrent. Never route3Athroughswitch.",
-      "sequencing": "CovermustphysicallydenyplugentrywhileGPIOenabled;mechanicaltravelanddischargemustensurebreakbeforeexposure. Reclosingcoverdoesnotautoenable; manualpowerrequestafterfaultclear. EmergencyopeningcutsGPIOwithoutwaitingforLinux; normalservicealwaysshutdowngracefullyfirst.",
-      "qualification": "Manufacturer pinout/application/layout reviewed for selected logic; no PCB, time-domain fault test or mechanical proof. Reset and Schmitt logic are design intent, not safety certification.",
-      "logic_components": [
-        "interlock_por",
-        "interlock_schmitt",
-        "interlock_latch"
-      ],
-      "implementation_document": "product/power-interface-design.md"
-    }
-  },
   "superseded_usb_c_pi_interconnect": {
     "status": "retired_gpio_docking",
     "interconnect": {
@@ -1284,473 +787,6 @@
       }
     }
   },
-  "enclosure_native_port_access": {
-    "requirement": {
-      "value": "Enclosure exposesPi nativeinterfaces forplugaccess exceptPi ownUSB-C,which hasaninterlockedcoverwhiledocked. UsePi nativeUSB-A,notaddedbaseboardUSB-A.",
-      "source": "user"
-    },
-    "default_external_interfaces": [
-      "USB-A",
-      "Ethernet",
-      "micro-HDMI",
-      "3.5mm AV"
-    ],
-    "service_access": [
-      "microSD"
-    ],
-    "excluded_new_breakouts": [
-      "CSI",
-      "DSI",
-      "GPIO expansion beyond occupied dock"
-    ],
-    "source": "default",
-    "pi_usb_c_policy": "Active lite sole power input remains accessible, per pi_usb_c_docked_use and lite_supply_entry. Full-variant interlock text is historical.",
-    "opening_dimensions_mm": [
-      {
-        "id": "rj45",
-        "side": "rear",
-        "center_xz_mm": [
-          -6.75,
-          14
-        ],
-        "size_mm": [
-          17,
-          15
-        ]
-      },
-      {
-        "id": "usb_mid",
-        "side": "rear",
-        "center_xz_mm": [
-          12,
-          15
-        ],
-        "size_mm": [
-          15,
-          17
-        ]
-      },
-      {
-        "id": "usb_right",
-        "side": "rear",
-        "center_xz_mm": [
-          30,
-          14.5
-        ],
-        "size_mm": [
-          16,
-          18
-        ]
-      },
-      {
-        "id": "hdmi1",
-        "side": "right",
-        "center_yz_mm": [
-          -4.5,
-          8.6
-        ],
-        "size_mm": [
-          8.5,
-          5.2
-        ]
-      },
-      {
-        "id": "hdmi2",
-        "side": "right",
-        "center_yz_mm": [
-          9,
-          8.6
-        ],
-        "size_mm": [
-          8.5,
-          5.2
-        ]
-      },
-      {
-        "id": "av",
-        "side": "right",
-        "center_yz_mm": [
-          23.5,
-          10
-        ],
-        "diameter_mm": 8.5
-      },
-      {
-        "id": "charge",
-        "side": "left",
-        "center_yz_mm": [
-          -37,
-          12
-        ],
-        "size_mm": [
-          10.5,
-          4.4
-        ]
-      }
-    ],
-    "qualification": "Active lite retains accessible native Pi USB-C, HDMI and AV through a removable recessed side frame. Closed surrounds and service paths checked on current CAD. HDMI front detail and physical cable/print fit remain prototype checks; historical full-variant interlock is not this lite model."
-  },
-  "pi_usb_c_interface_decision": {
-    "value": "baseboard_input_only_interlocked_pi_port",
-    "source": "user",
-    "status": "resolved_interface_choice_implementation_pending"
-  },
-  "cad_styling_phase": {
-    "source": "user",
-    "order": "CAD_before_PCB",
-    "qualification": "Visual draft with real imported Pi reference; no invented PCB/battery/LCD solids; not printable fit-verified enclosure.",
-    "default_envelope_mm": [
-      85,
-      115,
-      60
-    ],
-    "default_top_slope_deg": 25,
-    "interface_strategy": "Continuous front; USB/RJ45 rear; active-lite Pi USB-C, micro-HDMI and AV right in a removable recessed port frame. No active left charging opening."
-  },
-  "cad_styling": {
-    "status": "visual_only",
-    "source": "default",
-    "envelope_mm": [
-      76,
-      115,
-      50.684
-    ],
-    "horizontal_base_height_mm": 27,
-    "screen_angle_from_horizontal_deg": 25,
-    "reference": "User green profile in product/references/uploads/20261116T185507131Z-1-mark-1.png",
-    "integration_note": "Measured1.8mm glass and two0.2mm foam sheets, each installed0.18mm by default, closed gap2.16mm. Screen25deg, frame center world(0,18.735247,39.759503), front rise1.67mm.2mm retainer base,1.38mm pressure rail,1.5mm front tongue bearing on1.2mm floors, two rear M2.5x4 at(±20,22.65). Dark band4.5mm and orange band3.3mm remain equal. Existing main shell, fixed PCB/socket and mount axes unchanged. Actual foam pressure, print fit and native-tail seating need trial.",
-    "screen_front_rise_above_deck_mm": {
-      "value": 1.67,
-      "source": "user"
-    },
-    "screen_front_body_height_mm": 1.37,
-    "screen_base_seam_mm": 0.3,
-    "screen_face_rear_nominal_z_mm": 50.8490063761519,
-    "height_qualification": "25deg screen; actual filleted maximumZ50.683922mm, sharp rear intersection50.849006mm, nominal front rise1.67mm. No change to existing main shell/PCB."
-  },
-  "active_lite_interface_revision": {
-    "source": "user",
-    "status": "single_custom_pcb_with_onboard_microphone",
-    "connectors": {
-      "J_LCD": "0.5-10P CTSJ-H2.0 119",
-      "J_PI": "20×2Pin 短排母，2.54mm，塑高8mm，脚长3.5mm",
-      "J_TP": "FH12-6S-0.5SH(55)",
-      "J_SPK": "SM02B-SRSS-TB(LF)(SN)"
-    },
-    "proposal": "design/pi_baseboard_lite/interface-layout-proposal.json",
-    "supersedes": "Current user direction is horizontal side entry with a bent native tail. The previous vertical FPC proposal and tooling blocker are obsolete.",
-    "native_tail_length_mm": {
-      "value": 13.7,
-      "source": "default",
-      "uncertainty_mm": 0.5,
-      "review_range_mm": [
-        13.2,
-        14.2
-      ],
-      "status": "provisional_estimate_not_measured",
-      "datum": "Along the native tail from glass exit edge to the physical tip, including the stiffener and the portion inserted into the connector.",
-      "basis": "Retain the earlier 13.7mm drawing-proportion estimate; ±0.5mm is an agent-selected review allowance, not a manufacturer tolerance or guaranteed bound.",
-      "qualification": "User delegated estimation; no further measurement question is needed to continue provisional design. Do not claim fit validation or stretch the cable. Check shortest reach and longest-tail accommodation separately."
-    },
-    "tail_non_contact_clearance_per_side_mm": {
-      "value": 0.5,
-      "source": "default"
-    },
-    "pcb": {
-      "envelope_mm": [
-        43.5,
-        68.5
-      ],
-      "area_mm2": 2979.75,
-      "finished_thickness_mm": 0.8,
-      "copper_layers": 4,
-      "copper_oz": {
-        "outer": 1,
-        "inner": 1
-      },
-      "source": "default",
-      "reason": "Narrow GPIO spine and dense connector fanout repeatedly left unrouted power nets and disconnected ground regions on 2 layers; 4layer revision passed all connectivity and DFM gates.",
-      "outline_intent": "Four-edge rectangle; sourceX-23.5..20,Y-20.5..48. Front15mm removed, left relief straightened and rear step filled. No narrow neck. Two original M2 mounting-hole datums and all interfaces retained; ordered2.2mm holes unchanged.",
-      "component_sides": {
-        "top": "all except J_PI",
-        "bottom": [
-          "J_PI"
-        ]
-      }
-    },
-    "board_to_world_xy_mm": [
-      0,
-      -19
-    ],
-    "interfaces_world_xy_mm": {
-      "J_PI_centroid": [
-        -18.5,
-        2
-      ],
-      "J_LCD_origin": [
-        0,
-        5.65
-      ]
-    },
-    "cad_models": "Current PCB complete release imported; nominal socket internal cavities do not certify contact geometry.",
-    "screen_screw_relief": "Former left local notch replaced by straight X-23.5 edge; new edge is at or inside the previous outline throughout the screw-relief region.",
-    "cad_revision": "8e98fce566f1dd171ef8f66850801130390a3f638360e63ba77df2e78c2e059e",
-    "screen_screw_measured_clearance_mm": 1.292813,
-    "fpc_fit_review": {
-      "schema_version": 3,
-      "status": "new_stack_service_clearance_measured_complete_native_tail_seating_not_certified",
-      "source": "default",
-      "length_estimate_mm": 13.7,
-      "estimate_uncertainty_mm": 0.5,
-      "estimate_qualification": "User authorized estimation.13.2..14.2mm is a design review allowance, not measured free length or a bound certified by the Sharp drawing. Do not stretch the tail or claim full installed reach.",
-      "non_contact_clearance_per_side_mm": 0.5,
-      "current_board_bottom_world_z_mm": 21,
-      "current_board_finished_top_world_z_mm": 21.8,
-      "native_exit_world_yz_mm": [
-        -0.5630557675,
-        27.9236985818
-      ],
-      "connector": "0.5-10P CTSJ-H2.0 119",
-      "connector_source_xy_mm": [
-        0,
-        24.65
-      ],
-      "connector_world_origin_xy_mm": [
-        0,
-        5.65
-      ],
-      "connector_opening": "horizontal-Y / front/down",
-      "contact_face": "upward/away from PCB",
-      "contact_identity_status": "SHOU_HAN_datasheet_and_supplier_verified",
-      "physical_pin_map": "Verified on compiled exact C5373447 footprint: socket terminal=11-panel terminal; all10 nets agree with retained screen-terminal functions.",
-      "reference_closed_envelope_mm": [
-        10.6,
-        5.3,
-        2.01
-      ],
-      "datum_alignment": "Native library model Y=-1.2800076mm; compiler footprint copper-centre recenter +0.35mm requires final model offset Y=-0.9300076mm, Z+1mm. Exact mouth/stop require prototype.",
-      "catalog_mated_section": "SHOU HAN p1: cable .3±.03mm, exposed copper>=3mm, stiffener>=4mm; open side reference6.7mm for4-34P.",
-      "recommended_bend_interval_mm": [
-        0.8,
-        6
-      ],
-      "minimum_inner_radius_mm": 0.45,
-      "stiffener_length_mm": 4,
-      "assembly": "Top-side SMT first; Pi through-hole socket last. Open sliding latch, insert folded native tail copper-up and close before final screen fastening.",
-      "evidence": [
-        "Sharp LS027B7DH01 PDF26",
-        "SHOU HAN C5373447 PDF1",
-        "C5373447 supplier footprint/model",
-        "fpc-connector-comparison.json"
-      ],
-      "not_claimed": [
-        "Complete13.2..14.2mm native-tail route seated against an exact internal stop",
-        "Certified mouth plane/angle or physical latch motion",
-        "Physical GPIO engagement tolerances",
-        "Measured thermal performance"
-      ],
-      "cad_revision": "82ffbfe4e57949e3264e188079107e331e2ea36690ffda9ae6a7cb11e72667be",
-      "compiled_evidence": "design/pi_baseboard_lite/front-side-layout-review.json",
-      "prior_geometry_review_release": "ceada78d56239a5a67ad64659dc0cfd2148fbb590c4dc810c60042197d11e74f",
-      "current_pcb_release_authority": "manufacturing/pi_baseboard_lite/release-index.json"
-    },
-    "pcb_bottom_world_z_mm": 21,
-    "pcb_rise_mm": 3.5,
-    "pcb_attachment": {
-      "source": "user",
-      "host": "upper shell",
-      "front_screw_xy_world_mm": [
-        [
-          -16,
-          -32
-        ],
-        [
-          16,
-          -32
-        ]
-      ],
-      "rear_guide_xy_world_mm": [
-        -23.5,
-        24
-      ],
-      "support_not_on": [
-        "bottom cover",
-        "touch sensor"
-      ],
-      "kit": "printed-screw-joint-v1",
-      "beam_width_mm": 6,
-      "beam_thickness_mm": 2,
-      "board_finished_thickness_mm": 0.8,
-      "guide_clearance_mm": 0.3,
-      "remaining_blank_roof_mm": 2.055001,
-      "qualification": "Final geometry: ordered PCB keeps two ISO4762 M2x3 joints and original2.2mm holes; final5.5mm-OD shell bearing annuli remain complete;8mm-long rear edge support. PLA torque, insertion loads, FR4 flex and service life require prototype testing.",
-      "bottom_world_z_mm": 21,
-      "minimum_design_engagement_mm": {
-        "source": "default",
-        "left": 2.0,
-        "right": 1.4
-      },
-      "bearing_check": "Z21.8 to Z22.0; both 5.5 mm OD annuli complete outside the Ø3.3 mm pilot lead-in."
-    },
-    "gpio_stack_conflict": {
-      "status": "nominal_stack_adapted_generic_contact_depth_unqualified",
-      "selected": "20×2Pin 短排母，2.54mm，塑高8mm，脚长3.5mm",
-      "body_height_mm": 8,
-      "mouth_world_z_mm": 12.915,
-      "official_pin_tip_z_mm": 16.8,
-      "nominal_engagement_mm": 3.885,
-      "qualified_minimum_insertion_mm": null,
-      "note": "Pi/sink up1.3mm and PCB down0.8mm; socket mouth from released nominal model includes0.085mm bottom model seating offset. Third-party Pi model tip is18.3mm, so its modeled entry is5.385mm. Only pin shanks overlap unmodeled interior beyond3mm visual cavity."
-    },
-    "fpc_opening": "-Y, front/down in board top view; horizontal top-side top-contact connector",
-    "thermal_clearance_target_mm": 1.5,
-    "unused_left_charging_opening": {
-      "value": "removed;2.4mm left wall retained at cradle roots, with separate left exhaust vents above/between roots",
-      "source": "user"
-    },
-    "cad_board_binding": "Compact rectangle release69ac26497e08aced1b2858ee0777f8e5f23b9fe97a135c3ad144ca151cb584af; STEP d5eedbdd2e46ee9693cc34f90c7cba7747c453ec3ba94badc9c13c7c85ab0b27 at(-100,81,21.0). Guide follows X-23.5. Shell ordinary-component pockets follow current28 component bodies.",
-    "new_population_impact": {
-      "source": "research",
-      "minimum_ordinary_top_air_mm": 0.455001,
-      "minimum_air_target_mm": 1.5,
-      "minimum_air_target_passed": false,
-      "reason": "New top-mounted power circuits under front deck approach shell roof. No user requirement changed; existing CAD needs local relief or future placement adjustment before complete enclosure qualification.",
-      "right_edge_local_relief_source_xy_mm": [
-        [
-          20,
-          10.5
-        ],
-        [
-          16.3,
-          11.1
-        ],
-        [
-          16.3,
-          23.8
-        ],
-        [
-          20,
-          24.4
-        ]
-      ],
-      "evidence": "design/pi_baseboard_lite/front-side-enclosure-review.json",
-      "new_enclosure_board_imported": false
-    },
-    "prior_geometry_review_release": "ceada78d56239a5a67ad64659dc0cfd2148fbb590c4dc810c60042197d11e74f",
-    "current_pcb_release_authority": "manufacturing/pi_baseboard_lite/release-index.json",
-    "current_pcb_geometry_review": "design/pi_baseboard_lite/front-side-enclosure-review.json"
-  },
-  "bottom_cover_and_side_port_fix": {
-    "source": "default",
-    "user_request": {
-      "value": "底面无法固定；侧面接口开孔太大，修正固定结构并收紧开孔。",
-      "source": "user"
-    },
-    "bottom_cover": {
-      "thickness_mm": 2.4,
-      "attachment_axes_world_xy_mm": [
-        [
-          -32,
-          -15
-        ],
-        [
-          32,
-          -48
-        ],
-        [
-          -32,
-          51.5
-        ],
-        [
-          32,
-          -35
-        ]
-      ],
-      "pad_width_mm": 8,
-      "screws": "4 x M3x6 90deg countersunk, head recessed0.2mm",
-      "receiver": "printed-screw-joint-v1 PLA self-forming receiver,3.6mm nominal engagement",
-      "rim": {
-        "height_mm": 0.8,
-        "thickness_mm": 1.2,
-        "radial_clearance_mm": 0.3
-      },
-      "reason": "Rear-right USB assembly occupies conventional corner-boss space; retained asymmetrical pads avoid purchased board bodies.",
-      "column_z_span_mm": [
-        2.4,
-        27
-      ]
-    },
-    "active_side_openings": {
-      "usb_c": {
-        "center_yz_mm": [
-          -19.3,
-          9.88
-        ],
-        "inner_opening_mm": [
-          9.6,
-          3.9
-        ],
-        "pocket_floor_x_mm": 35.5,
-        "back_x_mm": 34.3,
-        "recess_mm": 2.5,
-        "shoulder_mm": [
-          12.35,
-          6.5
-        ]
-      },
-      "micro_hdmi_1": {
-        "center_yz_mm": [
-          -4.5,
-          9.9
-        ],
-        "inner_opening_mm": [
-          7.4,
-          4.2
-        ],
-        "pocket_floor_x_mm": 35.5,
-        "back_x_mm": 34.3,
-        "recess_mm": 2.5,
-        "shoulder_mm": [
-          11,
-          6
-        ]
-      },
-      "micro_hdmi_2": {
-        "center_yz_mm": [
-          9,
-          9.9
-        ],
-        "inner_opening_mm": [
-          7.4,
-          4.2
-        ],
-        "pocket_floor_x_mm": 35.5,
-        "back_x_mm": 34.3,
-        "recess_mm": 2.5,
-        "shoulder_mm": [
-          11,
-          6
-        ]
-      },
-      "audio": {
-        "center_yz_mm": [
-          23.5,
-          11.3
-        ],
-        "inner_diameter_mm": 6.5,
-        "pocket_floor_x_mm": 36.8,
-        "back_x_mm": 35.6,
-        "recess_mm": 1.2,
-        "shoulder_diameter_mm": 10
-      }
-    },
-    "evidence": [
-      "Placed Pi4B STEP immutable asset1906d615405ba20aaaf5b4bdcd41f19fe49b8e82a87ab1387e0f1d1abfe6bbbe",
-      "https://pip.raspberrypi.com/documents/RP-008343-DS",
-      "bd-warehouse:bd_warehouse.fastener.CounterSunkScrew catalog detail,iso7046 M2.5-0.45 supported; ordered PCB keeps SocketHeadCapScrew ISO4762 M2-0.4x3"
-    ],
-    "qualification": "Nominal CAD geometry; cable plug shoulders, insertion depth, FDM shrinkage and fastening strength require prototype. Rear port openings retained; side button opening removed at user request."
-  },
   "flush_screen_outline": {
     "width_mm": 76,
     "rear_y_mm": 57.5,
@@ -1771,213 +807,6 @@
     "screen_border_mm": 4.5,
     "screen_border_reference": "optical opening edge to decorative-line inner edge",
     "screen_outer_border_mm": 3.3
-  },
-  "compact_layout": {
-    "pi_translation_mm": [
-      -5,
-      0,
-      0
-    ],
-    "pcb_gpio_centroid_world_xy_mm": [
-      -18.5,
-      2
-    ],
-    "pcb_envelope_mm": [
-      43.5,
-      68.5
-    ],
-    "front_retainer_screw_x_mm": 27,
-    "source": "default",
-    "front_retainer_screw_y_mm": -26.25,
-    "screen_passage_corner_radius_mm": 4.5,
-    "front_well_depth_mm": 6.6
-  },
-  "side_port_plug_clearance_defaults": {
-    "source": "default",
-    "implementation": "Panel-only redesign: outer plate and separate three-port mask, adhesive preassembly. Main shell, all other components and existing two screws unchanged. Split atX36; mask endsX35.95 leaving0.05mm glue gap. Audio throat stays in outer plate, no detached audio insert.",
-    "outer_x_mm": 38,
-    "panel_mm": [
-      72,
-      17.7,
-      2
-    ],
-    "panel_y_bounds_mm": [
-      -35.5,
-      36.5
-    ],
-    "panel_z_bounds_mm": [
-      3.8,
-      21.5
-    ],
-    "panel_fit_mm": 0.25,
-    "ports": {
-      "usb_c": {
-        "center_yz_mm": [
-          -19.3,
-          9.88
-        ],
-        "inner_opening_mm": [
-          9.6,
-          3.9
-        ],
-        "pocket_floor_x_mm": 35.5,
-        "back_x_mm": 34.3,
-        "recess_mm": 2.5,
-        "shoulder_mm": [
-          12.35,
-          6.5
-        ]
-      },
-      "micro_hdmi_1": {
-        "center_yz_mm": [
-          -4.5,
-          9.9
-        ],
-        "inner_opening_mm": [
-          7.4,
-          4.2
-        ],
-        "pocket_floor_x_mm": 35.5,
-        "back_x_mm": 34.3,
-        "recess_mm": 2.5,
-        "shoulder_mm": [
-          11,
-          6
-        ]
-      },
-      "micro_hdmi_2": {
-        "center_yz_mm": [
-          9,
-          9.9
-        ],
-        "inner_opening_mm": [
-          7.4,
-          4.2
-        ],
-        "pocket_floor_x_mm": 35.5,
-        "back_x_mm": 34.3,
-        "recess_mm": 2.5,
-        "shoulder_mm": [
-          11,
-          6
-        ]
-      },
-      "audio": {
-        "center_yz_mm": [
-          23.5,
-          11.3
-        ],
-        "inner_diameter_mm": 6.5,
-        "pocket_floor_x_mm": 36.8,
-        "back_x_mm": 35.6,
-        "recess_mm": 1.2,
-        "shoulder_diameter_mm": 10
-      }
-    },
-    "outer_mouths_mm": {
-      "usb_c": [
-        14,
-        7.6
-      ],
-      "micro_hdmi": [
-        12,
-        7.6
-      ],
-      "audio_diameter": 11
-    },
-    "retained_separators_mm": {
-      "usb_to_hdmi": 1.8,
-      "hdmi_to_hdmi": 1.5
-    },
-    "fasteners": {
-      "standard": "ISO7046",
-      "size": "M2.5",
-      "length_mm": 4,
-      "quantity": 2,
-      "receiver_engagement_mm": [
-        2,
-        1.2
-      ],
-      "rear_protrusion_mm": 0.1
-    },
-    "removal_paths": {
-      "frame_mm": [
-        8,
-        0,
-        0
-      ],
-      "Pi_after_frame_and_base_removed_mm": [
-        0,
-        0,
-        -16
-      ],
-      "mesh_tolerance_mm": 0.02,
-      "step_mm": 0.5,
-      "result": "no overlaps",
-      "frame_step_mm": 0.25,
-      "Pi_step_mm": 0.5,
-      "cad_revision": "57025122774b3e53d69c31fdfa762445e620f87df85a163202f59eba9b756c8d"
-    },
-    "evidence": {
-      "usb_c_av": "bound Pi STEP1906d615 front faces X35.2 and36.5; centers Z9.88 and11.3",
-      "hdmi": "official https://pip.raspberrypi.com/documents/RP-008343-DS p1; native STEP lacks detailed HDMI connector solids",
-      "hdmi_front_overhang_mm": {
-        "value": 1.2,
-        "source": "default"
-      }
-    },
-    "qualification": "Numeric shoulder envelopes, not actual cable SKUs; actual insertion, printed hole compensation, strength and repeated service need prototype.",
-    "printing": {
-      "bed_face": "Both pieces inward/small-hole side down; countersinks and larger openings up",
-      "outer_bed_x_world_mm": 36,
-      "mask_bed_x_world_mm": 34.3,
-      "print_growth_world_axis": "+X",
-      "outer_flat_contact_area_mm2": 962.3164136322118,
-      "mask_flat_contact_area_mm2": 300.411185067086,
-      "flat_contact_islands_per_piece": 1,
-      "default_layer_mm": 0.2,
-      "default_nozzle_mm": 0.4,
-      "brim_mm": 4,
-      "qualification": "Exact solid test at0.1mm and0.2mm: material above first layer minus prior geometry shifted up one layer is zero for each piece. No unsupported closing ledge modeled. Slicer and physical print not tested."
-    },
-    "verification": {
-      "cad_revision": "57025122774b3e53d69c31fdfa762445e620f87df85a163202f59eba9b756c8d",
-      "changed_objects": [
-        "side_port_panel"
-      ],
-      "added_objects": [
-        "side_port_mask"
-      ],
-      "other_existing_objects_changed": false,
-      "valid_solids_per_piece": 1,
-      "missing_shield_guards_mm3": 0,
-      "unbacked_volume_at_0_1_and_0_2mm_layers_mm3": 0,
-      "new_static_interference_pairs": 0,
-      "plug_envelope_overlap_mm3_max": 1.889e-06,
-      "frame_withdrawal_mm": 8,
-      "mesh_tolerance_mm": 0.02,
-      "frame_withdrawal_step_mm": 0.25,
-      "frame_to_pi_mm": 0.2203,
-      "frame_to_base_mm": 0.38,
-      "frame_to_heatsink_mm": 0.8,
-      "qualification": "Geometry verified for two correctly oriented individual prints; no sliced/physical print or adhesive strength qualification. HDMI detailed connector solids still absent in original Pi model."
-    },
-    "printed_objects": [
-      "side_port_panel",
-      "side_port_mask"
-    ],
-    "mask_mm": [
-      43.2,
-      9.42,
-      1.65
-    ],
-    "joint": {
-      "implementation": "free flush adhesive joint",
-      "kit_rejection": "attach_panel_v1 glue_pad: contact too narrow for a hidden feature",
-      "glue_gap_mm": 0.05,
-      "nominal_bond_overlap_area_mm2": 134.00275792678397,
-      "method": "Small amount of PLA-compatible adhesive on mating flanges, align three apertures, cure fully off-device; test scrap first. No screw changes."
-    }
   },
   "screen_two_piece_frame": {
     "source": "default",
@@ -2237,98 +1066,6 @@
     },
     "retainer_exception": "Retainer base stays2mm; front rigid capture replaces two screws, rear uses two M2.5x4. Nominal measured clamp gap2.16mm retained."
   },
-  "connector_replacement_targets": {
-    "source": "user",
-    "J_PI": {
-      "contacts": 40,
-      "rows": 2,
-      "contacts_per_row": 20,
-      "mating_pitch_mm": {
-        "value": 2.54,
-        "source": "default"
-      },
-      "row_spacing_mm": {
-        "value": 2.54,
-        "source": "default"
-      },
-      "body_mm": {
-        "value": [
-          51,
-          5,
-          8
-        ],
-        "source": "user"
-      },
-      "tail_length_mm": {
-        "value": 3.5,
-        "source": "user"
-      },
-      "pin_cross_section_mm": {
-        "value": [
-          0.64,
-          0.64
-        ],
-        "source": "default"
-      },
-      "drill_mm": {
-        "value": 1,
-        "source": "research"
-      },
-      "pad_mm": {
-        "value": [
-          1.7,
-          1.7
-        ],
-        "source": "research"
-      },
-      "footprint": "vendor:KiCad_PinSocket_2x20_P2.54mm_GenericH8",
-      "image": "product/references/uploads/20261106T124430370Z-1-cleanshot-2026-11-06-at-20-39-37-2x.png"
-    },
-    "specification_authority": "design/pi_baseboard_lite/connector-specification.json",
-    "status": "PCB_and_nominal_CAD_implemented_prototype_mating_pending"
-  },
-  "connector_stack_implementation": {
-    "source": "default",
-    "pcb_bottom_z_mm": 21,
-    "pi_lift_mm": 1.3,
-    "pi_board_bottom_z_mm": 6.6,
-    "Pi_screw_seat_z_mm": 4.6,
-    "retainer_through_gap_width_mm": 42,
-    "GPIO_tail_roof_skin_mm": 2,
-    "review": "design/handheld_computer/connector-stack-review.json"
-  },
-  "pcb_mounting_strength": {
-    "requirement": {
-      "value": "Consider installation strength when simplifying the PCB and updating CAD.",
-      "source": "user"
-    },
-    "implementation": {
-      "value": {
-        "finished_thickness_mm": 0.8,
-        "outline": "full rectangle without neck or internal reentrant corner",
-        "two_M2_hole_axes_source_mm": [
-          [
-            -16,
-            -13
-          ],
-          [
-            16,
-            -13
-          ]
-        ],
-        "minimum_hole_edge_to_board_edge_mm": 2.9,
-        "front_hole_edge_to_board_edge_mm": 6.4,
-        "rear_edge_guide_length_mm": 8,
-        "ordinary_pocket_roof_skin_min_mm": 2.055001,
-        "bearing_annulus_mm": {
-          "outer_diameter": 5,
-          "inner_exclusion_diameter": 3.4
-        },
-        "limits": "Geometric support review only; no load, torque, flex or insertion-cycle test."
-      },
-      "source": "default"
-    }
-  },
   "visual_edge_profile": {
     "source": "default",
     "upper_bevel_mm": 1.6,
@@ -2398,13 +1135,13 @@
       2.5
     ],
     "speaker_grille_slots": 5,
-    "mic_port_diameter_mm": 1.6,
+    "mic_port_diameter_mm": 0.55,
     "qualification": "试装喇叭独立后腔与主板麦克风密封导音件，实测录音频响、声压及回放串音。",
     "speaker_rear_cavity_nominal_cc": 1,
     "baseboard_nets": {
       "V3V3_PI": [
-        "J_PI.1",
-        "J_PI.17",
+        "J_HOST.1",
+        "J_HOST.17",
         "J_TP.3",
         "R_TP_RST.1",
         "R_TP_RDY.1",
@@ -2412,7 +1149,7 @@
         "C_MIC.1"
       ],
       "GND": [
-        "J_PI.6",
+        "J_HOST.6",
         "J_TP.4",
         "U_AMP.3",
         "U_AMP.11",
@@ -2425,51 +1162,41 @@
         "U_MIC.3",
         "C_MIC.2"
       ],
-      "V5_PI_IN": [
-        "J_PI.2",
-        "J_PI.4",
-        "U_AMP.7",
-        "U_AMP.8",
-        "U_AMP.4",
-        "C_AMP_HF.1",
-        "C_AMP_BULK.1",
-        "R_GAIN.1"
-      ],
       "SDA": [
-        "J_PI.3",
+        "J_HOST.3",
         "J_TP.1"
       ],
       "SCL": [
-        "J_PI.5",
+        "J_HOST.5",
         "J_TP.2"
       ],
       "NRST": [
-        "J_PI.13",
+        "J_HOST.13",
         "J_TP.5",
         "R_TP_RST.2"
       ],
       "RDY": [
-        "J_PI.11",
+        "J_HOST.11",
         "J_TP.6",
         "R_TP_RDY.2"
       ],
       "BCLK": [
-        "J_PI.12",
+        "J_HOST.12",
         "U_AMP.16",
         "U_MIC.4"
       ],
       "WS": [
-        "J_PI.35",
+        "J_HOST.35",
         "U_AMP.14",
         "U_MIC.1"
       ],
       "MIC_SD": [
-        "J_PI.38",
+        "J_HOST.38",
         "R_MIC_SD.1",
         "U_MIC.6"
       ],
       "AMP_DIN": [
-        "J_PI.40",
+        "J_HOST.40",
         "U_AMP.1"
       ],
       "AMP_GAIN": [
@@ -2491,6 +1218,16 @@
       "SPK_N": [
         "R_SPK_N.2",
         "J_SPK.2"
+      ],
+      "HOST_5V": [
+        "J_HOST.2",
+        "J_HOST.4",
+        "U_AMP.7",
+        "U_AMP.8",
+        "U_AMP.4",
+        "C_AMP_HF.1",
+        "C_AMP_BULK.1",
+        "R_GAIN.1"
       ]
     },
     "amp_no_connect": [
@@ -2510,12 +1247,8 @@
       "playback_slot": "left"
     },
     "pcb_acoustic_axis_board_xy_mm": [
-      10.5,
-      -18
-    ],
-    "pcb_acoustic_axis_world_xy_mm": [
-      10.5,
-      -37
+      -32,
+      14.29
     ],
     "diaphragm_on": "pi_baseboard_lite.U_MIC",
     "sealed_duct": {
@@ -2538,7 +1271,8 @@
       ],
       "material": "柔性绝缘硅胶或 TPU，板底压封；避开邻近过孔",
       "qualification": "首件测密封、拾音灵敏度和声道频响。"
-    }
+    },
+    "applicability": "早期机型资料。Zero 3W 整机 · Rev E 的麦克风位置以 zero3w_side_expansion 为准。"
   },
   "touch_seat_profile": {
     "source": "default",
@@ -2549,5 +1283,2451 @@
     "continuous_skin_thickness_mm": 0.48,
     "colour": "warm white, upper shell material",
     "external_aperture_count": 0
+  },
+  "pi4_reference": {
+    "architecture": {
+      "compute": "Customer-supplied Pi4B,4GB reference; our custom baseboard accepts40-pinGPIO, notCM",
+      "display": "LS027B7DH01 serial Memory LCD; LS027B7DH01A accepted one-for-one alternative, prototype verification required",
+      "battery": "User-supplied factory-protected1S3.7V3300mAh; interface fixed, exact MPN excluded from procurement.",
+      "power_path": "USB-C -> TPS259531 -> BQ25622; BAT accepts user pack; SYS -> TPS61088 -> TPS22990 -> independent TPS259470L Pi/LCD branches. AON3.3V reset/latch supervises start. Circuit not authored.",
+      "usb_a": "NativePiUSB-A only. No baseboardUSB-A socket, hub or data extension. Enclosure must expose native ports; existing500mA peripheral budget remains and is not per-port simultaneous capacity.",
+      "usb_c": "BaseboardUSB-Csole dailyinput;PiownUSB-Cmechanicallycovered/interlockedwhiledocked,userselected. Noactive dualinputadapter.",
+      "baseboard_scope": {
+        "value": [
+          "power",
+          "display"
+        ],
+        "source": "user"
+      }
+    },
+    "compute": {
+      "source": "research",
+      "model": "Raspberry Pi 4 Model B",
+      "selection_status": "byop_pi4b_reference_socket_selected_fit_pending",
+      "ram_gb": {
+        "value": 4,
+        "source": "default"
+      },
+      "outline_mm": [
+        85,
+        56
+      ],
+      "mount_centers_mm": [
+        [
+          3.5,
+          3.5
+        ],
+        [
+          61.5,
+          3.5
+        ],
+        [
+          3.5,
+          52.5
+        ],
+        [
+          61.5,
+          52.5
+        ]
+      ],
+      "hole_diameter_mm": 2.7,
+      "frame": "Top view in official brief p5: USB/Ethernet toward +X, GPIO along +Y; origin lower-left nominal board edge. Hole centers derived from 3.5mm edge offset and 58x49mm spacing.",
+      "geometry_qualification": "Brief p5 explicitly approximate, reference-only, NOT production data; connector protrusions and component/thermal/cable heights not included. Validate against exact board revision and model before CAD/fabrication.",
+      "port_positions_mm": null,
+      "gpio_header_pins": 40,
+      "native_usb": {
+        "usb_2_type_a": 2,
+        "usb_3_type_a": 2
+      },
+      "storage": "microSD; 32GB A1/Class10 accessory target retained, exact card unselected",
+      "power_input": "Baseboard regulated/protected5V via GPIOpowercontacts, not internalUSB-C; retainPi3A supply reference, includingUSBload. Exact protection/header-rating design pending.",
+      "cooling": "Geekworm P165-B passive heatsink retained; no internal fan.",
+      "evidence": "product/references/pi4b-product-brief.pdf pp3,5; p5 visually inspected",
+      "board_model_reference": {
+        "id": "raspberry_pi_4_model_b",
+        "provider": "step.parts",
+        "source_version": "c6113328a5695b976a010a203a90fe86191769bf",
+        "source_url": "https://www.step.parts/parts/raspberry_pi_4_model_b",
+        "sha256": "1906d615405ba20aaaf5b4bdcd41f19fe49b8e82a87ab1387e0f1d1abfe6bbbe",
+        "status": "downloaded checksum verified and imported into Workbench as pi4b; RAM not mechanically distinguished",
+        "license": "not returned by provider; do not infer the license of the different FreeCAD seed asset",
+        "asset_note": "Bundled exact FreeCAD STEP missing at installation; exact-model fallback, not a Pi5/Pico substitution."
+      },
+      "supply_model": "customer_supplied_not_in_product_purchase",
+      "cad_placement": {
+        "source": "default",
+        "position_mm": [
+          39,
+          -30.5,
+          7
+        ],
+        "rotation_deg": [
+          90,
+          90,
+          0
+        ],
+        "mapping": "world X=asset Z+39; world Y=asset X-30.5; world Z=asset Y+7",
+        "qualification": "Port-layout reference only; no final GPIO socket or mounting constraints implied"
+      },
+      "independent_carrier": {
+        "source": "user",
+        "attachment": "Four original Pi holes to independent carrier, three carrier screws to upper shell",
+        "bottom_cover": "Closure only; no Pi support posts or screw holes",
+        "retain_pi_and_port_placement": true,
+        "defaults": {
+          "printed_material": "PLA prototype",
+          "shell_attachment": "3 x ISO7046 M2.5x6, self-forming printed receivers, nominal3.6mm engagement",
+          "pi_attachment": "4 x ISO7046 M2.5x6 into existing metal heatsink threads",
+          "board_bottom_z_mm": 5.3,
+          "frame_bottom_z_mm": 3,
+          "rail_thickness_mm": 2,
+          "bottom_cover_gap_mm": 0.4,
+          "pi_pad_bottom_z_mm": 3.3,
+          "qualification": "Nominal geometry; print fit, strength, fastener life and physical assembly require prototype.",
+          "floor_gap_mm": 0.6,
+          "shape": "Three flat mounting ears share the frame bed plane; no raised overhanging ears",
+          "shell_receiver_bottom_z_mm": 5.4
+        },
+        "default_mount_centers_mm": [
+          [
+            -29,
+            -22
+          ],
+          [
+            -29,
+            40
+          ],
+          [
+            24,
+            -50
+          ]
+        ],
+        "printability": {
+          "source": "default",
+          "bed_plane_z_mm": 3,
+          "flat_ears": true,
+          "receiver_bottom_z_mm": 5.4,
+          "nominal_rail_top_z_mm": 5,
+          "board_bottom_z_mm": 5.3,
+          "support_strategy": "Flat underside on bed; designed without support under mounting ears; confirm slicer and prototype."
+        },
+        "nominal_cad_checks": {
+          "carrier_to_base_min_gap_mm": 0.4,
+          "frame_to_floor_vertical_gap_mm": 0.6,
+          "carrier_shell_screw_to_base_min_gap_mm": 0.8,
+          "bottom_removal_mm": 20,
+          "pi_carrier_removal_mm": 25,
+          "mesh_tolerance_mm": 0.02,
+          "path_step_mm": 0.5,
+          "downward_horizontal_faces_z_mm": [
+            3
+          ],
+          "bed_area_mm2": 989.76688,
+          "countersink_slope_deg": 45,
+          "actual_print_or_fit_test": false
+        }
+      }
+    },
+    "power": {
+      "source": "default",
+      "selection_status": "conditional_budget_defined_not_electrically_validated",
+      "usb_a_available_current_ma": {
+        "value": 500,
+        "source": "user"
+      },
+      "pi_allocation_a": 3,
+      "total_design_target_a": 3.2,
+      "battery_path_a": 5.625429,
+      "charger_cc_a": null,
+      "note": "Functional selection complete against defined external battery interface. Budget is conditional, not measured3A atPi. power-interface-design.md specifies downstream acceptance and no hotplug.",
+      "board_supply_reference": {
+        "voltage_v": 5,
+        "current_a": 3,
+        "source": "research",
+        "evidence": "pi4b-product-brief.pdf pp3,5",
+        "note": "Supply recommendation including downstream USB, not measured board draw; no double-counting of native 500mA port."
+      },
+      "output_v": 5.1,
+      "output_tolerance_fraction": 0.02,
+      "pi_allocation_includes": [
+        "Pi4B",
+        "one nativeUSB peripheral up to500mA"
+      ],
+      "display_logic_reserve_a": 0.1,
+      "additional_margin_a": 0.1,
+      "min_sys_v_for_full_budget": 3.5,
+      "assumed_min_efficiency": 0.85,
+      "aon_budget_a": 0.03,
+      "charger_batfet_continuous_limit_a": 6,
+      "charge_current_proposal_a": 0.48,
+      "charge_voltage_proposal_v": 4.2,
+      "nominal_boost_loss_w": 2.88,
+      "limits": "Archived full-power arithmetic is not a measured system rating. Active lite variant uses Pi nativeUSB-C for Pi plus display/module baseboard, with no fan load. Measure actual operating and startup current; no runtime qualification implied.",
+      "charging": "Default configured target480mA (ICHG6 x80mA),4.2V (VREG420 x10mV), only after compatible pack and sensors accepted. CE external default-disabled; POR1040mA must never reach unidentified pack. Watchdog/register reset/CC downshift fail-safe network remains schematic task.",
+      "input": "5V3A Type-C source target; existing conservative2.6A input limit for3A advertisement,1.2A for1.5A; unknown<=100mA/no charging. Even13W input before conversion cannot sustain16.32W design output; battery supplements, charging reduces/stops. No indefinite peak operation on external power or batteryless claim.",
+      "thermal": "At nominal16.32W output and85% efficiency boost dissipates2.88W, before charger, switch, wiring and input losses. Needs board copper/thermal design separate from Pi heatsink; no thermal pass.",
+      "gpio_output_protection": "Selected TPS259470LRPWR Pi branch afterTPS22990, with independentLCD branch and selected hardware latch/POR/Schmitt interlock. Reverse blocking is Pi->baseboard only; cover excludes simultaneousPiUSB-C input. Actual circuit and mechanical timing not validated.",
+      "gpio_efuse": {
+        "source": "research",
+        "mpn": "TPS259470LRPWR",
+        "variant": "adjustableOVLO/activecurrentlimit/latchoff",
+        "reference": "product/references/tps25947-ti-2026.pdf",
+        "ron_max_ohm_at_3a": 0.045,
+        "drop_at_3a_v": 0.135,
+        "dissipation_at_3a_w": 0.405,
+        "placement_intent": "boost -> existingTPS22990candidate -> GPIOeFuse -> GPIO5V; do not connectLCD toexternallydrivablePi5Vnode",
+        "externals": "Exact supporting network remains circuit implementation: RILM,EN/UVLO,OVLO,CdVdt,CITIMER,FLT,decoupling and transient suppression. Do not infer6A upstream safety from nominal3A branch threshold. manufacturer minimumIN0.1uF/OUT1uF,ILMparasitic<50pF; fullcornerreview required.",
+        "fault_recovery": "Faultlatch reset underAONsupervisorcontrol afterfaultremoved; not repeatedautomaticrestart.",
+        "qualification": "ActualminimumPi voltage,sumofswitch/contactdrops,limit tolerances,thermalandstartupnotverified.5.6254Abudget remainsregulator-side conditionalbound,not proof3A arrivesatPi."
+      },
+      "static_pi_drop_budget": {
+        "source": "default",
+        "other_loop_resistance_max_ohm": 0.035,
+        "includes": "TPS22990, copper, both supply contacts and all ground returns; excludes45mOhm eFuse already budgeted",
+        "v_min_calculated": 4.758,
+        "v_target_min": 4.75,
+        "note": "Only8mV static headroom; not transient/no-undervoltage proof. Layout and prototype must improve or meet bound without changing500mA external budget."
+      },
+      "lcd_protection": {
+        "source": "default",
+        "component_ref": "lcd_efuse",
+        "ovlo_top_ohm": 34400,
+        "ovlo_bottom_ohm": 10000,
+        "resistor_tolerance": 0.001,
+        "ilm_ohm": 6650,
+        "qualification": "Static trip calculation in power-interface-design.md; resistor/leakage/threshold corners checked locally. Dynamic fault voltage still unverified; no LCD protection-pass claim."
+      }
+    },
+    "runtime_budget": {
+      "source": "default",
+      "nominal_wh": 12.21,
+      "calculation": "t=12.21Wh*usable_fraction/(total_regulated_load_W/efficiency+0.1W); scenario load includes Pi+display+any USB peripheral; no fan load.",
+      "target_hours": null,
+      "usable_fraction": null,
+      "efficiency": null,
+      "calculated_hours": null,
+      "status": "No actual runtime claimed; scenario loads4/6/9/16.32W are hypothetical, not assigned as measured light/typical/heavyPi power. Baseline and USB-keyboard tests still required; no minimum duration. GPIOdocking protection loss is not characterized; sensitivity table unchanged, not actual runtime.",
+      "runtime_policy": {
+        "value": "No fixed minimum duration; report actual results under declared conditions.",
+        "source": "user"
+      },
+      "scenario_assumptions": {
+        "usable_energy_fraction": [
+          0.65,
+          0.85
+        ],
+        "conversion_efficiency": [
+          0.85,
+          0.92
+        ],
+        "aon_battery_w": 0.1,
+        "qualification": "Sensitivity assumptions, not pack data or measured efficiency. Early voltage shutdown may yield less than65% energy; results may be below table."
+      },
+      "scenarios": [
+        {
+          "total_regulated_load_w": 4,
+          "hours_range": [
+            1.65,
+            2.33
+          ]
+        },
+        {
+          "total_regulated_load_w": 6,
+          "hours_range": [
+            1.11,
+            1.57
+          ]
+        },
+        {
+          "total_regulated_load_w": 9,
+          "hours_range": [
+            0.74,
+            1.05
+          ]
+        },
+        {
+          "total_regulated_load_w": 16.32,
+          "hours_range": [
+            0.41,
+            0.58
+          ]
+        }
+      ]
+    },
+    "ports": [
+      {
+        "id": "usb_c",
+        "mpn": "USB4105-GF-A",
+        "body_mm": [
+          8.94,
+          7.35,
+          3.31
+        ],
+        "shell_stake_length_mm": 0.95,
+        "drawing": "product/references/usb4105.pdf p1",
+        "connections": "Baseboardexternalsinktocharger;sole dailyinput. PiownUSB-Ccovered/interlockedwhileGPIOdocked. No internalUSB-Ccable.",
+        "cutout_candidate_mm": {
+          "value": [
+            9.6,
+            3.8
+          ],
+          "source": "default"
+        },
+        "footprint_on_face_mm": {
+          "w": 13.6,
+          "h": 7.8
+        },
+        "selection_status": "candidate_revalidate"
+      },
+      {
+        "id": "usb_a",
+        "implementation": "native Pi 4B USB 2.0 Type-A connector",
+        "component_ref": "compute",
+        "selection_status": "native_port_selected_layout_pending",
+        "quantity_for_product_use": 1,
+        "available_current_ma": 500,
+        "connections": "Keyboard/storage directly into selected native Type-A; no Zero micro-B data harness, custom socket, added hub or separate external VBUS feed. Existing other Pi ports are not removed.",
+        "cutout_candidate_mm": null,
+        "note": "Pi nativeUSB sockets must remain accessible through enclosure. Physical access is not an increase of500mA productperipheralbudget. Use actualPi geometry, not retiredcustomUSBsocket drawing."
+      }
+    ],
+    "controls": {
+      "source": "user",
+      "quantity": 0,
+      "functions": [],
+      "button_centers": [],
+      "note": "Active lite variant: side button, cap and hole removed; no switch or GPIO connection. Historical full-power variant source is separate."
+    },
+    "supervisor": {
+      "source": "default",
+      "mpn": "ATTINY1616-SN",
+      "selection_status": "selected_candidate_interface_allocated",
+      "note": "ATtiny1616 AON retained. Pi BCM17 shutdown request/BCM27 acknowledgement and UART14/15 reserved, GPIO12 is LCD COM in active lite variant; no fan. Wait for Linux safe shutdown, not fixed delay alone. ADC loaded-voltage thresholds await exact pack discharge/sag; no validated state-of-charge estimate.",
+      "user_controls": "Historical full-power variant only; current lite variant has no supervisor or side power button."
+    },
+    "pcb_handoff_tasks": [
+      "Implement defined BYOP/BYOB power/display schematic; no repeat battery supplier hunt. Add every support passive, transient clamp and exact footprint to manufacturing BOM.",
+      "Implement interlock/POR/Schmitt/latch netlist and power-up/reset/shutdown sequencing from power-interface-design.md; do not use firmware-only interlock.",
+      "Engineer current limits/inrush so6A BAT continuous limit is not exceeded; verify low-voltage shutdown reserve and Type-C downshift; retain500mA external budget.",
+      "Verify LCD fault overshoot and minimum supply across tolerance/load before fabrication.",
+      "Use Samtec source drawing for2x20footprint; mechanical stack and actual battery envelope are CAD/prototype acceptance. Do not assert fit now."
+    ],
+    "cooling": {
+      "source": "user",
+      "mode": "passive_only",
+      "fan_installed": false,
+      "heatsink": "Geekworm P165-B",
+      "heatsink_outline_mm": [
+        55,
+        65,
+        11
+      ],
+      "mounting": "Pi and P165-B share four M2.5x6 screws through the separate upper-shell carrier; no separate heatsink bracket.",
+      "geometry_limits": "P165-B outline/pitch verified; undersurface, fins and port reliefs photo-derived, not exact vendor STEP. TIM gap and four tapped depths need actual kit check.",
+      "thermal_status": "fanless_unmeasured",
+      "fan_load_ma": 0,
+      "left_slots": "Retained as passive ventilation at existing centers; no replacement intake added.",
+      "unused_board_connector": "J_FAN removed from PCB, footprint, copper branches, BOM and assembly per user request; no fan harness.",
+      "rear_left_inlet_removed": {
+        "value": true,
+        "source": "user",
+        "wall_thickness_mm": 2.4,
+        "former_slot_centers_y_mm": [
+          29.4,
+          33.8,
+          38.2,
+          42.6
+        ],
+        "former_slot_center_z_mm": 19,
+        "former_slot_size_mm": [
+          2.4,
+          6
+        ],
+        "cad_revision": "f7a2881b16c8992e6aef26389e47548bad0c4b7db00c64a95b19a198af783eeb",
+        "closed_wall_volume_mm3": 224.64,
+        "hardware_shared_volume_mm3": 0,
+        "geometry_check_scope": "Restored wall only; exact committed geometry, all published hardware, physical PCB children excluding copper/pad/via visualization. Retained exhaust probes have zero shell volume."
+      }
+    },
+    "interconnect": {
+      "gpio_docking": {
+        "status": "selected_socket_manufacturer_drawing_verified_pcb_binding_pending",
+        "kind": "2x20femaleGPIOsocket",
+        "pitch_mm": 2.54,
+        "contacts": 40,
+        "mating_board": "User-owned RaspberryPi4ModelB",
+        "power_contacts": {
+          "5V": [
+            2,
+            4
+          ],
+          "GND": [
+            6,
+            9,
+            14,
+            20,
+            25,
+            30,
+            34,
+            39
+          ]
+        },
+        "signal_reservations": {
+          "SPI0_MOSI": {
+            "bcm": 10,
+            "physical": 19
+          },
+          "SPI0_SCLK": {
+            "bcm": 11,
+            "physical": 23
+          },
+          "SPI0_CE0": {
+            "bcm": 8,
+            "physical": 24
+          },
+          "supervisor_UART_TX": {
+            "bcm": 14,
+            "physical": 8
+          },
+          "supervisor_UART_RX": {
+            "bcm": 15,
+            "physical": 10
+          },
+          "shutdown_request": {
+            "bcm": 17,
+            "physical": 11
+          },
+          "shutdown_ack": {
+            "bcm": 27,
+            "physical": 13
+          },
+          "fan_PWM": {
+            "bcm": 12,
+            "physical": 32
+          }
+        },
+        "pi3v3_contacts": [
+          1,
+          17
+        ],
+        "pi3v3_rule": "Do not feed external3.3V intoPi rail; keep separate frombaseboardAON3.3V. Exact pin-direction/domain mapping required before circuit implementation.",
+        "header_current_target_a": 3,
+        "stack_height_mm": null,
+        "mpn": "SSQ-120-02-G-D",
+        "electrical_qualification": "5V supply pins are notGPIO logic outputs. Connector contact sharing/drop/heat unverified, no hot-plug. Power circuit must independently protect output and prevent backfeed/dual-source damage.",
+        "mechanical_qualification": "SupportPi on mounting posts, not socket alone. Pin1 clear marking plus guides to preventrotation or row offset. Keep heatsink, USB/Ethernet, microSD and extraction access clear. NoHAT certification or allPi compatibility claim.",
+        "installation": "Preassembled baseboard; cold-plugPi into socket then fasten independent supports. No soldering or per-signal jumpers by user. Do not promise tool-free or hot-swap.",
+        "socket_housing_height_mm": 8.51,
+        "socket_tail_length_mm": 4.93,
+        "allowed_insertion_depth_mm": [
+          3.68,
+          6.35
+        ],
+        "socket_current_evidence": {
+          "rating_a_per_contact": 6.3,
+          "tested_pair": "SSQ/TSW",
+          "powered_contact_count": 2,
+          "note": "Not ratingofPi headerorfull40contactconfiguration; donotmultiplyby40"
+        },
+        "production_footprint_verified": false,
+        "socket_body_length_mm": 51.31,
+        "socket_body_width_mm": 4.95,
+        "production_footprint_evidence": "product/references/ssq-footprint.pdf p1 Fig1:2rows2.54mm,20positions,1.02mmhole. ActualPCB footprint has not been built.",
+        "production_hole_diameter_mm": 1.02,
+        "manufacturer_hole_pattern_verified": true
+      },
+      "pi_port_cover_interlock": {
+        "source": "default",
+        "switch_mpn": "D2F-01L",
+        "user_policy": "Baseboardinputonly;PiUSB-Ccoveredwhiledocked",
+        "signal_only": true,
+        "contact_current_rating_a": 0.1,
+        "contact_voltage_rating_v": 30,
+        "lever_operating_force_max_n": 0.78,
+        "lever_operating_position_mm": {
+          "nominal": 6.8,
+          "tolerance": 1.5
+        },
+        "free_position_max_mm": 10,
+        "overtravel_min_mm": 0.55,
+        "hardware_intent": "COM/NOpathallowsenableonlywhenblockedportcoverlatched;fixedpull-downforcesoffonopen/brokenwire. BothMCUpermissionandphysicalclosure required. Choosecontactbiasresistorsfromwetting/contactreliabilityreview,notassumedzerocurrent. Never route3Athroughswitch.",
+        "sequencing": "CovermustphysicallydenyplugentrywhileGPIOenabled;mechanicaltravelanddischargemustensurebreakbeforeexposure. Reclosingcoverdoesnotautoenable; manualpowerrequestafterfaultclear. EmergencyopeningcutsGPIOwithoutwaitingforLinux; normalservicealwaysshutdowngracefullyfirst.",
+        "qualification": "Manufacturer pinout/application/layout reviewed for selected logic; no PCB, time-domain fault test or mechanical proof. Reset and Schmitt logic are design intent, not safety certification.",
+        "logic_components": [
+          "interlock_por",
+          "interlock_schmitt",
+          "interlock_latch"
+        ],
+        "implementation_document": "product/power-interface-design.md"
+      }
+    },
+    "enclosure_native_port_access": {
+      "requirement": {
+        "value": "Enclosure exposesPi nativeinterfaces forplugaccess exceptPi ownUSB-C,which hasaninterlockedcoverwhiledocked. UsePi nativeUSB-A,notaddedbaseboardUSB-A.",
+        "source": "user"
+      },
+      "default_external_interfaces": [
+        "USB-A",
+        "Ethernet",
+        "micro-HDMI",
+        "3.5mm AV"
+      ],
+      "service_access": [
+        "microSD"
+      ],
+      "excluded_new_breakouts": [
+        "CSI",
+        "DSI",
+        "GPIO expansion beyond occupied dock"
+      ],
+      "source": "default",
+      "pi_usb_c_policy": "Active lite sole power input remains accessible, per pi_usb_c_docked_use and lite_supply_entry. Full-variant interlock text is historical.",
+      "opening_dimensions_mm": [
+        {
+          "id": "rj45",
+          "side": "rear",
+          "center_xz_mm": [
+            -6.75,
+            14
+          ],
+          "size_mm": [
+            17,
+            15
+          ]
+        },
+        {
+          "id": "usb_mid",
+          "side": "rear",
+          "center_xz_mm": [
+            12,
+            15
+          ],
+          "size_mm": [
+            15,
+            17
+          ]
+        },
+        {
+          "id": "usb_right",
+          "side": "rear",
+          "center_xz_mm": [
+            30,
+            14.5
+          ],
+          "size_mm": [
+            16,
+            18
+          ]
+        },
+        {
+          "id": "hdmi1",
+          "side": "right",
+          "center_yz_mm": [
+            -4.5,
+            8.6
+          ],
+          "size_mm": [
+            8.5,
+            5.2
+          ]
+        },
+        {
+          "id": "hdmi2",
+          "side": "right",
+          "center_yz_mm": [
+            9,
+            8.6
+          ],
+          "size_mm": [
+            8.5,
+            5.2
+          ]
+        },
+        {
+          "id": "av",
+          "side": "right",
+          "center_yz_mm": [
+            23.5,
+            10
+          ],
+          "diameter_mm": 8.5
+        },
+        {
+          "id": "charge",
+          "side": "left",
+          "center_yz_mm": [
+            -37,
+            12
+          ],
+          "size_mm": [
+            10.5,
+            4.4
+          ]
+        }
+      ],
+      "qualification": "Active lite retains accessible native Pi USB-C, HDMI and AV through a removable recessed side frame. Closed surrounds and service paths checked on current CAD. HDMI front detail and physical cable/print fit remain prototype checks; historical full-variant interlock is not this lite model."
+    },
+    "pi_usb_c_interface_decision": {
+      "value": "baseboard_input_only_interlocked_pi_port",
+      "source": "user",
+      "status": "resolved_interface_choice_implementation_pending"
+    },
+    "cad_styling_phase": {
+      "source": "user",
+      "order": "CAD_before_PCB",
+      "qualification": "Visual draft with real imported Pi reference; no invented PCB/battery/LCD solids; not printable fit-verified enclosure.",
+      "default_envelope_mm": [
+        85,
+        115,
+        60
+      ],
+      "default_top_slope_deg": 25,
+      "interface_strategy": "Continuous front; USB/RJ45 rear; active-lite Pi USB-C, micro-HDMI and AV right in a removable recessed port frame. No active left charging opening."
+    },
+    "cad_styling": {
+      "status": "visual_only",
+      "source": "default",
+      "envelope_mm": [
+        76,
+        115,
+        50.684
+      ],
+      "horizontal_base_height_mm": 27,
+      "screen_angle_from_horizontal_deg": 25,
+      "reference": "User green profile in product/references/uploads/20261116T185507131Z-1-mark-1.png",
+      "integration_note": "Measured1.8mm glass and two0.2mm foam sheets, each installed0.18mm by default, closed gap2.16mm. Screen25deg, frame center world(0,18.735247,39.759503), front rise1.67mm.2mm retainer base,1.38mm pressure rail,1.5mm front tongue bearing on1.2mm floors, two rear M2.5x4 at(±20,22.65). Dark band4.5mm and orange band3.3mm remain equal. Existing main shell, fixed PCB/socket and mount axes unchanged. Actual foam pressure, print fit and native-tail seating need trial.",
+      "screen_front_rise_above_deck_mm": {
+        "value": 1.67,
+        "source": "user"
+      },
+      "screen_front_body_height_mm": 1.37,
+      "screen_base_seam_mm": 0.3,
+      "screen_face_rear_nominal_z_mm": 50.8490063761519,
+      "height_qualification": "25deg screen; actual filleted maximumZ50.683922mm, sharp rear intersection50.849006mm, nominal front rise1.67mm. No change to existing main shell/PCB."
+    },
+    "active_lite_interface_revision": {
+      "source": "user",
+      "status": "single_custom_pcb_with_onboard_microphone",
+      "connectors": {
+        "J_LCD": "0.5-10P CTSJ-H2.0 119",
+        "J_PI": "20×2Pin 短排母，2.54mm，塑高8mm，脚长3.5mm",
+        "J_TP": "FH12-6S-0.5SH(55)",
+        "J_SPK": "SM02B-SRSS-TB(LF)(SN)"
+      },
+      "proposal": "design/pi_baseboard_lite/interface-layout-proposal.json",
+      "supersedes": "Current user direction is horizontal side entry with a bent native tail. The previous vertical FPC proposal and tooling blocker are obsolete.",
+      "native_tail_length_mm": {
+        "value": 13.7,
+        "source": "default",
+        "uncertainty_mm": 0.5,
+        "review_range_mm": [
+          13.2,
+          14.2
+        ],
+        "status": "provisional_estimate_not_measured",
+        "datum": "Along the native tail from glass exit edge to the physical tip, including the stiffener and the portion inserted into the connector.",
+        "basis": "Retain the earlier 13.7mm drawing-proportion estimate; ±0.5mm is an agent-selected review allowance, not a manufacturer tolerance or guaranteed bound.",
+        "qualification": "User delegated estimation; no further measurement question is needed to continue provisional design. Do not claim fit validation or stretch the cable. Check shortest reach and longest-tail accommodation separately."
+      },
+      "tail_non_contact_clearance_per_side_mm": {
+        "value": 0.5,
+        "source": "default"
+      },
+      "pcb": {
+        "envelope_mm": [
+          43.5,
+          68.5
+        ],
+        "area_mm2": 2971.979,
+        "finished_thickness_mm": 0.8,
+        "copper_layers": 4,
+        "copper_oz": {
+          "outer": 1,
+          "inner": 1
+        },
+        "source": "default",
+        "reason": "Narrow GPIO spine and dense connector fanout repeatedly left unrouted power nets and disconnected ground regions on 2 layers; 4layer revision passed all connectivity and DFM gates.",
+        "outline_intent": "43.5 × 68.5 mm rounded rectangle, four equal R3 mm corners, original centre, mounting and connector datums.",
+        "component_sides": {
+          "top": "all except J_PI",
+          "bottom": [
+            "J_PI"
+          ]
+        },
+        "corner_radius_mm": {
+          "value": 3,
+          "source": "default"
+        }
+      },
+      "board_to_world_xy_mm": [
+        0,
+        -19
+      ],
+      "interfaces_world_xy_mm": {
+        "J_PI_centroid": [
+          -18.5,
+          2
+        ],
+        "J_LCD_origin": [
+          0,
+          5.65
+        ]
+      },
+      "cad_models": "Current PCB complete release imported; nominal socket internal cavities do not certify contact geometry.",
+      "screen_screw_relief": "Former left local notch replaced by straight X-23.5 edge; new edge is at or inside the previous outline throughout the screw-relief region.",
+      "cad_revision": "8e98fce566f1dd171ef8f66850801130390a3f638360e63ba77df2e78c2e059e",
+      "screen_screw_measured_clearance_mm": 1.292813,
+      "fpc_fit_review": {
+        "schema_version": 3,
+        "status": "new_stack_service_clearance_measured_complete_native_tail_seating_not_certified",
+        "source": "default",
+        "length_estimate_mm": 13.7,
+        "estimate_uncertainty_mm": 0.5,
+        "estimate_qualification": "User authorized estimation.13.2..14.2mm is a design review allowance, not measured free length or a bound certified by the Sharp drawing. Do not stretch the tail or claim full installed reach.",
+        "non_contact_clearance_per_side_mm": 0.5,
+        "current_board_bottom_world_z_mm": 21,
+        "current_board_finished_top_world_z_mm": 21.8,
+        "native_exit_world_yz_mm": [
+          -0.5630557675,
+          27.9236985818
+        ],
+        "connector": "0.5-10P CTSJ-H2.0 119",
+        "connector_source_xy_mm": [
+          0,
+          24.65
+        ],
+        "connector_world_origin_xy_mm": [
+          0,
+          5.65
+        ],
+        "connector_opening": "horizontal-Y / front/down",
+        "contact_face": "upward/away from PCB",
+        "contact_identity_status": "SHOU_HAN_datasheet_and_supplier_verified",
+        "physical_pin_map": "Verified on compiled exact C5373447 footprint: socket terminal=11-panel terminal; all10 nets agree with retained screen-terminal functions.",
+        "reference_closed_envelope_mm": [
+          10.6,
+          5.3,
+          2.01
+        ],
+        "datum_alignment": "Native library model Y=-1.2800076mm; compiler footprint copper-centre recenter +0.35mm requires final model offset Y=-0.9300076mm, Z+1mm. Exact mouth/stop require prototype.",
+        "catalog_mated_section": "SHOU HAN p1: cable .3±.03mm, exposed copper>=3mm, stiffener>=4mm; open side reference6.7mm for4-34P.",
+        "recommended_bend_interval_mm": [
+          0.8,
+          6
+        ],
+        "minimum_inner_radius_mm": 0.45,
+        "stiffener_length_mm": 4,
+        "assembly": "Top-side SMT first; Pi through-hole socket last. Open sliding latch, insert folded native tail copper-up and close before final screen fastening.",
+        "evidence": [
+          "Sharp LS027B7DH01 PDF26",
+          "SHOU HAN C5373447 PDF1",
+          "C5373447 supplier footprint/model",
+          "fpc-connector-comparison.json"
+        ],
+        "not_claimed": [
+          "Complete13.2..14.2mm native-tail route seated against an exact internal stop",
+          "Certified mouth plane/angle or physical latch motion",
+          "Physical GPIO engagement tolerances",
+          "Measured thermal performance"
+        ],
+        "cad_revision": "82ffbfe4e57949e3264e188079107e331e2ea36690ffda9ae6a7cb11e72667be",
+        "compiled_evidence": "design/pi_baseboard_lite/front-side-layout-review.json",
+        "prior_geometry_review_release": "ceada78d56239a5a67ad64659dc0cfd2148fbb590c4dc810c60042197d11e74f",
+        "current_pcb_release_authority": "manufacturing/pi_baseboard_lite/release-index.json"
+      },
+      "pcb_bottom_world_z_mm": 21,
+      "pcb_rise_mm": 3.5,
+      "pcb_attachment": {
+        "source": "user",
+        "host": "upper shell",
+        "front_screw_xy_world_mm": [
+          [
+            -16,
+            -32
+          ],
+          [
+            16,
+            -32
+          ]
+        ],
+        "rear_guide_xy_world_mm": [
+          -23.5,
+          24
+        ],
+        "support_not_on": [
+          "bottom cover",
+          "touch sensor"
+        ],
+        "kit": "printed-screw-joint-v1",
+        "beam_width_mm": 6,
+        "beam_thickness_mm": 2,
+        "board_finished_thickness_mm": 0.8,
+        "guide_clearance_mm": 0.3,
+        "remaining_blank_roof_mm": 2.055001,
+        "qualification": "Final geometry: ordered PCB keeps two ISO4762 M2x3 joints and original2.2mm holes; final5.5mm-OD shell bearing annuli remain complete;8mm-long rear edge support. PLA torque, insertion loads, FR4 flex and service life require prototype testing.",
+        "bottom_world_z_mm": 21,
+        "minimum_design_engagement_mm": {
+          "source": "default",
+          "left": 2.0,
+          "right": 1.4
+        },
+        "bearing_check": "Z21.8 to Z22.0; both 5.5 mm OD annuli complete outside the Ø3.3 mm pilot lead-in."
+      },
+      "gpio_stack_conflict": {
+        "status": "nominal_stack_adapted_generic_contact_depth_unqualified",
+        "selected": "20×2Pin 短排母，2.54mm，塑高8mm，脚长3.5mm",
+        "body_height_mm": 8,
+        "mouth_world_z_mm": 12.915,
+        "official_pin_tip_z_mm": 16.8,
+        "nominal_engagement_mm": 3.885,
+        "qualified_minimum_insertion_mm": null,
+        "note": "Pi/sink up1.3mm and PCB down0.8mm; socket mouth from released nominal model includes0.085mm bottom model seating offset. Third-party Pi model tip is18.3mm, so its modeled entry is5.385mm. Only pin shanks overlap unmodeled interior beyond3mm visual cavity."
+      },
+      "fpc_opening": "-Y, front/down in board top view; horizontal top-side top-contact connector",
+      "thermal_clearance_target_mm": 1.5,
+      "unused_left_charging_opening": {
+        "value": "removed;2.4mm left wall retained at cradle roots, with separate left exhaust vents above/between roots",
+        "source": "user"
+      },
+      "cad_board_binding": "Compact rectangle release69ac26497e08aced1b2858ee0777f8e5f23b9fe97a135c3ad144ca151cb584af; STEP d5eedbdd2e46ee9693cc34f90c7cba7747c453ec3ba94badc9c13c7c85ab0b27 at(-100,81,21.0). Guide follows X-23.5. Shell ordinary-component pockets follow current28 component bodies.",
+      "new_population_impact": {
+        "source": "research",
+        "minimum_ordinary_top_air_mm": 0.455001,
+        "minimum_air_target_mm": 1.5,
+        "minimum_air_target_passed": false,
+        "reason": "New top-mounted power circuits under front deck approach shell roof. No user requirement changed; existing CAD needs local relief or future placement adjustment before complete enclosure qualification.",
+        "right_edge_local_relief_source_xy_mm": [
+          [
+            20,
+            10.5
+          ],
+          [
+            16.3,
+            11.1
+          ],
+          [
+            16.3,
+            23.8
+          ],
+          [
+            20,
+            24.4
+          ]
+        ],
+        "evidence": "design/pi_baseboard_lite/front-side-enclosure-review.json",
+        "new_enclosure_board_imported": false
+      },
+      "prior_geometry_review_release": "ceada78d56239a5a67ad64659dc0cfd2148fbb590c4dc810c60042197d11e74f",
+      "current_pcb_release_authority": "manufacturing/pi_baseboard_lite/release-index.json",
+      "current_pcb_geometry_review": "design/pi_baseboard_lite/front-side-enclosure-review.json"
+    },
+    "bottom_cover_and_side_port_fix": {
+      "source": "default",
+      "user_request": {
+        "value": "底面无法固定；侧面接口开孔太大，修正固定结构并收紧开孔。",
+        "source": "user"
+      },
+      "bottom_cover": {
+        "thickness_mm": 2.4,
+        "attachment_axes_world_xy_mm": [
+          [
+            -32,
+            -15
+          ],
+          [
+            32,
+            -48
+          ],
+          [
+            -32,
+            51.5
+          ],
+          [
+            32,
+            -35
+          ]
+        ],
+        "pad_width_mm": 8,
+        "screws": "4 x M3x6 90deg countersunk, head recessed0.2mm",
+        "receiver": "printed-screw-joint-v1 PLA self-forming receiver,3.6mm nominal engagement",
+        "rim": {
+          "height_mm": 0.8,
+          "thickness_mm": 1.2,
+          "radial_clearance_mm": 0.3
+        },
+        "reason": "Rear-right USB assembly occupies conventional corner-boss space; retained asymmetrical pads avoid purchased board bodies.",
+        "column_z_span_mm": [
+          2.4,
+          27
+        ]
+      },
+      "active_side_openings": {
+        "usb_c": {
+          "center_yz_mm": [
+            -19.3,
+            9.88
+          ],
+          "inner_opening_mm": [
+            9.6,
+            3.9
+          ],
+          "pocket_floor_x_mm": 35.5,
+          "back_x_mm": 34.3,
+          "recess_mm": 2.5,
+          "shoulder_mm": [
+            12.35,
+            6.5
+          ]
+        },
+        "micro_hdmi_1": {
+          "center_yz_mm": [
+            -4.5,
+            9.9
+          ],
+          "inner_opening_mm": [
+            7.4,
+            4.2
+          ],
+          "pocket_floor_x_mm": 35.5,
+          "back_x_mm": 34.3,
+          "recess_mm": 2.5,
+          "shoulder_mm": [
+            11,
+            6
+          ]
+        },
+        "micro_hdmi_2": {
+          "center_yz_mm": [
+            9,
+            9.9
+          ],
+          "inner_opening_mm": [
+            7.4,
+            4.2
+          ],
+          "pocket_floor_x_mm": 35.5,
+          "back_x_mm": 34.3,
+          "recess_mm": 2.5,
+          "shoulder_mm": [
+            11,
+            6
+          ]
+        },
+        "audio": {
+          "center_yz_mm": [
+            23.5,
+            11.3
+          ],
+          "inner_diameter_mm": 6.5,
+          "pocket_floor_x_mm": 36.8,
+          "back_x_mm": 35.6,
+          "recess_mm": 1.2,
+          "shoulder_diameter_mm": 10
+        }
+      },
+      "evidence": [
+        "Placed Pi4B STEP immutable asset1906d615405ba20aaaf5b4bdcd41f19fe49b8e82a87ab1387e0f1d1abfe6bbbe",
+        "https://pip.raspberrypi.com/documents/RP-008343-DS",
+        "bd-warehouse:bd_warehouse.fastener.CounterSunkScrew catalog detail,iso7046 M2.5-0.45 supported; ordered PCB keeps SocketHeadCapScrew ISO4762 M2-0.4x3"
+      ],
+      "qualification": "Nominal CAD geometry; cable plug shoulders, insertion depth, FDM shrinkage and fastening strength require prototype. Rear port openings retained; side button opening removed at user request."
+    },
+    "compact_layout": {
+      "pi_translation_mm": [
+        -5,
+        0,
+        0
+      ],
+      "pcb_gpio_centroid_world_xy_mm": [
+        -18.5,
+        2
+      ],
+      "pcb_envelope_mm": [
+        43.5,
+        68.5
+      ],
+      "front_retainer_screw_x_mm": 27,
+      "source": "default",
+      "front_retainer_screw_y_mm": -26.25,
+      "screen_passage_corner_radius_mm": 4.5,
+      "front_well_depth_mm": 6.6
+    },
+    "side_port_plug_clearance_defaults": {
+      "source": "default",
+      "implementation": "Panel-only redesign: outer plate and separate three-port mask, adhesive preassembly. Main shell, all other components and existing two screws unchanged. Split atX36; mask endsX35.95 leaving0.05mm glue gap. Audio throat stays in outer plate, no detached audio insert.",
+      "outer_x_mm": 38,
+      "panel_mm": [
+        72,
+        17.7,
+        2
+      ],
+      "panel_y_bounds_mm": [
+        -35.5,
+        36.5
+      ],
+      "panel_z_bounds_mm": [
+        3.8,
+        21.5
+      ],
+      "panel_fit_mm": 0.25,
+      "ports": {
+        "usb_c": {
+          "center_yz_mm": [
+            -19.3,
+            9.88
+          ],
+          "inner_opening_mm": [
+            9.6,
+            3.9
+          ],
+          "pocket_floor_x_mm": 35.5,
+          "back_x_mm": 34.3,
+          "recess_mm": 2.5,
+          "shoulder_mm": [
+            12.35,
+            6.5
+          ]
+        },
+        "micro_hdmi_1": {
+          "center_yz_mm": [
+            -4.5,
+            9.9
+          ],
+          "inner_opening_mm": [
+            7.4,
+            4.2
+          ],
+          "pocket_floor_x_mm": 35.5,
+          "back_x_mm": 34.3,
+          "recess_mm": 2.5,
+          "shoulder_mm": [
+            11,
+            6
+          ]
+        },
+        "micro_hdmi_2": {
+          "center_yz_mm": [
+            9,
+            9.9
+          ],
+          "inner_opening_mm": [
+            7.4,
+            4.2
+          ],
+          "pocket_floor_x_mm": 35.5,
+          "back_x_mm": 34.3,
+          "recess_mm": 2.5,
+          "shoulder_mm": [
+            11,
+            6
+          ]
+        },
+        "audio": {
+          "center_yz_mm": [
+            23.5,
+            11.3
+          ],
+          "inner_diameter_mm": 6.5,
+          "pocket_floor_x_mm": 36.8,
+          "back_x_mm": 35.6,
+          "recess_mm": 1.2,
+          "shoulder_diameter_mm": 10
+        }
+      },
+      "outer_mouths_mm": {
+        "usb_c": [
+          14,
+          7.6
+        ],
+        "micro_hdmi": [
+          12,
+          7.6
+        ],
+        "audio_diameter": 11
+      },
+      "retained_separators_mm": {
+        "usb_to_hdmi": 1.8,
+        "hdmi_to_hdmi": 1.5
+      },
+      "fasteners": {
+        "standard": "ISO7046",
+        "size": "M2.5",
+        "length_mm": 4,
+        "quantity": 2,
+        "receiver_engagement_mm": [
+          2,
+          1.2
+        ],
+        "rear_protrusion_mm": 0.1
+      },
+      "removal_paths": {
+        "frame_mm": [
+          8,
+          0,
+          0
+        ],
+        "Pi_after_frame_and_base_removed_mm": [
+          0,
+          0,
+          -16
+        ],
+        "mesh_tolerance_mm": 0.02,
+        "step_mm": 0.5,
+        "result": "no overlaps",
+        "frame_step_mm": 0.25,
+        "Pi_step_mm": 0.5,
+        "cad_revision": "57025122774b3e53d69c31fdfa762445e620f87df85a163202f59eba9b756c8d"
+      },
+      "evidence": {
+        "usb_c_av": "bound Pi STEP1906d615 front faces X35.2 and36.5; centers Z9.88 and11.3",
+        "hdmi": "official https://pip.raspberrypi.com/documents/RP-008343-DS p1; native STEP lacks detailed HDMI connector solids",
+        "hdmi_front_overhang_mm": {
+          "value": 1.2,
+          "source": "default"
+        }
+      },
+      "qualification": "Numeric shoulder envelopes, not actual cable SKUs; actual insertion, printed hole compensation, strength and repeated service need prototype.",
+      "printing": {
+        "bed_face": "Both pieces inward/small-hole side down; countersinks and larger openings up",
+        "outer_bed_x_world_mm": 36,
+        "mask_bed_x_world_mm": 34.3,
+        "print_growth_world_axis": "+X",
+        "outer_flat_contact_area_mm2": 962.3164136322118,
+        "mask_flat_contact_area_mm2": 300.411185067086,
+        "flat_contact_islands_per_piece": 1,
+        "default_layer_mm": 0.2,
+        "default_nozzle_mm": 0.4,
+        "brim_mm": 4,
+        "qualification": "Exact solid test at0.1mm and0.2mm: material above first layer minus prior geometry shifted up one layer is zero for each piece. No unsupported closing ledge modeled. Slicer and physical print not tested."
+      },
+      "verification": {
+        "cad_revision": "57025122774b3e53d69c31fdfa762445e620f87df85a163202f59eba9b756c8d",
+        "changed_objects": [
+          "side_port_panel"
+        ],
+        "added_objects": [
+          "side_port_mask"
+        ],
+        "other_existing_objects_changed": false,
+        "valid_solids_per_piece": 1,
+        "missing_shield_guards_mm3": 0,
+        "unbacked_volume_at_0_1_and_0_2mm_layers_mm3": 0,
+        "new_static_interference_pairs": 0,
+        "plug_envelope_overlap_mm3_max": 1.889e-06,
+        "frame_withdrawal_mm": 8,
+        "mesh_tolerance_mm": 0.02,
+        "frame_withdrawal_step_mm": 0.25,
+        "frame_to_pi_mm": 0.2203,
+        "frame_to_base_mm": 0.38,
+        "frame_to_heatsink_mm": 0.8,
+        "qualification": "Geometry verified for two correctly oriented individual prints; no sliced/physical print or adhesive strength qualification. HDMI detailed connector solids still absent in original Pi model."
+      },
+      "printed_objects": [
+        "side_port_panel",
+        "side_port_mask"
+      ],
+      "mask_mm": [
+        43.2,
+        9.42,
+        1.65
+      ],
+      "joint": {
+        "implementation": "free flush adhesive joint",
+        "kit_rejection": "attach_panel_v1 glue_pad: contact too narrow for a hidden feature",
+        "glue_gap_mm": 0.05,
+        "nominal_bond_overlap_area_mm2": 134.00275792678397,
+        "method": "Small amount of PLA-compatible adhesive on mating flanges, align three apertures, cure fully off-device; test scrap first. No screw changes."
+      }
+    },
+    "connector_replacement_targets": {
+      "source": "user",
+      "J_PI": {
+        "contacts": 40,
+        "rows": 2,
+        "contacts_per_row": 20,
+        "mating_pitch_mm": {
+          "value": 2.54,
+          "source": "default"
+        },
+        "row_spacing_mm": {
+          "value": 2.54,
+          "source": "default"
+        },
+        "body_mm": {
+          "value": [
+            51,
+            5,
+            8
+          ],
+          "source": "user"
+        },
+        "tail_length_mm": {
+          "value": 3.5,
+          "source": "user"
+        },
+        "pin_cross_section_mm": {
+          "value": [
+            0.64,
+            0.64
+          ],
+          "source": "default"
+        },
+        "drill_mm": {
+          "value": 1,
+          "source": "research"
+        },
+        "pad_mm": {
+          "value": [
+            1.7,
+            1.7
+          ],
+          "source": "research"
+        },
+        "footprint": "vendor:KiCad_PinSocket_2x20_P2.54mm_GenericH8",
+        "image": "product/references/uploads/20261106T124430370Z-1-cleanshot-2026-11-06-at-20-39-37-2x.png"
+      },
+      "specification_authority": "design/pi_baseboard_lite/connector-specification.json",
+      "status": "PCB_and_nominal_CAD_implemented_prototype_mating_pending"
+    },
+    "connector_stack_implementation": {
+      "source": "default",
+      "pcb_bottom_z_mm": 21,
+      "pi_lift_mm": 1.3,
+      "pi_board_bottom_z_mm": 6.6,
+      "Pi_screw_seat_z_mm": 4.6,
+      "retainer_through_gap_width_mm": 42,
+      "GPIO_tail_roof_skin_mm": 2,
+      "review": "design/handheld_computer/connector-stack-review.json"
+    },
+    "pcb_mounting_strength": {
+      "requirement": {
+        "value": "Consider installation strength when simplifying the PCB and updating CAD.",
+        "source": "user"
+      },
+      "implementation": {
+        "value": {
+          "finished_thickness_mm": 0.8,
+          "outline": "rounded rectangle, R3 mm corners",
+          "two_M2_hole_axes_source_mm": [
+            [
+              -16,
+              -13
+            ],
+            [
+              16,
+              -13
+            ]
+          ],
+          "minimum_hole_edge_to_board_edge_mm": 2.9,
+          "front_hole_edge_to_board_edge_mm": 6.4,
+          "rear_edge_guide_length_mm": 7,
+          "ordinary_pocket_roof_skin_min_mm": 2.055001,
+          "bearing_annulus_mm": {
+            "outer_diameter": 5,
+            "inner_exclusion_diameter": 3.4
+          },
+          "limits": "Geometric support review only; no load, torque, flex or insertion-cycle test.",
+          "rear_edge_guide_contact_length_mm": 6.035,
+          "rear_edge_guide_contact_area_mm2": 4.315
+        },
+        "source": "default"
+      }
+    }
+  },
+  "architecture": {
+    "compute": "Orange Pi Zero 3W",
+    "battery": "用户选定原款 1S 3.7 V、3000 mAh 保护电池，满充 4.2 V。商家标注保护板允许 2 A，整包的持续放电额定值未单列。",
+    "power_path": "9 V USB-C PD 与 1S 电池经 TPS2121 选择，由 TPS552892 一级变换到 5.08 V；独立 BQ25303J 同时给电池充电。",
+    "active_pcb": "zero3w_upper_trial"
+  },
+  "compute": {
+    "source": "research",
+    "model": "Orange Pi Zero 3W",
+    "outline_mm": [
+      65,
+      32
+    ],
+    "height_including_connectors_mm": null,
+    "manufacturer_parameters": "http://www.orangepi.cn/html/hardWare/computerAndMicrocontrollers/parameter/Orange-Pi-Zero-3W.html",
+    "pinout": "http://www.orangepi.cn/img/zero3w/details/24.webp",
+    "connector_photo": "http://www.orangepi.cn/img/zero3w/details/27.webp",
+    "supply_input_v": 5,
+    "supply_input_a": 3,
+    "mechanical_drawing_url": "https://pan.baidu.com/s/16kbbvRtKWD0lWqPAWnh6iA?pwd=s2r3",
+    "mechanical_status": "原厂 V1.2 图纸给出 65 × 32 mm 板框和 58 × 23 mm 孔距。插座高度、线束尾端、实物齐平度和插合待试装。",
+    "mechanical_files_index": "https://drive.google.com/drive/folders/199S7SkbqVDjMpPT7tkcbBX6kmbfnz94r",
+    "original_socket_fit": {
+      "rearward_room_mm": 0,
+      "wall_mm": 2,
+      "header_input_max_a": 2,
+      "source": "Zero 3W V1.2 top view and schematic sheets 11,18; CAD 277c2ca"
+    }
+  },
+  "power": {
+    "source": "default",
+    "board_input_capability_w": 12.2,
+    "average_system_load_w": null,
+    "power_stage_validation": "分别核算主板与基板负载、低电时的电池峰值电流，并核对实际电芯和保护板限值。",
+    "runtime_test": "满充后按 Wi-Fi SSH 基线及有线键盘工况分别实测。",
+    "zero3w_design_corner": {
+      "source": "default",
+      "board_and_usb_5v_a": 2,
+      "additional_baseboard_5v_a": 0.4,
+      "nominal_rail_v": 5.08,
+      "assumed_boost_efficiency": 0.85,
+      "auxiliary_current_allowance_a": 0,
+      "note": "主机及其 USB 外设上限 2 A，基板另留 0.4 A，按总轨标称约 12.2 W。"
+    },
+    "operating_modes": {
+      "source": "user",
+      "policy": "电池模式限载，接外电时主板及其 USB 外设合计最多 2 A。电池冷启动及键盘网卡同时使用以实测为准。",
+      "battery_reported_limit_a": 2,
+      "boost_efficiency_assumption": 0.85,
+      "external_load_design_w": 12,
+      "battery_mode_estimate": {
+        "source": "default",
+        "battery_voltage_v": 3.3,
+        "selector_current_limit_typ_a": 1.35,
+        "system_output_v": 5.08,
+        "available_a_before_aux_and_losses": 0.745,
+        "verified": false
+      }
+    },
+    "external_input": {
+      "source": "default",
+      "contract_v": 9,
+      "contract_a": 3,
+      "nominal_output_v": 5.08,
+      "load_w": 12.2,
+      "charge_current_a": 0.5,
+      "connector": "J_DC_IN",
+      "pd_sink": "HUSB238_002DD",
+      "input_qualification": "TLV6700DDCR, nominal 7.88 V",
+      "regulator": "TPS552892RYQR",
+      "mux": "TPS2121RUXR",
+      "charger": "BQ25303JRTER",
+      "fallback": "5 V 回落关闭外电通道及充电，按可用电池限载供电。"
+    },
+    "rear_dock": {
+      "source": "user",
+      "role": "后侧上口为专用充电 USB-C。下排计算板 USB-C 保留原生 DisplayPort 视频和 USB 主机数据。"
+    }
+  },
+  "runtime_budget": {
+    "nominal_wh": 11.1,
+    "assumed_net_energy_fraction": 0.85,
+    "example_output_load_w": [
+      3,
+      5
+    ],
+    "example_hours": [
+      3.145,
+      1.887
+    ],
+    "status": "算例，未测量，不是续航指标"
+  },
+  "layout_study": {
+    "reference_outer_xy_mm": [
+      76,
+      115
+    ],
+    "reference_deck_height_mm": 27,
+    "reference_peak_height_mm": 50.684,
+    "wall_assumption_mm": 2,
+    "upper_bound_interior_xy_mm": [
+      72,
+      111
+    ],
+    "board_area_mm2": 2080,
+    "research_pack_body_xy_mm": [
+      65,
+      99
+    ],
+    "remaining_area_after_board_and_pack_mm2": -523,
+    "conclusion": "现有 65×99 候选包与主板的投影总面积超出底座可用面积，无法完全同层。横摆主板时，余下纵深上限 79 mm，尚须扣除其他部件、间隙及电池引线。另评更短电池包或与较冷区域局部错层。",
+    "zero3w_form_study": {
+      "revision": "7866c514b278ebb4b98466fff1526a59910b48720e16ed59d20e104d07674874",
+      "source": "default",
+      "outer_mm": [
+        76,
+        115,
+        41.683
+      ],
+      "deck_height_mm": 18,
+      "protected_pack_target_space_mm": [
+        55,
+        68,
+        8
+      ],
+      "pack_probe_center_mm": [
+        0,
+        -18,
+        6.8
+      ],
+      "rear_board_outline_center_xy_mm": [
+        0,
+        39
+      ],
+      "clearance_mm": {
+        "floor_to_probe": 1,
+        "shell_to_probe": 3.5,
+        "nominal_board_outline_to_probe": 7,
+        "maximum_touch_module_to_probe": 4.487
+      },
+      "front_wall_service": "保护板与电池出线、线束弯折、喇叭独立背腔、定制电路板、固定点及散热尚未整机验证。",
+      "port_study": "后壁板载 USB-C 与 Mini HDMI 的 X 分别为 9 和 -20.1 mm。基板充电口位于 X 9 mm，轴高 6.05 mm。",
+      "status": "archived_unmounted_centered_probe"
+    },
+    "zero3w_battery_power_fit": {
+      "revision": "3b2c11cc5b32a73a831722a540a4a152ab021fea4addcd4b832cebe2c768d06b",
+      "units": "mm",
+      "frame": "case center XY, +Y rear, +X right, Z0 floor exterior",
+      "source": "default",
+      "outer": [
+        76,
+        115,
+        41.674
+      ],
+      "deck_height": 18,
+      "pack_center": [
+        -16.6,
+        -18.8,
+        7.6
+      ],
+      "whole_pack": [
+        35,
+        66,
+        10
+      ],
+      "adhesive_stack": 0.8,
+      "locator_side_clearance": 0.6,
+      "locator_rise": 2.2,
+      "touch_to_pack": 2.687,
+      "pack_to_board": 22.1,
+      "pcb": {
+        "thickness": 1,
+        "bottom_z": 3.32,
+        "top_z": 4.32,
+        "region_xy_min": [
+          23,
+          -43
+        ],
+        "region_xy_max": [
+          35.55,
+          21.5
+        ],
+        "corner_radius": 1.8,
+        "usb_tongue_x": [
+          2.85,
+          15.15
+        ],
+        "usb_tongue_y": [
+          50,
+          56.8
+        ],
+        "usb_mating_center": [
+          9,
+          56.5,
+          6.05
+        ],
+        "usb_part": "USB4105-GF-A",
+        "mounts": [
+          [
+            28.8,
+            -39.5
+          ],
+          [
+            28.8,
+            18.5
+          ]
+        ],
+        "mount_diameter": 2.4,
+        "mount_screw": "M2x4 socket head",
+        "head_to_floor": 0.47,
+        "coils_xy": [
+          [
+            29.275,
+            -26
+          ],
+          [
+            29.275,
+            -6
+          ]
+        ],
+        "each_coil_max": [
+          7.6,
+          6.9,
+          5
+        ],
+        "scope": "Power area of one multifunction PCB. Signal board outline, pads, copper, thermal design and actual components remain open."
+      },
+      "connector": {
+        "part": "AMASS XT30U-M/F",
+        "center": [
+          11.4,
+          0,
+          7.2
+        ],
+        "envelope": [
+          6.1,
+          21.2,
+          10.8
+        ],
+        "clearance_to_mainboard_outline": 12.4,
+        "mainboard_outline_center": [
+          0,
+          39,
+          6.1
+        ],
+        "mainboard_bare_outline": [
+          65,
+          32,
+          1.2
+        ],
+        "long_axis": "Y",
+        "clearance_to_pack": 7.45,
+        "clearance_to_power_region": 8.55
+      },
+      "harness": {
+        "status": "reference route only; real exit, wiring insulation, extraction slack and bend radius require the chosen pigtail",
+        "diameter": 2.6,
+        "pack_side": "Assumed near right rear edge X=-3.5,Y=14.2. Two R7 bends connected across Y21.2 to enter plug at X11.4,Y10.6. Reference center heights Z4.9/9.9.",
+        "pcb_side": "Exit plug at X11.4,Y-10.6, turn from Y-14 on R7 toward +X. Reach X24.1,Y-21 at Z7.4/10.4. Final pad and actual ends pending.",
+        "checked_clearance_to_sbc_outline": 0.577,
+        "checked_clearance_to_pcb": 0.81,
+        "checked_clearance_to_upper": 4.28,
+        "probe_radius": 1.32,
+        "checked_clearance_to_base": 0.363
+      },
+      "service": {
+        "unplugged_tray_down": 16,
+        "board_with_fasteners_removed": [
+          [
+            -2.5,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            -17
+          ]
+        ],
+        "overlap": false,
+        "mesh_tolerance": 0.02,
+        "step": 0.3
+      },
+      "remaining": [
+        "Verify 2 A limited-source load steps, intact pack, plug and harness",
+        "Powered Zero 3W components, rear connectors and cooling heights",
+        "Complete single PCB, speaker chamber, signal flexes, thermistors, harness strain relief and service slack",
+        "Cell maker swelling allowance, load steps, thermal and low-voltage shutdown tests"
+      ],
+      "locator_opening_xy": [
+        36.2,
+        67.2
+      ],
+      "whole_pack_basis": "reported nominal dimensions assumed to include insulation and PCM",
+      "status": "superseded_by_zero3w_populated_board"
+    },
+    "zero3w_screen_frame": {
+      "revision": "e72d7877b6bec3beeb557e45cd2587ad8eb8de65b86e35ff771b4e0f1971598e",
+      "source": "default",
+      "outer_width_mm": 73.6,
+      "deck_edge_radius_mm": 1.2,
+      "side_and_rear_foot_inset_mm": 1.2,
+      "side_seating_width_mm": 2,
+      "clear_window_mm": [
+        59.4,
+        35.88
+      ],
+      "glass_to_lip_mm": 0.18
+    },
+    "zero3w_populated_board": {
+      "source": "default",
+      "revision": "e72d7877b6bec3beeb557e45cd2587ad8eb8de65b86e35ff771b4e0f1971598e",
+      "pcb_center_xy_mm": [
+        0,
+        40.45
+      ],
+      "pcb_z_mm": [
+        15.05,
+        16.25
+      ],
+      "physical_hole_pitch_mm": [
+        58,
+        23
+      ],
+      "hole_diameter_assumed_mm": 2.7,
+      "host_ports_center_z_mm": 13.45,
+      "power_region_mount_xy_mm": [
+        [
+          -28.8,
+          -48.9
+        ],
+        [
+          -32.2,
+          3.5
+        ],
+        [
+          -29,
+          46
+        ],
+        [
+          29,
+          46
+        ]
+      ],
+      "note": "主板高度按原厂版图和封装包络估算，含连接器焊脚及实际插接深度需实物试装。",
+      "connector_datum": "基板通过现有 40 针排针的第 2、4 脚供应稳压 5 V，香橙派及其 USB 外设合计最多 2 A。",
+      "orientation": "主板倒装，长边沿 X，数据座与 Mini HDMI 开口朝 +Y，端面与后壳齐平。",
+      "whole_pack_center_mm": [
+        2.4,
+        -27.1,
+        7.6
+      ],
+      "mainboard_mount_xy_mm": [
+        [
+          -29,
+          51.95
+        ],
+        [
+          29,
+          51.95
+        ]
+      ],
+      "cooler": "Fischer ICK S 14 x 14 x 6.5 + 3M 8810 0.25 mm",
+      "screen_interconnect": {
+        "status": "extension_selected_pending_sample_fit",
+        "glass_exit_yz_mm": [
+          -1.186,
+          18.625
+        ],
+        "J_LCD_center_xy_mm": [
+          0,
+          37
+        ],
+        "footprint_depth_mm": 4.4,
+        "native_tail_layout_mm": 13.7,
+        "min_planar_span_mm": 35.98,
+        "selected_by": "user",
+        "cable": "Kinghelm KH-FFC-A0.5-10P-120MM",
+        "cable_length_mm": 120,
+        "conductor_count": 10,
+        "pitch_mm": 0.5,
+        "contact_end_thickness_mm": 0.3,
+        "coupler_envelope_mm": [
+          16,
+          14,
+          3
+        ],
+        "coupler_geometry_source": "default",
+        "required_mapping": "Sharp panel pin n reaches J_LCD pin 11-n for 1..10. Verify all pairs end-to-end before power.",
+        "route_centerline_mm": 110.91,
+        "native_fold_start_mm": 0.9,
+        "native_fold_end_mm": 2.89,
+        "native_inside_bend_radius_mm": 0.54,
+        "extension_to_heatsink_mm": 0.223,
+        "extension_to_ic_envelope_mm": 1.347,
+        "prototype_check": "模型中的走线为长度与避让参考。成品座未取得机械图。试装时检查刚性补强段、每端插深、锁扣行程与整条软排的自然弧度。",
+        "nominal_native_tail_to_shell_mm": 1.52,
+        "nominal_coupler_to_glass_mm": 1.03,
+        "route": "延长线绕过 JP4 左端接入屏座。"
+      },
+      "baseboard_layer_count": 6,
+      "baseboard_thickness_mm": 1.0,
+      "pack_body_world_xyz_mm": [
+        66,
+        35,
+        10
+      ],
+      "mainboard_front_locating_xy_mm": [
+        [
+          -29,
+          28.95
+        ],
+        [
+          29,
+          28.95
+        ]
+      ],
+      "baseboard_bottom_z_mm": 3.32,
+      "baseboard_top_z_mm": 4.32,
+      "host_screws": "左右托条各有一处前孔定位柱及一颗后孔 M2.5×5。托条用四颗 M2×5 固定。",
+      "port_fit": {
+        "case_outer_y_mm": 57.5,
+        "native_data_face_y_mm": 57.5,
+        "peripheral_face_y_mm": 56.5,
+        "axis_pitch_z_mm": 7.4,
+        "upper_grip_xz_mm": [
+          15,
+          6.4
+        ],
+        "lower_grip_xz_mm": [
+          12.4,
+          6
+        ],
+        "status": "标称插头包胶尺寸；实物需核对。"
+      },
+      "whole_pack_to_baseboard_mm": 0.7,
+      "battery_connector_center_xy_mm": [
+        20,
+        -48.85
+      ],
+      "assembly_path": {
+        "baseboard_travel_xyz_mm": [
+          0,
+          0,
+          -24
+        ],
+        "host_sequential_travel_xyz_mm": [
+          [
+            0,
+            -5.85,
+            0
+          ],
+          [
+            0,
+            0,
+            -24
+          ]
+        ],
+        "mesh_tolerance_mm": 0.02,
+        "step_mm": 0.25,
+        "order": "断开外电、电池、排线，松开基板固定螺钉并向下拔下基板。卸下托条固定螺钉，将计算板连托条向机身前方移动至插座脱离后壁，再向下取出。"
+      },
+      "face_y_mm": 57.5,
+      "data_x_mm": 9,
+      "hdmi_x_mm": -20.1,
+      "peripheral_face_xyz_mm": [
+        9,
+        56.5,
+        6.05
+      ],
+      "board_capacitors_to_floor_nominal_mm": 0.294,
+      "status": "archived_lower_baseboard"
+    },
+    "zero3w_power_layout_envelope": {
+      "source": "default",
+      "case_xy_mm": [
+        76,
+        115
+      ],
+      "baseboard_xy_mm": [
+        71.1,
+        59.8
+      ],
+      "thickness_mm": 1,
+      "socket_and_mount_datums": "Preserve rear openings, 40-pin socket, and four baseboard mount centers."
+    },
+    "zero3w_upper_trial": {
+      "source": "default",
+      "units": "mm",
+      "design": "zero3w_upper_trial",
+      "pcb_z_mm": [
+        14.12,
+        15.12
+      ],
+      "compute_pcb_z_mm": [
+        2.19,
+        3.39
+      ],
+      "rear_port_datums": "external_ports",
+      "status": "两板固定件改为底盖承台、前立柱及两侧板间支架，板与接口按既定位置装配。计算板背面器件、焊脚及软排线待实物试配。",
+      "floor_outer_z_mm": -2.0,
+      "floor_inner_z_mm": 0.0,
+      "front_deck_height_from_floor_mm": 20.0,
+      "floor_skin_mm": 2.0,
+      "bare_compute_to_floor_mm": 2.19,
+      "rear_floor_screw_centers_xy_mm": [
+        [
+          -34.8,
+          49
+        ],
+        [
+          34.8,
+          49
+        ]
+      ],
+      "baseboard_mount_xy_mm": [
+        [
+          30,
+          2.5
+        ],
+        [
+          -32.2,
+          3.5
+        ],
+        [
+          -29,
+          46
+        ],
+        [
+          29,
+          46
+        ]
+      ],
+      "compute_hole_pitch_xy_mm": [
+        58,
+        23
+      ],
+      "mount_screws": {
+        "baseboard": {
+          "qty": 4,
+          "part": "ISO 7045 M2 × 4"
+        },
+        "compute_stack": {
+          "qty": 4,
+          "part": "ISO 7046 M2.5 × 10"
+        },
+        "enclosure_closure": {
+          "qty": 4,
+          "part": "ISO 7046 M2 × 6"
+        }
+      },
+      "screen_slot": {
+        "connector": "C5373447",
+        "world_z_mm": 16.37,
+        "socket_mouth_y_mm": 5.23,
+        "nominal_tip_y_mm": 7.93,
+        "insertion_depth_assumed_mm": 2.7
+      },
+      "withdrawal": {
+        "power": "断开电源、电池和所有跨壳线束、移开屏舱。",
+        "turn_axis": "X",
+        "pivot_mm": [
+          0,
+          57.5,
+          4.99
+        ],
+        "front_down_deg": 6.5,
+        "forward_during_turn_mm": 0.3,
+        "forward_after_turn_mm": 3.8,
+        "down_mm": 28
+      },
+      "rev_e_fit": {
+        "assembly": "zero3w_rev_e",
+        "revision": "b803eb0ec89985ecc52839248be471dd236d57bd80f407712009e7fbf2e28fa9",
+        "board_release": "cfc91f5d7b08ba0d1cfda197b6bed5d718e1fb42914f4ece97ea31c66864fcd2",
+        "mechanical_proxy": "原发布基材和全部装板器件，省略走线、过孔及焊盘三维实体。",
+        "speaker_retainer_extra_left_mm": 4,
+        "speaker_retainer_gap_mm": 0.8,
+        "speaker_foam_gap_mm": 0.3354,
+        "board_to_wall_mm": 0.2,
+        "board_withdrawal_to_upper_min_mm": 0.1158,
+        "mesh_tolerance_mm": 0.02,
+        "max_step_mm": 0.025,
+        "latch_test_stroke_mm": 1.5,
+        "latch_to_tail_mm": 0.03,
+        "latch_to_glass_mm": 2.1102,
+        "latch_to_retainer_mm": 5.5018,
+        "socket_model_overlap_mm3": 3.0525,
+        "scope": "滑锁试验行程无穿碰。插座固定部分简化为实心，和尾线重叠 1.85 mm。实物核对锁紧、扬声器线束和 USB-C 完全插合。"
+      },
+      "verified_mechanical_fit": {
+        "revision": "3df78cb03b755219f87b9f4322766da6558caa720c7aa88f6748e9f61805bebe",
+        "object_pairs_checked": 1035,
+        "interfering_pairs": 0,
+        "withdrawal_mesh_tolerance_mm": 0.02,
+        "withdrawal_step_mm": 0.25,
+        "withdrawal_to_speaker_min_mm": 0.2782,
+        "latch_open_stroke_mm": 1.5,
+        "latch_to_nearby_component_min_mm": 0.722,
+        "scope": "旧版装配与拆卸检查。新版移位器件的静态复核另列。"
+      },
+      "outline_area_mm2": 4076.59,
+      "inductor_clearance_check": {
+        "cad_revision": "3df78cb03b755219f87b9f4322766da6558caa720c7aa88f6748e9f61805bebe",
+        "mesh_tolerance_mm": 0.02,
+        "board_top_z_mm": 15.12,
+        "component_envelope_mm": {
+          "L_SYS": [
+            6.3,
+            5.7,
+            3.15
+          ],
+          "L_CHG": [
+            4.8,
+            4.8,
+            2.2
+          ]
+        },
+        "pcb_xy_mm": {
+          "L_SYS": [
+            18.5,
+            49.15
+          ],
+          "L_CHG": [
+            6.8,
+            45
+          ]
+        },
+        "minimum_to_case_screen_holder_and_fasteners_mm": {
+          "L_SYS": 3.0391,
+          "L_CHG": 7.4424
+        },
+        "scope": "静态包络与上壳、屏舱、压框及固定件；未测拆卸扫掠和实物公差。",
+        "withdrawal": {
+          "tested_against": [
+            "upper",
+            "speaker"
+          ],
+          "angle_step_deg": 0.25,
+          "translation_step_max_mm": 0.25,
+          "min_distance_mm": {
+            "L_SYS": 3.0391,
+            "L_CHG": 7.4989
+          },
+          "geometry": "两颗电感的保守长方体包络，屏舱已卸下；底盖及基板按既定拆卸轨迹移动。"
+        }
+      }
+    }
+  },
+  "gpio_review": {
+    "source_url": "https://drive.google.com/file/d/1layhtSvMpQo-z_iMJjNfNVvhPhObpsvW/view",
+    "screen_bus_candidate": "SPI3 MOSI P19 / CLK P23 / CS0 P24；COM 和 DISP 核对定时与上电状态。",
+    "audio": "厂家 V1.2 原理图 p18：I2S0 BCLK P12/PB5，LRCK P35/PB6，DIN0 P38/PB8，DOUT0 P40/PB7。",
+    "host_power": "基板通过现有 40 针排针的第 2、4 脚供应稳压 5 V，香橙派及其 USB 外设合计最多 2 A。",
+    "power_status": "P18 外电选择、P36 稳压轨良好、P37 充电状态，均由主机 3.3 V 上拉。P15 预留常开维护按键。"
+  },
+  "external_ports": {
+    "user_decision": "保留机身外形和后壁三个接口的功能，允许按上下板位置重排开孔及图标。香橙派置于下层，板载 USB-C 提供原生 DisplayPort 视频及 USB 数据，Mini HDMI 提供视频输出。上层基板的独立 USB-C 用于整机受电和电池充电。",
+    "integral_usb_a": false,
+    "integral_rj45": false,
+    "data": "板载数据口直连原生 DP 与 USB。",
+    "charge": "板载 USB-C 正上方，独立受电。",
+    "peripheral_current_budget_ma": 500,
+    "validation": "分别以两个插向测试板载数据口的原生 DisplayPort 外接显示、USB 外设和兼容扩展坞的显示与数据并用。独立电源接入时验证整机电压、电池净充电电流及低电冷启动，拔掉外电后验证电池接管。",
+    "implementation_status": "基板通过现有 40 针排针的第 2、4 脚供应稳压 5 V，香橙派及其 USB 外设合计最多 2 A。",
+    "rear_face_markings": {
+      "upper": "独立充电 USB-C 旁为闪电",
+      "lower": "原生 USB-C 旁为显示器和 USB，Mini HDMI 旁为显示器",
+      "relief_mm": 0.4,
+      "source": "default",
+      "position": {
+        "value": "从背面看，位于对应 USB-C 的左侧",
+        "source": "user"
+      }
+    },
+    "rear_charge": {
+      "source": "default",
+      "face_mm": [
+        -9,
+        56.49,
+        16.77
+      ],
+      "connector": "TYPE-C 16PIN 3MD(385)",
+      "rear_split_z_mm": 22.4,
+      "aperture_top_z_mm": 19.1,
+      "vertical_room_to_seam_mm": 3.3,
+      "drawing": "首韩 C2858270 第 1 页，推荐板厚 1.0–1.2 mm，3 A、20 V。",
+      "nominal_model": "供应商 STEP 口面中心高出板面 1.65 mm，口面在前排固定脚中心前方 2.60 mm。",
+      "previous_gct_clearance_mm": {
+        "metal_to_hood": 3.737,
+        "metal_to_white_body": 0.526
+      },
+      "rev_e_step_face_mm": [
+        -9,
+        56.5205,
+        16.6548
+      ],
+      "fit_verification": "Rev E 座壳到后壁 0.332 mm。按 12 × 6.5 mm 包胶、1.85 mm 肩距直插，上口包胶到后壁 0.871 mm，按名义座口复测为 0.84 mm。发布模型焊脚与基材局部重叠 0.065 mm，需实测装板高度和插合深度。"
+    },
+    "native_socket_faces_mm": {
+      "source": "default",
+      "usb_c": [
+        -9,
+        57.5,
+        4.99
+      ],
+      "mini_hdmi": [
+        20.1,
+        57.5,
+        4.99
+      ]
+    },
+    "coordinate_frame": "沿用机壳装配坐标；Z=0 为加深后的底盖内表面，底盖外表面 Z=-2.00 mm。"
+  },
+  "zero3w_side_expansion": {
+    "source": "default",
+    "basis": "上置基板 Rev E 侧口版布局。坐标与机壳的映射按原安装孔与后壁口面。",
+    "board_origin_mm": [
+      100,
+      73.1
+    ],
+    "placement_frame": "板框中心原点，右 +X、后 +Y，底层方向须用焊盘相对口面复核。",
+    "placement_candidates": [
+      {
+        "ref": "J_IO",
+        "x": -23.9,
+        "y": -7.25,
+        "rotation": 270,
+        "side": "bottom"
+      },
+      {
+        "ref": "J_GROVE",
+        "x": 28.25,
+        "y": -14.95,
+        "rotation": 90,
+        "side": "bottom"
+      },
+      {
+        "ref": "R_TP_SDA",
+        "x": -18.75,
+        "y": -10.75,
+        "rotation": 270,
+        "side": "top"
+      },
+      {
+        "ref": "R_TP_SCL",
+        "x": -20.55,
+        "y": -7.55,
+        "rotation": 270,
+        "side": "top"
+      },
+      {
+        "ref": "U_HAP",
+        "x": 12.55,
+        "y": -19.95,
+        "rotation": 270,
+        "side": "top"
+      },
+      {
+        "ref": "C_HAP",
+        "x": 16.1,
+        "y": -16.65,
+        "rotation": 0,
+        "side": "top"
+      },
+      {
+        "ref": "C_REG",
+        "x": 9,
+        "y": -16.65,
+        "rotation": 180,
+        "side": "top"
+      },
+      {
+        "ref": "J_HAP",
+        "x": 16,
+        "y": -23.55,
+        "rotation": 0,
+        "side": "top"
+      },
+      {
+        "ref": "U_IO",
+        "x": 4.05,
+        "y": -6.7,
+        "rotation": 0,
+        "side": "top"
+      },
+      {
+        "ref": "C_IO_OUT",
+        "x": 0.55,
+        "y": -6.65,
+        "rotation": 90,
+        "side": "top"
+      },
+      {
+        "ref": "C_IO_IN",
+        "x": 7.55,
+        "y": -6.65,
+        "rotation": 90,
+        "side": "top"
+      },
+      {
+        "ref": "R_IO_EN",
+        "x": 4.2,
+        "y": -3.55,
+        "rotation": 0,
+        "side": "top"
+      },
+      {
+        "ref": "R_G_SDA",
+        "x": -4.1,
+        "y": -7.3,
+        "rotation": 90,
+        "side": "top"
+      },
+      {
+        "ref": "R_G_SCL",
+        "x": -6.15,
+        "y": -7.3,
+        "rotation": 90,
+        "side": "top"
+      },
+      {
+        "ref": "U_MIC",
+        "x": -32,
+        "y": -14.59
+      },
+      {
+        "ref": "R_TP_RDY",
+        "x": -20.55,
+        "y": -4.35
+      }
+    ],
+    "openings": [
+      {
+        "face": "-x",
+        "ref": "J_IO",
+        "centre_mm": [
+          -38,
+          19.65,
+          11.62
+        ],
+        "clear_mm": [
+          12,
+          6.6
+        ],
+        "mating": "2.54 mm 2×4 socket, male jumpers"
+      },
+      {
+        "face": "+x",
+        "ref": "J_GROVE",
+        "centre_mm": [
+          38,
+          11.95,
+          11.52
+        ],
+        "clear_mm": [
+          12.8,
+          6.65
+        ],
+        "mating": "Grove HY2.0 4P"
+      }
+    ],
+    "motor": {
+      "ref": "click_motor",
+      "axis": "Z",
+      "center_xy_mm": [
+        29,
+        -16
+      ],
+      "max_thickness_budget_mm": 4,
+      "anchor_z_mm": 16,
+      "leads": "J_HAP.1 red / J_HAP.2 blue, below board, counterhold shell at disassembly"
+    },
+    "io_limits": "3.3 V，合计 100 mA 使用预算。无热插拔、过压或防反接保证。",
+    "model_limitations": "最终以侧口版装配模型为准。先核对两侧插座，再试装实际线束、声道密封件和电池。",
+    "mic_guide": "板底声孔 (−32,11.6,14.12) mm 与左壁拾音孔 (−38,11.6,12.78) mm 前后对齐。软导音件须避开 J_IO，检查密封。",
+    "mic_guide_board_bore_mm": 0.55
+  },
+  "zero2w_slim": {
+    "frame": "mm，中心原点，+Y 后壁，Z0 底盖外表面。只用于 Slim 试配。",
+    "assembly_mm": [
+      76,
+      115,
+      37.6742
+    ],
+    "platform_height_mm": 14,
+    "pi": {
+      "platform_ref": "raspberrypi/raspberry-pi-zero-2-w",
+      "mechanical": "product/references/rp-008358-ds.pdf",
+      "origin_xy": [
+        0,
+        40.6
+      ],
+      "outline": [
+        65,
+        30
+      ],
+      "mount_grid": [
+        58,
+        23
+      ],
+      "assumed_top_z": 5.65,
+      "assumed_thickness": 1.6,
+      "ports_x": {
+        "mini_hdmi": 20.1,
+        "usb_otg": -8.9,
+        "power_covered": -21.5
+      },
+      "need_sample": "板厚、孔径、原生插座凸出和高度、SD 卡座背高、SoC 与后舌间隙"
+    },
+    "pack": {
+      "probe_center": [
+        0,
+        -29.1,
+        6.07
+      ],
+      "evidence_rejected": "references/suppliers/c18723472/c18723472-datasheet.pdf pp.4–5",
+      "target_charge_limit_min_a": 0.6,
+      "item": "slim_pack",
+      "max_envelope_mm": [
+        63,
+        40,
+        7
+      ],
+      "minimum_continuous_discharge_a": 3,
+      "user_supplied": true,
+      "protected": true,
+      "capacity_target_mah": 2200,
+      "nominal_v": 3.7,
+      "charge_v": 4.2,
+      "adhesive_mm": [
+        12,
+        32,
+        0.6
+      ],
+      "adhesive_centers_x_mm": [
+        -18,
+        18
+      ],
+      "clearance_mm": {
+        "shell": 1.01,
+        "touch": 1.297,
+        "motor": 1.9024,
+        "ctrl": 2.6575
+      },
+      "check": "85315fc, maximum cuboid, CAD sweep tolerance 0.02 mm and step 0.05 mm. Harness and NTC illustrative. Recheck at maximum charged dimensions.",
+      "probe_insulation_mm": 0.15,
+      "probe_body_allowance_mm": [
+        2.4,
+        6,
+        4
+      ],
+      "probe_source": "https://www.semitec-global.com/uploads/2022/01/P12-13-AT-Thermistor.pdf Fig. 2, 6 mm longitudinal allowance",
+      "cable_od_assumed_mm": 1.55,
+      "exit": "towards +Y, 4.6 mm pitch about X0 at Z5.56",
+      "board_termination_xy": [
+        [
+          -2.3,
+          -3.45
+        ],
+        [
+          2.3,
+          -3.45
+        ]
+      ],
+      "sensor_clearance_shell_mm": 2.25,
+      "sensor_center_mm": [
+        -32.85,
+        -25.1,
+        5.02
+      ],
+      "sensor_pitch_mm": 2.54,
+      "sensor_lead_straight_mm": 6,
+      "sensor_wire_to_audio_socket_mm": 0.423
+    },
+    "carrier": {
+      "outline_xy": [
+        [
+          -33.5,
+          -6.5
+        ],
+        [
+          33.5,
+          -6.5
+        ],
+        [
+          33.5,
+          23.5
+        ],
+        [
+          26.1,
+          23.5
+        ],
+        [
+          26.1,
+          43.6
+        ],
+        [
+          12.6,
+          43.6
+        ],
+        [
+          12.6,
+          55.55
+        ],
+        [
+          -1.4,
+          55.55
+        ],
+        [
+          -1.4,
+          43.6
+        ],
+        [
+          -26.1,
+          43.6
+        ],
+        [
+          -26.1,
+          23.5
+        ],
+        [
+          -33.5,
+          23.5
+        ]
+      ],
+      "corner_radius": 1,
+      "z": [
+        10.12,
+        11.12
+      ],
+      "holes_xy": [
+        [
+          -19,
+          1.6
+        ],
+        [
+          19,
+          1.6
+        ],
+        [
+          -30,
+          20
+        ],
+        [
+          30,
+          20
+        ]
+      ],
+      "hole_diameter": 2.46,
+      "gpio_center": [
+        0,
+        29.1
+      ],
+      "gpio_pitch": 2.54,
+      "dc_step_origin": [
+        5.6,
+        54.1255,
+        10.06
+      ],
+      "dc_rotation_y": 180,
+      "dc_rear_y": 56.7255,
+      "grove_mouth": [
+        33.032,
+        8.8,
+        7.52
+      ],
+      "header_mouth": [
+        -35.7,
+        8.8,
+        7.62
+      ],
+      "screen_slot": [
+        0,
+        5.2,
+        12.37
+      ],
+      "tail_free_length": 11,
+      "tail_insert_assumption": 2.7,
+      "native_fold_inner_radius": 0.78,
+      "source": "zero2w_carrier installed XY = (pcb_x - 100,124.525 - pcb_y). Z 10.12 to 11.12 mm. Validate unmodelled bodies, leads and actual latches.",
+      "pcb_design_id": "zero2w_carrier",
+      "gpio_unpopulated": [
+        27,
+        28
+      ],
+      "touch_zif_origin_xy": [
+        -23.7,
+        -2.7
+      ],
+      "touch_clearance_shell_mm": 0.42,
+      "touch_relief_skin_mm": 0.45,
+      "touch_relief_note": "Closed latch only. Mesh tolerance 0.02 mm. Print face down and check local flex before assembly.",
+      "usb_c_plug_shoulder_clearance_mm": 0.1571,
+      "grove_plug_clearance_to_board_mm": 0.032,
+      "grove_plug_note": "10 × 5.8 rectangular gauge, 0.5 mm shoulder setback, validate actual latch. Mesh tolerance 0.02 mm.",
+      "speaker_socket_xy": [
+        -13.5,
+        -2.8
+      ],
+      "temperature_pads_xy": [
+        [
+          -9.6,
+          -3.9
+        ],
+        [
+          -6,
+          -3.9
+        ]
+      ],
+      "gpio_mount": "2x20 solder header without pins 27/28",
+      "copper_layers": 4,
+      "finished_thickness_mm": 1.0,
+      "shoulder_extension_mm": 8,
+      "extra_area_mm2": 305.6,
+      "rear_clearance_check": "复核板下主机元件、天线净区与散热，后部暂不加底面器件。"
+    },
+    "gpio_proposal": {
+      "physical_numbers": true,
+      "source": "https://raw.githubusercontent.com/raspberrypi/documentation/master/documentation/asciidoc/computers/raspberry-pi/images/GPIO-Pinout-Diagram-2.png",
+      "display_socket_1_10": [
+        "GND",
+        "GND",
+        "5V",
+        "5V",
+        "5V",
+        22,
+        16,
+        24,
+        19,
+        23
+      ],
+      "panel_pin_to_socket": "11-n",
+      "touch_socket_1_6": [
+        3,
+        5,
+        1,
+        6,
+        13,
+        11
+      ],
+      "audio": {
+        "BCLK": 12,
+        "WS": 35,
+        "MIC_IN": 38,
+        "AMP_OUT": 40
+      },
+      "left_1_8": [
+        "3V3_EXT",
+        "GND",
+        8,
+        10,
+        29,
+        31,
+        33,
+        32
+      ],
+      "right_software_i2c": {
+        "SCL": 7,
+        "SDA": 37
+      },
+      "reserved": [
+        21,
+        27,
+        28
+      ],
+      "status": "Pi 40-pin, physical numbers. SPI0 CE0 active high, software I2C on GPIO4 and GPIO26, UART TXD0/RXD0. Disable SPI0 CE1 to free BCM7 for KEY_N. Leave MISO unconnected.",
+      "battery_gauge": {
+        "ref": "U1",
+        "address": "0x36",
+        "SDA": 3,
+        "SCL": 5,
+        "alert": "Polled by host"
+      },
+      "status_inputs": {
+        "KEY_N": 26,
+        "CHG_STAT_N": 15,
+        "EXT_SELECTED": 18,
+        "SYS_PG": 36
+      }
+    },
+    "screen_retention": {
+      "glass_mm": 1.8,
+      "gap_mm": 2.16,
+      "pad_installed_each_mm": 0.18,
+      "retainer_mm": 1.3,
+      "tape_mm": 0.1,
+      "retainer_to_bolt_mm": 0.487,
+      "retainer_to_shell_mm": 0.5956,
+      "mesh_tolerance_mm": 0.02,
+      "tape_centers_x_mm": [
+        -35.92,
+        35.92
+      ]
+    }
   }
 }

@@ -1,0 +1,6 @@
+b=part("deck")
+c=part("carrier")
+seat=param("pad_height",.06)
+o=Pos(b.charge,c.dcy,b.low-seat)*Rot(0,180,0)*asset("design/zero2w_slim/source/assets/bbc2fffa2da5a089c0b081bc4628d274a0cbd3ac6f2fd7a6f36199c09c954f45.step")
+o.color=srgb("#a6a7a3")
+publish("dc",o,"首韩 16 针充电口",role="reference",material="steel")

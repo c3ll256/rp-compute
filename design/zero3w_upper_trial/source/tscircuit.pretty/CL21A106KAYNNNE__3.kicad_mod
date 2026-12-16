@@ -1,0 +1,216 @@
+(footprint "CL21A106KAYNNNE__3"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 0 -3 90)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "9775613c-ecaa-4209-b863-d1b1e99ee861")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "CL21A106KAYNNNE__3"
+		(at 0 3 90)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "f4c0a3c0-04c8-439c-949c-521e50af92e5")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 90)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "87d9e9f2-a8df-491a-acff-7376a3aa6341")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" "Capacitor"
+		(at 0 0 90)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "3dafd83b-d807-440f-ade6-8bf3db46e4f6")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Supplier Part Number" "C15850"
+		(at 0 0 90)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "464560e0-3be7-8b3f-3189-b59e272bdffd")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "MPN" "CL21A106KAYNNNE"
+		(at 0 0 90)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "2189ba30-6720-e330-1034-7f7078761df0")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -1.963598 -0.751205)
+		(end -1.918961 -0.858968)
+		(stroke
+			(width 0.1524)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "8fb7dba3-c4a5-475b-a65f-e04b47ab79c3")
+	)
+	(fp_line
+		(start -1.963598 0.751205)
+		(end -1.963598 -0.751205)
+		(stroke
+			(width 0.1524)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "36fd9d94-32e6-48a4-be37-05c7a3475f67")
+	)
+	(fp_line
+		(start -1.918961 -0.858968)
+		(end -1.811198 -0.903605)
+		(stroke
+			(width 0.1524)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "0a655d61-6de2-4ce6-bd53-7603ad0d395f")
+	)
+	(fp_line
+		(start -1.918961 0.858968)
+		(end -1.963598 0.751205)
+		(stroke
+			(width 0.1524)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "39053cfe-e7cb-4363-bd13-c98f0e0cbbc2")
+	)
+	(fp_line
+		(start -1.811198 0.903605)
+		(end -1.918961 0.858968)
+		(stroke
+			(width 0.1524)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "d92c5d0e-0a72-4d76-8b29-7bcb038817a6")
+	)
+	(fp_line
+		(start 1.811198 0.903605)
+		(end 1.918961 0.858968)
+		(stroke
+			(width 0.1524)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "83cf6d1b-647a-4c64-9731-dccc4853d2e0")
+	)
+	(fp_line
+		(start 1.918961 -0.858968)
+		(end 1.811198 -0.903605)
+		(stroke
+			(width 0.1524)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "cf2ead2b-bee8-41ef-a78a-153dc059b40d")
+	)
+	(fp_line
+		(start 1.918961 0.858968)
+		(end 1.963598 0.751205)
+		(stroke
+			(width 0.1524)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "97aeb3f9-6533-48a3-bd11-c91ce2c6aae3")
+	)
+	(fp_line
+		(start 1.963598 -0.751205)
+		(end 1.918961 -0.858968)
+		(stroke
+			(width 0.1524)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "d25778f0-fbf4-4faf-9de6-4faab5f2a921")
+	)
+	(fp_line
+		(start 1.963598 0.751205)
+		(end 1.963598 -0.751205)
+		(stroke
+			(width 0.1524)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "49c4cfe4-dc8b-4cb0-8b0b-8ee611ec9cd5")
+	)
+	(fp_poly
+		(pts
+			(xy -1.955 -0.925005) (xy 1.955 -0.925005) (xy 1.955 0.925005) (xy -1.955 0.925005) (xy -1.955 -0.925005)
+		)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "4a876a8c-420e-a90c-3995-e78c311d260c")
+	)
+	(pad "1" smd rect
+		(at -0.999998 0 90)
+		(size 1.35001 1.410005)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "01b64d16-11b4-a5aa-251f-986a388a8b2a")
+	)
+	(pad "2" smd rect
+		(at 0.999998 0 90)
+		(size 1.35001 1.410005)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "0bc1bba0-4632-8f1f-67d9-262215e4db63")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/3dmodels/zero3w_upper_trial.3dshapes/b87ab0c5465a48b3a1c9a6dac8d30bc5"
+		(offset
+			(xyz 0 0.0000127000000703 0.65)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

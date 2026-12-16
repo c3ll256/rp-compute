@@ -1,0 +1,232 @@
+(footprint "TYPE-C_16PIN_3MD_385"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 0 -3 180)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "aaee19c9-5b1b-4188-a2dd-c9662c688e1d")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "TYPE-C_16PIN_3MD_385"
+		(at 0 3 180)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "81eebf2b-0b65-4356-aca3-ac651a8dac6c")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 180)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "b8a64ebb-8dd4-4038-8a26-ec0e029fb732")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" "Integrated Circuit"
+		(at 0 0 180)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "850ef6ce-2d08-4b72-979e-21c363826b8b")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Supplier Part Number" "C2858270"
+		(at 0 0 180)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "6fed06e0-10ba-b35f-6e9d-9262120a27dd")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "MPN" "TYPE-C 16PIN 3MD(385)"
+		(at 0 0 180)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "0eb92a20-4aa8-c720-5bf5-47a002935660")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_rect
+		(start -4.82 -4.52)
+		(end 4.82 3.93)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "188dc0cd-3c99-4c2d-9adb-6880ae83430c")
+	)
+	(fp_rect
+		(start -4.47 -3.675)
+		(end 4.47 3.675)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "874581b2-08c0-4633-ab5f-e00a933e5830")
+	)
+	(pad "" np_thru_hole circle
+		(at -2.89 -2.575 180)
+		(size 0.65 0.65)
+		(drill 0.65)
+		(layers "*.Cu" "*.Mask")
+		(uuid "bd597ce3-0bbf-4dc1-afaa-5b210476f8be")
+	)
+	(pad "" np_thru_hole circle
+		(at 2.89 -2.575 180)
+		(size 0.65 0.65)
+		(drill 0.65)
+		(layers "*.Cu" "*.Mask")
+		(uuid "8acb5383-5411-48b6-8541-e3903efec4d7")
+	)
+	(pad "1" smd rect
+		(at -3.2 -3.69 180)
+		(size 0.6 1.15)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "28fb50da-0d74-8fba-0e12-31662998f286")
+	)
+	(pad "2" smd rect
+		(at -2.4 -3.65 180)
+		(size 0.6 1.15)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "0dd21760-5075-ecc1-5142-0f1e0d05f503")
+	)
+	(pad "3" smd rect
+		(at -1.75 -3.65 180)
+		(size 0.3 1.15)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "5bdf5c00-0268-a821-60b0-ac4241074f9d")
+	)
+	(pad "4" smd rect
+		(at -1.25 -3.65 180)
+		(size 0.3 1.15)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "7d0d8dc0-1ec5-899f-3f82-7a826235815d")
+	)
+	(pad "5" smd rect
+		(at -0.75 -3.65 180)
+		(size 0.3 1.15)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "78865ba0-1a3e-577f-4409-aca25dae4f3d")
+	)
+	(pad "6" smd rect
+		(at -0.25 -3.65 180)
+		(size 0.3 1.15)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "664b72a0-3b6c-893f-22db-7ae27edc80fd")
+	)
+	(pad "7" smd rect
+		(at 0.25 -3.65 180)
+		(size 0.3 1.15)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "6594a7e0-074c-a3bf-56fb-60624abc9b7d")
+	)
+	(pad "8" smd rect
+		(at 0.75 -3.65 180)
+		(size 0.3 1.15)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "2de541a2-3b5e-cde2-48d8-5a225651e662")
+	)
+	(pad "9" smd rect
+		(at 1.25 -3.65 180)
+		(size 0.3 1.15)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "41b32598-3439-9958-26c0-0d18194680d8")
+	)
+	(pad "10" smd rect
+		(at 1.75 -3.65 180)
+		(size 0.3 1.15)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "285155e0-7966-a5ff-1b1e-a1de43296243")
+	)
+	(pad "11" smd rect
+		(at 2.4 -3.65 180)
+		(size 0.6 1.15)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "3606d200-6bb1-29df-0d69-25be50dede63")
+	)
+	(pad "12" smd rect
+		(at 3.2 -3.69 180)
+		(size 0.6 1.15)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "3ede2540-1f69-dee1-7db1-e302240618dd")
+	)
+	(pad "13" thru_hole oval
+		(at -4.32 -3.075)
+		(size 1 2.1)
+		(drill oval 0.6 1.7)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "50802c80-0ebe-5edf-6dfc-ea3e32c48a63")
+	)
+	(pad "14" thru_hole oval
+		(at -4.32 1.075)
+		(size 1 1.8)
+		(drill oval 0.6 1.4)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "4466b284-00bc-5a3c-45df-66fc74fd8c44")
+	)
+	(pad "15" thru_hole oval
+		(at 4.32 -3.075)
+		(size 1 2.1)
+		(drill oval 0.6 1.7)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "173e7d1e-5c61-89de-5e7b-696219585ca2")
+	)
+	(pad "16" thru_hole oval
+		(at 4.32 1.075)
+		(size 1 1.8)
+		(drill oval 0.6 1.4)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "7722bb20-40c5-a01f-0752-04a24f69a963")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/3dmodels/zero3w_upper_trial.3dshapes/C2858270.step"
+		(offset
+			(xyz 0.0000000000000001 -1.075 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 180)
+		)
+	)
+)

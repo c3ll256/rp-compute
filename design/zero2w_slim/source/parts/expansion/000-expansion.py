@@ -1,0 +1,6 @@
+b=part("deck")
+c=part("carrier")
+offset=param("seat",.05)
+o=Pos(c.gr,b.io_y+.005,b.low+offset)*Rot(0,0,-90)*Rot(180,0,0)*asset("design/zero2w_slim/source/assets/eabdddb21e4f8e7312ce836d13a194eee175259b59956f326853185b04fad679.step")
+o.color=srgb("#d4c9b2")
+publish("grove",o,"四芯扩展插座",role="reference")

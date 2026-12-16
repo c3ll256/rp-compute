@@ -1,0 +1,7 @@
+s=part("bottom")
+edge=param("gauge_edge_radius",1.0)
+body=Pos(s.pack_x,s.pack_y,part("body").floor_top-s.pack_well+s.pad)*extrude(RectangleRounded(s.pack_l,s.pack_w,edge),s.pack_h)
+body=fillet(body.edges().group_by(Axis.Z)[-1],0.6)
+body=fillet(body.edges().group_by(Axis.Z)[0],0.6)
+body.color=srgb("#c2c6c2")
+publish("pack_gauge",body,"保护电池包外形量规",material="pla",role="reference")

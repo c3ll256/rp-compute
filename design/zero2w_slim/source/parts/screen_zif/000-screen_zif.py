@@ -1,0 +1,6 @@
+b=part("deck")
+c=part("carrier")
+offset=param("midplane",1)
+o=Pos(0,c.lz,b.pcb_z+offset)*asset("design/zero2w_slim/source/assets/504b9584227db6e9942faceadb3f6e21c08d76d2b1e142ccfa9dea79109cca87.step")
+o.color=srgb("#e4dac5")
+publish("zif",o,"十芯屏座 闭锁状态",role="reference")

@@ -1,0 +1,8 @@
+v=part("visor")
+g=part("lcd")
+w=param("foam_outer",62.35)
+f=Pos(0,-1.18)*RectangleRounded(w,40.5,2)-RectangleRounded(59.95,36.4,.6)
+f-=Pos(0,-22)*Rectangle(16,9)
+rear_pad=v.facepose*Pos(0,0,-v.lip-2*g.gap-g.t)*extrude(f,g.gap)
+rear_pad.color=srgb("#383736")
+publish("rear_pad",rear_pad,"屏背泡棉垫",role="reference",material="rubber")

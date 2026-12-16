@@ -1,0 +1,304 @@
+(footprint
+  "HLE-104-02-G-DV"
+  (version 20240108)
+  (generator pcbnew)
+  (generator_version "8.0")
+  (layer F.Cu)
+  (at 0 0 0)
+  (descr "")
+  (tags "")
+  (attr smd)
+  (embedded_fonts no)
+  (property "Reference" "REF**"
+    (at 0 -4.17 0)
+    (layer F.SilkS)
+    (uuid 4a0d4e7e-3da4-cc9e-313c-4abe24d3c8de)
+    (effects
+      (font
+        (size 1.27 1.27)
+        (thickness 0.15)
+      )
+    )
+  )
+  (property "Value" "Val**"
+    (at 0 4.169999999999998 0)
+    (layer F.Fab)
+    (uuid 7643c232-13db-c012-4e8c-420e4f0bbbd2)
+    (effects
+      (font
+        (size 1.27 1.27)
+        (thickness 0.15)
+      )
+    )
+  )
+  (property "Datasheet" ""
+    (at 0 0 0)
+    (layer F.Fab)
+    (hide yes)
+    (uuid 4f1727aa-42ae-a5ca-3646-23ea29dda20a)
+    (effects
+      (font
+        (size 1.27 1.27)
+        (thickness 0.15)
+      )
+    )
+  )
+  (property "Description" ""
+    (at 0 0 0)
+    (layer F.Fab)
+    (hide yes)
+    (uuid 641b88dc-3034-04e4-3b7c-6d5c58d32064)
+    (effects
+      (font
+        (size 1.27 1.27)
+        (thickness 0.15)
+      )
+    )
+  )
+  (fp_line
+    (start -5.19 -2.6500000000000004)
+    (end -5.19 2.6499999999999986)
+    (stroke
+      (width 0.15)
+      (type default)
+    )
+    (layer F.SilkS)
+  )
+  (fp_line
+    (start -5.19 2.6499999999999986)
+    (end -4.705 2.6499999999999986)
+    (stroke
+      (width 0.15)
+      (type default)
+    )
+    (layer F.SilkS)
+  )
+  (fp_line
+    (start -4.705 -3.67)
+    (end -4.705 -2.6500000000000004)
+    (stroke
+      (width 0.15)
+      (type default)
+    )
+    (layer F.SilkS)
+  )
+  (fp_line
+    (start -4.705 -2.6500000000000004)
+    (end -5.19 -2.6500000000000004)
+    (stroke
+      (width 0.15)
+      (type default)
+    )
+    (layer F.SilkS)
+  )
+  (fp_line
+    (start -2.915 -2.6500000000000004)
+    (end -2.165 -2.6500000000000004)
+    (stroke
+      (width 0.15)
+      (type default)
+    )
+    (layer F.SilkS)
+  )
+  (fp_line
+    (start -2.915 2.6499999999999986)
+    (end -2.165 2.6499999999999986)
+    (stroke
+      (width 0.15)
+      (type default)
+    )
+    (layer F.SilkS)
+  )
+  (fp_line
+    (start -0.375 -2.6500000000000004)
+    (end 0.375 -2.6500000000000004)
+    (stroke
+      (width 0.15)
+      (type default)
+    )
+    (layer F.SilkS)
+  )
+  (fp_line
+    (start -0.375 2.6499999999999986)
+    (end 0.375 2.6499999999999986)
+    (stroke
+      (width 0.15)
+      (type default)
+    )
+    (layer F.SilkS)
+  )
+  (fp_line
+    (start 2.165 -2.6500000000000004)
+    (end 2.915 -2.6500000000000004)
+    (stroke
+      (width 0.15)
+      (type default)
+    )
+    (layer F.SilkS)
+  )
+  (fp_line
+    (start 2.165 2.6499999999999986)
+    (end 2.915 2.6499999999999986)
+    (stroke
+      (width 0.15)
+      (type default)
+    )
+    (layer F.SilkS)
+  )
+  (fp_line
+    (start 4.705 -2.6500000000000004)
+    (end 5.19 -2.6500000000000004)
+    (stroke
+      (width 0.15)
+      (type default)
+    )
+    (layer F.SilkS)
+  )
+  (fp_line
+    (start 5.19 -2.6500000000000004)
+    (end 5.19 2.6499999999999986)
+    (stroke
+      (width 0.15)
+      (type default)
+    )
+    (layer F.SilkS)
+  )
+  (fp_line
+    (start 5.19 2.6499999999999986)
+    (end 4.705 2.6499999999999986)
+    (stroke
+      (width 0.15)
+      (type default)
+    )
+    (layer F.SilkS)
+  )
+  (fp_line
+    (start -5.08 -2.539999999999999)
+    (end 5.08 -2.539999999999999)
+    (stroke
+      (width 0.1)
+      (type default)
+    )
+    (layer F.Fab)
+  )
+  (fp_line
+    (start -5.08 2.539999999999999)
+    (end -5.08 -2.539999999999999)
+    (stroke
+      (width 0.1)
+      (type default)
+    )
+    (layer F.Fab)
+  )
+  (fp_line
+    (start -4.31 -2.539999999999999)
+    (end -3.81 -1.8328930000000003)
+    (stroke
+      (width 0.1)
+      (type default)
+    )
+    (layer F.Fab)
+  )
+  (fp_line
+    (start -3.81 -1.8328930000000003)
+    (end -3.31 -2.539999999999999)
+    (stroke
+      (width 0.1)
+      (type default)
+    )
+    (layer F.Fab)
+  )
+  (fp_line
+    (start 5.08 -2.539999999999999)
+    (end 5.08 2.539999999999999)
+    (stroke
+      (width 0.1)
+      (type default)
+    )
+    (layer F.Fab)
+  )
+  (fp_line
+    (start 5.08 2.539999999999999)
+    (end -5.08 2.539999999999999)
+    (stroke
+      (width 0.1)
+      (type default)
+    )
+    (layer F.Fab)
+  )
+  (fp_poly
+    (pts
+      (xy -5.58 -4.17)
+      (xy 5.58 -4.17)
+      (xy 5.58 4.170000000000002)
+      (xy -5.58 4.170000000000002)
+      (xy -5.58 -4.17)
+    )
+    (layer F.CrtYd)
+    (stroke
+      (width 0.05)
+      (type default)
+    )
+    (fill no)
+    (uuid 49fa15e0-42ae-f8a1-30a7-f8de5c0115a3)
+  )
+  (pad "1" smd rect
+    (at -3.81 -2.5250000000000004 0)
+    (size 1.27 2.29)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (uuid 7fd71060-52b3-4701-258f-7da207944bbd)
+  )
+  (pad "2" smd rect
+    (at -3.81 2.5249999999999986 0)
+    (size 1.27 2.29)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (uuid 06aeaa40-33d2-739f-60f6-3cfe71e5f9a3)
+  )
+  (pad "3" smd rect
+    (at -1.27 -2.5250000000000004 0)
+    (size 1.27 2.29)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (uuid 72cb9b20-45a7-d1c1-1884-0862149fc0fd)
+  )
+  (pad "4" smd rect
+    (at -1.27 2.5249999999999986 0)
+    (size 1.27 2.29)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (uuid 13ba1f80-40dd-e8df-6e01-b23e64da8463)
+  )
+  (pad "5" smd rect
+    (at 1.27 -2.5250000000000004 0)
+    (size 1.27 2.29)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (uuid 65c025e0-389c-5c81-0b78-932221ab363d)
+  )
+  (pad "6" smd rect
+    (at 1.27 2.5249999999999986 0)
+    (size 1.27 2.29)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (uuid 20c594c0-4de9-5e1f-7b0d-277e57cf0f23)
+  )
+  (pad "7" smd rect
+    (at 3.81 -2.5250000000000004 0)
+    (size 1.27 2.29)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (uuid 58b4b0a0-2b90-e741-0192-e21e2eb6ab7d)
+  )
+  (pad "8" smd rect
+    (at 3.81 2.5249999999999986 0)
+    (size 1.27 2.29)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (uuid 2dd10a00-5af4-d35f-77e7-63424ac399e3)
+  )
+  (model "../../3dmodels/tscircuit.3dshapes/hle-104-02-g-dv-drawing-reference.step"
+    (offset
+      (xyz 0 0 0)
+    )
+    (scale
+      (xyz 1 1 1)
+    )
+    (rotate
+      (xyz 0 0 0)
+    )
+  )
+)

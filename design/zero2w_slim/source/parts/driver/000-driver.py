@@ -1,0 +1,7 @@
+b=part("deck")
+h=param("height",11)
+w=param("width",15)
+t=param("depth",2.5)
+s=Pos(b.spkx,-53.85,7)*Box(w,t,h)
+s.color=srgb("#272a2d")
+publish("speaker",s,"前置扬声器包络",role="reference")

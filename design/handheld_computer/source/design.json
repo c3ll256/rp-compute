@@ -235,7 +235,7 @@
           "target": "ordered_board_dnp",
           "order": 0,
           "path": "design/handheld_computer/source/parts/ordered_board_dnp/000-ordered_board_dnp.py",
-          "sha256": "bce178a2e34bdc329372e86432b71c85117426a4f8bc5e04aa7a4461d46c27ca"
+          "sha256": "5b50e13b95f1598441962a3aeb335eaeca3a6fcfbc363b6c7dbbe44f6859d399"
         }
       ],
       "dependencies": []
@@ -601,7 +601,7 @@
       "material": "pla",
       "role": "part",
       "kind": "generated",
-      "shapeHash": "3b2a6ac3ebf2c00fbf9d49ef43b45c3d6d336067d8920b6abcdca635fbd52749",
+      "shapeHash": "2828080250cc1d9de85adccfe333af19952f45f54cb5a9443686ce20d29c0dc0",
       "transform": {
         "positionMm": [
           0,
@@ -628,7 +628,7 @@
       "label": "Rear brand paint",
       "role": "reference",
       "kind": "generated",
-      "shapeHash": "c4b9ffce82fe70df517ae9ed70b4b4d4903b825aeaf3fdee399738a8764e7d64",
+      "shapeHash": "c645be1cafa60ebc063673cff0493d7027e47c9ec3a05e0ccb3aa6b4bb812962",
       "transform": {
         "positionMm": [
           0,
@@ -1377,7 +1377,7 @@
       "label": "Single populated display, touch and audio board",
       "role": "reference",
       "kind": "generated",
-      "shapeHash": "c02a3c255b6300db187fde830b29de178999c5f515f6dde10de0e586fbac4e92",
+      "shapeHash": "49181e3bf1255e31f52641fb89966ece96aa92d219e4238a0459cedc77cb3130",
       "transform": {
         "positionMm": [
           -100,
@@ -1461,6 +1461,17 @@
         "sourcePath": "manufacturing/pi_baseboard_lite/releases/6d55045e23f2a47891f3c201e65706b24b49aaa16ed987ab99bb53cbfe7cf693/package/assembly.step",
         "declaredSha256": "f4d1106e00ef9053f18fdde994fa0399b11c6b7e574b0a45fb63718ecb94f9ea"
       }
+    },
+    {
+      "id": "rounded_board_asset",
+      "kind": "step",
+      "path": "design/handheld_computer/source/assets/d39613741dcd5c0389d144fefb897a2351ebde98f8ef543b3eb26b5d7ae4ce50.step",
+      "sha256": "d39613741dcd5c0389d144fefb897a2351ebde98f8ef543b3eb26b5d7ae4ce50",
+      "label": "R3 rounded single baseboard",
+      "provenance": {
+        "sourcePath": "manufacturing/pi_baseboard_lite/releases/a649c479307f18267e1afead0d098ff7d0b81c76b78330cea1f79824e3e231a3/package/assembly.step",
+        "declaredSha256": "d39613741dcd5c0389d144fefb897a2351ebde98f8ef543b3eb26b5d7ae4ce50"
+      }
     }
   ],
   "fits": [
@@ -1479,7 +1490,7 @@
       "b": "pi_baseboard_lite"
     }
   ],
-  "updatedAt": "2026-11-23T21:16:27.439Z",
+  "updatedAt": "2026-11-24T07:49:06.912Z",
   "parameters": {
     "shell": {
       "case_width": 76,

@@ -1,0 +1,8 @@
+b=part("deck")
+depth=param("mesh",.2)
+m=Pos(b.spkx,-b.d/2+b.wall+depth/2,7.75)*Box(14,depth,8)
+m.color=srgb("#333634")
+publish("sound_mesh",m,"前声孔防尘网",role="reference")
+seal=Pos(b.spkx,-55.35,7.3)*(Box(14.8,.5,9.8)-Box(12,.8,7.5))
+seal.color=srgb("#393736")
+publish("gasket",seal,"扬声器密封垫",role="reference",material="rubber")

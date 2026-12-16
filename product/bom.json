@@ -2,95 +2,77 @@
   "schema_version": 1,
   "status": "ready",
   "bom_ready": true,
-  "requirements_digest": "7e65ea2e17667ada4903642f3da4fe6efe6799d152318550640a33cb9a7a654e",
+  "requirements_digest": "a06bc3df63ad05c7236094321a478c422d9b78b5f0a40852607cd489e1b2e93a",
   "items": [
     {
-      "id": "compute",
-      "role": "linux_compute_board",
-      "name": "Raspberry Pi 4 Model B — 4GB default",
-      "quantity": 1,
-      "supplier": "Customer supplied — BYOP",
-      "manufacturer": "Raspberry Pi",
-      "part_number": "Raspberry Pi 4 Model B 4GB",
-      "mpn": "Raspberry Pi 4 Model B 4GB",
-      "stock": null,
+      "id": "slim_pack",
+      "role": "battery",
+      "name": "自备 1S 带保护软包锂电池，约 2200 mAh",
       "source": "user",
-      "product_url": "https://www.raspberrypi.com/products/raspberry-pi-4-model-b/",
-      "datasheet_url": "https://pip-assets.raspberrypi.com/categories/545-raspberry-pi-4-model-b/documents/RP-008344-DS-5-raspberry-pi-4-product-brief.pdf",
+      "quantity": 1,
+      "include_in_procurement_totals": false,
+      "selection_reason": "整包含保护板及包材不超过 63 × 40 × 7 mm，持续放电 ≥3 A。按 4.20 V 满充且允许 ≥0.60 A 充电设计。排除最大持续放电仅 0.75 A 的 FLY.553759.1500。",
+      "procurement_status": "external_procurement_required",
+      "supplier": "用户自备",
+      "part_number": "1S 3.7 V 2200 mAh PCM 63x40x7 max 3A",
+      "assembly": {
+        "population": "not_mounted",
+        "method": "not_assembled"
+      },
+      "part_identity": "067f21c5933f3c73"
+    },
+    {
+      "id": "slim_compute",
+      "role": "linux_compute_board",
+      "name": "Raspberry Pi Zero 2 W",
+      "manufacturer": "Raspberry Pi",
+      "part_number": "SC1176",
+      "source": "user",
+      "quantity": 1,
+      "include_in_procurement_totals": false,
+      "selection_reason": "Slim 独立使用无预焊排针版。与原版分开采购，低位互连，禁止与原版排母直接互插。",
+      "product_url": "https://www.raspberrypi.com/products/raspberry-pi-zero-2-w/",
+      "platform_ref": "raspberrypi/raspberry-pi-zero-2-w",
+      "mechanical_evidence": {
+        "drawing": "product/references/rp-008358-ds.pdf",
+        "xy_mm": [
+          65,
+          30
+        ],
+        "vendor_z_specified": false
+      },
+      "supplier": "Raspberry Pi",
       "procurement_status": "external_procurement_required",
       "assembly": {
         "population": "not_mounted",
         "method": "not_assembled"
       },
-      "required_user_evidence": [],
-      "selection_status": "selected_board_and_default_ram",
-      "model_requirement": {
-        "value": "Raspberry Pi 4 Model B",
-        "source": "user"
-      },
-      "ram_gb": {
-        "value": 4,
-        "source": "default"
-      },
-      "description": "Complete Raspberry Pi 4 Model B, 4GB LPDDR4 variant. Official product brief p3: BCM2711 quad-core Cortex-A72, two USB 2.0 and two USB 3.0 ports, 40-pin GPIO, microSD storage, USB-C 5V supply minimum 3A subject to p5 footnote. 3A is supply sizing, not measured consumption. Customer-supplied SBC docks through40-pin GPIO and is mechanically supported; not CM or a soldered component. Baseboard supplies regulated5V through header power contacts; no internalUSB-C cable.",
-      "selection_reason": "User-supplied Pi4B,4GB remains default reference. Quantity1 is the assembled reference, not a board to buy with product kit. Baseboard mates viaGPIO; board revision/other models not yet qualified. User requests simple mount and enclosure access to native ports; no addedbaseboardUSB-A. User installation should not require soldering or individual GPIO jumpers. UsernowselectsPiUSB-Ccovered/interlockedwhiledocked;baseboardinputonly. Othernativeportsremainaccessible. Pi4B reference now placed with USB/RJ45 rear and micro-HDMI/AV right. Openings derive from imported board geometry; retention, actual plugs, GPIO stack and production fit remain unverified. No front ports. 替代主板评估预算为人民币200元，仅约束后续低成本候选，不代表已更换当前Pi4B参考装配；候选须核实现货版本和价格后再选择。",
-      "supply_risk": "Supplier query returned unrelated passive/diode/crystal rows; all rejected. No stock, price, reseller SKU or board-revision claim. Procurement availability is advisory; thermal and power integration remain unresolved.",
-      "board_model_reference": {
-        "id": "raspberry_pi_4_model_b",
-        "provider": "step.parts",
-        "source_version": "c6113328a5695b976a010a203a90fe86191769bf",
-        "source_url": "https://www.step.parts/parts/raspberry_pi_4_model_b",
-        "sha256": "1906d615405ba20aaaf5b4bdcd41f19fe49b8e82a87ab1387e0f1d1abfe6bbbe",
-        "status": "downloaded checksum verified and imported into Workbench as pi4b; RAM not mechanically distinguished",
-        "license": "not returned by provider; do not infer the license of the different FreeCAD seed asset",
-        "asset_note": "Bundled exact FreeCAD STEP missing at installation; exact-model fallback, not a Pi5/Pico substitution."
-      },
-      "part_identity": "1ee97ce502b5d33b",
-      "supply_model": "customer_supplied_reference_board",
-      "included_in_product_kit": false,
-      "include_in_procurement_totals": false,
-      "requirements_review": "Selected for active pi_baseboard_lite; no charging/battery/Pi-power electronics.",
-      "platform_ref": "raspberrypi/raspberry-pi-4-model-b",
-      "replacement_evaluation": {
-        "budget_cny": {
-          "value": 200,
-          "source": "user"
-        },
-        "budget_scope": "Replacement compute board only; screen, custom baseboard and enclosure excluded.",
-        "status": "candidate_evaluation_only_existing_assembly_not_replaced",
-        "candidate": "Orange Pi Zero 3W",
-        "price_evidence_status": "Current domestic in-stock variant at <=200 CNY not verified. Launch prices do not prove current availability.",
-        "implementation_notes": "Retain Linux terminal and Sharp display functionality. GPIO/SPI software, startup pin states, board power, mounting and port openings require qualification before replacement."
-      }
+      "part_identity": "c4da78babf65c09e"
     },
     {
       "id": "display",
       "role": "display",
       "name": "LS027B7DH01",
       "quantity": 1,
-      "supplier": "LCSC",
+      "supplier": "独立外购或已有样品",
       "manufacturer": "SHARP",
       "part_number": "LS027B7DH01",
       "mpn": "LS027B7DH01",
-      "stock": 0,
+      "stock": null,
       "source": "user",
       "procurement_status": "external_procurement_required",
-      "lcsc_code": "C17492463",
-      "jlc_smt_library": "extended",
       "product_url": "https://item.szlcsc.com/18621659.html",
       "unit_price_cny": 114.58,
       "assembly": {
         "population": "not_mounted",
         "method": "not_assembled"
       },
-      "part_identity": "3f2bc5eddcf211cc",
       "datasheet_url": "https://media.digikey.com/pdf/Data%20Sheets/Sharp%20PDFs/LS027B7DH01.pdf",
       "observed_date": "2026-09-20",
       "required_user_evidence": [],
       "supply_risk": "No exact Basic candidate evidenced; Extended lookup retained. Prototype manual/reflow assembly, not a verified JLC placement BOM.",
-      "requirements_review": "Selected for active pi_baseboard_lite; no charging/battery/Pi-power electronics.",
       "selection_reason": "Primary LS027B7DH01 retained; user accepts LS027B7DH01A as a one-for-one alternative, not an additional panel. Total fitted quantity is1. One-piece housing has a rear-loading63.4x43.42mm negative pocket,0.3mm nominal clearance per side and1.77mm active-area offset. Optical opening59.4x35.88mm. 25deg screen slope selected to raise the rear per user green sketch; measured screen thickness1.8mm replaces nominal1.64mm in this sample fit; front rise approximately1.67mm. Manufacturer drawing defines nominal glass; no exact panel STEP. Physical pressure and fit need testing.",
-      "mechanical_integration": "Measured1.8mm glass and two0.2mm foam sheets, each installed0.18mm by default, closed gap2.16mm. Screen25deg, frame center world(0,18.735247,39.759503), front rise1.67mm.2mm retainer base,1.38mm pressure rail,1.5mm front tongue bearing on1.2mm floors, two rear M2.5x4 at(±20,22.65). Dark band4.5mm and orange band3.3mm remain equal. Existing main shell, fixed PCB/socket and mount axes unchanged. Actual foam pressure, print fit and native-tail seating need trial.",
+      "mechanical_integration": "Slim 25° 屏舱，玻璃 1.8 mm。前后 0.2 mm 泡棉装后各 0.18 mm。背压框两侧 0.1 mm 粘贴层，间距合计 2.16 mm。原生短排线先折回，合盖前确认插接锁扣。",
       "assembly_dimension_assumption": {
         "value": 13.7,
         "source": "default",
@@ -107,962 +89,241 @@
       "approved_alternative_ids": [
         "display_alt_ls027b7dh01a"
       ],
-      "prototype_verification": "Prototype required: native-tail reach/bend and contact orientation; full insertion and latch retention in C5373447; glass clamping and pad pressure; all rows/text, COM inversion and controlled power sequencing; actual viewing-angle/readability. No physical or electrical qualification is claimed from datasheet matching."
+      "prototype_verification": "Prototype required: native-tail reach/bend and contact orientation; full insertion and latch retention in C5373447; glass clamping and pad pressure; all rows/text, COM inversion and controlled power sequencing; actual viewing-angle/readability. No physical or electrical qualification is claimed from datasheet matching.",
+      "stock_checked_at": "2026-12-12",
+      "include_in_procurement_totals": false,
+      "reference_lcsc": "C17492463",
+      "part_identity": "b1980b7d6dc8d76a"
     },
     {
-      "id": "display_fpc",
-      "role": "display_fpc",
-      "name": "0.5-10P CTSJ-H2.0 119",
+      "id": "touch_sensor",
+      "role": "touch_sensor",
+      "name": "TPS43-201A-S",
       "quantity": 1,
-      "supplier": "LCSC / 嘉立创",
-      "manufacturer": "SHOU HAN(首韩)",
-      "part_number": "0.5-10P CTSJ-H2.0 119",
-      "mpn": "0.5-10P CTSJ-H2.0 119",
       "source": "default",
-      "lcsc_code": "C5373447",
-      "jlc_smt_library": "extended",
-      "procurement_status": "catalog_verified",
-      "stock": 1835,
-      "unit_price_cny": 0.547,
-      "product_url": "https://item.szlcsc.com/6227364.html",
-      "image_url": "https://alimg.szlcsc.com/upload/public/product/source/20230314/2CC6B96CFDF7B9A004D6A4B5EFB475EE.jpg",
-      "datasheet_url": "https://atta.szlcsc.com//upload/public/pdf/source/20230321/8BA0DE4D38BE66CF3C031935900E1E28.pdf",
-      "datasheet_path": "references/suppliers/c5373447/c5373447-datasheet.pdf",
-      "package": "SMD,P=0.5mm,卧贴",
-      "footprint": "jlcpcb:C5373447",
+      "selection_reason": "成品二维 I²C 触控板，六针 ZIF。用模块自带胶贴在暖白上壳内侧，器件面朝内。",
+      "mpn": "TPS43-201A-S",
+      "part_number": "TPS43-201A-S",
+      "manufacturer": "Azoteq",
+      "supplier": "独立外购或已有样品",
+      "product_url": "https://item.szlcsc.com/8039974.html",
+      "datasheet_url": "https://www.azoteq.com/images/stories/pdf/proxsense_i2c_trackpad_datasheet.pdf",
+      "datasheet_path": "product/references/azoteq-tps43-v1.06.pdf",
+      "stock": null,
+      "procurement_status": "external_procurement_required",
       "assembly": {
-        "population": "mounted",
-        "method": "jlc_smt",
-        "side": "top",
-        "jlc_smt_verified": true,
-        "verification_evidence": "design/pi_baseboard_lite/jlc-assembly-review.json",
-        "risk_class": "mechanical_smt",
-        "jlc_smt_rotation": 0
+        "population": "not_mounted",
+        "method": "not_assembled"
       },
-      "designators": [
-        "J_LCD"
-      ],
-      "physical_interface": {
-        "kind": "fpc_connector",
-        "pin_count": 10,
-        "pitch_mm": 0.5,
-        "cable_thickness_mm": 0.3,
-        "closed_height_mm": 2,
-        "cable_contacts_face_when_mounted_on_top": "away_from_pcb",
-        "pin1_position": "Supplier native top view, opening -Y: left end of signal row.",
-        "evidence_refs": [
-          "references/suppliers/c5373447/c5373447-datasheet.pdf p1",
-          "product/references/fpc-candidates/C5373447-easyeda.json",
-          "design/pi_baseboard_lite/fpc-connector-comparison.json"
+      "cad_relevance": {
+        "object_id": "tps43",
+        "model": "Oriented maximum stack: reserve full height over populated side, with only the far bare 9 mm strip at laminate and adhesive height (1.25 mm). Derived from Azoteq v1.06 figs 1.1 and 2.1–2.2, confirm on purchased unit.",
+        "size_mm": [
+          43.5,
+          40.5,
+          2.233
         ]
       },
-      "selection_reason": "User delegated replacement. Exact top-contact 10P/0.5mm/0.3mm candidate with real bound STEP; recommended conductor>=3mm and stiffener>=4mm closest to native Sharp tail3.5/4mm. Focused JLC search returned no matching Basic candidate; Extended selected. New footprint and slide latch accepted through delegated selection. User requested JLC assembly on 2026-11-06; retain exact MPN and existing land pattern.",
-      "selection_status": "jlc_smt_local_review_passed_order_preview_pending",
-      "observed_date": "2026-10-02",
-      "required_user_evidence": [],
-      "supply_risk": "Live jlc-smt.com detail lookup hit a bot-check on 2026-11-06. Exact MPN, supplier code, package and JLC class verified through the official EasyEDA library; live order stock and price remain unverified. JLC upload placement preview must be reviewed before payment.",
-      "part_identity": "d36ea902ecb37a1b",
-      "catalog_evidence": {
-        "url": "https://easyeda.com/api/products/C5373447/components",
-        "path": "product/references/jlc-assembly/C5373447-easyeda.json",
-        "observed_date": "2026-11-06",
-        "manufacturer_part_number": "0.5-10P CTSJ-H2.0 119",
-        "jlc_part_class": "Extended Part",
-        "jlc_on_sale": 1,
-        "source": "JLCEDA/EasyEDA Official Library; https://lceda.cn/ ; https://easyeda.com/",
-        "live_stock_verified": false
-      }
+      "stock_checked_at": "2026-12-12",
+      "include_in_procurement_totals": false,
+      "reference_lcsc": "C7073363",
+      "part_identity": "554724d83d51add4"
     },
     {
-      "id": "ldo_3v3",
-      "role": "display_logic_and_module_3v3_regulators",
-      "name": "TLV75533PDBVR",
+      "id": "battery_ntc",
+      "role": "charger_temperature_probe",
+      "name": "103AT-2",
       "quantity": 1,
-      "supplier": "LCSC",
-      "manufacturer": "Texas Instruments",
-      "part_number": "TLV75533PDBVR",
-      "mpn": "TLV75533PDBVR",
-      "stock": 52278,
+      "supplier": "独立外购或已有样品",
+      "manufacturer": "Semitec",
+      "part_number": "103AT-2",
+      "mpn": "103AT-2",
+      "stock": null,
       "source": "default",
-      "procurement_status": "catalog_verified",
+      "procurement_status": "external_procurement_required",
       "assembly": {
-        "population": "mounted",
-        "method": "jlc_smt",
-        "side": "top",
-        "jlc_smt_verified": true,
-        "verification_evidence": "design/pi_baseboard_lite/jlc-assembly-review.json"
+        "population": "not_mounted",
+        "method": "manual"
       },
-      "lcsc_code": "C404027",
-      "unit_price_cny": 0.982,
-      "product_url": "https://item.szlcsc.com/391018.html",
-      "image_url": "https://alimg.szlcsc.com/upload/public/product/source/20230109/50C843B5EA4C4488BBA5D79AF7F2F72A.jpg",
-      "datasheet_url": "https://www.ti.com/cn/lit/ds/symlink/tlv755p.pdf",
-      "package": "SOT-23-5",
-      "jlc_smt_library": "extended",
+      "unit_price_cny": 1.0097,
+      "product_url": "https://item.szlcsc.com/6127580.html",
+      "evidence_refs": [
+        "references/suppliers/c2842775/c2842775-datasheet.pdf pp17–18"
+      ],
       "observed_date": "2026-09-20",
       "required_user_evidence": [],
-      "supply_risk": "Live jlc-smt.com detail lookup hit a bot-check on 2026-11-06. Exact MPN, supplier code, package and JLC class verified through the official EasyEDA library; live order stock and price remain unverified. JLC upload placement preview must be reviewed before payment.",
-      "part_identity": "f1fcb37b6ecdf118",
-      "selection_status": "jlc_smt_local_review_passed_order_preview_pending",
-      "requirements_review": "Selected for active pi_baseboard_lite; no charging/battery/Pi-power electronics.",
+      "supply_risk": "立创无现货。保持 103AT-2 曲线，外购探头贴合电池并手工接线。",
+      "selection_reason": "同一只 103AT-2 探头贴合电池外绝缘层，接入 BQ25303J 的 TS 输入。",
+      "selection_status": "selected_functional_role_implementation_validation_pending",
+      "requirements_review": "按实际保护包允许温度核对充电器 JEITA 门限。",
       "designators": [
-        "U_LCD_LDO"
+        "J_CHG_NTC probe"
       ],
-      "catalog_evidence": {
-        "url": "https://easyeda.com/api/products/C404027/components",
-        "path": "product/references/jlc-assembly/C404027-easyeda.json",
-        "observed_date": "2026-11-06",
-        "manufacturer_part_number": "TLV75533PDBVR",
-        "jlc_part_class": "Extended Part",
-        "jlc_on_sale": 1,
-        "source": "JLCEDA/EasyEDA Official Library; https://lceda.cn/ ; https://easyeda.com/",
-        "live_stock_verified": false
-      },
-      "selection_reason": " User requested JLC assembly on 2026-11-06; retain exact MPN and existing land pattern."
+      "stock_checked_at": "2026-12-12",
+      "include_in_procurement_totals": false,
+      "reference_lcsc": "C5346323",
+      "part_identity": "889bdd7091fe5695"
     },
     {
-      "id": "display_buffer",
-      "role": "five_display_signal_buffers",
-      "name": "SN74AHC125PWR",
-      "quantity": 2,
-      "supplier": "LCSC",
-      "manufacturer": "Texas Instruments",
-      "part_number": "SN74AHC125PWR",
-      "mpn": "SN74AHC125PWR",
-      "stock": 1930,
-      "source": "default",
-      "procurement_status": "catalog_verified",
-      "assembly": {
-        "population": "mounted",
-        "method": "jlc_smt",
-        "side": "top",
-        "jlc_smt_verified": true,
-        "verification_evidence": "design/pi_baseboard_lite/jlc-assembly-review.json"
-      },
-      "lcsc_code": "C54529",
-      "unit_price_cny": 2.263,
-      "product_url": "https://item.szlcsc.com/55547.html",
-      "image_url": "https://alimg.szlcsc.com/upload/public/product/source/20221230/3C47C84BAAF1B86135DBFE6FB98B5466.jpg",
-      "datasheet_url": "https://www.ti.com/cn/lit/ds/symlink/sn74ahc125.pdf",
-      "package": "TSSOP-14",
-      "jlc_smt_library": "extended",
-      "selection_reason": "AHC125 at local 3.3V, VOL<=0.1V at50uA versus DH01 VIL<=0.15V. Five buffered inputs; Pi GPIO12 controls COM, GPIO25 DISP. No large capacitive load on DISP. Verify waveform edges on prototype. User requested JLC assembly on 2026-11-06; retain exact MPN and existing land pattern.",
-      "observed_date": "2026-09-20",
-      "required_user_evidence": [],
-      "supply_risk": "Live jlc-smt.com detail lookup hit a bot-check on 2026-11-06. Exact MPN, supplier code, package and JLC class verified through the official EasyEDA library; live order stock and price remain unverified. JLC upload placement preview must be reviewed before payment.",
-      "part_identity": "92c508680dfac711",
-      "selection_status": "jlc_smt_local_review_passed_order_preview_pending",
-      "requirements_review": "Selected for active pi_baseboard_lite; no charging/battery/Pi-power electronics.",
-      "designators": [
-        "U_BUF1",
-        "U_BUF2"
-      ],
-      "catalog_evidence": {
-        "url": "https://easyeda.com/api/products/C54529/components",
-        "path": "product/references/jlc-assembly/C54529-easyeda.json",
-        "observed_date": "2026-11-06",
-        "manufacturer_part_number": "SN74AHC125PWR",
-        "jlc_part_class": "Extended Part",
-        "jlc_on_sale": 1,
-        "source": "JLCEDA/EasyEDA Official Library; https://lceda.cn/ ; https://easyeda.com/",
-        "live_stock_verified": false
-      }
-    },
-    {
-      "id": "gpio_dock",
-      "role": "gpio_dock",
-      "name": "20×2Pin 短排母，2.54mm，塑高8mm，脚长3.5mm",
+      "id": "speaker",
+      "role": "speaker",
+      "name": "HDK-151108ZA-6",
       "quantity": 1,
-      "designators": [
-        "J_PI"
-      ],
-      "supplier": "User supplied / generic connector selected by dimensions",
-      "source": "user",
-      "stock": null,
-      "procurement_status": "external_procurement_required",
-      "assembly": {
-        "population": "mounted",
-        "method": "through_hole",
-        "side": "bottom"
-      },
-      "selection_status": "selected_generic_through_hole_PCB_verified",
-      "required_user_evidence": [],
-      "supply_risk": "Generic user-purchased dimensions, not a certified manufacturer contact design. CAD uses current PCB nominal geometry atZ21.0, Pi/sink lifted1.3mm. GPIO nominal engagement3.885mm at official Pi tip datum. Native-tail seating remains a prototype check.",
-      "reference_image": "product/references/uploads/20261106T124430370Z-1-cleanshot-2026-11-06-at-20-39-37-2x.png",
-      "superseded_built_reference": {
-        "id": "gpio_dock",
-        "role": "gpio_dock",
-        "quantity": 1,
-        "designators": [
-          "J_PI"
-        ],
-        "source": "default",
-        "stock": 6,
-        "observed_date": "2026-09-30",
-        "assembly": {
-          "population": "mounted",
-          "method": "through_hole",
-          "side": "bottom"
-        },
-        "required_user_evidence": [],
-        "name": "ESQ-120-12-G-D",
-        "mpn": "ESQ-120-12-G-D",
-        "part_number": "ESQ-120-12-G-D",
-        "manufacturer": "SAMTEC",
-        "supplier": "LCSC / Samtec authorized distributor",
-        "procurement_status": "catalog_verified",
-        "product_url": "https://item.szlcsc.com/3883792.html",
-        "datasheet_url": "https://suddendocs.samtec.com/catalog_english/esq_th.pdf",
-        "package": "2x20 through-hole, 2.54mm pitch/row spacing",
-        "footprint": "jlcpcb:C3319198",
-        "description": "ESQ-120-12-G-D: installed housing height 11.05mm; 2.29mm square solder tails, insertion3.68..6.35mm.",
-        "selection_reason": "Retain the verified ESQ-120-12-G-D11.05mm socket and its physical pin mapping; J_PI moves fromX-13.5 to-18.5mm for the narrower enclosure. LCD and module datums remain fixed. Requires the new PCB.",
-        "supply_risk": "Retain exact ESQ-120-12-G-D bottom through-hole socket for separate soldering after top-side JLC SMT; footprint and geometry unchanged.",
-        "part_identity": "bdd6cd0fb7d72c2f",
-        "lcsc_code": "C3319198",
-        "datasheet_path": "references/suppliers/c3319198/c3319198-datasheet.pdf",
-        "jlc_smt_library": "extended",
-        "selection_status": "selected_for_interface_revision",
-        "unit_price_cny": 48.76
-      },
-      "part_number": "20×2Pin 短排母，2.54mm，塑高8mm，脚长3.5mm",
-      "footprint": "vendor:KiCad_PinSocket_2x20_P2.54mm_GenericH8",
-      "package": "2x20 through-hole,2.54mm mating grid",
-      "selection_reason": "User accepts selection from supplied specifications. Use the installed standard KiCad through-hole land pattern; drill1mm/pad1.7mm verified in the library. Row spacing2.54mm and0.64mm square tails are engineering defaults. No manufacturer SKU is invented. PCB uses a project copy of the published KiCad footprint with unrelated stock3D model stanza removed and a documented rigid translation of every2D feature to the body-centre origin; pad/row spacing, pad shape and numbering are unchanged. Nominal user-specification STEP comes from connector_fit_references; no copper is hand drawn.",
-      "cad_relevance": {
-        "body_mm": {
-          "value": [
-            51,
-            5,
-            8
-          ],
-          "source": "user"
-        },
-        "tail_length_mm": {
-          "value": 3.5,
-          "source": "user"
-        },
-        "mating_pitch_mm": {
-          "value": 2.54,
-          "source": "default"
-        },
-        "row_spacing_mm": {
-          "value": 2.54,
-          "source": "default"
-        },
-        "pin_cross_section_mm": {
-          "value": [
-            0.64,
-            0.64
-          ],
-          "source": "default"
-        },
-        "drill_mm": {
-          "value": 1,
-          "source": "research"
-        },
-        "pad_mm": {
-          "value": [
-            1.7,
-            1.7
-          ],
-          "source": "research"
-        },
-        "evidence": "design/pi_baseboard_lite/connector-specification.json"
-      },
-      "part_identity": "67d89e18034ccf90"
-    },
-    {
-      "id": "gpio_aux_limiter",
-      "role": "display_branch_current_limit",
-      "name": "TPS2553DBVR",
-      "quantity": 1,
-      "supplier": "LCSC / JLCPCB",
-      "manufacturer": "Texas Instruments",
-      "mpn": "TPS2553DBVR",
-      "part_number": "TPS2553DBVR",
-      "stock": null,
       "source": "default",
-      "procurement_status": "catalog_verified",
-      "package": "SOT-23-6 DBV",
-      "product_url": "https://jlcpcb.com/partdetail/TexasInstruments-TPS2553DBVR/C55266",
-      "datasheet_url": "https://www.ti.com/lit/ds/symlink/tps2553.pdf",
-      "assembly": {
-        "population": "mounted",
-        "method": "jlc_smt",
-        "side": "top",
-        "jlc_smt_verified": true,
-        "verification_evidence": "design/pi_baseboard_lite/jlc-assembly-review.json",
-        "jlc_smt_rotation": 270
-      },
-      "required_user_evidence": [],
-      "selection_reason": "TPS2553DBVR retains independent protection for the LCD supply.",
-      "supply_risk": "Live jlc-smt.com detail lookup hit a bot-check on 2026-11-06. Exact MPN, supplier code, package and JLC class verified through the official EasyEDA library; live order stock and price remain unverified. JLC upload placement preview must be reviewed before payment.",
-      "part_identity": "77394c38da87bdc6",
-      "selection_status": "jlc_smt_local_review_passed_order_preview_pending",
-      "requirements_review": "Selected for active pi_baseboard_lite; no charging/battery/Pi-power electronics.",
-      "designators": [
-        "U_LCD_LIMIT"
-      ],
-      "lcsc_code": "C55266",
-      "jlc_smt_library": "extended",
-      "image_url": "https://image.lceda.cn/szlcsc/C55266.jpg",
-      "datasheet_path": "references/suppliers/c55266/c55266-datasheet.pdf",
-      "catalog_evidence": {
-        "url": "https://easyeda.com/api/products/C55266/components",
-        "path": "product/references/jlc-assembly/C55266-easyeda.json",
-        "observed_date": "2026-11-06",
-        "manufacturer_part_number": "TPS2553DBVR",
-        "jlc_part_class": "Extended Part",
-        "jlc_on_sale": 1,
-        "source": "JLCEDA/EasyEDA Official Library; https://lceda.cn/ ; https://easyeda.com/",
-        "live_stock_verified": false
-      }
-    },
-    {
-      "id": "lite_c100n",
-      "role": "lite_c100n",
-      "name": "CC0603KRX7R9BB104",
-      "mpn": "CC0603KRX7R9BB104",
-      "part_number": "CC0603KRX7R9BB104",
-      "manufacturer": "YAGEO(国巨)",
-      "quantity": 5,
+      "selection_reason": "15 × 11 × 2.5 mm，8 Ω，额定 1 W 的条件为 1 cc 后腔。",
+      "manufacturer": "Dragonstate(华龙)",
+      "mpn": "HDK-151108ZA-6",
+      "part_number": "HDK-151108ZA-6",
+      "lcsc_code": "C50198761",
+      "stock": 42,
       "supplier": "LCSC",
-      "lcsc_code": "C14663",
-      "stock": 51401002,
-      "source": "default",
       "procurement_status": "catalog_verified",
-      "description": "100nF ±10% 50V",
-      "package": "0603",
-      "product_url": "https://item.szlcsc.com/15331.html",
-      "image_url": "https://alimg.szlcsc.com/upload/public/product/source/20250715/565F44E7FCAE51D13767AECBC328360D.jpg",
-      "datasheet_url": "https://atta.szlcsc.com//upload/public/pdf/source/20250214/096C4C206003071F5D32E5F0D8E7F8DF.pdf",
-      "jlc_smt_library": "basic",
-      "assembly": {
-        "population": "mounted",
-        "method": "jlc_smt",
-        "side": "top",
-        "jlc_smt_verified": false,
-        "verification_evidence": "design/pi_baseboard_lite/jlc-assembly-review.json"
-      },
-      "selection_reason": "Exact value, package and manufacturer part verified with supplier detail; JLC SMT assembly. No unqualified substitute. User requested JLC assembly on 2026-11-06; retain exact MPN and existing land pattern.",
-      "required_user_evidence": [],
-      "part_identity": "793924b009c093b0",
-      "designators": [
-        "C_BUF1",
-        "C_BUF2",
-        "C_LCD_A",
-        "C_AMP_HF",
-        "C_MIC"
-      ],
+      "package": "SMD,15x11mm",
+      "jlc_smt_library": "unknown",
+      "product_url": "https://item.szlcsc.com/52776856.html",
+      "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/536554ff2f1c14207416a46063d46777.pdf?productCode=C50198761",
+      "datasheet_path": "references/suppliers/c50198761/c50198761-datasheet.pdf",
+      "stock_checked_at": "2026-12-16",
+      "part_identity": "f4d25b74d72257e0"
+    },
+    {
+      "id": "touch_flex",
+      "role": "touch_flex",
+      "quantity": 1,
       "selection_status": "selected_for_front_revision",
-      "catalog_evidence": {
-        "url": "https://easyeda.com/api/products/C14663/components",
-        "path": "product/references/jlc-assembly/C14663-easyeda.json",
-        "observed_date": "2026-11-06",
-        "manufacturer_part_number": "CC0603KRX7R9BB104",
-        "jlc_part_class": "Basic Part",
-        "jlc_on_sale": 1,
-        "source": "JLCEDA/EasyEDA Official Library; https://lceda.cn/ ; https://easyeda.com/",
-        "live_stock_verified": false
-      },
-      "supply_risk": "Live jlc-smt.com detail lookup hit a bot-check on 2026-11-06. Exact MPN, supplier code, package and JLC class verified through the official EasyEDA library; live order stock and price remain unverified. JLC upload placement preview must be reviewed before payment.",
-      "old_review_designators": [
-        "C_BUF1",
-        "C_BUF2",
-        "C_LCD_A"
-      ],
-      "designators_by_board": {
-        "pi_baseboard_lite": [
-          "C_BUF1",
-          "C_BUF2",
-          "C_LCD_A",
-          "C_AMP_HF",
-          "C_MIC"
-        ]
-      }
-    },
-    {
-      "id": "lite_r10k",
-      "role": "lite_r10k",
-      "name": "0603WAF1002T5E",
-      "mpn": "0603WAF1002T5E",
-      "part_number": "0603WAF1002T5E",
-      "manufacturer": "UNI-ROYAL(厚声)",
-      "quantity": 4,
+      "name": "0.5-06-30-A-3344",
+      "mpn": "0.5-06-30-A-3344",
+      "part_number": "0.5-06-30-A-3344",
+      "manufacturer": "XFCN(兴飞)",
       "supplier": "LCSC",
-      "lcsc_code": "C25804",
-      "stock": 22998867,
+      "lcsc_code": "C53155383",
+      "product_url": "https://item.szlcsc.com/56160031.html",
+      "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/4473fd017b5a0e00e673a72de9071a76.pdf?productCode=C53155383",
       "source": "default",
-      "procurement_status": "catalog_verified",
-      "description": "厚膜电阻 10kΩ ±1% 100mW",
-      "package": "0603",
-      "product_url": "https://item.szlcsc.com/26547.html",
-      "image_url": "https://alimg.szlcsc.com/upload/public/product/source/20250618/A8DD5FF53E8BE3A05CC533FBBE26BF71.jpg",
-      "datasheet_url": "https://atta.szlcsc.com//upload/public/pdf/source/20200306/C422600_1E6D84923E4A46A82E41ADD87F860B5C.pdf",
-      "jlc_smt_library": "basic",
-      "assembly": {
-        "population": "mounted",
-        "method": "jlc_smt",
-        "side": "top",
-        "jlc_smt_verified": false,
-        "verification_evidence": "design/pi_baseboard_lite/jlc-assembly-review.json"
-      },
-      "selection_reason": "Exact value, package and manufacturer part verified with supplier detail; JLC SMT assembly. No unqualified substitute. User requested JLC assembly on 2026-11-06; retain exact MPN and existing land pattern.",
-      "required_user_evidence": [],
-      "part_identity": "521357339b7b313a",
-      "designators": [
-        "R_LCD_BLEED",
-        "R_FAULT_PU",
-        "R_TP_RST",
-        "R_TP_RDY"
-      ],
-      "selection_status": "selected_for_front_revision",
-      "catalog_evidence": {
-        "url": "https://easyeda.com/api/products/C25804/components",
-        "path": "product/references/jlc-assembly/C25804-easyeda.json",
-        "observed_date": "2026-11-06",
-        "manufacturer_part_number": "0603WAF1002T5E",
-        "jlc_part_class": "Basic Part",
-        "jlc_on_sale": 1,
-        "source": "JLCEDA/EasyEDA Official Library; https://lceda.cn/ ; https://easyeda.com/",
-        "live_stock_verified": false
-      },
-      "supply_risk": "Live jlc-smt.com detail lookup hit a bot-check on 2026-11-06. Exact MPN, supplier code, package and JLC class verified through the official EasyEDA library; live order stock and price remain unverified. JLC upload placement preview must be reviewed before payment.",
-      "old_review_designators": [
-        "R_LCD_BLEED",
-        "R_FAULT_PU"
-      ],
-      "designators_by_board": {
-        "pi_baseboard_lite": [
-          "R_LCD_BLEED",
-          "R_FAULT_PU",
-          "R_TP_RST",
-          "R_TP_RDY"
-        ]
-      }
+      "selection_reason": "0.5 mm 节距六芯同面排线，30 ±2 mm，端厚 0.30 ±0.03 mm。装配时先插线，再合拢基板。",
+      "stock": 1920,
+      "stock_checked_at": "2026-12-16",
+      "part_identity": "1524b023114f2c9d"
     },
     {
-      "id": "lite_r100k",
-      "role": "lite_r100k",
-      "name": "0603WAF1003T5E",
-      "mpn": "0603WAF1003T5E",
-      "part_number": "0603WAF1003T5E",
-      "manufacturer": "UNI-ROYAL(厚声)",
-      "quantity": 8,
-      "supplier": "LCSC",
-      "lcsc_code": "C25803",
-      "stock": 22879304,
-      "source": "default",
-      "procurement_status": "catalog_verified",
-      "description": "厚膜电阻 100kΩ ±1% 100mW",
-      "package": "0603",
-      "product_url": "https://item.szlcsc.com/26546.html",
-      "image_url": "https://alimg.szlcsc.com/upload/public/product/source/20221229/9CADD82CDD9E855DF3936BDC26AC09E2.jpg",
-      "datasheet_url": "https://atta.szlcsc.com//upload/public/pdf/source/20200306/C422600_1E6D84923E4A46A82E41ADD87F860B5C.pdf",
-      "jlc_smt_library": "basic",
-      "assembly": {
-        "population": "mounted",
-        "method": "jlc_smt",
-        "side": "top",
-        "jlc_smt_verified": false,
-        "verification_evidence": "design/pi_baseboard_lite/jlc-assembly-review.json"
-      },
-      "selection_reason": "Exact value, package and manufacturer part verified with supplier detail; JLC SMT assembly. No unqualified substitute. User requested JLC assembly on 2026-11-06; retain exact MPN and existing land pattern.",
-      "required_user_evidence": [],
-      "part_identity": "14b2d76ef981c976",
-      "designators": [
-        "R_OFF_CLK",
-        "R_OFF_DATA",
-        "R_OFF_CS",
-        "R_OFF_DISP",
-        "R_OFF_COM",
-        "R_LCD_EN",
-        "R_GAIN",
-        "R_MIC_SD"
-      ],
-      "selection_status": "selected_for_front_revision",
-      "catalog_evidence": {
-        "url": "https://easyeda.com/api/products/C25803/components",
-        "path": "product/references/jlc-assembly/C25803-easyeda.json",
-        "observed_date": "2026-11-06",
-        "manufacturer_part_number": "0603WAF1003T5E",
-        "jlc_part_class": "Basic Part",
-        "jlc_on_sale": 1,
-        "source": "JLCEDA/EasyEDA Official Library; https://lceda.cn/ ; https://easyeda.com/",
-        "live_stock_verified": false
-      },
-      "supply_risk": "Live jlc-smt.com detail lookup hit a bot-check on 2026-11-06. Exact MPN, supplier code, package and JLC class verified through the official EasyEDA library; live order stock and price remain unverified. JLC upload placement preview must be reviewed before payment.",
-      "old_review_designators": [
-        "R_OFF_CLK",
-        "R_OFF_DATA",
-        "R_OFF_CS",
-        "R_OFF_DISP",
-        "R_OFF_COM",
-        "R_LCD_EN"
-      ],
-      "designators_by_board": {
-        "pi_baseboard_lite": [
-          "R_OFF_CLK",
-          "R_OFF_DATA",
-          "R_OFF_CS",
-          "R_OFF_DISP",
-          "R_OFF_COM",
-          "R_LCD_EN",
-          "R_GAIN",
-          "R_MIC_SD"
-        ]
-      }
-    },
-    {
-      "id": "lite_r169k",
-      "role": "lite_r169k",
-      "name": "0603WAF1693T5E",
-      "mpn": "0603WAF1693T5E",
-      "part_number": "0603WAF1693T5E",
-      "manufacturer": "UNI-ROYAL(厚声)",
+      "id": "spk_plug",
+      "role": "spk_plug",
+      "name": "SHR-02V-S",
       "quantity": 1,
+      "mpn": "SHR-02V-S",
+      "part_number": "SHR-02V-S",
+      "manufacturer": "JST",
       "supplier": "LCSC",
-      "lcsc_code": "C22817",
-      "stock": 47561,
+      "lcsc_code": "C398472",
       "source": "default",
+      "selection_reason": "喇叭预制线束插壳。",
+      "selection_status": "selected_for_front_revision",
+      "stock": 5220,
+      "package": "P=1mm",
+      "product_url": "https://item.szlcsc.com/380810.html",
+      "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/e4ee27ecd922dc1778711e336e5fcf0a.pdf?productCode=C398472",
+      "jlc_smt_library": "unknown",
       "procurement_status": "catalog_verified",
-      "description": "厚膜电阻 169kΩ ±1% 100mW",
-      "package": "0603",
-      "product_url": "https://item.szlcsc.com/23544.html",
-      "image_url": "https://alimg.szlcsc.com/upload/public/product/source/20221228/E2B3E62C4EB13D0501DF0B3C0442EE14.jpg",
-      "datasheet_url": "https://atta.szlcsc.com//upload/public/pdf/source/20200306/C422600_1E6D84923E4A46A82E41ADD87F860B5C.pdf",
+      "assembly": {
+        "population": "not_mounted",
+        "method": "not_assembled"
+      },
+      "stock_checked_at": "2026-12-16",
+      "part_identity": "0d032db75e398e99"
+    },
+    {
+      "id": "audio_crimps",
+      "role": "audio_crimps",
+      "name": "SSH-003T-P0.2-H",
+      "quantity": 2,
+      "mpn": "SSH-003T-P0.2-H",
+      "part_number": "SSH-003T-P0.2-H",
+      "manufacturer": "JST",
+      "supplier": "LCSC",
+      "lcsc_code": "C263995",
+      "source": "default",
+      "selection_reason": "预制喇叭两芯插头压接端子。",
+      "selection_status": "selected_for_front_revision",
+      "stock": 645000,
+      "package": "-",
+      "product_url": "https://item.szlcsc.com/254752.html",
+      "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/db160e543e1b6c5991eca6adf02030a1.pdf?productCode=C263995",
+      "jlc_smt_library": "unknown",
+      "procurement_status": "catalog_verified",
+      "assembly": {
+        "population": "not_mounted",
+        "method": "not_assembled"
+      },
+      "stock_checked_at": "2026-12-16",
+      "part_identity": "ff8f0765f3956612"
+    },
+    {
+      "id": "audio_wire_set",
+      "role": "audio_wire_set",
+      "name": "二芯喇叭预制线束用线及加工",
+      "quantity": 1,
+      "source": "default",
+      "selection_reason": "默认 75 mm 双绞 28 AWG；喇叭端预焊，基板端 JST SH 压接。",
+      "selection_status": "specified_custom_assembly",
+      "part_identity": "df3f619804a92fdb"
+    },
+    {
+      "id": "audio_seals",
+      "name": "喇叭密封垫及一体式麦克风导音密封件",
+      "quantity": 2,
+      "role": "acoustic_gasket",
+      "source": "default",
+      "description": "各一片；闭孔泡棉，装配厚度目标 0.5 mm，开孔避开振膜及拾音孔。",
+      "selection_reason": "喇叭垫一件，麦克风弹性导音件一件。弹性导音件从基板底部声孔向机头方向弯至左壁拾音孔，避开排母。软胶轮廓与密封性待试配。",
+      "part_identity": "df3f619804a92fdb"
+    },
+    {
+      "id": "click_motor",
+      "name": "LD0832AA-0099F",
+      "part_number": "LD0832AA-0099F",
+      "mpn": "LD0832AA-0099F",
+      "manufacturer": "LEADER(立得)",
+      "quantity": 1,
+      "role": "click_motor",
+      "source": "default",
+      "supplier": "LCSC",
+      "lcsc_code": "C2682305",
+      "stock": 809,
+      "unit_price_cny": 7.11,
+      "stock_checked_at": "2026-12-16",
       "jlc_smt_library": "extended",
-      "assembly": {
-        "population": "mounted",
-        "method": "jlc_smt",
-        "side": "top",
-        "jlc_smt_verified": true,
-        "verification_evidence": "design/pi_baseboard_lite/jlc-assembly-review.json"
-      },
-      "selection_reason": "Exact value/package verified; JLC SMT assembly. Extended resistor chosen only because no exact Basic match. User requested JLC assembly on 2026-11-06; retain exact MPN and existing land pattern.",
-      "required_user_evidence": [],
-      "part_identity": "3f2bf7b7819c1031",
-      "designators": [
-        "R_LCD_ILIM"
-      ],
-      "selection_status": "jlc_smt_local_review_passed_order_preview_pending",
-      "catalog_evidence": {
-        "url": "https://easyeda.com/api/products/C22817/components",
-        "path": "product/references/jlc-assembly/C22817-easyeda.json",
-        "observed_date": "2026-11-06",
-        "manufacturer_part_number": "0603WAF1693T5E",
-        "jlc_part_class": "Extended Part",
-        "jlc_on_sale": 1,
-        "source": "JLCEDA/EasyEDA Official Library; https://lceda.cn/ ; https://easyeda.com/",
-        "live_stock_verified": false
-      },
-      "supply_risk": "Live jlc-smt.com detail lookup hit a bot-check on 2026-11-06. Exact MPN, supplier code, package and JLC class verified through the official EasyEDA library; live order stock and price remain unverified. JLC upload placement preview must be reviewed before payment."
-    },
-    {
-      "id": "lite_c2u2",
-      "role": "lite_c2u2",
-      "name": "CL21A225KBQNNNE",
-      "mpn": "CL21A225KBQNNNE",
-      "part_number": "CL21A225KBQNNNE",
-      "manufacturer": "SAMSUNG(三星)",
-      "quantity": 4,
-      "supplier": "LCSC",
-      "lcsc_code": "C377773",
-      "stock": 695665,
-      "source": "default",
-      "procurement_status": "catalog_verified",
-      "description": "2.2uF ±10% 50V",
-      "package": "0805",
-      "product_url": "https://item.szlcsc.com/350246.html",
-      "image_url": "https://alimg.szlcsc.com/upload/public/product/source/20240318/586CF8A489086C6E8042B1D5672787EA.jpg",
-      "datasheet_url": "https://atta.szlcsc.com//upload/public/pdf/source/20160218/1457707763339.pdf",
-      "jlc_smt_library": "basic",
-      "assembly": {
-        "population": "mounted",
-        "method": "jlc_smt",
-        "side": "top",
-        "jlc_smt_verified": true,
-        "verification_evidence": "design/pi_baseboard_lite/jlc-assembly-review.json"
-      },
-      "selection_reason": "Exact value, package and manufacturer part verified with supplier detail; JLC SMT assembly. No unqualified substitute. User requested JLC assembly on 2026-11-06; retain exact MPN and existing land pattern.",
-      "required_user_evidence": [],
-      "part_identity": "fca643e731731cf2",
-      "designators": [
-        "C_LCD_D",
-        "C_LCD_IN",
-        "C_LCD_LIN",
-        "C_LCD_LOUT"
-      ],
-      "selection_status": "jlc_smt_local_review_passed_order_preview_pending",
-      "catalog_evidence": {
-        "url": "https://easyeda.com/api/products/C377773/components",
-        "path": "product/references/jlc-assembly/C377773-easyeda.json",
-        "observed_date": "2026-11-06",
-        "manufacturer_part_number": "CL21A225KBQNNNE",
-        "jlc_part_class": "Basic Part",
-        "jlc_on_sale": 1,
-        "source": "JLCEDA/EasyEDA Official Library; https://lceda.cn/ ; https://easyeda.com/",
-        "live_stock_verified": false
-      },
-      "supply_risk": "Live jlc-smt.com detail lookup hit a bot-check on 2026-11-06. Exact MPN, supplier code, package and JLC class verified through the official EasyEDA library; live order stock and price remain unverified. JLC upload placement preview must be reviewed before payment."
-    },
-    {
-      "id": "upper_shell_pcb_fixture",
-      "role": "printed_upper_shell",
-      "name": "Upper shell with continuous warm-white touch surface",
-      "quantity": 1,
-      "manufacturer": "Project custom",
-      "mpn": "handheld_computer-upper-shell-pcb-mount",
-      "part_number": "handheld_computer-upper-shell-pcb-mount",
-      "supplier": "Prototype fabrication",
-      "stock": null,
-      "source": "default",
-      "procurement_status": "external_procurement_required",
-      "assembly": {
-        "population": "not_mounted",
-        "method": "not_assembled"
-      },
-      "required_user_evidence": [],
-      "description": "Printed upper shell with76x115mm maximum envelope and retained27mm deck datum. Front top edge has1.6mm bevel with a tangent cubic runout fromY-18 to+2mm beside the screen-pod front corners; bevel width and depth shrink together to zero on both sides. Lower6mm wall band insets0.9mm per side; inner wall shifts0.6mm at the bottom and tapers out to retain2mm nominal wall; matched to the0.6mm beveled bottom closure. PCB beams, carrier receivers, screen supports, board and pod-to-shell fastener axes retain their current positions. Side port web is a separate outward-removable frame held by two kit joints; upper shell includes its recessed seat and service opening. Nominal lower-wall allowance2mm after the0.1mm edge break. PLA default; physical fit untested. Screen passage front is worldY-3.5mm, closed where the old screen ramp and front screw wells were removed. Entire palm deck is one surface. The blind inner pocket leaves 0.48 mm of shell plastic over the touch sensor.",
-      "selection_reason": "上壳本体形成触控表面，原厂贴胶直接贴合壳内平面，成品模块从屏舱开口装入。",
-      "cad_relevance": {
-        "description": "Two original2.2mm PCB holes at world(+/-16,-32) and rear left board edge; ordered PCB retained.",
-        "replacement_policy": "Use the continuous touch-deck upper shell."
-      },
-      "part_identity": "7907fe52a3d40080",
-      "mechanical_outline_revision": {
-        "case_width_mm": 76,
-        "screen_housing_width_mm": 76,
-        "rear_y_mm": 57.5,
-        "vent_slot_mm": [
-          2.4,
-          4.5
-        ],
-        "vent_end_radius_mm": 1.2,
-        "rear_wall_lean_from_vertical_deg": 32.4668713941779,
-        "source": "default",
-        "screen_face_mm": [
-          76,
-          52.48
-        ],
-        "screen_border_mm": 3.3,
-        "screen_front_rise_mm": 1.67
-      },
-      "side_port_clearance": {
-        "source": "default",
-        "implementation": "Unchanged seat and receivers; outward-removable outer panel with pre-glued separate inner mask",
-        "ports": {
-          "usb_c": {
-            "center_yz_mm": [
-              -19.3,
-              9.88
-            ],
-            "inner_opening_mm": [
-              9.6,
-              3.9
-            ],
-            "pocket_floor_x_mm": 35.5,
-            "back_x_mm": 34.3,
-            "recess_mm": 2.5,
-            "shoulder_mm": [
-              12.35,
-              6.5
-            ]
-          },
-          "micro_hdmi_1": {
-            "center_yz_mm": [
-              -4.5,
-              9.9
-            ],
-            "inner_opening_mm": [
-              7.4,
-              4.2
-            ],
-            "pocket_floor_x_mm": 35.5,
-            "back_x_mm": 34.3,
-            "recess_mm": 2.5,
-            "shoulder_mm": [
-              11,
-              6
-            ]
-          },
-          "micro_hdmi_2": {
-            "center_yz_mm": [
-              9,
-              9.9
-            ],
-            "inner_opening_mm": [
-              7.4,
-              4.2
-            ],
-            "pocket_floor_x_mm": 35.5,
-            "back_x_mm": 34.3,
-            "recess_mm": 2.5,
-            "shoulder_mm": [
-              11,
-              6
-            ]
-          },
-          "audio": {
-            "center_yz_mm": [
-              23.5,
-              11.3
-            ],
-            "inner_diameter_mm": 6.5,
-            "pocket_floor_x_mm": 36.8,
-            "back_x_mm": 35.6,
-            "recess_mm": 1.2,
-            "shoulder_diameter_mm": 10
-          }
-        },
-        "qualification": "Bound STEP lacks detailed HDMI connector solids; HDMI nose/overhang and actual cables need trial fitting."
-      }
-    },
-    {
-      "id": "pcb_upper_mount_screws",
-      "role": "pcb_mechanical_fasteners",
-      "name": "ISO4762 M2-0.4 x3mm socket-head cap screw",
-      "quantity": 2,
-      "manufacturer": "ISO 4762 standard",
-      "mpn": "ISO4762-M2-0.4x3",
-      "part_number": "ISO4762-M2-0.4x3",
-      "supplier": "User-selected standard hardware",
-      "stock": null,
-      "source": "default",
-      "procurement_status": "external_procurement_required",
-      "assembly": {
-        "population": "not_mounted",
-        "method": "not_assembled"
-      },
-      "required_user_evidence": [],
-      "description": "Two ISO4762 M2-0.4 x 3 mm socket-head screws, length under head, through the original 2.2 mm holes in the ordered 0.8 mm PCB, without spacers. Nominal board bottom Z21.0 and screw tip Z24.0 mm.",
-      "selection_reason": "The already-ordered baseboard is unchanged. Two M2x3 socket-cap screws bear directly on its 0.8mm PCB through the original2.2mm NPTH; raised shell beams follow the Z21.0 datum. No spacers; nominal screw tipZ24.0 leaves3mm to deck. Physical torque and thread life untested.",
-      "cad_model": {
-        "format": "step",
-        "source_url": "https://github.com/gumyr/bd_warehouse",
-        "model_id": "bd-warehouse:bd_warehouse.fastener.SocketHeadCapScrew",
-        "provider": "bd-warehouse",
-        "parameters": {
-          "size": "M2-0.4",
-          "length": 3,
-          "fastener_type": "iso4762"
-        },
-        "selection": "ISO4762 M2-0.4 x3 retained for the ordered PCB; M2.5 is used on the other small enclosure joints."
-      },
-      "cad_relevance": {
-        "description": "World X+/-16, Y-32, board bottom Z21.0; original2.2mm NPTH and2.5mm-radius all-layer copper keepouts retained."
-      },
-      "part_identity": "462c9a662d57ba10"
-    },
-    {
-      "id": "compact_passive_heatsink",
-      "role": "pi4_passive_heatsink",
-      "name": "Geekworm Raspberry Pi 4 11mm Embedded Heatsink (P165-B), standalone SKU100237",
-      "quantity": 1,
-      "manufacturer": "Geekworm",
-      "mpn": "P165-B",
-      "part_number": "P165-B",
-      "source": "user",
-      "supplier": "Manufacturer / authorized distributor",
-      "procurement_status": "external_procurement_required",
-      "assembly": {
-        "population": "not_mounted",
-        "method": "not_assembled"
-      },
-      "required_user_evidence": [],
       "selection_status": "selected",
-      "product_url": "https://geekworm.com/products/p165-b",
-      "datasheet_url": "https://geekworm.com/products/p165-b.js",
-      "cad_relevance": {
-        "outline_mm": [
-          65,
-          55,
-          11
-        ],
-        "mount_pitch_mm": [
-          49,
-          58
-        ],
-        "thread": "M2.5",
-        "mounting": "Shared four board corners; do not use bundled spacers in this shell"
-      },
-      "selection_reason": "Retain user-selected Geekworm P165-B on Pi4B. Internal fan and its harness/mounts removed; fanless temperature performance requires prototype testing.",
-      "supply_risk": "Purchase exact 11mm P165-B standalone; no8mm P165-A or Pi5 replacement. Underside relief heights and included TIM thickness need prototype inspection; CAD is explicit photo-derived reference.",
-      "part_identity": "a69b252d0141b942"
-    },
-    {
-      "id": "pi_upper_mount_screws",
-      "role": "pi_four_corner_shared_mount",
-      "name": "ISO7046 M2.5×6 十字沉头螺丝",
-      "quantity": 4,
-      "manufacturer": "ISO standard",
-      "mpn": "ISO7046-M2.5x6",
-      "part_number": "ISO7046-M2.5x6",
-      "source": "default",
-      "supplier": "Manufacturer / authorized distributor",
-      "procurement_status": "external_procurement_required",
+      "selection_reason": "贴底盖，电池投影之外。引线接 J_HAP。",
+      "package": "-",
+      "product_url": "https://item.szlcsc.com/2776655.html",
+      "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/580d59942d9a20ef68cfb57a79ad50f2.pdf?productCode=C2682305",
       "assembly": {
         "population": "not_mounted",
         "method": "not_assembled"
       },
-      "required_user_evidence": [],
-      "selection_status": "selected",
-      "selection_reason": "Four ISO7046 M2.5x6 cross-recess countersunk screws pass through the current independent carrier and original Pi holes into P165-B metal M2.5 receivers. Carrier seat Z4.6 and Pi underside Z6.6 mm give 2 mm nominal metal engagement; verify physical thread depth.",
-      "part_identity": "a6c8476e34de4e99"
+      "part_identity": "cfa1f60107bf53f0"
     },
     {
-      "id": "lcd_retainer_screws",
-      "role": "lcd_rear_retainer_fasteners",
-      "name": "ISO7046 M2.5×4 十字沉头螺丝",
-      "quantity": 2,
-      "manufacturer": "ISO standard",
-      "mpn": "ISO7046-M2.5x4",
-      "part_number": "ISO7046-M2.5x4",
-      "source": "default",
-      "supplier": "Standard hardware supplier",
-      "procurement_status": "external_procurement_required",
-      "assembly": {
-        "population": "not_mounted",
-        "method": "not_assembled"
-      },
-      "required_user_evidence": [],
-      "selection_status": "selected",
-      "part_identity": "0f2d9a0b430886a4",
-      "selection_reason": "Keeps blind receiving material and the2.16mm hard-stop clamp stack while allowing a vertical front skirt. Use with the matching front-capture frame and retainer.",
-      "description": "Two ISO7046 M2.5x4 rear countersunk screws through2mm ears, with2mm nominal receiver engagement. Front retention uses rigid captured tongues instead of screws. Both screws withdraw6mm along negative screen normal through new frame access pockets; checked at mesh0.02mm,step0.2mm.",
-      "cad_library_reference": {
-        "provider": "bd-warehouse",
-        "model_id": "bd-warehouse:bd_warehouse.fastener.CounterSunkScrew",
-        "parameters": {
-          "size": "M2.5-0.45",
-          "length": 4,
-          "fastener_type": "iso7046"
-        },
-        "selection": "M2.5 standard with kit-matched ISO7046 head and0.2mm recess"
-      }
-    },
-    {
-      "id": "bottom_cover_screws",
-      "role": "enclosure_bottom_fasteners",
-      "name": "M3×6 90°沉头螺丝",
-      "quantity": 4,
-      "supplier": "User-owned M3 stock",
-      "manufacturer": "ISO 10642 standard",
-      "part_number": "ISO10642-M3-0.5x6",
-      "mpn": "ISO10642-M3-0.5x6",
-      "stock": null,
-      "source": "default",
-      "procurement_status": "external_procurement_required",
-      "assembly": {
-        "population": "not_mounted",
-        "method": "not_assembled"
-      },
-      "required_user_evidence": [],
-      "selection_reason": "Uses user-owned M3x6 stock and current upper-shell bottom receivers. Printed seats add 0.4 mm diameter and 0.2 mm depth clearance. Bottom cover does not carry Pi loads.",
-      "cad_relevance": {
-        "axes_world_xy_mm": [
-          [
-            -32,
-            -15
-          ],
-          [
-            32,
-            -48
-          ],
-          [
-            -32,
-            51.5
-          ],
-          [
-            32,
-            -35
-          ]
-        ],
-        "receiving_host": "upper shell",
-        "head_flush_world_z_mm": 0.2
-      },
-      "part_identity": "9bce79979275ed00",
-      "cad_library_reference": {
-        "provider": "bd-warehouse",
-        "model_id": "bd-warehouse:bd_warehouse.fastener.CounterSunkScrew",
-        "parameters": {
-          "size": "M3-0.5",
-          "length": 6,
-          "fastener_type": "iso10642"
-        },
-        "selection": "M3 diameter and6mm length from user inventory;90deg,6mm head model is a disclosed default."
-      },
-      "description": "Four ISO10642 M3-0.5 x 6 mm countersunk screws, length including head, 90 degree seat and nominal 6 mm head. Current bottom joints have 2.4 mm pass-through and 3.6 mm receiver engagement at the four existing asymmetric axes."
-    },
-    {
-      "id": "screen_integral_frame",
-      "role": "printed_screen_frame",
-      "name": "一体屏舱前框（PLA打印）",
-      "description": "Integral76x52.48mm,25deg screen pod; front edge worldY-5.046269mm, nominal1.67mm above deck,0.6mm edge radius, actual highestZ50.683922mm. Optical opening59.4x35.88mm; equal4.5mm dark band and3.3mm orange band;0.5x0.25mm groove over complete1.2mm floor. Optical lip1.5mm. Rigid front capture floors1.2mm, sidewalls1.5mm, upper/side air0.5mm. Rear M2.5x4 at screen(±20,22.65),6mm head access pockets and locally1.25mm closing rear skin. Existing four main-shell axes retained; no main-shell reprint. Rear wall includes integral0.45mm raised Makit glyph from user SVG mM and Makit Compute lettering;12mm logo,6mm Arial Bold,3mm gap; optional20um warm-white paint reference, no separate badge.",
+      "id": "dc_adapter",
+      "role": "external_power_adapter",
+      "name": "USB-C PD 适配器，固定 9 V／3 A PDO",
       "quantity": 1,
-      "manufacturer": "Project custom",
-      "mpn": "handheld-screen-integral-frame",
-      "part_number": "handheld-screen-integral-frame",
-      "supplier": "Prototype fabrication",
-      "stock": null,
       "source": "default",
-      "procurement_status": "external_procurement_required",
-      "assembly": {
-        "population": "not_mounted",
-        "method": "not_assembled"
-      },
-      "required_user_evidence": [],
-      "part_identity": "037420504f2bb5c2",
-      "selection_reason": "Raises screen rear by about10.34mm while retaining user1.67mm front rise and the already printed main shell. Replace only this frame and matching retainer; reuse all four pod mounting screws and fixed PCB. Native tail route remains provisional. Rear branding preserves internal wall material and original mounting fit; no additional main-shell replacement.",
-      "surface_finish": {
-        "source": "default",
-        "method": "masked matte paint; apply to the unassembled frame",
-        "color_hex": "#26282b",
-        "nominal_dry_mm": 0.02,
-        "mask": "glass/light passage, foam support faces, screw holes and outer orange frame",
-        "painted_optical_clear_mm": [
-          59.36,
-          35.84
-        ],
-        "active_area_clearance_per_side_mm": 0.28,
-        "cad_reference_object": "screen_face_finish",
-        "print_policy": "Do not export cosmetic reference as a third printed piece.",
-        "prototype_check": "Try finish on scrap; fully cure before fitting glass and foam."
-      },
-      "rear_branding": {
-        "host_print": "fascia",
-        "layout": "logo left, Makit Compute right, centered one-line group on orange rear screen-pod wall",
-        "logo_svg_path_id": "mM",
-        "logo_width_mm": 12,
-        "font": "Arial Bold",
-        "font_size_mm": 6,
-        "gap_mm": 3,
-        "raised_height_mm": 0.45,
-        "finish": "optional warm-white paint on raised tops, nominal0.02mm visual reference only",
-        "reuse": "Main shell, base, side panel, PCB, retainer and all mounting interfaces unchanged. Branding is integral to screen frame; no separate badge."
-      }
+      "supplier": "按 USB-C PD 规格自备",
+      "selection_reason": "在满载和同时充电时提供输入功率。",
+      "include_in_procurement_totals": false,
+      "part_identity": "df3f619804a92fdb"
     },
     {
-      "id": "screen_flat_retainer",
-      "role": "printed_screen_retainer",
-      "name": "屏幕后压框（2mm底板、1.38mm加高压边）",
-      "description": "One-piece2mm base,1.38mm pressure rail, two rigid front tongues atX±28.5,tipY-26.4 with1.5mm engagement; rear2xM2.5x4 at(±20,22.65). Closed gap2.16mm unchanged. Service: remove rear screws6mm along negative screen normal, lower retainer rear12deg about front capture, slide rearward1.7mm in screen plane, withdraw3mm along negative screen normal, then10mm vertically downward.",
+      "id": "dc_adapter_cable",
+      "role": "external_power_cable",
+      "name": "USB-C 至 USB-C 3 A 电源线",
       "quantity": 1,
-      "manufacturer": "Project custom",
-      "mpn": "handheld-screen-flat-retainer",
-      "part_number": "handheld-screen-flat-retainer",
-      "supplier": "Prototype fabrication",
-      "stock": null,
       "source": "default",
-      "procurement_status": "external_procurement_required",
-      "assembly": {
-        "population": "not_mounted",
-        "method": "not_assembled"
-      },
-      "required_user_evidence": [],
-      "part_identity": "84e4ae5e7be00bf5",
-      "selection_reason": "Matching25deg frame; rear-left fixed-post relief6mm and continuous3.3mm bridge keep one valid solid. Front bearing and clamp gap retained.12deg release path checked at mesh0.02mm,step0.2mm; print strength, pressure and fit need trial."
+      "supplier": "按 USB-C 3 A 规格自备",
+      "selection_reason": "连接独立充电 USB-C 与 PD 电源。",
+      "include_in_procurement_totals": false,
+      "part_identity": "df3f619804a92fdb"
     },
     {
       "id": "screen_front_pad",
@@ -1082,758 +343,1755 @@
         "method": "not_assembled"
       },
       "required_user_evidence": [],
-      "part_identity": "2d5dcabd07434d5f",
-      "selection_reason": "Uses user-measured0.2mm foam, one ring on this screen face by default; matched to1.8mm screen and2.16mm hard-stop gap."
+      "selection_reason": "Uses user-measured0.2mm foam, one ring on this screen face by default; matched to1.8mm screen and2.16mm hard-stop gap.",
+      "part_identity": "2d5dcabd07434d5f"
     },
     {
-      "id": "screen_rear_pad",
-      "role": "screen_compliant_pad",
-      "name": "屏幕后侧泡棉垫圈，0.2mm",
-      "description": "Cut one perimeter ring from the user-provided0.2mm foam sheet. Default installed thickness0.18mm is provisional10% compression. Outline and window follow current screen cushion CAD; no adhesive contact with polarizer. Material pressure and fit need trial assembly.",
+      "id": "gpio_dock",
+      "name": "2×20 2.54 mm 直排针，0.64 mm 方针，总长 11.5 mm",
+      "role": "gpio_dock",
+      "part_number": "2×20 2.54 mm 直排针，0.64 mm 方针，总长 11.5 mm",
+      "source": "default",
       "quantity": 1,
-      "manufacturer": "Project custom",
-      "mpn": "handheld-screen-rear-foam-0p2",
-      "part_number": "handheld-screen-rear-foam-0p2",
-      "supplier": "Prototype fabrication",
-      "stock": null,
-      "source": "user",
-      "procurement_status": "external_procurement_required",
+      "selection_reason": "先抽掉直排针物理 27、28 两针，避让输入电源线。净高 4.47 mm。主机 2、4 脚并联。",
+      "supplier": "自备或外购",
       "assembly": {
-        "population": "not_mounted",
-        "method": "not_assembled"
+        "population": "mounted",
+        "method": "through_hole",
+        "side": "bottom"
       },
-      "required_user_evidence": [],
-      "part_identity": "79a10da63c6fcdfd",
-      "selection_reason": "Uses user-measured0.2mm foam, one ring on this screen face by default; matched to1.8mm screen and2.16mm hard-stop gap."
+      "procurement_status": "external_procurement_required",
+      "include_in_procurement_totals": false,
+      "designators": [
+        "J_HOST"
+      ],
+      "part_identity": "a58545610133c3bd"
     },
     {
-      "id": "screen_shell_front_screws",
-      "role": "screen_pod_to_shell_fasteners",
-      "name": "ISO7046 M2.5×4 十字沉头螺丝（前侧屏舱—上壳固定螺丝）",
-      "quantity": 2,
-      "manufacturer": "ISO standard",
-      "mpn": "ISO7046-M2.5x4",
-      "part_number": "ISO7046-M2.5x4",
-      "supplier": "Standard hardware supplier",
-      "stock": null,
-      "source": "default",
-      "procurement_status": "external_procurement_required",
-      "assembly": {
-        "population": "not_mounted",
-        "method": "not_assembled"
-      },
-      "required_user_evidence": [],
-      "selection_reason": "Two ISO7046 M2.5x4 cross-recess countersunk screws match the current low front pod joints and restricted PCB clearance. Seats add 0.4 mm diameter and 0.2 mm depth. Same exact screw as four rear-retainer fasteners; total product count eight including two side-frame screws.",
-      "cad_relevance": {
-        "object_ids": [
-          "screen_mount_screw_1",
-          "screen_mount_screw_2"
-        ],
-        "receiver": "fascia",
-        "through": "shell",
-        "length_mm": 4,
-        "driver_shaft_diameter_mm": 2.4
-      },
-      "part_identity": "0f2d9a0b430886a4"
-    },
-    {
-      "id": "screen_shell_rear_screws",
-      "role": "screen_pod_to_shell_fasteners",
-      "name": "M3×6 90°沉头螺丝",
-      "quantity": 2,
-      "manufacturer": "ISO 10642 standard",
-      "mpn": "ISO10642-M3-0.5x6",
-      "part_number": "ISO10642-M3-0.5x6",
-      "supplier": "User-owned M3 stock",
-      "stock": null,
-      "source": "default",
-      "procurement_status": "external_procurement_required",
-      "assembly": {
-        "population": "not_mounted",
-        "method": "not_assembled"
-      },
-      "required_user_evidence": [],
-      "selection_reason": "Uses existing M3x6 stock. Left rear axis is (-26.5,47)mm with a 7mm access channel checked for a 6mm straight screwdriver shaft; right rear axis remains (27,51)mm. Matching shell/fascia/retainer prints are required. Nominal engagement remains3mm; physical fit and torque need testing.",
-      "cad_relevance": {
-        "object_ids": [
-          "screen_mount_screw_3",
-          "screen_mount_screw_4"
-        ],
-        "receiver": "fascia",
-        "through": "shell",
-        "length_mm": 6,
-        "driver_shaft_diameter_mm": {
-          "left": 6,
-          "right": 3.4
-        },
-        "axes_world_xy_mm": [
-          [
-            -26.5,
-            47
-          ],
-          [
-            27,
-            51
-          ]
-        ],
-        "left_access_channel_diameter_mm": 7
-      },
-      "part_identity": "9bce79979275ed00",
-      "description": "Two ISO10642 M3-0.5 x 6 mm countersunk screws, length including head, 90 degree seat and nominal 6 mm head, secure the rear screen pod to the upper shell. Current joint has 2.4 mm pass-through and 3 mm nominal receiver engagement.",
-      "cad_library_reference": {
-        "provider": "bd-warehouse",
-        "model_id": "bd-warehouse:bd_warehouse.fastener.CounterSunkScrew",
-        "parameters": {
-          "size": "M3-0.5",
-          "length": 6,
-          "fastener_type": "iso10642"
-        },
-        "selection": "M3 diameter and6mm length from user inventory;90deg,6mm head model is a disclosed default."
-      }
-    },
-    {
-      "id": "pi_independent_carrier",
-      "role": "pi_upper_shell_carrier",
-      "name": "Pi 独立上壳托架",
+      "manufacturer": "SHOU HAN(首韩)",
+      "product_url": "https://item.szlcsc.com/3059420.html",
+      "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/f1fa081a8f275e470336b49f9c3a3649.pdf?productCode=C2858270",
+      "id": "usb_c",
+      "role": "baseboard_passive",
+      "name": "TYPE-C 16PIN 3MD(385)",
+      "mpn": "TYPE-C 16PIN 3MD(385)",
+      "part_number": "TYPE-C 16PIN 3MD(385)",
       "quantity": 1,
-      "manufacturer": "Custom printed part",
-      "mpn": "pi_carrier",
-      "part_number": "pi_carrier",
-      "supplier": "Local FDM printing",
-      "stock": null,
+      "designators": [
+        "J_DC_IN"
+      ],
       "source": "default",
-      "description": "Current one-piece project Pi carrier: 2 mm rails, four original Pi pads and three coplanar 2.4 mm ears starting at world Z3. Pi underside Z6.6 and shell receiver faces Z5.4 mm. PLA default; nominal floor clearance 0.6 mm and whole-carrier minimum 0.4 mm.",
-      "selection_reason": "Independent carrier retains its3mm base plane,2mm rails and three2.4mm coplanar ears. Four Pi support pads and compensated screw seats rise1.3mm, Pi undersideZ6.6/seatZ4.6, retaining M2.5x6 screws and2mm nominal metal engagement. Pi GPIO cold-plugs before the three carrier screws are tightened; screws do not pull contacts into place.",
-      "assembly": {
-        "population": "not_mounted",
-        "method": "not_assembled"
-      },
-      "required_user_evidence": [],
+      "supplier": "LCSC",
+      "lcsc_code": "C2858270",
       "selection_status": "selected",
-      "part_identity": "957eb1bec98b6aef"
+      "assembly": {
+        "population": "mounted",
+        "method": "manual",
+        "side": "bottom"
+      },
+      "selection_reason": "首韩图纸支持 1.0–1.2 mm 板厚、20 V、3 A，适用于 9 V / 3 A 后置充电口。",
+      "package": "SMD",
+      "jlc_smt_library": "extended",
+      "stock": 24980,
+      "stock_checked_at": "2026-12-16",
+      "part_identity": "76457c9957fd29f3"
     },
     {
-      "id": "pi_carrier_shell_screws",
-      "role": "pi_carrier_to_shell_fasteners",
-      "name": "ISO7046 M2.5×6 十字沉头螺丝",
+      "manufacturer": "Hynetek(慧能泰)",
+      "product_url": "https://item.szlcsc.com/8528237.html",
+      "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/72674abb911931466c12eb9f8308fbe2.pdf?productCode=C7471904",
+      "id": "dc_pd",
+      "role": "baseboard_passive",
+      "name": "HUSB238_002DD",
+      "mpn": "HUSB238_002DD",
+      "part_number": "HUSB238_002DD",
+      "quantity": 1,
+      "designators": [
+        "U_DC_PD"
+      ],
+      "source": "default",
+      "supplier": "LCSC",
+      "lcsc_code": "C7471904",
+      "selection_status": "selected",
+      "assembly": {
+        "population": "mounted",
+        "method": "jlc_smt",
+        "side": "top"
+      },
+      "selection_reason": "独立电源口硬件请求 9 V／3 A USB-C PD。",
+      "package": "DFN-10L(3x3)",
+      "jlc_smt_library": "extended",
+      "stock": 15789,
+      "stock_checked_at": "2026-12-16",
+      "part_identity": "5e390a8b418d8fd4"
+    },
+    {
+      "manufacturer": "UNI-ROYAL(厚声)",
+      "product_url": "https://item.szlcsc.com/26720.html",
+      "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/0a975aaa49b7c97f38a963127be4a823.pdf?productCode=C25977",
+      "id": "dc_vset",
+      "role": "baseboard_passive",
+      "name": "0603WAF6041T5E",
+      "mpn": "0603WAF6041T5E",
+      "part_number": "0603WAF6041T5E",
+      "quantity": 1,
+      "designators": [
+        "R_DC_VSET"
+      ],
+      "source": "default",
+      "supplier": "LCSC",
+      "lcsc_code": "C25977",
+      "selection_status": "selected",
+      "assembly": {
+        "population": "mounted",
+        "method": "jlc_smt",
+        "side": "top"
+      },
+      "selection_reason": "上置基板定值元件，对应录入的精确封装和装配位号。",
+      "package": "0603",
+      "jlc_smt_library": "extended",
+      "stock": 42000,
+      "stock_checked_at": "2026-12-16",
+      "part_identity": "3564560a9670ab1c"
+    },
+    {
+      "manufacturer": "UNI-ROYAL(厚声)",
+      "product_url": "https://item.szlcsc.com/23686.html",
+      "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/0a975aaa49b7c97f38a963127be4a823.pdf?productCode=C22959",
+      "id": "dc_iset",
+      "role": "baseboard_passive",
+      "name": "0603WAF2262T5E",
+      "mpn": "0603WAF2262T5E",
+      "part_number": "0603WAF2262T5E",
+      "quantity": 1,
+      "designators": [
+        "R_DC_ISET"
+      ],
+      "source": "default",
+      "supplier": "LCSC",
+      "lcsc_code": "C22959",
+      "selection_status": "selected",
+      "assembly": {
+        "population": "mounted",
+        "method": "jlc_smt",
+        "side": "top"
+      },
+      "selection_reason": "上置基板定值元件，对应录入的精确封装和装配位号。",
+      "package": "0603",
+      "jlc_smt_library": "extended",
+      "stock": 23800,
+      "stock_checked_at": "2026-12-16",
+      "part_identity": "46c9bc75155b3a65"
+    },
+    {
+      "manufacturer": "SAMSUNG(三星)",
+      "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/02336ea48ea44ca18c72517dd3cb7b47.pdf?productCode=C15849",
+      "product_url": "https://item.szlcsc.com/16531.html",
+      "id": "upper_c15849",
+      "role": "baseboard_passive",
+      "name": "CL10A105KB8NNNC",
+      "mpn": "CL10A105KB8NNNC",
+      "part_number": "CL10A105KB8NNNC",
+      "quantity": 5,
+      "designators": [
+        "C_DC_PD",
+        "C_MUX_EXT",
+        "C_MUX_BAT",
+        "C_HAP",
+        "C_REG"
+      ],
+      "source": "default",
+      "supplier": "LCSC",
+      "lcsc_code": "C15849",
+      "selection_status": "selected",
+      "assembly": {
+        "population": "mounted",
+        "method": "jlc_smt",
+        "side": "top"
+      },
+      "selection_reason": "上置基板定值元件，对应录入的精确封装和装配位号。 另两只用于触觉驱动 VDD 和 REG 去耦。",
+      "package": "0603",
+      "jlc_smt_library": "basic",
+      "stock": 8203450,
+      "stock_checked_at": "2026-12-16",
+      "part_identity": "986355084616d04b"
+    },
+    {
+      "id": "pd_voltage_qualifier",
+      "role": "baseboard_passive",
+      "name": "TLV6700DDCR",
+      "mpn": "TLV6700DDCR",
+      "part_number": "TLV6700DDCR",
+      "quantity": 1,
+      "designators": [
+        "U_QUAL"
+      ],
+      "source": "default",
+      "supplier": "LCSC",
+      "lcsc_code": "C2868382",
+      "selection_status": "selected",
+      "assembly": {
+        "population": "mounted",
+        "method": "jlc_smt",
+        "side": "top"
+      },
+      "selection_reason": "双比较器确认 9 V 供电，驱动外电通道、充电允许及系统电流档。",
+      "manufacturer": "TI(德州仪器)",
+      "package": "TSOT-23-6",
+      "product_url": "https://item.szlcsc.com/3073059.html",
+      "datasheet_url": "https://www.ti.com/cn/lit/ds/symlink/tlv6700.pdf",
+      "jlc_smt_library": "extended",
+      "stock": 756,
+      "stock_checked_at": "2026-12-16",
+      "part_identity": "7cc4379c2b0a01da"
+    },
+    {
+      "id": "input_limit_select",
+      "role": "baseboard_passive",
+      "name": "BSS138",
+      "mpn": "BSS138",
+      "part_number": "BSS138",
+      "quantity": 1,
+      "designators": [
+        "Q_ILIM"
+      ],
+      "source": "default",
+      "supplier": "LCSC",
+      "lcsc_code": "C7420339",
+      "selection_status": "selected",
+      "assembly": {
+        "population": "mounted",
+        "method": "jlc_smt",
+        "side": "top"
+      },
+      "selection_reason": "外电电压合格时并联选择器 ILM 配置电阻。",
+      "manufacturer": "R+O(宏嘉诚)",
+      "package": "SOT-23",
+      "product_url": "https://item.szlcsc.com/8397161.html",
+      "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/514e3e5ec4f4cdec2b1076b59af25652.pdf?productCode=C7420339",
+      "jlc_smt_library": "extended",
+      "stock": 527660,
+      "stock_checked_at": "2026-12-16",
+      "part_identity": "7b752359460f2322"
+    },
+    {
+      "manufacturer": "TI(德州仪器)",
+      "product_url": "https://item.szlcsc.com/494503.html",
+      "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/6b301e0b310a4591adcc6f0e831b8655.pdf?productCode=C485916",
+      "jlc_smt_library": "extended",
+      "id": "source_mux",
+      "role": "baseboard_passive",
+      "name": "TPS2121RUXR",
+      "mpn": "TPS2121RUXR",
+      "part_number": "TPS2121RUXR",
+      "quantity": 1,
+      "designators": [
+        "U_MUX"
+      ],
+      "source": "default",
+      "supplier": "LCSC",
+      "lcsc_code": "C485916",
+      "selection_status": "selected",
+      "assembly": {
+        "population": "mounted",
+        "method": "jlc_smt",
+        "side": "top"
+      },
+      "selection_reason": "TPS2121 选择合格外电或电池，提供反向阻断和源相关电流门限。",
+      "package": "VQFN-HR-12(2x2.5)",
+      "stock": 39280,
+      "evidence_refs": [
+        "references/suppliers/c485916/c485916-datasheet.pdf"
+      ],
+      "stock_checked_at": "2026-12-16",
+      "part_identity": "c544bad23ca7c89a"
+    },
+    {
+      "id": "charger",
+      "role": "baseboard_passive",
+      "name": "BQ25303JRTER",
+      "mpn": "BQ25303JRTER",
+      "part_number": "BQ25303JRTER",
+      "quantity": 1,
+      "designators": [
+        "U_CHG"
+      ],
+      "source": "default",
+      "supplier": "LCSC",
+      "lcsc_code": "C2842775",
+      "selection_status": "selected",
+      "assembly": {
+        "population": "mounted",
+        "method": "jlc_smt",
+        "side": "top"
+      },
+      "selection_reason": "BQ25303J 独立硬件设置 4.20 V、0.50 A 典型值；TS 接单只 103AT-2。",
+      "manufacturer": "TI(德州仪器)",
+      "package": "WQFN-16-EP(3x3)",
+      "product_url": "https://item.szlcsc.com/3028835.html",
+      "datasheet_url": "https://www.ti.com/cn/lit/ds/symlink/bq25303j.pdf",
+      "jlc_smt_library": "extended",
+      "stock": 906,
+      "stock_checked_at": "2026-12-16",
+      "part_identity": "0d597cd88fdddb6e"
+    },
+    {
+      "id": "charger_inductor",
+      "role": "baseboard_passive",
+      "name": "SPH4018H2R2MT",
+      "mpn": "SPH4018H2R2MT",
+      "part_number": "SPH4018H2R2MT",
+      "quantity": 1,
+      "designators": [
+        "L_CHG"
+      ],
+      "source": "default",
+      "supplier": "LCSC",
+      "lcsc_code": "C370436",
+      "selection_status": "selected",
+      "assembly": {
+        "population": "mounted",
+        "method": "jlc_smt",
+        "side": "top"
+      },
+      "selection_reason": "按 BQ25303J 的 9 V 输入参考电路采用 2.2 µH 屏蔽电感。",
+      "manufacturer": "Sunlord(顺络)",
+      "package": "SMD,4x4mm",
+      "product_url": "https://item.szlcsc.com/344187.html",
+      "datasheet_url": "https://atta.szlcsc.com/upload/public/pdf/source/20250613/ACB2314ED53D2527A89366A49163B0F0.pdf",
+      "jlc_smt_library": "extended",
+      "stock": 19250,
+      "evidence_refs": [
+        "references/suppliers/c370436/c370436-datasheet.pdf"
+      ],
+      "stock_checked_at": "2026-12-16",
+      "part_identity": "d56c36266f98bffa"
+    },
+    {
+      "id": "system_regulator",
+      "role": "baseboard_passive",
+      "name": "TPS552892RYQR",
+      "mpn": "TPS552892RYQR",
+      "part_number": "TPS552892RYQR",
+      "quantity": 1,
+      "designators": [
+        "U_SYS"
+      ],
+      "source": "default",
+      "supplier": "LCSC",
+      "lcsc_code": "C19272254",
+      "selection_status": "selected",
+      "assembly": {
+        "population": "mounted",
+        "method": "jlc_smt",
+        "side": "top"
+      },
+      "selection_reason": "集成四开关升降压，外电降压或电池升压，共用 5.08 V 轨。",
+      "manufacturer": "TI(德州仪器)",
+      "package": "VQFN-21(3x5)",
+      "product_url": "https://item.szlcsc.com/20549092.html",
+      "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/ae736178c7132d4dce7fe81a98a91290.pdf?productCode=C19272254",
+      "jlc_smt_library": "extended",
+      "stock": 2759,
+      "stock_checked_at": "2026-12-16",
+      "part_identity": "768c5410e0f4e86b"
+    },
+    {
+      "id": "system_inductor",
+      "role": "baseboard_passive",
+      "name": "TMPC0503H-4R7MG-D",
+      "mpn": "TMPC0503H-4R7MG-D",
+      "part_number": "TMPC0503H-4R7MG-D",
+      "quantity": 1,
+      "designators": [
+        "L_SYS"
+      ],
+      "source": "default",
+      "supplier": "LCSC",
+      "lcsc_code": "C357169",
+      "selection_status": "selected",
+      "assembly": {
+        "population": "mounted",
+        "method": "jlc_smt",
+        "side": "top"
+      },
+      "selection_reason": "升降压开关回路的 4.7 µH 屏蔽电感，数据表 4.6 A 温升电流、6 A 饱和电流。",
+      "manufacturer": "TAI-TECH(台庆)",
+      "package": "2220",
+      "product_url": "https://item.szlcsc.com/332274.html",
+      "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/806eb3df1caf80a58800e19685b23660.pdf?productCode=C357169",
+      "jlc_smt_library": "extended",
+      "stock": 1065,
+      "evidence_refs": [
+        "references/suppliers/c357169/c357169-datasheet.pdf"
+      ],
+      "stock_checked_at": "2026-12-16",
+      "part_identity": "358bd9f8e79dde8c"
+    },
+    {
+      "id": "upper_c165762",
+      "role": "baseboard_passive",
+      "name": "RC0603FR-07187KL",
+      "mpn": "RC0603FR-07187KL",
+      "part_number": "RC0603FR-07187KL",
+      "quantity": 2,
+      "designators": [
+        "R_QUAL_T",
+        "R_ILIM_EXT"
+      ],
+      "source": "default",
+      "supplier": "LCSC",
+      "lcsc_code": "C165762",
+      "selection_status": "selected",
+      "assembly": {
+        "population": "mounted",
+        "method": "jlc_smt",
+        "side": "top"
+      },
+      "selection_reason": "187 kΩ 用于 PD 输入检测和外电限流支路。",
+      "manufacturer": "YAGEO(国巨)",
+      "package": "0603",
+      "product_url": "https://item.szlcsc.com/177145.html",
+      "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/b426be3ce22c6de3e0c3a2248e49159e.pdf?productCode=C165762",
+      "jlc_smt_library": "extended",
+      "stock": 7400,
+      "stock_checked_at": "2026-12-16",
+      "part_identity": "8dfa3aa360f6d452"
+    },
+    {
+      "manufacturer": "YAGEO(国巨)",
+      "product_url": "https://item.szlcsc.com/99429.html",
+      "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/b426be3ce22c6de3e0c3a2248e49159e.pdf?productCode=C98220",
+      "jlc_smt_library": "extended",
+      "id": "upper_c98220",
+      "role": "baseboard_passive",
+      "name": "RC0603FR-0710KL",
+      "mpn": "RC0603FR-0710KL",
+      "part_number": "RC0603FR-0710KL",
+      "quantity": 9,
+      "designators": [
+        "R_QUAL_B",
+        "R_QUAL_PU",
+        "R_EXT_PU",
+        "R_STAT_PU",
+        "R_PG_PU",
+        "R_KEY_PU",
+        "R_TP_RST",
+        "R_TP_RDY",
+        "R_PR1_L"
+      ],
+      "source": "default",
+      "supplier": "LCSC",
+      "lcsc_code": "C98220",
+      "selection_status": "selected",
+      "assembly": {
+        "population": "mounted",
+        "method": "jlc_smt",
+        "side": "top"
+      },
+      "selection_reason": "国巨 0603、10 kΩ、±1%、100 mW，焊盘尺寸与原位号匹配。",
+      "package": "0603",
+      "stock": 10350500,
+      "stock_checked_at": "2026-12-16",
+      "part_identity": "cdbd927aba25800d"
+    },
+    {
+      "id": "upper_c23003",
+      "role": "baseboard_passive",
+      "name": "0603WAF3322T5E",
+      "mpn": "0603WAF3322T5E",
+      "part_number": "0603WAF3322T5E",
+      "quantity": 1,
+      "designators": [
+        "R_QUAL_O1"
+      ],
+      "source": "default",
+      "supplier": "LCSC",
+      "lcsc_code": "C23003",
+      "selection_status": "selected",
+      "assembly": {
+        "population": "mounted",
+        "method": "jlc_smt",
+        "side": "top"
+      },
+      "selection_reason": "上置基板定值元件，对应录入的精确封装和装配位号。",
+      "manufacturer": "UNI-ROYAL(厚声)",
+      "package": "0603",
+      "product_url": "https://item.szlcsc.com/23730.html",
+      "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/0a975aaa49b7c97f38a963127be4a823.pdf?productCode=C23003",
+      "jlc_smt_library": "extended",
+      "stock": 151500,
+      "stock_checked_at": "2026-12-16",
+      "part_identity": "3255d718681bec5f"
+    },
+    {
+      "manufacturer": "UNI-ROYAL(厚声)",
+      "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/0a975aaa49b7c97f38a963127be4a823.pdf?productCode=C25961",
+      "product_url": "https://item.szlcsc.com/26704.html",
+      "id": "upper_c25961",
+      "role": "baseboard_passive",
+      "name": "0603WAF2212T5E",
+      "mpn": "0603WAF2212T5E",
+      "part_number": "0603WAF2212T5E",
+      "quantity": 1,
+      "designators": [
+        "R_QUAL_O2"
+      ],
+      "source": "default",
+      "supplier": "LCSC",
+      "lcsc_code": "C25961",
+      "selection_status": "selected",
+      "assembly": {
+        "population": "mounted",
+        "method": "jlc_smt",
+        "side": "top"
+      },
+      "selection_reason": "上置基板定值元件，对应录入的精确封装和装配位号。",
+      "package": "0603",
+      "jlc_smt_library": "extended",
+      "stock": 203600,
+      "stock_checked_at": "2026-12-16",
+      "part_identity": "4de50d1e235050a5"
+    },
+    {
+      "manufacturer": "UNI-ROYAL(厚声)",
+      "product_url": "https://item.szlcsc.com/26546.html",
+      "image_url": "https://alimg.szlcsc.com/upload/public/product/source/20221229/9CADD82CDD9E855DF3936BDC26AC09E2.jpg",
+      "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/0a975aaa49b7c97f38a963127be4a823.pdf?productCode=C25803",
+      "jlc_smt_library": "basic",
+      "id": "upper_c25803",
+      "role": "baseboard_passive",
+      "name": "0603WAF1003T5E",
+      "mpn": "0603WAF1003T5E",
+      "part_number": "0603WAF1003T5E",
+      "quantity": 7,
+      "designators": [
+        "R_GATE_PD",
+        "R_FB_T",
+        "R_OFF_DISP",
+        "R_GAIN",
+        "R_MIC_SD",
+        "R_CP2_H",
+        "R_IO_EN"
+      ],
+      "source": "default",
+      "supplier": "LCSC",
+      "lcsc_code": "C25803",
+      "selection_status": "selected",
+      "assembly": {
+        "population": "mounted",
+        "method": "jlc_smt",
+        "side": "top"
+      },
+      "selection_reason": "上置基板定值元件，对应录入的精确封装和装配位号。 另加一只下拉扩展口稳压使能。",
+      "package": "0603",
+      "stock": 8880300,
+      "stock_checked_at": "2026-12-16",
+      "part_identity": "14b2d76ef981c976"
+    },
+    {
+      "id": "slim_ilim",
+      "role": "baseboard_passive",
+      "name": "0603WAF6042T5E",
+      "mpn": "0603WAF6042T5E",
+      "part_number": "0603WAF6042T5E",
+      "quantity": 1,
+      "designators": [
+        "R_ILIM_BAT"
+      ],
+      "source": "default",
+      "supplier": "LCSC",
+      "lcsc_code": "C23089",
+      "selection_status": "selected",
+      "assembly": {
+        "population": "mounted",
+        "method": "jlc_smt",
+        "side": "top"
+      },
+      "selection_reason": "60.4 kΩ 1%，TPS2121 数据表第 13 页公式 2，电池通道典型 1.91 A，外电并入 187 kΩ 后典型 2.43 A。",
+      "manufacturer": "UNI-ROYAL(厚声)",
+      "package": "0603",
+      "product_url": "https://item.szlcsc.com/23816.html",
+      "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/0a975aaa49b7c97f38a963127be4a823.pdf?productCode=C23089",
+      "jlc_smt_library": "extended",
+      "stock": 100000,
+      "stock_checked_at": "2026-12-16",
+      "part_identity": "310ffa3ea7f8c06b"
+    },
+    {
+      "id": "upper_c23109",
+      "role": "baseboard_passive",
+      "name": "0603WAF7872T5E",
+      "mpn": "0603WAF7872T5E",
+      "part_number": "0603WAF7872T5E",
+      "quantity": 2,
+      "designators": [
+        "R_CHG_I",
+        "R_CP2_L"
+      ],
+      "source": "default",
+      "supplier": "LCSC",
+      "lcsc_code": "C23109",
+      "selection_status": "selected",
+      "assembly": {
+        "population": "mounted",
+        "method": "jlc_smt",
+        "side": "top"
+      },
+      "selection_reason": "上置基板定值元件，对应录入的精确封装和装配位号。",
+      "manufacturer": "UNI-ROYAL(厚声)",
+      "package": "0603",
+      "product_url": "https://item.szlcsc.com/23836.html",
+      "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/0a975aaa49b7c97f38a963127be4a823.pdf?productCode=C23109",
+      "jlc_smt_library": "extended",
+      "stock": 4400,
+      "stock_checked_at": "2026-12-16",
+      "part_identity": "1054366752daacc4"
+    },
+    {
+      "id": "upper_c23260",
+      "role": "baseboard_passive",
+      "name": "0603WAF9101T5E",
+      "mpn": "0603WAF9101T5E",
+      "part_number": "0603WAF9101T5E",
+      "quantity": 1,
+      "designators": [
+        "R_TS_T"
+      ],
+      "source": "default",
+      "supplier": "LCSC",
+      "lcsc_code": "C23260",
+      "selection_status": "selected",
+      "assembly": {
+        "population": "mounted",
+        "method": "jlc_smt",
+        "side": "top"
+      },
+      "selection_reason": "热敏探头上拉，配合 103AT-2 设置充电温度范围。",
+      "manufacturer": "UNI-ROYAL(厚声)",
+      "package": "0603",
+      "product_url": "https://item.szlcsc.com/23987.html",
+      "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/0a975aaa49b7c97f38a963127be4a823.pdf?productCode=C23260",
+      "jlc_smt_library": "basic",
+      "stock": 180600,
+      "stock_checked_at": "2026-12-16",
+      "part_identity": "8cb3fc4aa15970a0"
+    },
+    {
+      "id": "upper_c23184",
+      "role": "baseboard_passive",
+      "name": "0603WAF4992T5E",
+      "mpn": "0603WAF4992T5E",
+      "part_number": "0603WAF4992T5E",
+      "quantity": 1,
+      "designators": [
+        "R_FSW"
+      ],
+      "source": "default",
+      "supplier": "LCSC",
+      "lcsc_code": "C23184",
+      "selection_status": "selected",
+      "assembly": {
+        "population": "mounted",
+        "method": "jlc_smt",
+        "side": "top"
+      },
+      "selection_reason": "上置基板定值元件，对应录入的精确封装和装配位号。",
+      "manufacturer": "UNI-ROYAL(厚声)",
+      "package": "0603",
+      "product_url": "https://item.szlcsc.com/23911.html",
+      "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/0a975aaa49b7c97f38a963127be4a823.pdf?productCode=C23184",
+      "jlc_smt_library": "basic",
+      "stock": 567800,
+      "stock_checked_at": "2026-12-16",
+      "part_identity": "ad744b81a4d33f0a"
+    },
+    {
+      "id": "upper_c23196",
+      "role": "baseboard_passive",
+      "name": "0603WAF5102T5E",
+      "mpn": "0603WAF5102T5E",
+      "part_number": "0603WAF5102T5E",
+      "quantity": 1,
+      "designators": [
+        "R_UV_T"
+      ],
+      "source": "default",
+      "supplier": "LCSC",
+      "lcsc_code": "C23196",
+      "selection_status": "selected",
+      "assembly": {
+        "population": "mounted",
+        "method": "jlc_smt",
+        "side": "top"
+      },
+      "selection_reason": "上置基板定值元件，对应录入的精确封装和装配位号。",
+      "manufacturer": "UNI-ROYAL(厚声)",
+      "package": "0603",
+      "product_url": "https://item.szlcsc.com/23923.html",
+      "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/0a975aaa49b7c97f38a963127be4a823.pdf?productCode=C23196",
+      "jlc_smt_library": "basic",
+      "stock": 873900,
+      "stock_checked_at": "2026-12-16",
+      "part_identity": "fd1fa9d853510388"
+    },
+    {
+      "id": "upper_c22928",
+      "role": "baseboard_passive",
+      "name": "0603WAF2872T5E",
+      "mpn": "0603WAF2872T5E",
+      "part_number": "0603WAF2872T5E",
+      "quantity": 1,
+      "designators": [
+        "R_UV_B"
+      ],
+      "source": "default",
+      "supplier": "LCSC",
+      "lcsc_code": "C22928",
+      "selection_status": "selected",
+      "assembly": {
+        "population": "mounted",
+        "method": "jlc_smt",
+        "side": "top"
+      },
+      "selection_reason": "上置基板定值元件，对应录入的精确封装和装配位号。",
+      "manufacturer": "UNI-ROYAL(厚声)",
+      "package": "0603",
+      "product_url": "https://item.szlcsc.com/23655.html",
+      "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/0a975aaa49b7c97f38a963127be4a823.pdf?productCode=C22928",
+      "jlc_smt_library": "extended",
+      "stock": 18400,
+      "stock_checked_at": "2026-12-16",
+      "part_identity": "b07e9f32f4ab7f2a"
+    },
+    {
+      "id": "upper_c23022",
+      "role": "baseboard_passive",
+      "name": "0603WAF3092T5E",
+      "mpn": "0603WAF3092T5E",
+      "part_number": "0603WAF3092T5E",
+      "quantity": 2,
+      "designators": [
+        "R_FB_B",
+        "R_PR1_H"
+      ],
+      "source": "default",
+      "supplier": "LCSC",
+      "lcsc_code": "C23022",
+      "selection_status": "selected",
+      "assembly": {
+        "population": "mounted",
+        "method": "jlc_smt",
+        "side": "top"
+      },
+      "selection_reason": "上置基板定值元件，对应录入的精确封装和装配位号。",
+      "manufacturer": "UNI-ROYAL(厚声)",
+      "package": "0603",
+      "product_url": "https://item.szlcsc.com/23749.html",
+      "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/0a975aaa49b7c97f38a963127be4a823.pdf?productCode=C23022",
+      "jlc_smt_library": "extended",
+      "stock": 88200,
+      "stock_checked_at": "2026-12-16",
+      "part_identity": "4d8e14874688dcb0"
+    },
+    {
+      "manufacturer": "YAGEO(国巨)",
+      "product_url": "https://item.szlcsc.com/15331.html",
+      "image_url": "https://alimg.szlcsc.com/upload/public/product/source/20250715/565F44E7FCAE51D13767AECBC328360D.jpg",
+      "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/23ccee80ee542e7cf156a772bb589942.pdf?productCode=C14663",
+      "jlc_smt_library": "basic",
+      "id": "upper_c14663",
+      "role": "baseboard_passive",
+      "name": "CC0603KRX7R9BB104",
+      "mpn": "CC0603KRX7R9BB104",
+      "part_number": "CC0603KRX7R9BB104",
+      "quantity": 6,
+      "designators": [
+        "C_QUAL",
+        "C_MUX_SS",
+        "C_LCD_A",
+        "C_MIC",
+        "C_AMP_HF",
+        "C1"
+      ],
+      "source": "default",
+      "supplier": "LCSC",
+      "lcsc_code": "C14663",
+      "selection_status": "selected",
+      "assembly": {
+        "population": "mounted",
+        "method": "jlc_smt",
+        "side": "top"
+      },
+      "selection_reason": "上置基板定值元件，对应录入的精确封装和装配位号。",
+      "package": "0603",
+      "stock": 199800,
+      "stock_checked_at": "2026-12-16",
+      "part_identity": "793924b009c093b0"
+    },
+    {
+      "manufacturer": "SAMSUNG(三星)",
+      "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/02336ea48ea44ca18c72517dd3cb7b47.pdf?productCode=C377773",
+      "product_url": "https://item.szlcsc.com/350246.html",
+      "id": "upper_c377773",
+      "role": "baseboard_passive",
+      "name": "CL21A225KBQNNNE",
+      "mpn": "CL21A225KBQNNNE",
+      "part_number": "CL21A225KBQNNNE",
+      "quantity": 5,
+      "designators": [
+        "C_CHG_IN",
+        "C_CHG_REGN",
+        "C_LCD_D",
+        "C_IO_IN",
+        "C_IO_OUT"
+      ],
+      "source": "default",
+      "supplier": "LCSC",
+      "lcsc_code": "C377773",
+      "selection_status": "selected",
+      "assembly": {
+        "population": "mounted",
+        "method": "jlc_smt",
+        "side": "top"
+      },
+      "selection_reason": "上置基板定值元件，对应录入的精确封装和装配位号。 两只用于端口稳压器输入输出。",
+      "package": "0805",
+      "jlc_smt_library": "basic",
+      "stock": 735530,
+      "stock_checked_at": "2026-12-16",
+      "part_identity": "fca643e731731cf2"
+    },
+    {
+      "manufacturer": "SAMSUNG(三星)",
+      "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/02336ea48ea44ca18c72517dd3cb7b47.pdf?productCode=C15850",
+      "product_url": "https://item.szlcsc.com/16532.html",
+      "id": "upper_c15850",
+      "role": "baseboard_passive",
+      "name": "CL21A106KAYNNNE",
+      "mpn": "CL21A106KAYNNNE",
+      "part_number": "CL21A106KAYNNNE",
       "quantity": 3,
-      "manufacturer": "ISO standard",
-      "mpn": "ISO7046-M2.5x6",
-      "part_number": "ISO7046-M2.5x6",
-      "supplier": "Standard hardware supplier",
-      "stock": null,
-      "source": "default",
-      "description": "Three ISO7046 M2.5x6 cross-recess countersunk screws, total length including head, secure the current flat 2.4 mm carrier ears from below. Ear underside Z3, receiver face Z5.4 and nominal printed engagement 3.6 mm.",
-      "selection_reason": "Matches the three current independent carrier joints, allowing bottom removal with Pi/GPIO fixed. Recessed heads preserve nominal 0.8 mm bottom clearance; verify actual printed fit.",
-      "assembly": {
-        "population": "not_mounted",
-        "method": "not_assembled"
-      },
-      "required_user_evidence": [],
-      "selection_status": "selected",
-      "procurement_status": "external_procurement_required",
-      "part_identity": "a6c8476e34de4e99"
-    },
-    {
-      "id": "bottom_closure",
-      "role": "enclosure_bottom_closure",
-      "name": "终端底盖（不承载树莓派）",
-      "quantity": 1,
-      "manufacturer": "Custom printed part",
-      "mpn": "handheld-bottom-closure",
-      "part_number": "handheld-bottom-closure",
-      "supplier": "Local FDM printing",
-      "stock": null,
-      "source": "default",
-      "description": "Matched bottom closure with2.4mm central floor,0.9mm body-side inset and0.6mm lower45deg bevel. Bottom support footprint73x112mm retained for the four M3x6 seats. Rim shifts0.6mm inward; carrier-pad/lug reliefs and rear-web depth10.7mm retain service air. Rear port fillers follow the matching inner-wall profile; no Pi support posts.",
-      "selection_reason": "Makes the lower side band narrower while retaining screw bearing material, a continuous2.4mm floor and independent bottom removal.",
-      "assembly": {
-        "population": "not_mounted",
-        "method": "not_assembled"
-      },
-      "required_user_evidence": [],
-      "selection_status": "selected",
-      "part_identity": "f91a09a96cf9816e"
-    },
-    {
-      "id": "side_port_frame",
-      "role": "printed_side_port_frame",
-      "name": "侧接口外面板（PLA打印）",
-      "mpn": "handheld-side-port-frame",
-      "part_number": "handheld-side-port-frame",
-      "quantity": 1,
-      "manufacturer": "Project custom",
-      "supplier": "Prototype fabrication",
-      "stock": null,
-      "source": "default",
-      "procurement_status": "external_procurement_required",
-      "assembly": {
-        "population": "not_mounted",
-        "method": "not_assembled"
-      },
-      "required_user_evidence": [],
-      "description": "72x17.7x2mm outer panel with original mounting seat and two M2.5x4 screw seats. InwardX36 bed face962.316mm2, countersinks up. Three large through openings receive the separate inner mask. Audio throat remains integral with0.8mm closing web growing directly off the bed. Print separately, glue mask off-device, then install as one removable assembly.",
-      "selection_reason": "Splitting the mask from the outer plate preserves concealment and plug space while removing the unsupported pocket closure from each print. Only the side panel assembly changes.",
-      "cad_relevance": {
-        "design_id": "handheld_computer",
-        "part_id": "side_port_bezel",
-        "object_ids": [
-          "side_port_panel"
-        ],
-        "port_data": {
-          "usb_c": {
-            "center_yz_mm": [
-              -19.3,
-              9.88
-            ],
-            "inner_opening_mm": [
-              9.6,
-              3.9
-            ],
-            "pocket_floor_x_mm": 35.5,
-            "back_x_mm": 34.3,
-            "recess_mm": 2.5,
-            "shoulder_mm": [
-              12.35,
-              6.5
-            ]
-          },
-          "micro_hdmi_1": {
-            "center_yz_mm": [
-              -4.5,
-              9.9
-            ],
-            "inner_opening_mm": [
-              7.4,
-              4.2
-            ],
-            "pocket_floor_x_mm": 35.5,
-            "back_x_mm": 34.3,
-            "recess_mm": 2.5,
-            "shoulder_mm": [
-              11,
-              6
-            ]
-          },
-          "micro_hdmi_2": {
-            "center_yz_mm": [
-              9,
-              9.9
-            ],
-            "inner_opening_mm": [
-              7.4,
-              4.2
-            ],
-            "pocket_floor_x_mm": 35.5,
-            "back_x_mm": 34.3,
-            "recess_mm": 2.5,
-            "shoulder_mm": [
-              11,
-              6
-            ]
-          },
-          "audio": {
-            "center_yz_mm": [
-              23.5,
-              11.3
-            ],
-            "inner_diameter_mm": 6.5,
-            "pocket_floor_x_mm": 36.8,
-            "back_x_mm": 36,
-            "recess_mm": 1.2,
-            "shoulder_diameter_mm": 10
-          }
-        },
-        "qualification": "Geometry verified for two correctly oriented individual prints; no sliced/physical print or adhesive strength qualification. HDMI detailed connector solids still absent in original Pi model.",
-        "printing": {
-          "bed_face": "Both pieces inward/small-hole side down; countersinks and larger openings up",
-          "outer_bed_x_world_mm": 36,
-          "mask_bed_x_world_mm": 34.3,
-          "print_growth_world_axis": "+X",
-          "outer_flat_contact_area_mm2": 962.3164136322118,
-          "mask_flat_contact_area_mm2": 300.411185067086,
-          "flat_contact_islands_per_piece": 1,
-          "default_layer_mm": 0.2,
-          "default_nozzle_mm": 0.4,
-          "brim_mm": 4,
-          "qualification": "Exact solid test at0.1mm and0.2mm: material above first layer minus prior geometry shifted up one layer is zero for each piece. No unsupported closing ledge modeled. Slicer and physical print not tested."
-        },
-        "panel_mm": [
-          72,
-          17.7,
-          2
-        ],
-        "assembly_objects": [
-          "side_port_panel",
-          "side_port_mask"
-        ]
-      },
-      "part_identity": "cefeb19eab1ada28"
-    },
-    {
-      "id": "side_port_frame_screws",
-      "role": "side_port_frame_fasteners",
-      "name": "ISO7046 M2.5×4 十字沉头螺丝（侧接口围板）",
-      "quantity": 2,
-      "manufacturer": "ISO standard",
-      "mpn": "ISO7046-M2.5x4",
-      "part_number": "ISO7046-M2.5x4",
-      "source": "default",
-      "supplier": "Standard hardware supplier",
-      "procurement_status": "external_procurement_required",
-      "assembly": {
-        "population": "not_mounted",
-        "method": "not_assembled"
-      },
-      "required_user_evidence": [],
-      "selection_status": "selected",
-      "part_identity": "0f2d9a0b430886a4",
-      "selection_reason": "Two side-frame screws plus two front-pod and two rear-retainer M2.5x4 give six installed M2.5x4 total. Front blind receiver and rear compact through receiver retain side removal.",
-      "description": "Two standard ISO7046 M2.5-0.45x4 countersunk cross-recess screws. Front uses2mm nominal engagement into existing deep shell column; rear uses1.2mm nominal engagement in2mm through-receiver, with0.1mm tip protrusion and clearance to the sink. Kit baselines require PLA trial fitting.",
-      "cad_library_reference": {
-        "provider": "bd-warehouse",
-        "model_id": "bd-warehouse:bd_warehouse.fastener.CounterSunkScrew",
-        "parameters": {
-          "size": "M2.5-0.45",
-          "length": 4,
-          "fastener_type": "iso7046"
-        },
-        "selection": "M2.5 standard with kit-matched ISO7046 head and0.2mm recess"
-      },
-      "cad_relevance": {
-        "object_ids": [
-          "side_port_panel_screw_1",
-          "side_port_panel_screw_2"
-        ],
-        "axes_yz_mm": [
-          [
-            -31.5,
-            17.5
-          ],
-          [
-            32.5,
-            17.5
-          ]
-        ],
-        "direction": "+X head side"
-      }
-    },
-    {
-      "id": "side_port_mask",
-      "role": "printed_side_port_mask",
-      "name": "侧接口内遮挡片（PLA打印）",
-      "quantity": 1,
-      "manufacturer": "Project custom",
-      "mpn": "handheld-side-port-mask",
-      "part_number": "handheld-side-port-mask",
-      "source": "default",
-      "supplier": "Prototype fabrication",
-      "procurement_status": "external_procurement_required",
-      "assembly": {
-        "population": "not_mounted",
-        "method": "not_assembled"
-      },
-      "required_user_evidence": [],
-      "description": "43.2x9.42x1.65mm single mask. Print small-hole flat faceX34.3 down;300.411mm2 connected bed area. USB-C9.6x3.9mm and two micro-HDMI7.4x4.2mm small apertures grow into wider cups upward. Original1.2mm masking webs intact. Bond to outer plate flange with nominal0.05mm adhesive gap; fully cure before fitting.",
-      "selection_reason": "Separate flat printing removes suspended closure without exposing the mainboard through enlarged holes.",
-      "cad_relevance": {
-        "design_id": "handheld_computer",
-        "part_id": "side_port_mask",
-        "object_ids": [
-          "side_port_mask"
-        ],
-        "size_mm": [
-          43.2,
-          9.42,
-          1.65
-        ],
-        "joint": {
-          "implementation": "free flush adhesive joint",
-          "kit_rejection": "attach_panel_v1 glue_pad: contact too narrow for a hidden feature",
-          "glue_gap_mm": 0.05,
-          "nominal_bond_overlap_area_mm2": 134.00275792678397,
-          "method": "Small amount of PLA-compatible adhesive on mating flanges, align three apertures, cure fully off-device; test scrap first. No screw changes."
-        }
-      },
-      "part_identity": "7cd9bedfb9b2cceb"
-    },
-    {
-      "id": "side_port_panel_adhesive",
-      "role": "assembly_adhesive",
-      "name": "适用于PLA的中粘度塑料胶（先以废料试粘）",
-      "quantity": 1,
-      "unit": "small tube",
-      "source": "default",
-      "selection_status": "specification_selected",
-      "procurement_status": "external_procurement_required",
-      "assembly": {
-        "population": "not_mounted",
-        "method": "not_assembled"
-      },
-      "required_user_evidence": [],
-      "description": "Small dots on hidden mask-to-panel flanges, keep out of connector pockets and screw seats. Align off-device and fully cure per adhesive instructions.134mm2 nominal geometric overlap does not certify bond strength.",
-      "selection_reason": "A flush adhesive bond fits the narrow existing flange without changing the main shell, screws or port positions.",
-      "part_identity": "df3f619804a92fdb"
-    },
-    {
-      "id": "touch_sensor",
-      "role": "touch_sensor",
-      "name": "TPS43-201A-S",
-      "quantity": 1,
-      "source": "default",
-      "selection_reason": "成品二维 I²C 触控板，六针 ZIF。用模块自带胶贴在暖白上壳内侧，器件面朝内。",
-      "mpn": "TPS43-201A-S",
-      "part_number": "TPS43-201A-S",
-      "manufacturer": "Azoteq",
-      "supplier": "LCSC",
-      "lcsc_code": "C7073363",
-      "product_url": "https://item.szlcsc.com/8039974.html",
-      "datasheet_url": "https://www.azoteq.com/images/stories/pdf/proxsense_i2c_trackpad_datasheet.pdf",
-      "datasheet_path": "product/references/azoteq-tps43-v1.06.pdf",
-      "stock": 0,
-      "procurement_status": "external_procurement_required",
-      "assembly": {
-        "population": "not_mounted",
-        "method": "not_assembled"
-      },
-      "cad_relevance": {
-        "object_id": "tps43",
-        "model": "Oriented maximum stack: reserve full height over populated side, with only the far bare 9 mm strip at laminate and adhesive height (1.25 mm). Derived from Azoteq v1.06 figs 1.1 and 2.1–2.2, confirm on purchased unit.",
-        "size_mm": [
-          43.5,
-          40.5,
-          2.233
-        ]
-      },
-      "part_identity": "aba5c71d7017c131"
-    },
-    {
-      "id": "speaker",
-      "role": "speaker",
-      "name": "HDK-151108ZA-6",
-      "quantity": 1,
-      "source": "default",
-      "selection_reason": "15 × 11 × 2.5 mm，8 Ω，额定 1 W 的条件为 1 cc 后腔。",
-      "manufacturer": "Dragonstate(华龙)",
-      "mpn": "HDK-151108ZA-6",
-      "part_number": "HDK-151108ZA-6",
-      "lcsc_code": "C50198761",
-      "stock": 72,
-      "supplier": "LCSC",
-      "procurement_status": "catalog_verified",
-      "package": "SMD,15x11mm",
-      "jlc_smt_library": "unknown",
-      "product_url": "https://item.szlcsc.com/52776856.html",
-      "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/536554ff2f1c14207416a46063d46777.pdf?productCode=C50198761",
-      "part_identity": "f4d25b74d72257e0",
-      "datasheet_path": "references/suppliers/c50198761/c50198761-datasheet.pdf"
-    },
-    {
-      "id": "speaker_amp",
-      "role": "speaker_amp",
-      "name": "MAX98357AETE+T",
-      "quantity": 1,
-      "source": "default",
-      "selection_reason": "5 V BTL 功放，共用 Pi 的 I²S 时钟。左声道，3 dB，两个输出各串 4.7 Ω。",
-      "manufacturer": "ADI(亚德诺)/MAXIM(美信)",
-      "mpn": "MAX98357AETE+T",
-      "part_number": "MAX98357AETE+T",
-      "lcsc_code": "C910544",
-      "stock": 23834,
-      "supplier": "LCSC",
-      "procurement_status": "catalog_verified",
-      "package": "TQFN-16-EP(3x3)",
-      "jlc_smt_library": "extended",
-      "product_url": "https://item.szlcsc.com/978950.html",
-      "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/9dd365a93d191d8d6f09766b0e3ea172.pdf?productCode=C910544",
-      "part_identity": "147edb70186e4045",
-      "datasheet_path": "references/suppliers/c910544/c910544-datasheet.pdf",
       "designators": [
-        "U_AMP"
+        "C_CHG_PM",
+        "C_BAT",
+        "C_SYS_VCC"
       ],
-      "board": "pi_baseboard_lite",
-      "selection_status": "selected_for_front_revision",
+      "source": "default",
+      "supplier": "LCSC",
+      "lcsc_code": "C15850",
+      "selection_status": "selected",
       "assembly": {
         "population": "mounted",
         "method": "jlc_smt",
-        "side": "top",
-        "jlc_smt_verified": false
-      }
+        "side": "top"
+      },
+      "selection_reason": "上置基板定值元件，对应录入的精确封装和装配位号。",
+      "package": "0805",
+      "jlc_smt_library": "basic",
+      "stock": 1994300,
+      "stock_checked_at": "2026-12-16",
+      "part_identity": "9c45cb58e1625d26"
     },
     {
-      "id": "microphone",
-      "role": "microphone",
-      "name": "ICS-43434",
-      "quantity": 1,
-      "source": "default",
-      "selection_reason": "底部进声麦克风直接贴在主基板顶面，经居中的 Ø0.60 mm 非镀通孔和密封导音件连通前壁。",
-      "manufacturer": "TDK InvenSense(应美盛)",
-      "mpn": "ICS-43434",
-      "part_number": "ICS-43434",
-      "lcsc_code": "C5656610",
-      "stock": 2,
-      "supplier": "LCSC",
-      "procurement_status": "catalog_verified",
-      "package": "LGA-6(3.5x2.7)",
-      "jlc_smt_library": "extended",
-      "product_url": "https://item.szlcsc.com/6577565.html",
-      "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/71ad5077f354aad3d252d8bdaf2401d5.pdf?productCode=C5656610",
-      "part_identity": "b7318bf518f68f78",
-      "datasheet_path": "references/suppliers/c5656610/c5656610-datasheet.pdf",
+      "manufacturer": "SAMSUNG(三星)",
+      "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/02336ea48ea44ca18c72517dd3cb7b47.pdf?productCode=C1622",
+      "product_url": "https://item.szlcsc.com/1974.html",
+      "id": "upper_c1622",
+      "role": "baseboard_passive",
+      "name": "CL10B473KB8NNNC",
+      "mpn": "CL10B473KB8NNNC",
+      "part_number": "CL10B473KB8NNNC",
+      "quantity": 2,
       "designators": [
-        "U_MIC"
+        "C_CHG_BOOT",
+        "C_COMP"
       ],
-      "board": "pi_baseboard_lite",
-      "selection_status": "selected_for_front_revision",
+      "source": "default",
+      "supplier": "LCSC",
+      "lcsc_code": "C1622",
+      "selection_status": "selected",
       "assembly": {
         "population": "mounted",
         "method": "jlc_smt",
-        "side": "top",
-        "jlc_smt_verified": false,
-        "jlc_smt_rotation": 270,
-        "verification_evidence": "design/pi_baseboard_lite/front-interface-placement.json"
+        "side": "top"
       },
-      "physical_interface": {
-        "kind": "mems_microphone",
-        "acoustic_port_face": "toward_pcb",
-        "paste_exclusion_required": true,
-        "port_diameter_mm": 0.6,
-        "evidence_refs": [
-          "https://datasheet.lcsc.com/datasheet/pdf/71ad5077f354aad3d252d8bdaf2401d5.pdf?productCode=C5656610"
-        ]
-      },
-      "package_sound_port_diameter_mm": 0.375,
-      "carrier_opening_note": "TDK p17 recommends ≥0.50 mm in PCB; choose 0.60 mm centered on Ø0.375 package port. Front shell hole remains Ø1.60."
+      "selection_reason": "47 nF，充电器自举和主稳压环路补偿。",
+      "package": "0603",
+      "jlc_smt_library": "basic",
+      "stock": 667200,
+      "stock_checked_at": "2026-12-16",
+      "part_identity": "bfa8166768759143"
     },
     {
-      "id": "speaker_chamber",
-      "name": "喇叭背腔，名义 1 cm³",
+      "id": "upper_c309062",
+      "role": "baseboard_passive",
+      "name": "CL32B226KAJNNNE",
+      "mpn": "CL32B226KAJNNNE",
+      "part_number": "CL32B226KAJNNNE",
+      "quantity": 7,
+      "designators": [
+        "C_SYS1",
+        "C_SYS2",
+        "C_OUT1",
+        "C_OUT2",
+        "C_OUT3",
+        "C_HOST",
+        "C_MUX_OUT"
+      ],
+      "source": "default",
+      "supplier": "LCSC",
+      "lcsc_code": "C309062",
+      "selection_status": "selected",
+      "assembly": {
+        "population": "mounted",
+        "method": "jlc_smt",
+        "side": "top"
+      },
+      "selection_reason": "22 µF，切换输出、稳压输入输出与排母端储能。",
+      "manufacturer": "SAMSUNG(三星)",
+      "package": "1210",
+      "product_url": "https://item.szlcsc.com/292813.html",
+      "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/02336ea48ea44ca18c72517dd3cb7b47.pdf?productCode=C309062",
+      "jlc_smt_library": "extended",
+      "stock": 84565,
+      "evidence_refs": [
+        "references/suppliers/c309062/c309062-datasheet.pdf"
+      ],
+      "stock_checked_at": "2026-12-16",
+      "part_identity": "03568fbea9ef835d"
+    },
+    {
+      "manufacturer": "YAGEO(国巨)",
+      "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/23ccee80ee542e7cf156a772bb589942.pdf?productCode=C100042",
+      "product_url": "https://item.szlcsc.com/101256.html",
+      "id": "upper_c100042",
+      "role": "baseboard_passive",
+      "name": "CC0603KRX7R9BB103",
+      "mpn": "CC0603KRX7R9BB103",
+      "part_number": "CC0603KRX7R9BB103",
       "quantity": 1,
-      "role": "printed_speaker_chamber",
+      "designators": [
+        "C_UV"
+      ],
       "source": "default",
-      "description": "封闭后腔粘合至单元后周边，出线后密封过线孔，实际净容积和泄漏需检验。",
-      "part_identity": "df3f619804a92fdb"
+      "supplier": "LCSC",
+      "lcsc_code": "C100042",
+      "selection_status": "selected",
+      "assembly": {
+        "population": "mounted",
+        "method": "jlc_smt",
+        "side": "top"
+      },
+      "selection_reason": "10 nF，稳压器欠压滤波。",
+      "package": "0603",
+      "jlc_smt_library": "extended",
+      "stock": 2809900,
+      "stock_checked_at": "2026-12-16",
+      "part_identity": "0c6814446430310f"
     },
     {
-      "id": "audio_seals",
-      "name": "喇叭密封垫及一体式麦克风导音密封件",
-      "quantity": 2,
-      "role": "acoustic_gasket",
+      "manufacturer": "YAGEO(国巨)",
+      "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/4eca2bb4b507f1633db47e922d632b95.pdf?productCode=C107035",
+      "product_url": "https://item.szlcsc.com/108251.html",
+      "id": "upper_c107035",
+      "role": "baseboard_passive",
+      "name": "CC0603JRNPO9BN121",
+      "mpn": "CC0603JRNPO9BN121",
+      "part_number": "CC0603JRNPO9BN121",
+      "quantity": 1,
+      "designators": [
+        "C_COMP_HF"
+      ],
       "source": "default",
-      "description": "各一片；闭孔泡棉，装配厚度目标 0.5 mm，开孔避开振膜及拾音孔。",
-      "part_identity": "df3f619804a92fdb",
-      "selection_reason": "喇叭垫一件，麦克风弹性导音件一件。导音件前端配 8×7 mm 壳内座，后端压封在主基板底部声孔四周。"
+      "supplier": "LCSC",
+      "lcsc_code": "C107035",
+      "selection_status": "selected",
+      "assembly": {
+        "population": "mounted",
+        "method": "jlc_smt",
+        "side": "top"
+      },
+      "selection_reason": "上置基板定值元件，对应录入的精确封装和装配位号。",
+      "package": "0603",
+      "jlc_smt_library": "extended",
+      "stock": 921800,
+      "stock_checked_at": "2026-12-16",
+      "part_identity": "ef3ad087ab02b44a"
     },
     {
+      "manufacturer": "SHOU HAN(首韩)",
+      "jlc_smt_library": "extended",
+      "product_url": "https://item.szlcsc.com/6227364.html",
+      "image_url": "https://alimg.szlcsc.com/upload/public/product/source/20230314/2CC6B96CFDF7B9A004D6A4B5EFB475EE.jpg",
+      "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/69ea55b2f475cc5eb2c564bc81a8e61a.pdf?productCode=C5373447",
+      "id": "display_fpc",
+      "role": "baseboard_passive",
+      "name": "0.5-10P CTSJ-H2.0 119",
+      "mpn": "0.5-10P CTSJ-H2.0 119",
+      "part_number": "0.5-10P CTSJ-H2.0 119",
+      "quantity": 1,
+      "designators": [
+        "J_LCD"
+      ],
+      "source": "default",
+      "supplier": "LCSC",
+      "lcsc_code": "C5373447",
+      "selection_status": "selected",
+      "assembly": {
+        "population": "mounted",
+        "method": "jlc_smt",
+        "side": "top"
+      },
+      "selection_reason": "上置基板定值元件，对应录入的精确封装和装配位号。",
+      "package": "SMD,P=0.5mm,Surface Mount,Right Angle",
+      "stock": 1715,
+      "stock_checked_at": "2026-12-16",
+      "part_identity": "d36ea902ecb37a1b"
+    },
+    {
+      "manufacturer": "HRS(广濑)",
+      "product_url": "https://item.szlcsc.com/203295.html",
+      "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/6e8da5fecf0f520788a618d6da1919a1.pdf?productCode=C202118",
       "id": "touch_host_zif",
-      "role": "touch_host_zif",
-      "quantity": 1,
-      "selection_status": "selected_for_front_revision",
+      "role": "baseboard_passive",
       "name": "FH12-6S-0.5SH(55)",
       "mpn": "FH12-6S-0.5SH(55)",
       "part_number": "FH12-6S-0.5SH(55)",
-      "manufacturer": "HRS(广濑)",
-      "supplier": "LCSC",
-      "lcsc_code": "C202118",
-      "product_url": "https://item.szlcsc.com/203295.html",
-      "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/6e8da5fecf0f520788a618d6da1919a1.pdf?productCode=C202118",
-      "source": "default",
-      "selection_reason": "六针卧式下接触，基板 J_TP 1 至 6 对应模块 J1 6 至 1。",
-      "part_identity": "14199e99f6eebbf6",
+      "quantity": 1,
       "designators": [
         "J_TP"
       ],
-      "board": "pi_baseboard_lite",
+      "source": "default",
+      "supplier": "LCSC",
+      "lcsc_code": "C202118",
+      "selection_status": "selected",
       "assembly": {
         "population": "mounted",
         "method": "jlc_smt",
         "side": "top",
-        "jlc_smt_verified": false,
-        "jlc_smt_rotation": 180,
-        "verification_evidence": "design/pi_baseboard_lite/front-interface-placement.json"
+        "jlc_smt_rotation_offset": 180
       },
-      "physical_interface": {
-        "kind": "fpc_connector",
-        "pin_count": 6,
-        "pitch_mm": 0.5,
-        "cable_contacts_face_when_mounted_on_top": "toward_pcb",
-        "pin1_position": "Left in manufacturer drawing with cable entry below.",
-        "evidence_refs": [
-          "https://datasheet.lcsc.com/datasheet/pdf/6e8da5fecf0f520788a618d6da1919a1.pdf?productCode=C202118"
-        ]
-      }
+      "selection_reason": "上置基板定值元件，对应录入的精确封装和装配位号。",
+      "package": "SMD,P=0.5mm,Surface Mount,Right Angle",
+      "jlc_smt_library": "extended",
+      "stock": 13580,
+      "stock_checked_at": "2026-12-16",
+      "part_identity": "14199e99f6eebbf6"
     },
     {
-      "id": "touch_flex",
-      "role": "touch_flex",
+      "manufacturer": "TDK InvenSense(应美盛)",
+      "jlc_smt_library": "extended",
+      "product_url": "https://item.szlcsc.com/6577565.html",
+      "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/71ad5077f354aad3d252d8bdaf2401d5.pdf?productCode=C5656610",
+      "id": "microphone",
+      "role": "baseboard_passive",
+      "name": "ICS-43434",
+      "mpn": "ICS-43434",
+      "part_number": "ICS-43434",
       "quantity": 1,
-      "selection_status": "selected_for_front_revision",
-      "name": "0.5-06-30-A-3344",
-      "mpn": "0.5-06-30-A-3344",
-      "part_number": "0.5-06-30-A-3344",
-      "manufacturer": "XFCN(兴飞)",
-      "supplier": "LCSC",
-      "lcsc_code": "C53155383",
-      "product_url": "https://item.szlcsc.com/56160031.html",
-      "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/4473fd017b5a0e00e673a72de9071a76.pdf?productCode=C53155383",
+      "designators": [
+        "U_MIC"
+      ],
       "source": "default",
-      "selection_reason": "0.5 mm 节距六芯同面排线，30 ±2 mm，端厚 0.30 ±0.03 mm。装配时先插线，再合拢基板。",
-      "part_identity": "1524b023114f2c9d"
+      "supplier": "LCSC",
+      "lcsc_code": "C5656610",
+      "selection_status": "selected",
+      "assembly": {
+        "population": "mounted",
+        "method": "jlc_smt",
+        "side": "top",
+        "jlc_smt_rotation_offset": 270
+      },
+      "selection_reason": "ICS-43434 底部进声，经 Ø0.55 mm 非镀通声孔和密封导音件连接侧壁。",
+      "package": "LGA-6(3.5x2.7)",
+      "stock": 5216,
+      "stock_checked_at": "2026-12-16",
+      "part_identity": "b7318bf518f68f78"
     },
     {
-      "id": "spk_header",
-      "role": "spk_header",
-      "name": "SM02B-SRSS-TB(LF)(SN)",
-      "quantity": 1,
-      "mpn": "SM02B-SRSS-TB(LF)(SN)",
-      "part_number": "SM02B-SRSS-TB(LF)(SN)",
       "manufacturer": "JST",
-      "supplier": "LCSC",
-      "lcsc_code": "C160402",
-      "source": "default",
-      "selection_reason": "基板二针卧式 JST SH，差分喇叭输出。",
-      "selection_status": "selected_for_front_revision",
-      "stock": 4008,
-      "package": "SMD,P=1mm,Surface Mount,Right Angle",
       "product_url": "https://item.szlcsc.com/171782.html",
       "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/40c649e22fa9bda892cfec952005fd51.pdf?productCode=C160402",
       "jlc_smt_library": "extended",
-      "procurement_status": "catalog_verified",
+      "id": "spk_header",
+      "role": "baseboard_passive",
+      "name": "SM02B-SRSS-TB(LF)(SN)",
+      "mpn": "SM02B-SRSS-TB(LF)(SN)",
+      "part_number": "SM02B-SRSS-TB(LF)(SN)",
+      "quantity": 1,
       "designators": [
         "J_SPK"
       ],
-      "board": "pi_baseboard_lite",
+      "source": "default",
+      "supplier": "LCSC",
+      "lcsc_code": "C160402",
+      "selection_status": "selected",
       "assembly": {
         "population": "mounted",
-        "method": "jlc_smt",
-        "side": "top",
-        "jlc_smt_verified": false,
-        "verification_evidence": "design/pi_baseboard_lite/front-interface-placement.json"
+        "method": "manual",
+        "side": "bottom"
       },
+      "selection_reason": "底面手焊，插头向前，避开顶面扬声器电阻。",
+      "package": "SMD,P=1mm,Surface Mount,Right Angle",
+      "stock": 108340,
+      "stock_checked_at": "2026-12-16",
       "part_identity": "b498c04dd113b5a4"
     },
     {
-      "id": "spk_limit",
-      "role": "spk_limit",
-      "name": "25121WJ047JT4E",
-      "quantity": 2,
-      "mpn": "25121WJ047JT4E",
-      "part_number": "25121WJ047JT4E",
-      "manufacturer": "UNI-ROYAL(厚声)",
-      "supplier": "LCSC",
-      "lcsc_code": "C25489",
+      "manufacturer": "ADI(亚德诺)/MAXIM(美信)",
+      "jlc_smt_library": "extended",
+      "product_url": "https://item.szlcsc.com/978950.html",
+      "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/9dd365a93d191d8d6f09766b0e3ea172.pdf?productCode=C910544",
+      "id": "speaker_amp",
+      "role": "baseboard_passive",
+      "name": "MAX98357AETE+T",
+      "mpn": "MAX98357AETE+T",
+      "part_number": "MAX98357AETE+T",
+      "quantity": 1,
+      "designators": [
+        "U_AMP"
+      ],
       "source": "default",
-      "selection_reason": "4.7 Ω ±5%，每路 1 W，OUTP 与 OUTN 各串一个。",
-      "selection_status": "selected_for_front_revision",
-      "stock": 19013,
-      "package": "2512",
+      "supplier": "LCSC",
+      "lcsc_code": "C910544",
+      "selection_status": "selected",
+      "assembly": {
+        "population": "mounted",
+        "method": "jlc_smt",
+        "side": "top"
+      },
+      "selection_reason": "与主机共用 5 V 的 I²S BTL 喇叭功放。",
+      "package": "TQFN-16-EP(3x3)",
+      "stock": 20342,
+      "stock_checked_at": "2026-12-16",
+      "part_identity": "147edb70186e4045"
+    },
+    {
+      "manufacturer": "SAMSUNG(三星)",
+      "product_url": "https://item.szlcsc.com/48977.html",
+      "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/02336ea48ea44ca18c72517dd3cb7b47.pdf?productCode=C47971",
+      "jlc_smt_library": "extended",
+      "id": "upper_c47971",
+      "role": "baseboard_passive",
+      "name": "CL31B106KOHNNNE",
+      "mpn": "CL31B106KOHNNNE",
+      "part_number": "CL31B106KOHNNNE",
+      "quantity": 1,
+      "designators": [
+        "C_AMP_BULK"
+      ],
+      "source": "default",
+      "supplier": "LCSC",
+      "lcsc_code": "C47971",
+      "selection_status": "selected",
+      "assembly": {
+        "population": "mounted",
+        "method": "jlc_smt",
+        "side": "top"
+      },
+      "selection_reason": "上置基板定值元件，对应录入的精确封装和装配位号。",
+      "package": "1206",
+      "stock": 137568,
+      "stock_checked_at": "2026-12-16",
+      "part_identity": "857d4b211cec4f54"
+    },
+    {
+      "manufacturer": "UNI-ROYAL(厚声)",
       "product_url": "https://item.szlcsc.com/26232.html",
       "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/0a975aaa49b7c97f38a963127be4a823.pdf?productCode=C25489",
       "jlc_smt_library": "extended",
-      "procurement_status": "catalog_verified",
+      "id": "spk_limit",
+      "role": "baseboard_passive",
+      "name": "25121WJ047JT4E",
+      "mpn": "25121WJ047JT4E",
+      "part_number": "25121WJ047JT4E",
+      "quantity": 2,
       "designators": [
         "R_SPK_P",
         "R_SPK_N"
       ],
-      "board": "pi_baseboard_lite",
+      "source": "default",
+      "supplier": "LCSC",
+      "lcsc_code": "C25489",
+      "selection_status": "selected",
       "assembly": {
         "population": "mounted",
         "method": "jlc_smt",
-        "side": "top",
-        "jlc_smt_verified": false
+        "side": "top"
       },
+      "selection_reason": "上置基板定值元件，对应录入的精确封装和装配位号。",
+      "package": "2512",
+      "stock": 175430,
+      "stock_checked_at": "2026-12-16",
       "part_identity": "7d4d3c9d90ce5861"
     },
     {
-      "id": "amp_bulk",
-      "role": "amp_bulk",
-      "name": "CL31B106KOHNNNE",
-      "quantity": 1,
-      "mpn": "CL31B106KOHNNNE",
-      "part_number": "CL31B106KOHNNNE",
-      "manufacturer": "SAMSUNG(三星)",
-      "supplier": "LCSC",
-      "lcsc_code": "C47971",
-      "source": "default",
-      "selection_reason": "功放 5 V 输入就近储能，10 µF，16 V X7R。",
-      "selection_status": "selected_for_front_revision",
-      "stock": 11382,
-      "package": "1206",
-      "product_url": "https://item.szlcsc.com/48977.html",
-      "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/02336ea48ea44ca18c72517dd3cb7b47.pdf?productCode=C47971",
-      "jlc_smt_library": "extended",
-      "procurement_status": "catalog_verified",
+      "manufacturer": "UNI-ROYAL(厚声)",
+      "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/0a975aaa49b7c97f38a963127be4a823.pdf?productCode=C23162",
+      "product_url": "https://item.szlcsc.com/23889.html",
+      "id": "upper_c23162",
+      "role": "baseboard_passive",
+      "name": "0603WAF4701T5E",
+      "mpn": "0603WAF4701T5E",
+      "part_number": "0603WAF4701T5E",
+      "quantity": 5,
       "designators": [
-        "C_AMP_BULK"
+        "R_TP_SDA",
+        "R_TP_SCL",
+        "R_COMP",
+        "R_G_SCL",
+        "R_G_SDA"
       ],
-      "board": "pi_baseboard_lite",
+      "source": "default",
+      "supplier": "LCSC",
+      "lcsc_code": "C23162",
+      "selection_status": "selected",
       "assembly": {
         "population": "mounted",
         "method": "jlc_smt",
-        "side": "top",
-        "jlc_smt_verified": false
+        "side": "top"
       },
-      "part_identity": "857d4b211cec4f54"
+      "selection_reason": "4.7 kΩ，触控上拉及稳压器补偿电阻。 另两只上拉外接 I²C。",
+      "package": "0603",
+      "jlc_smt_library": "basic",
+      "stock": 4602000,
+      "stock_checked_at": "2026-12-16",
+      "part_identity": "43c5b1a5fded26e3"
     },
     {
-      "id": "spk_plug",
-      "role": "spk_plug",
-      "name": "SHR-02V-S",
+      "id": "lcd_bias_array",
+      "role": "display_bias",
+      "name": "YC164-JR-07100KL",
+      "mpn": "YC164-JR-07100KL",
+      "part_number": "YC164-JR-07100KL",
       "quantity": 1,
-      "mpn": "SHR-02V-S",
-      "part_number": "SHR-02V-S",
-      "manufacturer": "JST",
+      "designators": [
+        "RN_LCD"
+      ],
       "supplier": "LCSC",
-      "lcsc_code": "C398472",
       "source": "default",
-      "selection_reason": "喇叭预制线束插壳。",
-      "selection_status": "selected_for_front_revision",
-      "stock": 390,
-      "package": "P=1mm",
-      "product_url": "https://item.szlcsc.com/380810.html",
-      "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/e4ee27ecd922dc1778711e336e5fcf0a.pdf?productCode=C398472",
-      "jlc_smt_library": "unknown",
-      "procurement_status": "catalog_verified",
+      "selection_status": "selected",
+      "assembly": {
+        "population": "mounted",
+        "method": "jlc_smt",
+        "side": "top"
+      },
+      "selection_reason": "四路独立 100 kΩ 屏幕输入下拉，替代四只分立电阻，保留复位期间的输入电平。",
+      "stock": 55950,
+      "jlc_smt_library": "extended",
+      "footprint": "jlcpcb:C192933",
+      "lcsc_code": "C192933",
+      "package": "0603x4",
+      "manufacturer": "YAGEO(国巨)",
+      "product_url": "https://item.szlcsc.com/225903.html",
+      "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/63385612cd4755da2330a030269c8f6e.pdf?productCode=C192933",
+      "stock_checked_at": "2026-12-16",
+      "part_identity": "8e0332257d607364"
+    },
+    {
+      "id": "regulator_hf_cap",
+      "role": "power_bypass",
+      "name": "GRM155R71E104KE14D",
+      "mpn": "GRM155R71E104KE14D",
+      "part_number": "GRM155R71E104KE14D",
+      "quantity": 4,
+      "designators": [
+        "C_SYS_BOOT1",
+        "C_SYS_BOOT2",
+        "C_SYS_HF",
+        "C_OUT_HF"
+      ],
+      "supplier": "LCSC",
+      "source": "default",
+      "selection_status": "selected",
+      "assembly": {
+        "population": "mounted",
+        "method": "jlc_smt",
+        "side": "top"
+      },
+      "selection_reason": "TPS552892 输入、输出旁路和两只自举电容。0402 封装紧贴芯片两侧，缩小高频电流环路。100 nF、25 V、X7R。",
+      "stock": 498300,
+      "jlc_smt_library": "extended",
+      "footprint": "jlcpcb:C77014",
+      "lcsc_code": "C77014",
+      "package": "0402",
+      "manufacturer": "muRata(村田)",
+      "product_url": "https://item.szlcsc.com/78141.html",
+      "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/389e846363f32ada4da76899b0f650b3.pdf?productCode=C77014",
+      "stock_checked_at": "2026-12-16",
+      "part_identity": "5df2e58929d21419"
+    },
+    {
+      "id": "grove_port",
+      "name": "ZX-HY2.0-4PWT",
+      "part_number": "ZX-HY2.0-4PWT",
+      "mpn": "ZX-HY2.0-4PWT",
+      "manufacturer": "Megastar(兆星)",
+      "quantity": 1,
+      "role": "grove_port",
+      "source": "default",
+      "supplier": "LCSC",
+      "lcsc_code": "C7429571",
+      "stock": 45285,
+      "unit_price_cny": 0.4706,
+      "stock_checked_at": "2026-12-16",
+      "jlc_smt_library": "extended",
+      "selection_status": "selected",
+      "selection_reason": "底部卧贴 4P HY2.0，适配 3.3 V Grove I²C 线束。按实际焊盘 1 地、2 电源、3 数据、4 时钟。背面手焊。",
+      "package": "SMD,P=2mm,Surface Mount,Right Angle",
+      "product_url": "https://item.szlcsc.com/8427488.html",
+      "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/e46d54a94fecda2645bf71cedac5ff20.pdf?productCode=C7429571",
+      "assembly": {
+        "population": "mounted",
+        "method": "manual",
+        "side": "bottom"
+      },
+      "designators": [
+        "J_GROVE"
+      ],
+      "footprint": "lcsc:C7429571",
+      "part_identity": "c98052a7d38cb845"
+    },
+    {
+      "id": "dupont_port",
+      "name": "HC-PM254-8.5H-2x4PW-02A",
+      "part_number": "HC-PM254-8.5H-2x4PW-02A",
+      "mpn": "HC-PM254-8.5H-2x4PW-02A",
+      "manufacturer": "HC(虹成电子)",
+      "quantity": 1,
+      "role": "dupont_port",
+      "source": "default",
+      "supplier": "LCSC",
+      "lcsc_code": "C42163146",
+      "stock": 8845,
+      "unit_price_cny": 0.7956,
+      "stock_checked_at": "2026-12-16",
+      "jlc_smt_library": "extended",
+      "selection_status": "selected",
+      "selection_reason": "底面卧式通孔排母，2×4 公头杜邦线，断电接线。焊后修短引脚。",
+      "package": "Through Hole,Right Angle,P=2.54mm",
+      "product_url": "https://item.szlcsc.com/44033135.html",
+      "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/cc698d49ef8c9eedfc30e28d4664521c.pdf?productCode=C42163146",
+      "assembly": {
+        "population": "mounted",
+        "method": "through_hole",
+        "side": "bottom"
+      },
+      "designators": [
+        "J_IO"
+      ],
+      "footprint": "lcsc:C42163146",
+      "part_identity": "5f5154031a7cbb4e"
+    },
+    {
+      "id": "io_supply",
+      "name": "TLV75533PDBVR",
+      "part_number": "TLV75533PDBVR",
+      "mpn": "TLV75533PDBVR",
+      "manufacturer": "TI(德州仪器)",
+      "quantity": 1,
+      "role": "io_supply",
+      "source": "default",
+      "supplier": "LCSC",
+      "lcsc_code": "C404027",
+      "stock": 18135,
+      "unit_price_cny": 0.7441,
+      "stock_checked_at": "2026-12-16",
+      "jlc_smt_library": "extended",
+      "selection_status": "selected",
+      "selection_reason": "为外部接口从主电源单独稳压，随主机 3.3 V 使能。100 mA 为用电预算。",
+      "package": "SOT-23-5",
+      "product_url": "https://item.szlcsc.com/391018.html",
+      "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/107eeb995f1c91f292b91a59221db472.pdf?productCode=C404027",
+      "assembly": {
+        "population": "mounted",
+        "method": "jlc_smt",
+        "side": "top"
+      },
+      "designators": [
+        "U_IO"
+      ],
+      "footprint": "lcsc:C404027",
+      "part_identity": "86a5689eb94931f2"
+    },
+    {
+      "id": "click_driver",
+      "name": "DRV2605LDGSR",
+      "part_number": "DRV2605LDGSR",
+      "mpn": "DRV2605LDGSR",
+      "manufacturer": "TI(德州仪器)",
+      "quantity": 1,
+      "role": "click_driver",
+      "source": "default",
+      "supplier": "LCSC",
+      "lcsc_code": "C527464",
+      "stock": 9565,
+      "unit_price_cny": 7.53,
+      "stock_checked_at": "2026-12-16",
+      "jlc_smt_library": "extended",
+      "selection_status": "selected",
+      "selection_reason": "与触控共用内部总线，自动跟踪谐振、主动制动。3.3 V，地址 0x5A。",
+      "package": "VSSOP-10-0.5mm",
+      "product_url": "https://item.szlcsc.com/545760.html",
+      "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/120722fa6d357888573ab9e919a5c364.pdf?productCode=C527464",
+      "assembly": {
+        "population": "mounted",
+        "method": "jlc_smt",
+        "side": "top"
+      },
+      "designators": [
+        "U_HAP"
+      ],
+      "footprint": "lcsc:C527464",
+      "part_identity": "ee738bfb1257f950"
+    },
+    {
+      "id": "slim_hardware_0",
+      "name": "Slim 上壳",
+      "role": "slim_hardware_0",
+      "part_number": "Slim 上壳",
+      "source": "default",
+      "quantity": 1,
+      "selection_reason": "按 Slim 结构装配。",
+      "supplier": "自备或外购",
       "assembly": {
         "population": "not_mounted",
         "method": "not_assembled"
       },
-      "part_identity": "0d032db75e398e99"
+      "procurement_status": "external_procurement_required",
+      "include_in_procurement_totals": false,
+      "part_identity": "84a8ffce03fbe520"
     },
     {
-      "id": "audio_crimps",
-      "role": "audio_crimps",
-      "name": "SSH-003T-P0.2-H",
+      "id": "slim_hardware_1",
+      "name": "Slim 底盖",
+      "role": "slim_hardware_1",
+      "part_number": "Slim 底盖",
+      "source": "default",
+      "quantity": 1,
+      "selection_reason": "按 Slim 结构装配。",
+      "supplier": "自备或外购",
+      "assembly": {
+        "population": "not_mounted",
+        "method": "not_assembled"
+      },
+      "procurement_status": "external_procurement_required",
+      "include_in_procurement_totals": false,
+      "part_identity": "9f110395fc0deeff"
+    },
+    {
+      "id": "slim_hardware_2",
+      "name": "Slim 斜屏舱",
+      "role": "slim_hardware_2",
+      "part_number": "Slim 斜屏舱",
+      "source": "default",
+      "quantity": 1,
+      "selection_reason": "按 Slim 结构装配。",
+      "supplier": "自备或外购",
+      "assembly": {
+        "population": "not_mounted",
+        "method": "not_assembled"
+      },
+      "procurement_status": "external_procurement_required",
+      "include_in_procurement_totals": false,
+      "part_identity": "55594e19be641a4e"
+    },
+    {
+      "id": "slim_hardware_3",
+      "name": "ISO 7046 M2×6",
+      "role": "slim_hardware_3",
+      "part_number": "ISO 7046 M2×6",
+      "source": "default",
+      "quantity": 4,
+      "selection_reason": "按 Slim 结构装配。",
+      "supplier": "自备或外购",
+      "assembly": {
+        "population": "not_mounted",
+        "method": "not_assembled"
+      },
+      "procurement_status": "external_procurement_required",
+      "include_in_procurement_totals": false,
+      "part_identity": "e903cc94f475dab2"
+    },
+    {
+      "id": "slim_hardware_4",
+      "name": "ISO 7045 M2×4",
+      "role": "slim_hardware_4",
+      "part_number": "ISO 7045 M2×4",
+      "source": "default",
+      "quantity": 4,
+      "selection_reason": "按 Slim 结构装配。",
+      "supplier": "自备或外购",
+      "assembly": {
+        "population": "not_mounted",
+        "method": "not_assembled"
+      },
+      "procurement_status": "external_procurement_required",
+      "include_in_procurement_totals": false,
+      "part_identity": "319e9c9750da2c00"
+    },
+    {
+      "id": "slim_hardware_5",
+      "name": "ISO 7045 M2×3",
+      "role": "slim_hardware_5",
+      "part_number": "ISO 7045 M2×3",
+      "source": "default",
+      "quantity": 4,
+      "selection_reason": "按 Slim 结构装配。",
+      "supplier": "自备或外购",
+      "assembly": {
+        "population": "not_mounted",
+        "method": "not_assembled"
+      },
+      "procurement_status": "external_procurement_required",
+      "include_in_procurement_totals": false,
+      "part_identity": "1eea792062a89b68"
+    },
+    {
+      "id": "pack_adhesive",
+      "name": "可移除电池胶带 12 × 32 × 0.6 mm",
+      "role": "pack_adhesive",
+      "part_number": "可移除电池胶带 12 × 32 × 0.6 mm",
+      "source": "default",
       "quantity": 2,
-      "mpn": "SSH-003T-P0.2-H",
-      "part_number": "SSH-003T-P0.2-H",
-      "manufacturer": "JST",
-      "supplier": "LCSC",
-      "lcsc_code": "C263995",
-      "source": "default",
-      "selection_reason": "预制喇叭两芯插头压接端子。",
-      "selection_status": "selected_for_front_revision",
-      "stock": 6432,
-      "package": "-",
-      "product_url": "https://item.szlcsc.com/254752.html",
-      "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/db160e543e1b6c5991eca6adf02030a1.pdf?productCode=C263995",
-      "jlc_smt_library": "unknown",
-      "procurement_status": "catalog_verified",
+      "selection_reason": "电池底面间距 36 mm。",
+      "supplier": "自备或外购",
       "assembly": {
         "population": "not_mounted",
         "method": "not_assembled"
       },
-      "part_identity": "ff8f0765f3956612"
+      "procurement_status": "external_procurement_required",
+      "include_in_procurement_totals": false,
+      "part_identity": "c27655788156d88e"
     },
     {
-      "id": "audio_wire_set",
-      "role": "audio_wire_set",
-      "name": "二芯喇叭预制线束用线及加工",
-      "quantity": 1,
+      "id": "pack_leads",
+      "name": "22 AWG 红黑绝缘引线对，预装在保护板输出端",
+      "role": "pack_leads",
+      "part_number": "22 AWG 红黑绝缘引线对，预装在保护板输出端",
       "source": "default",
-      "selection_reason": "默认 75 mm 双绞 28 AWG；喇叭端预焊，基板端 JST SH 压接。",
-      "selection_status": "specified_custom_assembly",
-      "part_identity": "df3f619804a92fdb"
+      "quantity": 1,
+      "selection_reason": "电池随附，接 J_BAT_WIRE，确认极性和额定电流。",
+      "supplier": "自备或外购",
+      "assembly": {
+        "population": "not_mounted",
+        "method": "not_assembled"
+      },
+      "procurement_status": "external_procurement_required",
+      "include_in_procurement_totals": false,
+      "part_identity": "deb58cc684fb75cd"
+    },
+    {
+      "id": "sd_card",
+      "name": "microSDHC 32 GB A1",
+      "role": "sd_card",
+      "part_number": "microSDHC 32 GB A1",
+      "source": "default",
+      "quantity": 1,
+      "selection_reason": "系统存储",
+      "supplier": "自备或外购",
+      "assembly": {
+        "population": "not_mounted",
+        "method": "not_assembled"
+      },
+      "procurement_status": "external_procurement_required",
+      "include_in_procurement_totals": false,
+      "part_identity": "1bb3dfed0fe0ccef"
+    },
+    {
+      "id": "slim_retainer",
+      "role": "slim_retainer",
+      "name": "Slim 屏幕背压框，PLA 打印件",
+      "part_number": "Slim 屏幕背压框，PLA 打印件",
+      "source": "default",
+      "quantity": 1,
+      "supplier": "自备或外购",
+      "assembly": {
+        "population": "not_mounted",
+        "method": "not_assembled"
+      },
+      "procurement_status": "external_procurement_required",
+      "include_in_procurement_totals": false
+    },
+    {
+      "id": "slim_rear_foam",
+      "role": "slim_rear_foam",
+      "name": "Slim 屏幕后垫，0.2 mm 泡棉开口环",
+      "part_number": "Slim 屏幕后垫，0.2 mm 泡棉开口环",
+      "source": "default",
+      "quantity": 1,
+      "supplier": "自备或外购",
+      "assembly": {
+        "population": "not_mounted",
+        "method": "not_assembled"
+      },
+      "procurement_status": "external_procurement_required",
+      "include_in_procurement_totals": false
+    },
+    {
+      "id": "slim_hood_tape",
+      "role": "slim_hood_tape",
+      "name": "屏舱固定用薄双面胶 1.3 × 40 × 0.10 mm",
+      "part_number": "屏舱固定用薄双面胶 1.3 × 40 × 0.10 mm",
+      "source": "default",
+      "quantity": 2,
+      "supplier": "自备或外购",
+      "assembly": {
+        "population": "not_mounted",
+        "method": "not_assembled"
+      },
+      "procurement_status": "external_procurement_required",
+      "include_in_procurement_totals": false
+    },
+    {
+      "id": "slim_retainer_tape",
+      "role": "slim_retainer_tape",
+      "name": "压框固定用薄双面胶 1.3 × 29 × 0.10 mm",
+      "part_number": "压框固定用薄双面胶 1.3 × 29 × 0.10 mm",
+      "source": "default",
+      "quantity": 2,
+      "supplier": "自备或外购",
+      "assembly": {
+        "population": "not_mounted",
+        "method": "not_assembled"
+      },
+      "procurement_status": "external_procurement_required",
+      "include_in_procurement_totals": false
+    },
+    {
+      "id": "slim_probe_sleeve",
+      "role": "slim_probe_sleeve",
+      "name": "测温引线绝缘套管，成品外径不超过 1.24 mm，长 3 mm",
+      "part_number": "测温引线绝缘套管，成品外径不超过 1.24 mm，长 3 mm",
+      "source": "default",
+      "quantity": 2,
+      "supplier": "自备或外购",
+      "assembly": {
+        "population": "not_mounted",
+        "method": "not_assembled"
+      },
+      "procurement_status": "external_procurement_required",
+      "include_in_procurement_totals": false
+    },
+    {
+      "id": "pack_gauge",
+      "role": "fuel_gauge",
+      "name": "MAX17048G+T10",
+      "mpn": "MAX17048G+T10",
+      "part_number": "MAX17048G+T10",
+      "quantity": 1,
+      "designators": [
+        "U1"
+      ],
+      "manufacturer": "ADI(亚德诺)/MAXIM(美信)",
+      "package": "DFN-8-EP(2x2)",
+      "lcsc_code": "C2682616",
+      "stock": 41392,
+      "stock_checked_at": "2026-12-16",
+      "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/6ea2434b9fcbd476e93afe7bcb1f53c0.pdf?productCode=C2682616",
+      "product_url": "https://item.szlcsc.com/2777647.html",
+      "source": "default",
+      "supplier": "LCSC",
+      "selection_status": "selected",
+      "selection_reason": "电量计，单节保护输出侧采样。共用触控 I²C，地址 0x36。主机轮询电压与估算剩余百分比。",
+      "assembly": {
+        "population": "mounted",
+        "method": "jlc_smt",
+        "side": "top"
+      },
+      "jlc_smt_library": "extended",
+      "part_identity": "65675f90f2b50a91"
+    },
+    {
+      "id": "port_esd",
+      "role": "esd_protection",
+      "name": "TPD4E05U06DQAR",
+      "mpn": "TPD4E05U06DQAR",
+      "part_number": "TPD4E05U06DQAR",
+      "quantity": 4,
+      "designators": [
+        "D1",
+        "D2",
+        "D3",
+        "D4"
+      ],
+      "manufacturer": "TI(德州仪器)",
+      "package": "USON-10(1x2.5)",
+      "lcsc_code": "C138714",
+      "stock": 48920,
+      "stock_checked_at": "2026-12-16",
+      "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/86fce5e377410b6c2d1b0526f306f55e.pdf?productCode=C138714",
+      "product_url": "https://item.szlcsc.com/150033.html",
+      "source": "default",
+      "supplier": "LCSC",
+      "selection_status": "selected",
+      "selection_reason": "四路接地型静电分流，分别用于充电口、八位排母两组和 Grove。",
+      "assembly": {
+        "population": "mounted",
+        "method": "jlc_smt",
+        "side": "top"
+      },
+      "jlc_smt_library": "extended",
+      "part_identity": "70d9df723f8ca832"
+    },
+    {
+      "id": "pd_esd",
+      "role": "esd_protection",
+      "name": "CESD12VD5",
+      "mpn": "CESD12VD5",
+      "part_number": "CESD12VD5",
+      "quantity": 1,
+      "designators": [
+        "D5"
+      ],
+      "manufacturer": "CJ(江苏长电/长晶)",
+      "package": "SOD-523",
+      "lcsc_code": "C189685",
+      "stock": 11040,
+      "stock_checked_at": "2026-12-16",
+      "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/94e82a6bcee040fc30f3aa97bafb201b.pdf?productCode=C189685",
+      "product_url": "https://item.szlcsc.com/202535.html",
+      "source": "default",
+      "supplier": "LCSC",
+      "selection_status": "selected",
+      "selection_reason": "USB-C 电源输入静电抑制，12 V 截止。阴极接外电，阳极接地。",
+      "assembly": {
+        "population": "mounted",
+        "method": "jlc_smt",
+        "side": "top"
+      },
+      "jlc_smt_library": "extended",
+      "part_identity": "606c1448c52becc1"
+    },
+    {
+      "id": "scs_bias",
+      "role": "baseboard_passive",
+      "name": "0603WAF1501T5E",
+      "mpn": "0603WAF1501T5E",
+      "part_number": "0603WAF1501T5E",
+      "quantity": 1,
+      "designators": [
+        "R1"
+      ],
+      "manufacturer": "UNI-ROYAL(厚声)",
+      "package": "0603",
+      "lcsc_code": "C22843",
+      "stock": 1340700,
+      "stock_checked_at": "2026-12-16",
+      "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/0a975aaa49b7c97f38a963127be4a823.pdf?productCode=C22843",
+      "product_url": "https://item.szlcsc.com/23570.html",
+      "source": "default",
+      "supplier": "LCSC",
+      "selection_status": "selected",
+      "selection_reason": "片选附加 1.5 kΩ 下拉，保证主机弱上拉期间空闲低电平。",
+      "assembly": {
+        "population": "mounted",
+        "method": "jlc_smt",
+        "side": "top"
+      },
+      "jlc_smt_library": "basic",
+      "part_identity": "87efacc9130bcdd7"
     }
   ],
   "alternatives": [
@@ -1874,29 +2132,9 @@
     }
   ],
   "supply_risks": [
-    {
-      "id": "prototype_fit",
-      "description": "Horizontal top-contact native-tail seating and GPIO engagement require prototype checks; electrical routing does not qualify physical assembly."
-    },
-    {
-      "id": "exact_parts",
-      "description": "Fit either primary LS027B7DH01 or user-accepted alternative LS027B7DH01A,1 panel per unit, with prototype checks pending. Retain selected SHOU HAN C5373447 FPC, Samtec sockets and TI ICs; unselected FPC comparison alternatives are not qualified substitutes."
-    },
-    {
-      "id": "jlc_assembly_order_preview",
-      "description": "屏幕版的既有贴装核对仅适用于旧版。新增触控、音频及载板需要新版贴装预览。"
-    },
-    {
-      "id": "mic_supply",
-      "description": "ICS-43434 查询时 LCSC 有 2 个，投产前复核现货。"
-    },
-    {
-      "id": "tps43_lifecycle",
-      "description": "Azoteq 2026-10 公告将 TPS43-201x 列为 Closed / Contact Sales；原型使用指定型号的渠道库存。",
-      "source_url": "https://www.azoteq.com/wp-content/uploads/2026/10/EOL_Notice_October_2026.pdf"
-    }
+    "显示、触控和 103AT-2 由样品或外购解决。电池由用户按整包上限自备。"
   ],
   "unresolved_items": [],
-  "scope": "Pi 4B display, front touchpad and internal audio.",
-  "review_status": "single_custom_pcb"
+  "scope": "仅用于 Zero 2 W Slim 的 1.0 mm 四层专用基板与整机，板肩向后延长 8 mm。接口、安装孔和器件保留。原版清单见 variants/zero3w_rev_e/bom.json。",
+  "review_status": "slim_engineering_prototype_parts"
 }

@@ -1,0 +1,16 @@
+[Unit]
+Description=Zero 2 W Slim S2 pack and shutdown monitor
+After=dev-i2c\x2d1.device
+
+[Service]
+Type=simple
+RuntimeDirectory=slim-power
+ExecStart=/usr/bin/python3 /usr/local/lib/slim-power/slim_power.py --status /run/slim-power/status.json --enable-poweroff
+Restart=on-failure
+RestartSec=3
+ProtectSystem=strict
+ProtectHome=true
+NoNewPrivileges=true
+
+[Install]
+WantedBy=multi-user.target

@@ -1,0 +1,11 @@
+b=part("body")
+w=param("tps43_max_width",43.5)
+d=param("tps43_max_depth",40.5)
+h=param("tps43_max_stack",2.233)
+bare=param("tps43_bare_stack",1.25)
+edge=param("bare_strip",9.0)
+top=b.deck-b.skin
+shape=Pos(0,b.touch_y,top-bare/2)*Box(w,d,bare)
+shape+=Pos(edge/2,b.touch_y,top-h/2)*Box(w-edge,d,h)
+shape.color=srgb("#46634c")
+publish("touch_module",shape,"TPS43 触控模块含安装胶的最大外形",role="reference")

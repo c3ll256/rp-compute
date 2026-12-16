@@ -1,0 +1,1 @@
+publish("charge_coil", asset("design/zero2w_slim/source/assets/2fea655bdf2e7558c64e45b196447145aa25695be01b52d278a24db3755d8baf.step"), "充电电感")

@@ -1,0 +1,1 @@
+publish("audio_jack", asset("design/zero2w_slim/source/assets/f22d846673f1afc4257cafb06a414f4a861d0fc4af56405162922a9563018e53.step"), "扬声器线座")

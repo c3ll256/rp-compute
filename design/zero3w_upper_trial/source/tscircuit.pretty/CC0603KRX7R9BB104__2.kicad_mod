@@ -1,0 +1,136 @@
+(footprint "CC0603KRX7R9BB104__2"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 0 -3 270)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "f5ea6f49-74a7-4ca6-b339-043f2efbd874")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "CC0603KRX7R9BB104__2"
+		(at 0 3 270)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "357a2bda-5fdd-4397-be10-7b10f12c4793")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 270)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "eeeb7e8e-2b88-4e25-995f-b6c00f18a8c1")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" "Capacitor"
+		(at 0 0 270)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "b1b083c3-6874-4d54-bb7c-42f257df70ba")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Supplier Part Number" "C14663"
+		(at 0 0 270)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "2a105dc0-5697-5c7f-28c0-e94257e6d0fd")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "MPN" "CC0603KRX7R9BB104"
+		(at 0 0 270)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "762cbe5a-1cca-cd1a-3c97-24266a06ea9a")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -1.389913 0.399745)
+		(end -1.389913 -0.400304)
+		(stroke
+			(width 0.254)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "21e5ce1d-26b6-4dae-81be-b9a3983773eb")
+	)
+	(fp_line
+		(start 1.390015 -0.399771)
+		(end 1.390015 0.400253)
+		(stroke
+			(width 0.254)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "eb3710d6-e5ee-41f5-889b-bee39ab4f983")
+	)
+	(fp_poly
+		(pts
+			(xy -1.350023 -0.699999) (xy 1.350023 -0.699999) (xy 1.350023 0.699999) (xy -1.350023 0.699999) (xy -1.350023 -0.699999)
+		)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "37cf8f38-4048-50b8-48c1-12385139d3b8")
+	)
+	(pad "1" smd rect
+		(at -0.700024 0 270)
+		(size 0.899998 0.799998)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "38d71380-4c42-0640-5fac-f9007317ebc0")
+	)
+	(pad "2" smd rect
+		(at 0.700024 0 270)
+		(size 0.899998 0.799998)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "794d5f00-34be-5641-1d35-f47e6f2a3f3d")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/3dmodels/zero3w_upper_trial.3dshapes/ac9b32e974bc448eab36b1293f859dcb"
+		(offset
+			(xyz 0 0 0.4)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

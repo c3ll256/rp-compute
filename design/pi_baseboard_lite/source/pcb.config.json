@@ -306,7 +306,7 @@
     "clearanceMm": 0.15,
     "padMarginMm": 0.15,
     "traceMarginMm": 0.25,
-    "boardEdgeMarginMm": 1,
+    "boardEdgeMarginMm": 1.025,
     "cutoutMarginMm": 0.5,
     "removeIslands": true,
     "planeLayers": [

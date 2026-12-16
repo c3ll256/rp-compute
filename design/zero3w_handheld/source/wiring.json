@@ -1,0 +1,1296 @@
+{
+  "schema_version": 1,
+  "parts": [
+    {
+      "ref": "OPI",
+      "name": "Orange Pi Zero 3W V1.2 (Allwinner A733)",
+      "quantity": 1
+    },
+    {
+      "ref": "BASE",
+      "name": "Zero 3W multifunction baseboard, engineering design",
+      "quantity": 1
+    },
+    {
+      "ref": "TP",
+      "name": "Azoteq TPS43-201A-S",
+      "quantity": 1
+    },
+    {
+      "ref": "AMP",
+      "name": "MAX98357AETE+T on baseboard U_AMP",
+      "quantity": 1
+    },
+    {
+      "ref": "MIC",
+      "name": "ICS-43434 on main baseboard U_MIC",
+      "quantity": 1
+    },
+    {
+      "ref": "SPK",
+      "name": "HDK-151108ZA-6",
+      "quantity": 1
+    },
+    {
+      "ref": "LCD",
+      "name": "Sharp LS027B7DH01",
+      "quantity": 1
+    },
+    {
+      "ref": "HUB",
+      "name": "USB-C DP Alt Mode dock with USB and Ethernet",
+      "quantity": 1
+    },
+    {
+      "ref": "BAT",
+      "name": "1S 3000 mAh 保护包，35 × 66 × 10 mm",
+      "quantity": 1
+    },
+    {
+      "ref": "PD",
+      "name": "USB-C PD 电源，固定 9 V/3 A PDO",
+      "quantity": 1
+    },
+    {
+      "ref": "CHGT",
+      "name": "Semitec 103AT-2 充电器热敏探头",
+      "quantity": 1
+    }
+  ],
+  "connections": [
+    {
+      "from": {
+        "part": "BASE",
+        "pin": "J_TP.1"
+      },
+      "to": {
+        "part": "TP",
+        "pin": "J1.6 SDA"
+      },
+      "bus": "i2c",
+      "via": "other",
+      "evidence": [
+        "https://www.azoteq.com/images/stories/pdf/proxsense_i2c_trackpad_datasheet.pdf",
+        "https://datasheet.lcsc.com/datasheet/pdf/6e8da5fecf0f520788a618d6da1919a1.pdf?productCode=C202118",
+        "https://datasheet.lcsc.com/datasheet/pdf/4473fd017b5a0e00e673a72de9071a76.pdf?productCode=C53155383",
+        "https://github.com/mjdigit/tps43-ek/blob/main/assemble/tps43-ek_Assemble.kicad_pcb"
+      ],
+      "notes": "同面 6 芯排线。"
+    },
+    {
+      "from": {
+        "part": "BASE",
+        "pin": "J_TP.2"
+      },
+      "to": {
+        "part": "TP",
+        "pin": "J1.5 SCL"
+      },
+      "bus": "i2c",
+      "via": "other",
+      "evidence": [
+        "https://www.azoteq.com/images/stories/pdf/proxsense_i2c_trackpad_datasheet.pdf",
+        "https://datasheet.lcsc.com/datasheet/pdf/6e8da5fecf0f520788a618d6da1919a1.pdf?productCode=C202118",
+        "https://datasheet.lcsc.com/datasheet/pdf/4473fd017b5a0e00e673a72de9071a76.pdf?productCode=C53155383",
+        "https://github.com/mjdigit/tps43-ek/blob/main/assemble/tps43-ek_Assemble.kicad_pcb"
+      ],
+      "notes": "同面 6 芯排线。"
+    },
+    {
+      "from": {
+        "part": "BASE",
+        "pin": "J_TP.3"
+      },
+      "to": {
+        "part": "TP",
+        "pin": "J1.4 VDDHI"
+      },
+      "bus": "power",
+      "via": "other",
+      "evidence": [
+        "https://www.azoteq.com/images/stories/pdf/proxsense_i2c_trackpad_datasheet.pdf",
+        "https://datasheet.lcsc.com/datasheet/pdf/6e8da5fecf0f520788a618d6da1919a1.pdf?productCode=C202118",
+        "https://datasheet.lcsc.com/datasheet/pdf/4473fd017b5a0e00e673a72de9071a76.pdf?productCode=C53155383",
+        "https://github.com/mjdigit/tps43-ek/blob/main/assemble/tps43-ek_Assemble.kicad_pcb"
+      ],
+      "notes": "同面 6 芯排线。"
+    },
+    {
+      "from": {
+        "part": "BASE",
+        "pin": "J_TP.4"
+      },
+      "to": {
+        "part": "TP",
+        "pin": "J1.3 GND"
+      },
+      "bus": "power",
+      "via": "other",
+      "evidence": [
+        "https://www.azoteq.com/images/stories/pdf/proxsense_i2c_trackpad_datasheet.pdf",
+        "https://datasheet.lcsc.com/datasheet/pdf/6e8da5fecf0f520788a618d6da1919a1.pdf?productCode=C202118",
+        "https://datasheet.lcsc.com/datasheet/pdf/4473fd017b5a0e00e673a72de9071a76.pdf?productCode=C53155383",
+        "https://github.com/mjdigit/tps43-ek/blob/main/assemble/tps43-ek_Assemble.kicad_pcb"
+      ],
+      "notes": "同面 6 芯排线。"
+    },
+    {
+      "from": {
+        "part": "BASE",
+        "pin": "J_TP.5"
+      },
+      "to": {
+        "part": "TP",
+        "pin": "J1.2 NRST"
+      },
+      "bus": "gpio",
+      "via": "other",
+      "evidence": [
+        "https://www.azoteq.com/images/stories/pdf/proxsense_i2c_trackpad_datasheet.pdf",
+        "https://datasheet.lcsc.com/datasheet/pdf/6e8da5fecf0f520788a618d6da1919a1.pdf?productCode=C202118",
+        "https://datasheet.lcsc.com/datasheet/pdf/4473fd017b5a0e00e673a72de9071a76.pdf?productCode=C53155383",
+        "https://github.com/mjdigit/tps43-ek/blob/main/assemble/tps43-ek_Assemble.kicad_pcb"
+      ],
+      "notes": "同面 6 芯排线。"
+    },
+    {
+      "from": {
+        "part": "TP",
+        "pin": "J1.1 RDY"
+      },
+      "to": {
+        "part": "BASE",
+        "pin": "J_TP.6"
+      },
+      "bus": "gpio",
+      "via": "other",
+      "evidence": [
+        "https://www.azoteq.com/images/stories/pdf/proxsense_i2c_trackpad_datasheet.pdf",
+        "https://datasheet.lcsc.com/datasheet/pdf/6e8da5fecf0f520788a618d6da1919a1.pdf?productCode=C202118",
+        "https://datasheet.lcsc.com/datasheet/pdf/4473fd017b5a0e00e673a72de9071a76.pdf?productCode=C53155383",
+        "https://github.com/mjdigit/tps43-ek/blob/main/assemble/tps43-ek_Assemble.kicad_pcb"
+      ],
+      "notes": "同面 6 芯排线。"
+    },
+    {
+      "from": {
+        "part": "BASE",
+        "pin": "BCLK"
+      },
+      "to": {
+        "part": "AMP",
+        "pin": "16"
+      },
+      "bus": "other",
+      "via": "other",
+      "evidence": [
+        "https://datasheet.lcsc.com/datasheet/pdf/9dd365a93d191d8d6f09766b0e3ea172.pdf?productCode=C910544"
+      ],
+      "notes": "I²S。基板铜线；SD_MODE 置高，选择左声道。"
+    },
+    {
+      "from": {
+        "part": "BASE",
+        "pin": "WS"
+      },
+      "to": {
+        "part": "AMP",
+        "pin": "14"
+      },
+      "bus": "other",
+      "via": "other",
+      "evidence": [
+        "https://datasheet.lcsc.com/datasheet/pdf/9dd365a93d191d8d6f09766b0e3ea172.pdf?productCode=C910544"
+      ],
+      "notes": "I²S。基板铜线；SD_MODE 置高，选择左声道。"
+    },
+    {
+      "from": {
+        "part": "BASE",
+        "pin": "AMP_DIN"
+      },
+      "to": {
+        "part": "AMP",
+        "pin": "1"
+      },
+      "bus": "other",
+      "via": "other",
+      "evidence": [
+        "https://datasheet.lcsc.com/datasheet/pdf/9dd365a93d191d8d6f09766b0e3ea172.pdf?productCode=C910544"
+      ],
+      "notes": "I²S。基板铜线；SD_MODE 置高，选择左声道。"
+    },
+    {
+      "from": {
+        "part": "BASE",
+        "pin": "HOST_5V"
+      },
+      "to": {
+        "part": "AMP",
+        "pin": "7"
+      },
+      "bus": "power",
+      "via": "other",
+      "evidence": [
+        "https://datasheet.lcsc.com/datasheet/pdf/9dd365a93d191d8d6f09766b0e3ea172.pdf?productCode=C910544"
+      ],
+      "notes": "基板铜线；SD_MODE 置高，选择左声道。"
+    },
+    {
+      "from": {
+        "part": "BASE",
+        "pin": "HOST_5V"
+      },
+      "to": {
+        "part": "AMP",
+        "pin": "8"
+      },
+      "bus": "power",
+      "via": "other",
+      "evidence": [
+        "https://datasheet.lcsc.com/datasheet/pdf/9dd365a93d191d8d6f09766b0e3ea172.pdf?productCode=C910544"
+      ],
+      "notes": "基板铜线；SD_MODE 置高，选择左声道。"
+    },
+    {
+      "from": {
+        "part": "BASE",
+        "pin": "HOST_5V"
+      },
+      "to": {
+        "part": "AMP",
+        "pin": "4"
+      },
+      "bus": "power",
+      "via": "other",
+      "evidence": [
+        "https://datasheet.lcsc.com/datasheet/pdf/9dd365a93d191d8d6f09766b0e3ea172.pdf?productCode=C910544"
+      ],
+      "notes": "基板铜线；SD_MODE 置高，选择左声道。"
+    },
+    {
+      "from": {
+        "part": "BASE",
+        "pin": "GND"
+      },
+      "to": {
+        "part": "AMP",
+        "pin": "3"
+      },
+      "bus": "power",
+      "via": "other",
+      "evidence": [
+        "https://datasheet.lcsc.com/datasheet/pdf/9dd365a93d191d8d6f09766b0e3ea172.pdf?productCode=C910544"
+      ],
+      "notes": "基板铜线；SD_MODE 置高，选择左声道。"
+    },
+    {
+      "from": {
+        "part": "BASE",
+        "pin": "GND"
+      },
+      "to": {
+        "part": "AMP",
+        "pin": "11"
+      },
+      "bus": "power",
+      "via": "other",
+      "evidence": [
+        "https://datasheet.lcsc.com/datasheet/pdf/9dd365a93d191d8d6f09766b0e3ea172.pdf?productCode=C910544"
+      ],
+      "notes": "基板铜线；SD_MODE 置高，选择左声道。"
+    },
+    {
+      "from": {
+        "part": "BASE",
+        "pin": "GND"
+      },
+      "to": {
+        "part": "AMP",
+        "pin": "15"
+      },
+      "bus": "power",
+      "via": "other",
+      "evidence": [
+        "https://datasheet.lcsc.com/datasheet/pdf/9dd365a93d191d8d6f09766b0e3ea172.pdf?productCode=C910544"
+      ],
+      "notes": "基板铜线；SD_MODE 置高，选择左声道。"
+    },
+    {
+      "from": {
+        "part": "BASE",
+        "pin": "GND"
+      },
+      "to": {
+        "part": "AMP",
+        "pin": "EP"
+      },
+      "bus": "power",
+      "via": "other",
+      "evidence": [
+        "https://datasheet.lcsc.com/datasheet/pdf/9dd365a93d191d8d6f09766b0e3ea172.pdf?productCode=C910544"
+      ],
+      "notes": "基板铜线；SD_MODE 置高，选择左声道。"
+    },
+    {
+      "from": {
+        "part": "BASE",
+        "pin": "HOST_5V"
+      },
+      "to": {
+        "part": "AMP",
+        "pin": "2"
+      },
+      "bus": "power",
+      "via": "other",
+      "evidence": [
+        "https://datasheet.lcsc.com/datasheet/pdf/9dd365a93d191d8d6f09766b0e3ea172.pdf?productCode=C910544"
+      ],
+      "notes": "经 R_GAIN 100 kΩ，固定 3 dB。"
+    },
+    {
+      "from": {
+        "part": "AMP",
+        "pin": "9"
+      },
+      "to": {
+        "part": "BASE",
+        "pin": "J_SPK.1"
+      },
+      "bus": "other",
+      "via": "other",
+      "evidence": [
+        "https://datasheet.lcsc.com/datasheet/pdf/9dd365a93d191d8d6f09766b0e3ea172.pdf?productCode=C910544"
+      ],
+      "notes": "差分音频。经独立 4.7 Ω / 1 W 串联电阻。"
+    },
+    {
+      "from": {
+        "part": "BASE",
+        "pin": "J_SPK.1"
+      },
+      "to": {
+        "part": "SPK",
+        "pin": "+"
+      },
+      "bus": "other",
+      "via": "other",
+      "evidence": [
+        "https://datasheet.lcsc.com/datasheet/pdf/9dd365a93d191d8d6f09766b0e3ea172.pdf?productCode=C910544",
+        "https://datasheet.lcsc.com/datasheet/pdf/536554ff2f1c14207416a46063d46777.pdf?productCode=C50198761"
+      ],
+      "notes": "差分音频。两芯双绞线，浮地桥接输出。"
+    },
+    {
+      "from": {
+        "part": "AMP",
+        "pin": "10"
+      },
+      "to": {
+        "part": "BASE",
+        "pin": "J_SPK.2"
+      },
+      "bus": "other",
+      "via": "other",
+      "evidence": [
+        "https://datasheet.lcsc.com/datasheet/pdf/9dd365a93d191d8d6f09766b0e3ea172.pdf?productCode=C910544"
+      ],
+      "notes": "差分音频。经独立 4.7 Ω / 1 W 串联电阻。"
+    },
+    {
+      "from": {
+        "part": "BASE",
+        "pin": "J_SPK.2"
+      },
+      "to": {
+        "part": "SPK",
+        "pin": "−"
+      },
+      "bus": "other",
+      "via": "other",
+      "evidence": [
+        "https://datasheet.lcsc.com/datasheet/pdf/9dd365a93d191d8d6f09766b0e3ea172.pdf?productCode=C910544",
+        "https://datasheet.lcsc.com/datasheet/pdf/536554ff2f1c14207416a46063d46777.pdf?productCode=C50198761"
+      ],
+      "notes": "差分音频。两芯双绞线，浮地桥接输出。"
+    },
+    {
+      "from": {
+        "part": "BASE",
+        "pin": "V3V3_PI"
+      },
+      "to": {
+        "part": "MIC",
+        "pin": "5"
+      },
+      "bus": "power",
+      "via": "solder",
+      "evidence": [
+        "https://datasheet.lcsc.com/datasheet/pdf/71ad5077f354aad3d252d8bdaf2401d5.pdf?productCode=C5656610"
+      ],
+      "notes": "主基板铜线。LR 接地选左时隙，电源旁路 C_MIC 100 nF。"
+    },
+    {
+      "from": {
+        "part": "BASE",
+        "pin": "GND"
+      },
+      "to": {
+        "part": "MIC",
+        "pin": "3"
+      },
+      "bus": "power",
+      "via": "solder",
+      "evidence": [
+        "https://datasheet.lcsc.com/datasheet/pdf/71ad5077f354aad3d252d8bdaf2401d5.pdf?productCode=C5656610"
+      ],
+      "notes": "主基板铜线。LR 接地选左时隙，电源旁路 C_MIC 100 nF。"
+    },
+    {
+      "from": {
+        "part": "BASE",
+        "pin": "GND"
+      },
+      "to": {
+        "part": "MIC",
+        "pin": "2"
+      },
+      "bus": "power",
+      "via": "solder",
+      "evidence": [
+        "https://datasheet.lcsc.com/datasheet/pdf/71ad5077f354aad3d252d8bdaf2401d5.pdf?productCode=C5656610"
+      ],
+      "notes": "主基板铜线。LR 接地选左时隙，电源旁路 C_MIC 100 nF。"
+    },
+    {
+      "from": {
+        "part": "BASE",
+        "pin": "WS"
+      },
+      "to": {
+        "part": "MIC",
+        "pin": "1"
+      },
+      "bus": "other",
+      "via": "solder",
+      "evidence": [
+        "https://datasheet.lcsc.com/datasheet/pdf/71ad5077f354aad3d252d8bdaf2401d5.pdf?productCode=C5656610"
+      ],
+      "notes": "主基板铜线。LR 接地选左时隙，电源旁路 C_MIC 100 nF。"
+    },
+    {
+      "from": {
+        "part": "BASE",
+        "pin": "BCLK"
+      },
+      "to": {
+        "part": "MIC",
+        "pin": "4"
+      },
+      "bus": "other",
+      "via": "solder",
+      "evidence": [
+        "https://datasheet.lcsc.com/datasheet/pdf/71ad5077f354aad3d252d8bdaf2401d5.pdf?productCode=C5656610"
+      ],
+      "notes": "主基板铜线。LR 接地选左时隙，电源旁路 C_MIC 100 nF。"
+    },
+    {
+      "from": {
+        "part": "MIC",
+        "pin": "6"
+      },
+      "to": {
+        "part": "BASE",
+        "pin": "MIC_SD"
+      },
+      "bus": "other",
+      "via": "solder",
+      "evidence": [
+        "https://datasheet.lcsc.com/datasheet/pdf/71ad5077f354aad3d252d8bdaf2401d5.pdf?productCode=C5656610"
+      ],
+      "notes": "主基板铜线。LR 接地选左时隙，电源旁路 C_MIC 100 nF。"
+    },
+    {
+      "from": {
+        "part": "BASE",
+        "pin": "J_LCD.10"
+      },
+      "to": {
+        "part": "LCD",
+        "pin": "1 SCLK"
+      },
+      "bus": "spi",
+      "via": "other",
+      "evidence": [
+        "https://media.digikey.com/pdf/Data%20Sheets/Sharp%20PDFs/LS027B7DH01.pdf",
+        "product/references/LS027B7DH01-sharp-2010.pdf",
+        "https://item.szlcsc.com/5720783.html"
+      ],
+      "notes": "屏幕原生十芯尾线从背面回折，金手指朝上。装配前核对屏座 1 脚与面板 10 脚。",
+      "assembly_path": [
+        {
+          "part": "BASE",
+          "contact": "J_LCD.10"
+        },
+        {
+          "part": "LCD",
+          "contact": "1 SCLK"
+        }
+      ]
+    },
+    {
+      "from": {
+        "part": "BASE",
+        "pin": "J_LCD.9"
+      },
+      "to": {
+        "part": "LCD",
+        "pin": "2 SI"
+      },
+      "bus": "spi",
+      "via": "other",
+      "evidence": [
+        "https://media.digikey.com/pdf/Data%20Sheets/Sharp%20PDFs/LS027B7DH01.pdf",
+        "product/references/LS027B7DH01-sharp-2010.pdf",
+        "https://item.szlcsc.com/5720783.html"
+      ],
+      "notes": "屏幕原生十芯尾线从背面回折，金手指朝上。装配前核对屏座 1 脚与面板 10 脚。",
+      "assembly_path": [
+        {
+          "part": "BASE",
+          "contact": "J_LCD.9"
+        },
+        {
+          "part": "LCD",
+          "contact": "2 SI"
+        }
+      ]
+    },
+    {
+      "from": {
+        "part": "BASE",
+        "pin": "J_LCD.8"
+      },
+      "to": {
+        "part": "LCD",
+        "pin": "3 SCS"
+      },
+      "bus": "spi",
+      "via": "other",
+      "evidence": [
+        "https://media.digikey.com/pdf/Data%20Sheets/Sharp%20PDFs/LS027B7DH01.pdf",
+        "product/references/LS027B7DH01-sharp-2010.pdf",
+        "https://item.szlcsc.com/5720783.html"
+      ],
+      "notes": "屏幕原生十芯尾线从背面回折，金手指朝上。装配前核对屏座 1 脚与面板 10 脚。",
+      "assembly_path": [
+        {
+          "part": "BASE",
+          "contact": "J_LCD.8"
+        },
+        {
+          "part": "LCD",
+          "contact": "3 SCS"
+        }
+      ]
+    },
+    {
+      "from": {
+        "part": "BASE",
+        "pin": "J_LCD.7"
+      },
+      "to": {
+        "part": "LCD",
+        "pin": "4 EXTCOMIN"
+      },
+      "bus": "gpio",
+      "via": "other",
+      "evidence": [
+        "https://media.digikey.com/pdf/Data%20Sheets/Sharp%20PDFs/LS027B7DH01.pdf",
+        "product/references/LS027B7DH01-sharp-2010.pdf",
+        "https://item.szlcsc.com/5720783.html"
+      ],
+      "notes": "屏幕原生十芯尾线从背面回折，金手指朝上。装配前核对屏座 1 脚与面板 10 脚。",
+      "assembly_path": [
+        {
+          "part": "BASE",
+          "contact": "J_LCD.7"
+        },
+        {
+          "part": "LCD",
+          "contact": "4 EXTCOMIN"
+        }
+      ]
+    },
+    {
+      "from": {
+        "part": "BASE",
+        "pin": "J_LCD.6"
+      },
+      "to": {
+        "part": "LCD",
+        "pin": "5 DISP"
+      },
+      "bus": "gpio",
+      "via": "other",
+      "evidence": [
+        "https://media.digikey.com/pdf/Data%20Sheets/Sharp%20PDFs/LS027B7DH01.pdf",
+        "product/references/LS027B7DH01-sharp-2010.pdf",
+        "https://item.szlcsc.com/5720783.html"
+      ],
+      "notes": "屏幕原生十芯尾线从背面回折，金手指朝上。装配前核对屏座 1 脚与面板 10 脚。",
+      "assembly_path": [
+        {
+          "part": "BASE",
+          "contact": "J_LCD.6"
+        },
+        {
+          "part": "LCD",
+          "contact": "5 DISP"
+        }
+      ]
+    },
+    {
+      "from": {
+        "part": "BASE",
+        "pin": "J_LCD.5"
+      },
+      "to": {
+        "part": "LCD",
+        "pin": "6 VDDA"
+      },
+      "bus": "power",
+      "via": "other",
+      "evidence": [
+        "https://media.digikey.com/pdf/Data%20Sheets/Sharp%20PDFs/LS027B7DH01.pdf",
+        "product/references/LS027B7DH01-sharp-2010.pdf",
+        "https://item.szlcsc.com/5720783.html"
+      ],
+      "notes": "屏幕原生十芯尾线从背面回折，金手指朝上。装配前核对屏座 1 脚与面板 10 脚。",
+      "assembly_path": [
+        {
+          "part": "BASE",
+          "contact": "J_LCD.5"
+        },
+        {
+          "part": "LCD",
+          "contact": "6 VDDA"
+        }
+      ]
+    },
+    {
+      "from": {
+        "part": "BASE",
+        "pin": "J_LCD.4"
+      },
+      "to": {
+        "part": "LCD",
+        "pin": "7 VDD"
+      },
+      "bus": "power",
+      "via": "other",
+      "evidence": [
+        "https://media.digikey.com/pdf/Data%20Sheets/Sharp%20PDFs/LS027B7DH01.pdf",
+        "product/references/LS027B7DH01-sharp-2010.pdf",
+        "https://item.szlcsc.com/5720783.html"
+      ],
+      "notes": "屏幕原生十芯尾线从背面回折，金手指朝上。装配前核对屏座 1 脚与面板 10 脚。",
+      "assembly_path": [
+        {
+          "part": "BASE",
+          "contact": "J_LCD.4"
+        },
+        {
+          "part": "LCD",
+          "contact": "7 VDD"
+        }
+      ]
+    },
+    {
+      "from": {
+        "part": "BASE",
+        "pin": "J_LCD.3"
+      },
+      "to": {
+        "part": "LCD",
+        "pin": "8 EXTMODE"
+      },
+      "bus": "power",
+      "via": "other",
+      "evidence": [
+        "https://media.digikey.com/pdf/Data%20Sheets/Sharp%20PDFs/LS027B7DH01.pdf",
+        "product/references/LS027B7DH01-sharp-2010.pdf",
+        "https://item.szlcsc.com/5720783.html"
+      ],
+      "notes": "屏幕原生十芯尾线从背面回折，金手指朝上。装配前核对屏座 1 脚与面板 10 脚。",
+      "assembly_path": [
+        {
+          "part": "BASE",
+          "contact": "J_LCD.3"
+        },
+        {
+          "part": "LCD",
+          "contact": "8 EXTMODE"
+        }
+      ]
+    },
+    {
+      "from": {
+        "part": "BASE",
+        "pin": "J_LCD.2"
+      },
+      "to": {
+        "part": "LCD",
+        "pin": "9 VSS"
+      },
+      "bus": "power",
+      "via": "other",
+      "evidence": [
+        "https://media.digikey.com/pdf/Data%20Sheets/Sharp%20PDFs/LS027B7DH01.pdf",
+        "product/references/LS027B7DH01-sharp-2010.pdf",
+        "https://item.szlcsc.com/5720783.html"
+      ],
+      "notes": "屏幕原生十芯尾线从背面回折，金手指朝上。装配前核对屏座 1 脚与面板 10 脚。",
+      "assembly_path": [
+        {
+          "part": "BASE",
+          "contact": "J_LCD.2"
+        },
+        {
+          "part": "LCD",
+          "contact": "9 VSS"
+        }
+      ]
+    },
+    {
+      "from": {
+        "part": "BASE",
+        "pin": "J_LCD.1"
+      },
+      "to": {
+        "part": "LCD",
+        "pin": "10 VSSA"
+      },
+      "bus": "power",
+      "via": "other",
+      "evidence": [
+        "https://media.digikey.com/pdf/Data%20Sheets/Sharp%20PDFs/LS027B7DH01.pdf",
+        "product/references/LS027B7DH01-sharp-2010.pdf",
+        "https://item.szlcsc.com/5720783.html"
+      ],
+      "notes": "屏幕原生十芯尾线从背面回折，金手指朝上。装配前核对屏座 1 脚与面板 10 脚。",
+      "assembly_path": [
+        {
+          "part": "BASE",
+          "contact": "J_LCD.1"
+        },
+        {
+          "part": "LCD",
+          "contact": "10 VSSA"
+        }
+      ]
+    },
+    {
+      "from": {
+        "part": "BASE",
+        "pin": "J_HOST.2"
+      },
+      "to": {
+        "part": "OPI",
+        "pin": "JP4.2 5V_Power"
+      },
+      "bus": "power",
+      "via": "other",
+      "evidence": [
+        "https://drive.google.com/file/d/1layhtSvMpQo-z_iMJjNfNVvhPhObpsvW/view"
+      ],
+      "notes": "基板通过现有 40 针排针的第 2、4 脚供应稳压 5 V，香橙派及其 USB 外设合计最多 2 A。"
+    },
+    {
+      "from": {
+        "part": "BASE",
+        "pin": "J_HOST.4"
+      },
+      "to": {
+        "part": "OPI",
+        "pin": "JP4.4 5V_Power"
+      },
+      "bus": "power",
+      "via": "other",
+      "evidence": [
+        "https://drive.google.com/file/d/1layhtSvMpQo-z_iMJjNfNVvhPhObpsvW/view"
+      ],
+      "notes": "基板通过现有 40 针排针的第 2、4 脚供应稳压 5 V，香橙派及其 USB 外设合计最多 2 A。"
+    },
+    {
+      "from": {
+        "part": "OPI",
+        "pin": "TYPEC24 data"
+      },
+      "to": {
+        "part": "HUB",
+        "pin": "USB-C upstream"
+      },
+      "bus": "usb",
+      "via": "other",
+      "evidence": [
+        "https://drive.google.com/file/d/1layhtSvMpQo-z_iMJjNfNVvhPhObpsvW/view"
+      ],
+      "notes": "用全功能 USB-C 线直插原板 TYPEC24，原板完成 CC、DP Alt Mode 和 USB 协商。整机另接电源。"
+    },
+    {
+      "from": {
+        "part": "OPI",
+        "pin": "1"
+      },
+      "to": {
+        "part": "BASE",
+        "pin": "J_HOST.1"
+      },
+      "bus": "power",
+      "via": "other",
+      "evidence": [
+        "https://drive.google.com/file/d/1layhtSvMpQo-z_iMJjNfNVvhPhObpsvW/view"
+      ],
+      "notes": "V3V3_PI"
+    },
+    {
+      "from": {
+        "part": "OPI",
+        "pin": "6"
+      },
+      "to": {
+        "part": "BASE",
+        "pin": "J_HOST.6"
+      },
+      "bus": "power",
+      "via": "other",
+      "evidence": [
+        "https://drive.google.com/file/d/1layhtSvMpQo-z_iMJjNfNVvhPhObpsvW/view"
+      ],
+      "notes": "GND"
+    },
+    {
+      "from": {
+        "part": "OPI",
+        "pin": "3"
+      },
+      "to": {
+        "part": "BASE",
+        "pin": "J_HOST.3"
+      },
+      "bus": "i2c",
+      "via": "other",
+      "evidence": [
+        "https://drive.google.com/file/d/1layhtSvMpQo-z_iMJjNfNVvhPhObpsvW/view"
+      ],
+      "notes": "SDA"
+    },
+    {
+      "from": {
+        "part": "OPI",
+        "pin": "5"
+      },
+      "to": {
+        "part": "BASE",
+        "pin": "J_HOST.5"
+      },
+      "bus": "i2c",
+      "via": "other",
+      "evidence": [
+        "https://drive.google.com/file/d/1layhtSvMpQo-z_iMJjNfNVvhPhObpsvW/view"
+      ],
+      "notes": "SCL"
+    },
+    {
+      "from": {
+        "part": "OPI",
+        "pin": "13"
+      },
+      "to": {
+        "part": "BASE",
+        "pin": "J_HOST.13"
+      },
+      "bus": "gpio",
+      "via": "other",
+      "evidence": [
+        "https://drive.google.com/file/d/1layhtSvMpQo-z_iMJjNfNVvhPhObpsvW/view"
+      ],
+      "notes": "NRST"
+    },
+    {
+      "from": {
+        "part": "BASE",
+        "pin": "J_HOST.11"
+      },
+      "to": {
+        "part": "OPI",
+        "pin": "11"
+      },
+      "bus": "gpio",
+      "via": "other",
+      "evidence": [
+        "https://drive.google.com/file/d/1layhtSvMpQo-z_iMJjNfNVvhPhObpsvW/view"
+      ],
+      "notes": "RDY"
+    },
+    {
+      "from": {
+        "part": "OPI",
+        "pin": "23"
+      },
+      "to": {
+        "part": "BASE",
+        "pin": "J_HOST.23"
+      },
+      "bus": "spi",
+      "via": "other",
+      "evidence": [
+        "https://drive.google.com/file/d/1layhtSvMpQo-z_iMJjNfNVvhPhObpsvW/view"
+      ],
+      "notes": "SPI3_CLK"
+    },
+    {
+      "from": {
+        "part": "OPI",
+        "pin": "9"
+      },
+      "to": {
+        "part": "BASE",
+        "pin": "J_HOST.9"
+      },
+      "bus": "power",
+      "via": "other",
+      "evidence": [
+        "https://drive.google.com/file/d/1layhtSvMpQo-z_iMJjNfNVvhPhObpsvW/view"
+      ],
+      "notes": "GND"
+    },
+    {
+      "from": {
+        "part": "OPI",
+        "pin": "19"
+      },
+      "to": {
+        "part": "BASE",
+        "pin": "J_HOST.19"
+      },
+      "bus": "spi",
+      "via": "other",
+      "evidence": [
+        "https://drive.google.com/file/d/1layhtSvMpQo-z_iMJjNfNVvhPhObpsvW/view"
+      ],
+      "notes": "SPI3_MOSI"
+    },
+    {
+      "from": {
+        "part": "OPI",
+        "pin": "24"
+      },
+      "to": {
+        "part": "BASE",
+        "pin": "J_HOST.24"
+      },
+      "bus": "spi",
+      "via": "other",
+      "evidence": [
+        "https://drive.google.com/file/d/1layhtSvMpQo-z_iMJjNfNVvhPhObpsvW/view"
+      ],
+      "notes": "SPI3_CS0"
+    },
+    {
+      "from": {
+        "part": "OPI",
+        "pin": "12"
+      },
+      "to": {
+        "part": "BASE",
+        "pin": "J_HOST.12"
+      },
+      "bus": "other",
+      "via": "other",
+      "evidence": [
+        "https://drive.google.com/file/d/1layhtSvMpQo-z_iMJjNfNVvhPhObpsvW/view"
+      ],
+      "notes": "I²S0 BCLK"
+    },
+    {
+      "from": {
+        "part": "OPI",
+        "pin": "14"
+      },
+      "to": {
+        "part": "BASE",
+        "pin": "J_HOST.14"
+      },
+      "bus": "power",
+      "via": "other",
+      "evidence": [
+        "https://drive.google.com/file/d/1layhtSvMpQo-z_iMJjNfNVvhPhObpsvW/view"
+      ],
+      "notes": "GND"
+    },
+    {
+      "from": {
+        "part": "OPI",
+        "pin": "35"
+      },
+      "to": {
+        "part": "BASE",
+        "pin": "J_HOST.35"
+      },
+      "bus": "other",
+      "via": "other",
+      "evidence": [
+        "https://drive.google.com/file/d/1layhtSvMpQo-z_iMJjNfNVvhPhObpsvW/view"
+      ],
+      "notes": "I²S0 WS"
+    },
+    {
+      "from": {
+        "part": "OPI",
+        "pin": "40"
+      },
+      "to": {
+        "part": "BASE",
+        "pin": "J_HOST.40"
+      },
+      "bus": "other",
+      "via": "other",
+      "evidence": [
+        "https://drive.google.com/file/d/1layhtSvMpQo-z_iMJjNfNVvhPhObpsvW/view"
+      ],
+      "notes": "I²S0 AMP_DIN"
+    },
+    {
+      "from": {
+        "part": "BASE",
+        "pin": "J_HOST.38"
+      },
+      "to": {
+        "part": "OPI",
+        "pin": "38"
+      },
+      "bus": "other",
+      "via": "other",
+      "evidence": [
+        "https://drive.google.com/file/d/1layhtSvMpQo-z_iMJjNfNVvhPhObpsvW/view"
+      ],
+      "notes": "I²S0 MIC_SD"
+    },
+    {
+      "from": {
+        "part": "OPI",
+        "pin": "22"
+      },
+      "to": {
+        "part": "BASE",
+        "pin": "J_HOST.22"
+      },
+      "bus": "gpio",
+      "via": "other",
+      "evidence": [
+        "https://drive.google.com/file/d/1layhtSvMpQo-z_iMJjNfNVvhPhObpsvW/view"
+      ],
+      "notes": "DISP_CMD"
+    },
+    {
+      "from": {
+        "part": "BASE",
+        "pin": "J_HOST.15"
+      },
+      "to": {
+        "part": "OPI",
+        "pin": "15"
+      },
+      "bus": "gpio",
+      "via": "other",
+      "evidence": [
+        "https://drive.google.com/file/d/1layhtSvMpQo-z_iMJjNfNVvhPhObpsvW/view"
+      ],
+      "notes": "KEY_N"
+    },
+    {
+      "from": {
+        "part": "OPI",
+        "pin": "16"
+      },
+      "to": {
+        "part": "BASE",
+        "pin": "J_HOST.16"
+      },
+      "bus": "gpio",
+      "via": "other",
+      "evidence": [
+        "https://drive.google.com/file/d/1layhtSvMpQo-z_iMJjNfNVvhPhObpsvW/view"
+      ],
+      "notes": "LCD_COM"
+    },
+    {
+      "from": {
+        "part": "BASE",
+        "pin": "J_HOST.36"
+      },
+      "to": {
+        "part": "OPI",
+        "pin": "36"
+      },
+      "bus": "gpio",
+      "via": "other",
+      "evidence": [
+        "https://drive.google.com/file/d/1layhtSvMpQo-z_iMJjNfNVvhPhObpsvW/view"
+      ],
+      "notes": "SYS_PG"
+    },
+    {
+      "from": {
+        "part": "BAT",
+        "pin": "+"
+      },
+      "to": {
+        "part": "BASE",
+        "pin": "J_BAT_WIRE.1"
+      },
+      "bus": "power",
+      "via": "other",
+      "evidence": [
+        "https://www.ti.com/lit/ds/symlink/bq25303j.pdf"
+      ],
+      "notes": "经整包保护板和 XT30，红线仅作识别参考。"
+    },
+    {
+      "from": {
+        "part": "BAT",
+        "pin": "−"
+      },
+      "to": {
+        "part": "BASE",
+        "pin": "J_BAT_WIRE.2"
+      },
+      "bus": "power",
+      "via": "other",
+      "evidence": [
+        "https://www.ti.com/lit/ds/symlink/bq25303j.pdf"
+      ],
+      "notes": "整包负端与基板地。"
+    },
+    {
+      "from": {
+        "part": "CHGT",
+        "pin": "1"
+      },
+      "to": {
+        "part": "BASE",
+        "pin": "J_CHG_NTC.1"
+      },
+      "bus": "other",
+      "via": "other",
+      "evidence": [
+        "https://www.ti.com/lit/ds/symlink/bq25303j.pdf"
+      ],
+      "notes": "充电器 TS"
+    },
+    {
+      "from": {
+        "part": "CHGT",
+        "pin": "2"
+      },
+      "to": {
+        "part": "BASE",
+        "pin": "J_CHG_NTC.2"
+      },
+      "bus": "other",
+      "via": "other",
+      "evidence": [
+        "https://www.ti.com/lit/ds/symlink/bq25303j.pdf"
+      ],
+      "notes": "GND"
+    },
+    {
+      "from": {
+        "part": "PD",
+        "pin": "VBUS"
+      },
+      "to": {
+        "part": "BASE",
+        "pin": "J_DC_IN VBUS"
+      },
+      "bus": "power",
+      "via": "other",
+      "evidence": [
+        "https://datasheet.lcsc.com/datasheet/pdf/76718c6dacc0a6125953c12b5ebc82df.pdf?productCode=C3020560"
+      ],
+      "notes": "独立电源线。"
+    },
+    {
+      "from": {
+        "part": "PD",
+        "pin": "GND"
+      },
+      "to": {
+        "part": "BASE",
+        "pin": "J_DC_IN GND"
+      },
+      "bus": "power",
+      "via": "other",
+      "evidence": [
+        "https://datasheet.lcsc.com/datasheet/pdf/76718c6dacc0a6125953c12b5ebc82df.pdf?productCode=C3020560"
+      ],
+      "notes": "独立电源线。"
+    },
+    {
+      "from": {
+        "part": "PD",
+        "pin": "CC"
+      },
+      "to": {
+        "part": "BASE",
+        "pin": "J_DC_IN active CC"
+      },
+      "bus": "other",
+      "via": "other",
+      "evidence": [
+        "https://datasheet.lcsc.com/datasheet/pdf/76718c6dacc0a6125953c12b5ebc82df.pdf?productCode=C3020560"
+      ],
+      "notes": "独立电源线。"
+    },
+    {
+      "from": {
+        "part": "BASE",
+        "pin": "J_HOST.18"
+      },
+      "to": {
+        "part": "OPI",
+        "pin": "18"
+      },
+      "bus": "gpio",
+      "via": "other",
+      "evidence": [
+        "https://drive.google.com/file/d/1layhtSvMpQo-z_iMJjNfNVvhPhObpsvW/view"
+      ],
+      "notes": "EXT_SELECTED"
+    },
+    {
+      "from": {
+        "part": "BASE",
+        "pin": "J_HOST.37"
+      },
+      "to": {
+        "part": "OPI",
+        "pin": "37"
+      },
+      "bus": "gpio",
+      "via": "other",
+      "evidence": [
+        "https://drive.google.com/file/d/1layhtSvMpQo-z_iMJjNfNVvhPhObpsvW/view"
+      ],
+      "notes": "CHG_STAT_N"
+    }
+  ],
+  "power": [],
+  "external_mechanical_interface": {
+    "data": "后侧齐平 TYPEC24，原生 DP 和 USB 主机。",
+    "charge": "后壁板载 C 口正下方 J_DC_IN，仅独立受电。",
+    "native_power": "基板通过现有 40 针排针的第 2、4 脚供应稳压 5 V，香橙派及其 USB 外设合计最多 2 A。"
+  }
+}

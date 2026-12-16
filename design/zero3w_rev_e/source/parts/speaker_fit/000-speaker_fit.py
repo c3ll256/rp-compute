@@ -1,0 +1,13 @@
+b=part("body")
+w=param("speaker_width",15)
+h=param("speaker_height",11)
+d=param("speaker_depth",2.5)
+g=param("gasket_thickness",0.5)
+y=-b.depth/2+b.wall
+frame=Pos(b.speaker_x,y+g/2,b.audio_z)*Box(w,g,h)
+frame-=Pos(b.speaker_x,y+g/2,b.audio_z)*Box(w-2,g+1,h-2)
+speaker=Pos(b.speaker_x,y+g+d/2,b.audio_z)*Box(w,d,h)
+speaker.color=srgb("#44474a")
+frame.color=srgb("#494b48")
+publish("speaker",speaker,"HDK-151108ZA-6 喇叭外形",role="reference")
+publish("speaker_seal",frame,"前声路密封垫",role="reference")

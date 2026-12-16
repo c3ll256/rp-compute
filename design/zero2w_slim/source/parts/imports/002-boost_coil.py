@@ -1,0 +1,1 @@
+publish("boost_coil", asset("design/zero2w_slim/source/assets/4067fe38d945965aed9c01d3b1518234a8cee49fd7d3699fa6230968b27b4871.step"), "升降压电感")

@@ -1,0 +1,2263 @@
+{
+  "schemaVersion": 1,
+  "units": "mm",
+  "coordinateFrame": "makit-world-z-up",
+  "targets": [
+    {
+      "id": "deck",
+      "label": "deck",
+      "cells": [
+        {
+          "id": "deck",
+          "target": "deck",
+          "order": 0,
+          "path": "design/zero2w_slim/source/parts/deck/000-deck.py",
+          "sha256": "8108770bb6f7580e9908cefe60e615989e9be3ff23c2e7a9181f5f09e49a6953"
+        }
+      ],
+      "dependencies": []
+    },
+    {
+      "id": "base",
+      "label": "base",
+      "cells": [
+        {
+          "id": "base",
+          "target": "base",
+          "order": 0,
+          "path": "design/zero2w_slim/source/parts/base/000-base.py",
+          "sha256": "a9be4549cbccde43d714e63e0aeeebf5b738e22213e30a59114aba63c0e1e961"
+        }
+      ],
+      "dependencies": [
+        "deck",
+        "carrier",
+        "pi"
+      ]
+    },
+    {
+      "id": "visor",
+      "label": "visor",
+      "cells": [
+        {
+          "id": "visor",
+          "target": "visor",
+          "order": 0,
+          "path": "design/zero2w_slim/source/parts/visor/000-visor.py",
+          "sha256": "99ce4810270637e3ae57307dd04a1cbb66e0a25c1ed4381feffdf1fa4f52d1f0"
+        }
+      ],
+      "dependencies": [
+        "deck"
+      ]
+    },
+    {
+      "id": "lcd",
+      "label": "lcd",
+      "cells": [
+        {
+          "id": "lcd",
+          "target": "lcd",
+          "order": 0,
+          "path": "design/zero2w_slim/source/parts/lcd/000-lcd.py",
+          "sha256": "6aa68462c834579ef5bf0b71b583075d756e40e9b9198879db10e10f164cfe18"
+        }
+      ],
+      "dependencies": [
+        "visor"
+      ]
+    },
+    {
+      "id": "interfaces",
+      "label": "interfaces",
+      "cells": [
+        {
+          "id": "interfaces",
+          "target": "interfaces",
+          "order": 0,
+          "path": "design/zero2w_slim/source/parts/interfaces/000-interfaces.py",
+          "sha256": "b2c634ad552b4a499e7037673c72522b39180ec59a627771934944bb07cfbe0f"
+        }
+      ],
+      "dependencies": [
+        "deck"
+      ]
+    },
+    {
+      "id": "pi",
+      "label": "pi",
+      "cells": [
+        {
+          "id": "pi",
+          "target": "pi",
+          "order": 0,
+          "path": "design/zero2w_slim/source/parts/pi/000-pi.py",
+          "sha256": "51b5614a11f550afcc19984872baa5e325922ec026f94582fea6b7a6e6d02c64"
+        }
+      ],
+      "dependencies": [
+        "deck"
+      ]
+    },
+    {
+      "id": "carrier",
+      "label": "carrier",
+      "cells": [
+        {
+          "id": "carrier",
+          "target": "carrier",
+          "order": 0,
+          "path": "design/zero2w_slim/source/parts/carrier/000-carrier.py",
+          "sha256": "93cbb7886fc20df0f64c3f4c2eba08c016899ce31bad0a54ca809089ff727902"
+        }
+      ],
+      "dependencies": [
+        "deck"
+      ]
+    },
+    {
+      "id": "battery",
+      "label": "battery",
+      "cells": [
+        {
+          "id": "battery",
+          "target": "battery",
+          "order": 0,
+          "path": "design/zero2w_slim/source/parts/battery/000-battery.py",
+          "sha256": "7b7e763cc207fd9049c1f8669215dc49d957252d18ac659b7f831f0fe52ba8b3"
+        }
+      ],
+      "dependencies": [
+        "deck"
+      ]
+    },
+    {
+      "id": "pad",
+      "label": "pad",
+      "cells": [
+        {
+          "id": "pad",
+          "target": "pad",
+          "order": 0,
+          "path": "design/zero2w_slim/source/parts/pad/000-pad.py",
+          "sha256": "aadf00988baa830c7bd3e6335950a176bd310a5674ea06e567eed0519602bea5"
+        }
+      ],
+      "dependencies": [
+        "deck"
+      ]
+    },
+    {
+      "id": "feedback",
+      "label": "feedback",
+      "cells": [
+        {
+          "id": "feedback",
+          "target": "feedback",
+          "order": 0,
+          "path": "design/zero2w_slim/source/parts/feedback/000-feedback.py",
+          "sha256": "8cb9cef16cdb0ea807826ead7f3d4759a1c48e0c8946362207eeafd69fbfe28a"
+        }
+      ],
+      "dependencies": [
+        "deck"
+      ]
+    },
+    {
+      "id": "native",
+      "label": "native",
+      "cells": [
+        {
+          "id": "native",
+          "target": "native",
+          "order": 0,
+          "path": "design/zero2w_slim/source/parts/native/000-native.py",
+          "sha256": "c58de9363df4f21ac4324bf36fd17d04a1a3ec9e60cec8f02eff52d1d3e2143d"
+        }
+      ],
+      "dependencies": [
+        "deck"
+      ]
+    },
+    {
+      "id": "usb_c",
+      "label": "usb_c",
+      "cells": [
+        {
+          "id": "usb_c",
+          "target": "usb_c",
+          "order": 0,
+          "path": "design/zero2w_slim/source/parts/usb_c/000-usb_c.py",
+          "sha256": "ce4688c372160a53c7991c2c2b4357115fc74808869f493c3bfbab1fdde134a1"
+        }
+      ],
+      "dependencies": [
+        "deck",
+        "carrier"
+      ]
+    },
+    {
+      "id": "screen_zif",
+      "label": "screen_zif",
+      "cells": [
+        {
+          "id": "screen_zif",
+          "target": "screen_zif",
+          "order": 0,
+          "path": "design/zero2w_slim/source/parts/screen_zif/000-screen_zif.py",
+          "sha256": "01afe5ba653a0223748e66f4e65bc2c094538dedc9780c2f97905a718db26ae4"
+        }
+      ],
+      "dependencies": [
+        "deck",
+        "carrier"
+      ]
+    },
+    {
+      "id": "expansion",
+      "label": "expansion",
+      "cells": [
+        {
+          "id": "expansion",
+          "target": "expansion",
+          "order": 0,
+          "path": "design/zero2w_slim/source/parts/expansion/000-expansion.py",
+          "sha256": "92cb8a5a52ba35bbb808329cac4619a637e2843a61841a8fc5eb310111a5c36c"
+        }
+      ],
+      "dependencies": [
+        "deck",
+        "carrier"
+      ]
+    },
+    {
+      "id": "header",
+      "label": "header",
+      "cells": [
+        {
+          "id": "header",
+          "target": "header",
+          "order": 0,
+          "path": "design/zero2w_slim/source/parts/header/000-header.py",
+          "sha256": "d39da93b05cd45d4ee7bd81e24ea8b07e5a06d1ef4f42c91d49ce9286e4deefa"
+        }
+      ],
+      "dependencies": [
+        "deck",
+        "carrier"
+      ]
+    },
+    {
+      "id": "seat",
+      "label": "seat",
+      "cells": [
+        {
+          "id": "seat",
+          "target": "seat",
+          "order": 0,
+          "path": "design/zero2w_slim/source/parts/seat/000-seat.py",
+          "sha256": "d7af6877d7ea050b2b06448eba9dcb71c258c4b85490002bf1a09761a0cfa7cf"
+        }
+      ],
+      "dependencies": [
+        "visor",
+        "lcd"
+      ]
+    },
+    {
+      "id": "ribbon",
+      "label": "ribbon",
+      "cells": [
+        {
+          "id": "ribbon",
+          "target": "ribbon",
+          "order": 0,
+          "path": "design/zero2w_slim/source/parts/ribbon/000-ribbon.py",
+          "sha256": "46202064b69b2cc7bcfabff6b4e90ee7d6e1ca7f423eae6e1ae1ed120d770eae"
+        }
+      ],
+      "dependencies": [
+        "visor",
+        "deck",
+        "carrier"
+      ]
+    },
+    {
+      "id": "driver",
+      "label": "driver",
+      "cells": [
+        {
+          "id": "driver",
+          "target": "driver",
+          "order": 0,
+          "path": "design/zero2w_slim/source/parts/driver/000-driver.py",
+          "sha256": "b8b095121746594fe438abb7a3f9b4e8e13da0252c16ffd6d518b8c48974bb6a"
+        }
+      ],
+      "dependencies": [
+        "deck"
+      ]
+    },
+    {
+      "id": "leads",
+      "label": "leads",
+      "cells": [
+        {
+          "id": "leads",
+          "target": "leads",
+          "order": 0,
+          "path": "design/zero2w_slim/source/parts/leads/000-leads.py",
+          "sha256": "750acaceccdd5a8448e2e2e17afe349a3994c4bbebe0d1af3f975c2707629f2a"
+        }
+      ],
+      "dependencies": [
+        "deck",
+        "battery"
+      ]
+    },
+    {
+      "id": "bridge",
+      "label": "bridge",
+      "cells": [
+        {
+          "id": "bridge",
+          "target": "bridge",
+          "order": 0,
+          "path": "design/zero2w_slim/source/parts/bridge/000-bridge.py",
+          "sha256": "716a4cdb7b3797a248e8b47d1a10d78266999629f0c6c40137ba4eae0e42cee0"
+        }
+      ],
+      "dependencies": [
+        "deck",
+        "pi"
+      ]
+    },
+    {
+      "id": "imports",
+      "label": "imports",
+      "cells": [
+        {
+          "id": "touch_zif",
+          "target": "imports",
+          "order": 0,
+          "path": "design/zero2w_slim/source/parts/imports/000-touch_zif.py",
+          "sha256": "dd3c0e7bb91a36d39a4bc34834730ba151f43bee0b79418bb2f62593ad940b13"
+        },
+        {
+          "id": "audio_jack",
+          "target": "imports",
+          "order": 1,
+          "path": "design/zero2w_slim/source/parts/imports/001-audio_jack.py",
+          "sha256": "53f52d327ab3a4e82ef4ba663421208673d8079ac586da3ecd415e86f82bee72"
+        },
+        {
+          "id": "boost_coil",
+          "target": "imports",
+          "order": 2,
+          "path": "design/zero2w_slim/source/parts/imports/002-boost_coil.py",
+          "sha256": "5c9a537e4470f7bdf61c71ab3406aea39b96db8a40bb65737506fd61cc13a8b7"
+        },
+        {
+          "id": "charge_coil",
+          "target": "imports",
+          "order": 3,
+          "path": "design/zero2w_slim/source/parts/imports/003-charge_coil.py",
+          "sha256": "a8dd37236901f173639e2e88472a2b978291a132f9a7daf1c6069cea3e833aed"
+        }
+      ],
+      "dependencies": []
+    },
+    {
+      "id": "thermistor",
+      "label": "thermistor",
+      "cells": [
+        {
+          "id": "thermistor",
+          "target": "thermistor",
+          "order": 0,
+          "path": "design/zero2w_slim/source/parts/thermistor/000-thermistor.py",
+          "sha256": "7c3d63b7a88713dd2650306737adcc0ec0e5136faecfc2eec3030d3bd9a94b52"
+        }
+      ],
+      "dependencies": [
+        "deck",
+        "battery"
+      ]
+    },
+    {
+      "id": "retainer",
+      "label": "retainer",
+      "cells": [
+        {
+          "id": "retainer",
+          "target": "retainer",
+          "order": 0,
+          "path": "design/zero2w_slim/source/parts/retainer/000-retainer.py",
+          "sha256": "6b5cd07e48dcaa1619bb2d41ded15c492c3c7719b0444777344eccf156a24e24"
+        }
+      ],
+      "dependencies": [
+        "visor",
+        "lcd"
+      ]
+    },
+    {
+      "id": "rear_pad",
+      "label": "rear_pad",
+      "cells": [
+        {
+          "id": "rear_pad",
+          "target": "rear_pad",
+          "order": 0,
+          "path": "design/zero2w_slim/source/parts/rear_pad/000-rear_pad.py",
+          "sha256": "ff046ea6325f034661384635c97af1c26ea8f2a98121915fb4364999046a7e79"
+        }
+      ],
+      "dependencies": [
+        "visor",
+        "lcd"
+      ]
+    },
+    {
+      "id": "population",
+      "label": "population",
+      "cells": [
+        {
+          "id": "population",
+          "target": "population",
+          "order": 0,
+          "path": "design/zero2w_slim/source/parts/population/000-population.py",
+          "sha256": "ac31829cd3ad0d6e96664091c2305fe7c4da4b50e794a1a38bf863250e50a0bd"
+        }
+      ],
+      "dependencies": [
+        "deck"
+      ]
+    }
+  ],
+  "objects": [
+    {
+      "id": "lid_screw1",
+      "target": "deck",
+      "label": "底盖沉头螺丝",
+      "material": "steel",
+      "role": "fastener",
+      "kind": "generated",
+      "shapeHash": "fa93db07c0f8c1ff3c88082593fdcee15b2feb16dfa9b97c2edd3ff0fa74d7a1",
+      "transform": {
+        "positionMm": [
+          0,
+          0,
+          0
+        ],
+        "rotationDeg": [
+          0,
+          0,
+          0
+        ],
+        "rotationOrder": "XYZ",
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "datums": []
+    },
+    {
+      "id": "lid_screw2",
+      "target": "deck",
+      "label": "底盖沉头螺丝",
+      "material": "steel",
+      "role": "fastener",
+      "kind": "generated",
+      "shapeHash": "abb94a652ff341f7e246240111747ff4bd5cfe40cf9ae93d7e73e7380b93d2b5",
+      "transform": {
+        "positionMm": [
+          0,
+          0,
+          0
+        ],
+        "rotationDeg": [
+          0,
+          0,
+          0
+        ],
+        "rotationOrder": "XYZ",
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "datums": []
+    },
+    {
+      "id": "lid_screw3",
+      "target": "deck",
+      "label": "底盖沉头螺丝",
+      "material": "steel",
+      "role": "fastener",
+      "kind": "generated",
+      "shapeHash": "367b8f19adb2263230f7d526a93c5b3fc6ec88e769770b51bd26c3cb230a18da",
+      "transform": {
+        "positionMm": [
+          0,
+          0,
+          0
+        ],
+        "rotationDeg": [
+          0,
+          0,
+          0
+        ],
+        "rotationOrder": "XYZ",
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "datums": []
+    },
+    {
+      "id": "lid_screw4",
+      "target": "deck",
+      "label": "底盖沉头螺丝",
+      "material": "steel",
+      "role": "fastener",
+      "kind": "generated",
+      "shapeHash": "3e3f8021d14b710a5812a9c072e0ff40cfebe435aa14c8d20e701edf8389045d",
+      "transform": {
+        "positionMm": [
+          0,
+          0,
+          0
+        ],
+        "rotationDeg": [
+          0,
+          0,
+          0
+        ],
+        "rotationOrder": "XYZ",
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "datums": []
+    },
+    {
+      "id": "shell",
+      "target": "deck",
+      "label": "一体触控前台",
+      "material": "pla",
+      "process": "fdm",
+      "printUp": [
+        0,
+        0,
+        -1
+      ],
+      "kind": "generated",
+      "shapeHash": "b8b8654e7af96e3aed013324bb767f6b785854f1d4d9d698f3a00fc350f92a18",
+      "transform": {
+        "positionMm": [
+          0,
+          0,
+          0
+        ],
+        "rotationDeg": [
+          0,
+          0,
+          0
+        ],
+        "rotationOrder": "XYZ",
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "datums": []
+    },
+    {
+      "id": "base",
+      "target": "base",
+      "label": "内收底盖",
+      "material": "pla",
+      "process": "fdm",
+      "printUp": [
+        0,
+        0,
+        1
+      ],
+      "kind": "generated",
+      "shapeHash": "2fc327d958ef22a623ff32fbdf69ffbaaf3c3cf958ee6c5a622086ee7e007687",
+      "transform": {
+        "positionMm": [
+          0,
+          0,
+          0
+        ],
+        "rotationDeg": [
+          0,
+          0,
+          0
+        ],
+        "rotationOrder": "XYZ",
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "datums": []
+    },
+    {
+      "id": "carrier_bolt1",
+      "target": "base",
+      "label": "基板盘头螺钉",
+      "material": "steel",
+      "role": "fastener",
+      "kind": "generated",
+      "shapeHash": "2d0109d21670aff8242fd0a6ff20abda7ea0ee23ad131e908ec201559401a145",
+      "transform": {
+        "positionMm": [
+          0,
+          0,
+          0
+        ],
+        "rotationDeg": [
+          0,
+          0,
+          0
+        ],
+        "rotationOrder": "XYZ",
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "datums": []
+    },
+    {
+      "id": "carrier_bolt2",
+      "target": "base",
+      "label": "基板盘头螺钉",
+      "material": "steel",
+      "role": "fastener",
+      "kind": "generated",
+      "shapeHash": "df6c211a4cf7124f5b901a22b218a9fe87a5954da34467e86ac3a3de8abd932e",
+      "transform": {
+        "positionMm": [
+          0,
+          0,
+          0
+        ],
+        "rotationDeg": [
+          0,
+          0,
+          0
+        ],
+        "rotationOrder": "XYZ",
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "datums": []
+    },
+    {
+      "id": "carrier_bolt3",
+      "target": "base",
+      "label": "基板盘头螺钉",
+      "material": "steel",
+      "role": "fastener",
+      "kind": "generated",
+      "shapeHash": "6d46b4816f40cd5e9bc5c2bb7e3e419542c65f0d7f0e4e4344105fb5b7aacc4e",
+      "transform": {
+        "positionMm": [
+          0,
+          0,
+          0
+        ],
+        "rotationDeg": [
+          0,
+          0,
+          0
+        ],
+        "rotationOrder": "XYZ",
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "datums": []
+    },
+    {
+      "id": "carrier_bolt4",
+      "target": "base",
+      "label": "基板盘头螺钉",
+      "material": "steel",
+      "role": "fastener",
+      "kind": "generated",
+      "shapeHash": "dd5bed6d386e9102e792f66d63a5f31554d9553a77292079ab9683ed2b6f8f87",
+      "transform": {
+        "positionMm": [
+          0,
+          0,
+          0
+        ],
+        "rotationDeg": [
+          0,
+          0,
+          0
+        ],
+        "rotationOrder": "XYZ",
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "datums": []
+    },
+    {
+      "id": "pi_bolt1",
+      "target": "base",
+      "label": "主机盘头螺钉",
+      "material": "steel",
+      "role": "fastener",
+      "kind": "generated",
+      "shapeHash": "4cbbd669f2e4fa91b194e5886dc38927d61b81626228a6793778d79e4d223d8c",
+      "transform": {
+        "positionMm": [
+          0,
+          0,
+          0
+        ],
+        "rotationDeg": [
+          0,
+          0,
+          0
+        ],
+        "rotationOrder": "XYZ",
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "datums": []
+    },
+    {
+      "id": "pi_bolt2",
+      "target": "base",
+      "label": "主机盘头螺钉",
+      "material": "steel",
+      "role": "fastener",
+      "kind": "generated",
+      "shapeHash": "85971057eaa824d6ddd316f578fb43e1d37ae13f69c92e7c17844ba489b0fb20",
+      "transform": {
+        "positionMm": [
+          0,
+          0,
+          0
+        ],
+        "rotationDeg": [
+          0,
+          0,
+          0
+        ],
+        "rotationOrder": "XYZ",
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "datums": []
+    },
+    {
+      "id": "pi_bolt3",
+      "target": "base",
+      "label": "主机盘头螺钉",
+      "material": "steel",
+      "role": "fastener",
+      "kind": "generated",
+      "shapeHash": "75942c89a00f03fc8138768e816777b909e174099d1380565ee5d6318312cd90",
+      "transform": {
+        "positionMm": [
+          0,
+          0,
+          0
+        ],
+        "rotationDeg": [
+          0,
+          0,
+          0
+        ],
+        "rotationOrder": "XYZ",
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "datums": []
+    },
+    {
+      "id": "pi_bolt4",
+      "target": "base",
+      "label": "主机盘头螺钉",
+      "material": "steel",
+      "role": "fastener",
+      "kind": "generated",
+      "shapeHash": "97c068fe79b80d82adee30ff8fbbcf346283081dd0cf3896dcbd0bba8acfc943",
+      "transform": {
+        "positionMm": [
+          0,
+          0,
+          0
+        ],
+        "rotationDeg": [
+          0,
+          0,
+          0
+        ],
+        "rotationOrder": "XYZ",
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "datums": []
+    },
+    {
+      "id": "badge",
+      "target": "visor",
+      "label": "背面标识",
+      "role": "reference",
+      "kind": "generated",
+      "shapeHash": "28a1450d17565b2c2e07c71079124b268744a6ad55d6607f34f456847c14c1ec",
+      "transform": {
+        "positionMm": [
+          0,
+          0,
+          0
+        ],
+        "rotationDeg": [
+          0,
+          0,
+          0
+        ],
+        "rotationOrder": "XYZ",
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "datums": []
+    },
+    {
+      "id": "hood",
+      "target": "visor",
+      "label": "橙色斜屏舱",
+      "material": "pla",
+      "process": "fdm",
+      "printUp": [
+        0,
+        0.422618,
+        -0.906308
+      ],
+      "kind": "generated",
+      "shapeHash": "f14d364a6b5e4c64577dfd7e8df97e27eccce18af7fdeb65f6079b777d8a32df",
+      "transform": {
+        "positionMm": [
+          0,
+          0,
+          0
+        ],
+        "rotationDeg": [
+          0,
+          0,
+          0
+        ],
+        "rotationOrder": "XYZ",
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "datums": []
+    },
+    {
+      "id": "trim",
+      "target": "visor",
+      "label": "石墨色窄边",
+      "role": "reference",
+      "kind": "generated",
+      "shapeHash": "584e9d992c86479959376b4d77d9407283195924ed9ab236bbd80f97d0e1b6df",
+      "transform": {
+        "positionMm": [
+          0,
+          0,
+          0
+        ],
+        "rotationDeg": [
+          0,
+          0,
+          0
+        ],
+        "rotationOrder": "XYZ",
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "datums": []
+    },
+    {
+      "id": "panel",
+      "target": "lcd",
+      "label": "记忆液晶屏",
+      "role": "reference",
+      "kind": "generated",
+      "shapeHash": "8d022581175f605b644cadb16611d4f0af7100c6b5e41d2695eca6ee55513001",
+      "transform": {
+        "positionMm": [
+          0,
+          0,
+          0
+        ],
+        "rotationDeg": [
+          0,
+          0,
+          0
+        ],
+        "rotationOrder": "XYZ",
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "datums": []
+    },
+    {
+      "id": "pixels",
+      "target": "lcd",
+      "label": "终端画面示意",
+      "role": "reference",
+      "kind": "generated",
+      "shapeHash": "7798f15dc95504fd1f5cda66cbe72cd0bbf3c2e1c544c3fc72f5419d1dbcb106",
+      "transform": {
+        "positionMm": [
+          0,
+          0,
+          0
+        ],
+        "rotationDeg": [
+          0,
+          0,
+          0
+        ],
+        "rotationOrder": "XYZ",
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "datums": []
+    },
+    {
+      "id": "gasket",
+      "target": "interfaces",
+      "label": "扬声器密封垫",
+      "material": "rubber",
+      "role": "reference",
+      "kind": "generated",
+      "shapeHash": "d9a5b2401f7b7de699b7d0e754f8a7ae37db9e122ccaee17acb940e6438bf1ee",
+      "transform": {
+        "positionMm": [
+          0,
+          0,
+          0
+        ],
+        "rotationDeg": [
+          0,
+          0,
+          0
+        ],
+        "rotationOrder": "XYZ",
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "datums": []
+    },
+    {
+      "id": "sound_mesh",
+      "target": "interfaces",
+      "label": "前声孔防尘网",
+      "role": "reference",
+      "kind": "generated",
+      "shapeHash": "dc6ee194627243e3a2dc94f918cf351b6a468df043c9a28b69deeccc4a3097ab",
+      "transform": {
+        "positionMm": [
+          0,
+          0,
+          0
+        ],
+        "rotationDeg": [
+          0,
+          0,
+          0
+        ],
+        "rotationOrder": "XYZ",
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "datums": []
+    },
+    {
+      "id": "gpio",
+      "target": "pi",
+      "label": "低位连接区示意",
+      "material": "brass",
+      "role": "reference",
+      "kind": "generated",
+      "shapeHash": "7dc1493f9c2b45630d3f814d4a077bfdf728084077f158a5206451b6424a8fbf",
+      "transform": {
+        "positionMm": [
+          0,
+          0,
+          0
+        ],
+        "rotationDeg": [
+          0,
+          0,
+          0
+        ],
+        "rotationOrder": "XYZ",
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "datums": []
+    },
+    {
+      "id": "pi_board",
+      "target": "pi",
+      "label": "Zero 2 W 板形与孔位",
+      "role": "reference",
+      "kind": "generated",
+      "shapeHash": "f159996be5fa653384580f23901a54568f780b62e7bf5928a96502328c419b7e",
+      "transform": {
+        "positionMm": [
+          0,
+          0,
+          0
+        ],
+        "rotationDeg": [
+          0,
+          0,
+          0
+        ],
+        "rotationOrder": "XYZ",
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "datums": []
+    },
+    {
+      "id": "ctrl",
+      "target": "carrier",
+      "label": "Slim 专用基板试配轮廓",
+      "role": "reference",
+      "kind": "generated",
+      "shapeHash": "053a757658d6f1b2e3e1bf7b2941a0ffc1426aa754cd659152a2be999eba6511",
+      "transform": {
+        "positionMm": [
+          0,
+          0,
+          0
+        ],
+        "rotationDeg": [
+          0,
+          0,
+          0
+        ],
+        "rotationOrder": "XYZ",
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "datums": []
+    },
+    {
+      "id": "pack",
+      "target": "battery",
+      "label": "自备保护电池 · 整包上限",
+      "material": "aluminum",
+      "role": "reference",
+      "kind": "generated",
+      "shapeHash": "2a2a1e58fae8cbfc78cbda34f87a89c61c5103bc288bb0d2e759e6cf5aa0af70",
+      "transform": {
+        "positionMm": [
+          0,
+          0,
+          0
+        ],
+        "rotationDeg": [
+          0,
+          0,
+          0
+        ],
+        "rotationOrder": "XYZ",
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "datums": []
+    },
+    {
+      "id": "strip1",
+      "target": "battery",
+      "label": "电池固定胶条 1",
+      "material": "rubber",
+      "role": "reference",
+      "kind": "generated",
+      "shapeHash": "43e255f081799271e6759b8f0d33c2ff71905d8d9433aa409767b258ac6bc0a5",
+      "transform": {
+        "positionMm": [
+          0,
+          0,
+          0
+        ],
+        "rotationDeg": [
+          0,
+          0,
+          0
+        ],
+        "rotationOrder": "XYZ",
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "datums": []
+    },
+    {
+      "id": "strip2",
+      "target": "battery",
+      "label": "电池固定胶条 2",
+      "material": "rubber",
+      "role": "reference",
+      "kind": "generated",
+      "shapeHash": "a05b583005cd3fa4881c514be0e57de1f05c797687ac7aa2300b0eb194512347",
+      "transform": {
+        "positionMm": [
+          0,
+          0,
+          0
+        ],
+        "rotationDeg": [
+          0,
+          0,
+          0
+        ],
+        "rotationOrder": "XYZ",
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "datums": []
+    },
+    {
+      "id": "touch",
+      "target": "pad",
+      "label": "触控板最大厚度",
+      "role": "reference",
+      "kind": "generated",
+      "shapeHash": "6796ec371bbd2b6c383a1a7749ebda4723d19dc65e56daa7c557614455f0b670",
+      "transform": {
+        "positionMm": [
+          0,
+          0,
+          0
+        ],
+        "rotationDeg": [
+          0,
+          0,
+          0
+        ],
+        "rotationOrder": "XYZ",
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "datums": []
+    },
+    {
+      "id": "motor",
+      "target": "feedback",
+      "label": "马达和减震垫预留",
+      "material": "steel",
+      "role": "reference",
+      "kind": "generated",
+      "shapeHash": "f594c9f735e97339dbeae7a9248405328c1cf38d7053bc41029f07f51cf1f521",
+      "transform": {
+        "positionMm": [
+          0,
+          0,
+          0
+        ],
+        "rotationDeg": [
+          0,
+          0,
+          0
+        ],
+        "rotationOrder": "XYZ",
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "datums": []
+    },
+    {
+      "id": "port_mouths",
+      "target": "native",
+      "label": "树莓派三个插座估算包络",
+      "material": "steel",
+      "role": "reference",
+      "kind": "generated",
+      "shapeHash": "c3a12c71d4b3ab4d905f22a91df4c1d27fa99dfad4adc557f7192ceabd2726d4",
+      "transform": {
+        "positionMm": [
+          0,
+          0,
+          0
+        ],
+        "rotationDeg": [
+          0,
+          0,
+          0
+        ],
+        "rotationOrder": "XYZ",
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "datums": []
+    },
+    {
+      "id": "dc",
+      "target": "usb_c",
+      "label": "首韩 16 针充电口",
+      "material": "steel",
+      "role": "reference",
+      "kind": "generated",
+      "shapeHash": "96642aff69a04aaec8960db4f663dffa9c08e1fedffad5224ecf0c355f9796e5",
+      "transform": {
+        "positionMm": [
+          0,
+          0,
+          0
+        ],
+        "rotationDeg": [
+          0,
+          0,
+          0
+        ],
+        "rotationOrder": "XYZ",
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "datums": []
+    },
+    {
+      "id": "zif",
+      "target": "screen_zif",
+      "label": "十芯屏座 闭锁状态",
+      "role": "reference",
+      "kind": "generated",
+      "shapeHash": "c2ba5d9b81a1fa0336fa0c71462a49f8d141ae240fb48027fe1402bf53676af7",
+      "transform": {
+        "positionMm": [
+          0,
+          0,
+          0
+        ],
+        "rotationDeg": [
+          0,
+          0,
+          0
+        ],
+        "rotationOrder": "XYZ",
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "datums": []
+    },
+    {
+      "id": "grove",
+      "target": "expansion",
+      "label": "四芯扩展插座",
+      "role": "reference",
+      "kind": "generated",
+      "shapeHash": "45adc82849bdfc250c1d559ebf57a393a86d929d893b0f8fcfc9625a0e35878a",
+      "transform": {
+        "positionMm": [
+          0,
+          0,
+          0
+        ],
+        "rotationDeg": [
+          0,
+          0,
+          0
+        ],
+        "rotationOrder": "XYZ",
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "datums": []
+    },
+    {
+      "id": "dupont",
+      "target": "header",
+      "label": "八位扩展排母",
+      "role": "reference",
+      "kind": "generated",
+      "shapeHash": "0ad847c58623841eed69102202af2fb5bc75ab3771b29811257171dea73f8ef7",
+      "transform": {
+        "positionMm": [
+          0,
+          0,
+          0
+        ],
+        "rotationDeg": [
+          0,
+          0,
+          0
+        ],
+        "rotationOrder": "XYZ",
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "datums": []
+    },
+    {
+      "id": "foam",
+      "target": "seat",
+      "label": "前侧贴合垫",
+      "material": "rubber",
+      "role": "reference",
+      "kind": "generated",
+      "shapeHash": "e3f01dbee926c0fdb6eb7ab4d033aa14140a2f8a35f5b10cb991bbc4cbf31d90",
+      "transform": {
+        "positionMm": [
+          0,
+          0,
+          0
+        ],
+        "rotationDeg": [
+          0,
+          0,
+          0
+        ],
+        "rotationOrder": "XYZ",
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "datums": []
+    },
+    {
+      "id": "flex",
+      "target": "ribbon",
+      "label": "原生屏线至插口",
+      "role": "reference",
+      "kind": "generated",
+      "shapeHash": "67f966ed995cef1ab1a0176556b4295de24061da1f4c7b9d3d8087a403b8115a",
+      "transform": {
+        "positionMm": [
+          0,
+          0,
+          0
+        ],
+        "rotationDeg": [
+          0,
+          0,
+          0
+        ],
+        "rotationOrder": "XYZ",
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "datums": []
+    },
+    {
+      "id": "speaker",
+      "target": "driver",
+      "label": "前置扬声器包络",
+      "role": "reference",
+      "kind": "generated",
+      "shapeHash": "19bb9c210064f49d7d81975ba7768151648cb5b773f7d13a1b7c095838146d7b",
+      "transform": {
+        "positionMm": [
+          0,
+          0,
+          0
+        ],
+        "rotationDeg": [
+          0,
+          0,
+          0
+        ],
+        "rotationOrder": "XYZ",
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "datums": []
+    },
+    {
+      "id": "lead1",
+      "target": "leads",
+      "label": "保护输出正极",
+      "material": "rubber",
+      "role": "reference",
+      "kind": "generated",
+      "shapeHash": "64fde65d6d9a1878d3eb1a982ac5b55ee5fca500555929d81711522a86a5c554",
+      "transform": {
+        "positionMm": [
+          0,
+          0,
+          0
+        ],
+        "rotationDeg": [
+          0,
+          0,
+          0
+        ],
+        "rotationOrder": "XYZ",
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "datums": []
+    },
+    {
+      "id": "lead2",
+      "target": "leads",
+      "label": "保护输出负极",
+      "material": "rubber",
+      "role": "reference",
+      "kind": "generated",
+      "shapeHash": "df234007ca76da22d97ef2bb5449cf40672b30a93466237c893004677d6d9d48",
+      "transform": {
+        "positionMm": [
+          0,
+          0,
+          0
+        ],
+        "rotationDeg": [
+          0,
+          0,
+          0
+        ],
+        "rotationOrder": "XYZ",
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "datums": []
+    },
+    {
+      "id": "comb",
+      "target": "bridge",
+      "label": "低位排针绝缘体",
+      "material": "nylon",
+      "role": "reference",
+      "kind": "generated",
+      "shapeHash": "ba907bd7a34aa0722727bc86ddb551a6bd170981fcc08647386727afff71db2c",
+      "transform": {
+        "positionMm": [
+          0,
+          0,
+          0
+        ],
+        "rotationDeg": [
+          0,
+          0,
+          0
+        ],
+        "rotationOrder": "XYZ",
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "datums": []
+    },
+    {
+      "id": "pins",
+      "target": "bridge",
+      "label": "双排直焊连接 · 27 和 28 空位",
+      "material": "brass",
+      "role": "reference",
+      "kind": "generated",
+      "shapeHash": "db489c4aa373ab21da19840824a15ccc65b915fe3315f641d212ffdf3655418d",
+      "transform": {
+        "positionMm": [
+          0,
+          0,
+          0
+        ],
+        "rotationDeg": [
+          0,
+          0,
+          0
+        ],
+        "rotationOrder": "XYZ",
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "datums": []
+    },
+    {
+      "id": "audio_jack",
+      "target": "imports",
+      "label": "扬声器线座",
+      "kind": "imported",
+      "shapeHash": "e3dd77df6aab6b62719f09f256b87d753f4c5b6d0bdb5dec84c9a51c916fde8d",
+      "transform": {
+        "positionMm": [
+          -13,
+          -3.3135,
+          10.11
+        ],
+        "rotationDeg": [
+          0,
+          180,
+          0
+        ],
+        "rotationOrder": "XYZ",
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "datums": []
+    },
+    {
+      "id": "boost_coil",
+      "target": "imports",
+      "label": "升降压电感",
+      "kind": "imported",
+      "shapeHash": "fc5b5aced0534a1b74f4bc71796fb30fa1aba643fd0afbfca88610b10c1d1f2c",
+      "transform": {
+        "positionMm": [
+          9.055,
+          15.8,
+          11.13
+        ],
+        "rotationDeg": [
+          0,
+          0,
+          90
+        ],
+        "rotationOrder": "XYZ",
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "datums": []
+    },
+    {
+      "id": "charge_coil",
+      "target": "imports",
+      "label": "充电电感",
+      "kind": "imported",
+      "shapeHash": "c8ccd0357a8b5319e1a17a7fde762fa832dab48429d858283e9eb845ed321b39",
+      "transform": {
+        "positionMm": [
+          -2.95,
+          24.1,
+          11.12
+        ],
+        "rotationDeg": [
+          0,
+          0,
+          90
+        ],
+        "rotationOrder": "XYZ",
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "datums": []
+    },
+    {
+      "id": "touch_zif",
+      "target": "imports",
+      "label": "触控座",
+      "kind": "imported",
+      "shapeHash": "eb532ed46494a0862dd00d8e654e0547788a3d8820087c4e960b914bd31de27f",
+      "transform": {
+        "positionMm": [
+          -23.6999,
+          -3.8495,
+          11.12
+        ],
+        "rotationDeg": [
+          0,
+          0,
+          0
+        ],
+        "rotationOrder": "XYZ",
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "datums": []
+    },
+    {
+      "id": "insulator",
+      "target": "thermistor",
+      "label": "探头固定膜预留",
+      "material": "rubber",
+      "role": "reference",
+      "kind": "generated",
+      "shapeHash": "3fa67795ba7bd5ebb561b1794366cefaf871d06c39bd122de60f47d92fb9d909",
+      "transform": {
+        "positionMm": [
+          0,
+          0,
+          0
+        ],
+        "rotationDeg": [
+          0,
+          0,
+          0
+        ],
+        "rotationOrder": "XYZ",
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "datums": []
+    },
+    {
+      "id": "sensor",
+      "target": "thermistor",
+      "label": "103AT-2 侧贴预留",
+      "material": "resin",
+      "role": "reference",
+      "kind": "generated",
+      "shapeHash": "b31c72c270f1a00083f3216dfd75955b54657ea0d5a9a243399201bca0d62dea",
+      "transform": {
+        "positionMm": [
+          0,
+          0,
+          0
+        ],
+        "rotationDeg": [
+          0,
+          0,
+          0
+        ],
+        "rotationOrder": "XYZ",
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "datums": []
+    },
+    {
+      "id": "temp1",
+      "target": "thermistor",
+      "label": "测温线预留 1",
+      "material": "rubber",
+      "role": "reference",
+      "kind": "generated",
+      "shapeHash": "1954f66a9a66964524b96e791394cbfe31524cd29fba9939f39db750ca0d11fc",
+      "transform": {
+        "positionMm": [
+          0,
+          0,
+          0
+        ],
+        "rotationDeg": [
+          0,
+          0,
+          0
+        ],
+        "rotationOrder": "XYZ",
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "datums": []
+    },
+    {
+      "id": "temp2",
+      "target": "thermistor",
+      "label": "测温线预留 2",
+      "material": "rubber",
+      "role": "reference",
+      "kind": "generated",
+      "shapeHash": "64e80c62bfcc33143da3dc5468837f98fcb6829cc187ffec3d9107c306595661",
+      "transform": {
+        "positionMm": [
+          0,
+          0,
+          0
+        ],
+        "rotationDeg": [
+          0,
+          0,
+          0
+        ],
+        "rotationOrder": "XYZ",
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "datums": []
+    },
+    {
+      "id": "retainer",
+      "target": "retainer",
+      "label": "背压框 · 两侧限高粘接",
+      "material": "pla",
+      "process": "fdm",
+      "printUp": [
+        0,
+        -0.422618,
+        0.906308
+      ],
+      "kind": "generated",
+      "shapeHash": "6912e039ae44323278cc4dac388cb4a280ff20391db059597a0b671cf3c7f733",
+      "transform": {
+        "positionMm": [
+          0,
+          0,
+          0
+        ],
+        "rotationDeg": [
+          0,
+          0,
+          0
+        ],
+        "rotationOrder": "XYZ",
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "datums": []
+    },
+    {
+      "id": "rear_pad",
+      "target": "rear_pad",
+      "label": "屏背泡棉垫",
+      "material": "rubber",
+      "role": "reference",
+      "kind": "generated",
+      "shapeHash": "19133e03b125448c46bf3fcbfe779596f7df1c3c3f155e32ea75f54c4bcfe0d3",
+      "transform": {
+        "positionMm": [
+          0,
+          0,
+          0
+        ],
+        "rotationDeg": [
+          0,
+          0,
+          0
+        ],
+        "rotationOrder": "XYZ",
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "datums": []
+    },
+    {
+      "id": "caps",
+      "target": "population",
+      "label": "基板电容",
+      "role": "reference",
+      "kind": "generated",
+      "shapeHash": "ead04b2ba901de762c79934a04dc50cd14e6622f9f257f70129c5af55a123a70",
+      "transform": {
+        "positionMm": [
+          0,
+          0,
+          0
+        ],
+        "rotationDeg": [
+          0,
+          0,
+          0
+        ],
+        "rotationOrder": "XYZ",
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "datums": []
+    },
+    {
+      "id": "resistors",
+      "target": "population",
+      "label": "基板电阻与排阻",
+      "role": "reference",
+      "kind": "generated",
+      "shapeHash": "203b62147931caeded53cf5b1bccb16c6b1dffa121e1872f128f41c3d35e1255",
+      "transform": {
+        "positionMm": [
+          0,
+          0,
+          0
+        ],
+        "rotationDeg": [
+          0,
+          0,
+          0
+        ],
+        "rotationOrder": "XYZ",
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "datums": []
+    },
+    {
+      "id": "active",
+      "target": "population",
+      "label": "电源、静电保护、音频与触觉器件",
+      "role": "reference",
+      "kind": "generated",
+      "shapeHash": "508debc2d59433d7ba357084086b2b1e687271cfc1dd61238913df80f31ce963",
+      "transform": {
+        "positionMm": [
+          0,
+          0,
+          0
+        ],
+        "rotationDeg": [
+          0,
+          0,
+          0
+        ],
+        "rotationOrder": "XYZ",
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "datums": []
+    }
+  ],
+  "assets": [
+    {
+      "id": "dc_raw",
+      "kind": "step",
+      "path": "design/zero2w_slim/source/assets/bbc2fffa2da5a089c0b081bc4628d274a0cbd3ac6f2fd7a6f36199c09c954f45.step",
+      "sha256": "bbc2fffa2da5a089c0b081bc4628d274a0cbd3ac6f2fd7a6f36199c09c954f45",
+      "label": "dc_raw",
+      "provenance": {
+        "sourcePath": "design/zero3w_upper_trial/source/3dmodels/zero3w_upper_trial.3dshapes/C2858270.step",
+        "declaredSha256": "bbc2fffa2da5a089c0b081bc4628d274a0cbd3ac6f2fd7a6f36199c09c954f45"
+      }
+    },
+    {
+      "id": "lcd_raw",
+      "kind": "step",
+      "path": "design/zero2w_slim/source/assets/504b9584227db6e9942faceadb3f6e21c08d76d2b1e142ccfa9dea79109cca87.step",
+      "sha256": "504b9584227db6e9942faceadb3f6e21c08d76d2b1e142ccfa9dea79109cca87",
+      "label": "lcd_raw",
+      "provenance": {
+        "sourcePath": "design/zero3w_upper_trial/source/3dmodels/zero3w_upper_trial.3dshapes/C5373447-easyeda.step",
+        "declaredSha256": "504b9584227db6e9942faceadb3f6e21c08d76d2b1e142ccfa9dea79109cca87"
+      }
+    },
+    {
+      "id": "grove_raw",
+      "kind": "step",
+      "path": "design/zero2w_slim/source/assets/eabdddb21e4f8e7312ce836d13a194eee175259b59956f326853185b04fad679.step",
+      "sha256": "eabdddb21e4f8e7312ce836d13a194eee175259b59956f326853185b04fad679",
+      "label": "grove_raw",
+      "provenance": {
+        "sourcePath": "design/zero3w_upper_trial/source/models/CONN-SMD_4P-P2.00_ZX-HY2.0-4PWT.step",
+        "declaredSha256": "eabdddb21e4f8e7312ce836d13a194eee175259b59956f326853185b04fad679"
+      }
+    },
+    {
+      "id": "header_raw",
+      "kind": "step",
+      "path": "design/zero2w_slim/source/assets/69953fb59551d21683244a14c14d7b0fd9aa551f2f25f51a7e28374268fb60f7.step",
+      "sha256": "69953fb59551d21683244a14c14d7b0fd9aa551f2f25f51a7e28374268fb60f7",
+      "label": "header_raw",
+      "provenance": {
+        "sourcePath": "design/zero3w_upper_trial/source/models/HDR-TH_8P-P2.54-H-F-R2-C4-S2.54-W8.5.step",
+        "declaredSha256": "69953fb59551d21683244a14c14d7b0fd9aa551f2f25f51a7e28374268fb60f7"
+      }
+    },
+    {
+      "id": "touch_zif",
+      "kind": "step",
+      "path": "design/zero2w_slim/source/assets/b6224f73dad94669acad79f562f5534b16b089f56ddad352df9eafce5cba0189.step",
+      "sha256": "b6224f73dad94669acad79f562f5534b16b089f56ddad352df9eafce5cba0189",
+      "label": "触控座",
+      "provenance": {
+        "sourcePath": ".work/pcb/zero2w_carrier/kicad/3dmodels/FPC-SMD_FH12-6S-0.5SH-55.step",
+        "declaredSha256": "b6224f73dad94669acad79f562f5534b16b089f56ddad352df9eafce5cba0189"
+      }
+    },
+    {
+      "id": "audio_jack",
+      "kind": "step",
+      "path": "design/zero2w_slim/source/assets/f22d846673f1afc4257cafb06a414f4a861d0fc4af56405162922a9563018e53.step",
+      "sha256": "f22d846673f1afc4257cafb06a414f4a861d0fc4af56405162922a9563018e53",
+      "label": "扬声器线座",
+      "provenance": {
+        "sourcePath": ".work/pcb/zero2w_carrier/kicad/3dmodels/CONN-SMD_SR1.00-WS-2P.step",
+        "declaredSha256": "f22d846673f1afc4257cafb06a414f4a861d0fc4af56405162922a9563018e53"
+      }
+    },
+    {
+      "id": "boost_coil",
+      "kind": "step",
+      "path": "design/zero2w_slim/source/assets/4067fe38d945965aed9c01d3b1518234a8cee49fd7d3699fa6230968b27b4871.step",
+      "sha256": "4067fe38d945965aed9c01d3b1518234a8cee49fd7d3699fa6230968b27b4871",
+      "label": "升降压电感",
+      "provenance": {
+        "sourcePath": ".work/pcb/zero2w_carrier/kicad/3dmodels/IND-SMD_L5.7-W5.2-H2.8.step",
+        "declaredSha256": "4067fe38d945965aed9c01d3b1518234a8cee49fd7d3699fa6230968b27b4871"
+      }
+    },
+    {
+      "id": "charge_coil",
+      "kind": "step",
+      "path": "design/zero2w_slim/source/assets/2fea655bdf2e7558c64e45b196447145aa25695be01b52d278a24db3755d8baf.step",
+      "sha256": "2fea655bdf2e7558c64e45b196447145aa25695be01b52d278a24db3755d8baf",
+      "label": "充电电感",
+      "provenance": {
+        "sourcePath": ".work/pcb/zero2w_carrier/kicad/3dmodels/IND-SMD_L4.0-W4.0-H1.9.step",
+        "declaredSha256": "2fea655bdf2e7558c64e45b196447145aa25695be01b52d278a24db3755d8baf"
+      }
+    },
+    {
+      "id": "pcba_raw",
+      "kind": "step",
+      "path": "design/zero2w_slim/source/assets/3601280f019f1fa2e94e55eff8e9b8ac6a43b3ef5ab53d1a87ba140f7ca5ccea.step",
+      "sha256": "3601280f019f1fa2e94e55eff8e9b8ac6a43b3ef5ab53d1a87ba140f7ca5ccea",
+      "label": "Slim 加大四层板装配原件",
+      "provenance": {
+        "sourcePath": ".work/pcb/zero2w_carrier/release/package/assembly.step",
+        "provider": "project-pcb-release",
+        "sourceVersion": "f6657822337b0ae804d4e4d2938241cd4872663e9e2f7135184de07f7e470b42",
+        "declaredSha256": "3601280f019f1fa2e94e55eff8e9b8ac6a43b3ef5ab53d1a87ba140f7ca5ccea",
+        "pcbRelease": {
+          "designId": "zero2w_carrier",
+          "releaseId": "f6657822337b0ae804d4e4d2938241cd4872663e9e2f7135184de07f7e470b42",
+          "buildId": "07ad128f0a7e9a6d5b5528c59878c7f39c8ef61eee16e6db28fc7fa55067a84a",
+          "manifestPath": "manufacturing/zero2w_carrier/releases/f6657822337b0ae804d4e4d2938241cd4872663e9e2f7135184de07f7e470b42/release-manifest.json",
+          "assemblyStepPath": "manufacturing/zero2w_carrier/releases/f6657822337b0ae804d4e4d2938241cd4872663e9e2f7135184de07f7e470b42/package/assembly.step",
+          "assemblyStepSha256": "3601280f019f1fa2e94e55eff8e9b8ac6a43b3ef5ab53d1a87ba140f7ca5ccea"
+        }
+      }
+    },
+    {
+      "id": "s2_raw",
+      "kind": "step",
+      "path": "design/zero2w_slim/source/assets/09b36c71b84565ca5a7cf344f1e3c24ab24125f8164fdd68f07cb0c9c5694974.step",
+      "sha256": "09b36c71b84565ca5a7cf344f1e3c24ab24125f8164fdd68f07cb0c9c5694974",
+      "label": "s2_raw",
+      "provenance": {
+        "sourcePath": "manufacturing/zero2w_carrier/releases/08e2e9c1f20d1deaa0f079bbfc9a1c5bbd5462a557d3c64be02bb6afc0e0d3e8/package/assembly.step",
+        "provider": "project-pcb-release",
+        "sourceVersion": "08e2e9c1f20d1deaa0f079bbfc9a1c5bbd5462a557d3c64be02bb6afc0e0d3e8",
+        "declaredSha256": "09b36c71b84565ca5a7cf344f1e3c24ab24125f8164fdd68f07cb0c9c5694974",
+        "pcbRelease": {
+          "designId": "zero2w_carrier",
+          "releaseId": "08e2e9c1f20d1deaa0f079bbfc9a1c5bbd5462a557d3c64be02bb6afc0e0d3e8",
+          "buildId": "91a0cfae8af50193be3037c924400515c1b3ef85d2cae34c16c4d8b48bab9597",
+          "manifestPath": "manufacturing/zero2w_carrier/releases/08e2e9c1f20d1deaa0f079bbfc9a1c5bbd5462a557d3c64be02bb6afc0e0d3e8/release-manifest.json",
+          "assemblyStepPath": "manufacturing/zero2w_carrier/releases/08e2e9c1f20d1deaa0f079bbfc9a1c5bbd5462a557d3c64be02bb6afc0e0d3e8/package/assembly.step",
+          "assemblyStepSha256": "09b36c71b84565ca5a7cf344f1e3c24ab24125f8164fdd68f07cb0c9c5694974"
+        }
+      }
+    }
+  ],
+  "fits": [],
+  "updatedAt": "2026-12-16T04:20:07.546Z",
+  "parameters": {
+    "deck": {
+      "width": 76,
+      "depth": 115,
+      "deck_height": 14,
+      "corner_radius": 7,
+      "wall": 1.7,
+      "base_height": 1.65,
+      "seam_height": 0.32,
+      "hood_front": -5.05,
+      "edge_round": 1.2,
+      "touch_width": 44.6,
+      "touch_depth": 41.6,
+      "touch_skin": 0.6,
+      "touch_centre": -29,
+      "charge_x": 5.6,
+      "native_z": 6.3,
+      "charge_z": 6.3,
+      "video_width": 12.5,
+      "data_width": 8.5,
+      "charge_width": 10,
+      "expansion_position": 8.8,
+      "expansion_height": 7.85,
+      "acoustic_center": 15.5,
+      "grille_length": 6.15,
+      "touch_cover": 0.9,
+      "pi_top_nominal": 5.65,
+      "pi_rear_datum": 40.6,
+      "mini_height": 2.05,
+      "otg_height": 1.4,
+      "carrier_top": 11.12,
+      "board_thickness": 1,
+      "dc_mouth": 57.25,
+      "spk_recess": 0.74,
+      "power_inset": 0.56,
+      "flex_socket_skin": 0.68,
+      "hood_tape_offset": 35.92,
+      "hood_tape_length": 40,
+      "hood_tape_depth": 0.1,
+      "hood_tape_width": 1.3,
+      "flex_center_x": -23.7,
+      "latch_roof": 0.45
+    },
+    "base": {
+      "base_tuck": 0.53
+    },
+    "visor": {
+      "slope": 25,
+      "face_depth": 52.48,
+      "leading_edge": 1.67,
+      "shell_wall": 1.75,
+      "mask_depth": 1.35,
+      "clear_width": 59.4,
+      "clear_height": 35.88,
+      "logo_width": 12,
+      "brand_font_height": 5.7,
+      "badge_z": 10
+    },
+    "lcd": {
+      "glass": 1.8,
+      "text_size": 4.15,
+      "foam": 0.18
+    },
+    "interfaces": {
+      "shadow_depth": 1.25,
+      "rim": 0.34,
+      "temp_grille": 7.75,
+      "mesh": 0.2
+    },
+    "pi": {
+      "pi_length": 65,
+      "pi_width": 30,
+      "pi_laminate_allowance": 1.3,
+      "mount_diameter": 2.75,
+      "board_center": 39.7,
+      "board_top": 4.35,
+      "pi_thickness_assumed": 1.6,
+      "gpio_bore": 0.96
+    },
+    "carrier": {
+      "board_width": 67,
+      "board_depth": 30,
+      "laminate": 1.6,
+      "board_position": 8.5,
+      "tongue_width": 14,
+      "tongue_end": 55.55,
+      "gpio_half": 26.1,
+      "header_housing_x": -29.35,
+      "grove_housing_x": 27.932,
+      "screen_connector_y": 7.75,
+      "usb_anchor": 53.02,
+      "spine_depth": 14.5
+    },
+    "battery": {
+      "cell_width": 63,
+      "cell_length": 40,
+      "cell_thickness": 7,
+      "tape": 0.6,
+      "cell_position": -29.1,
+      "strip_width": 12,
+      "strip_length": 32,
+      "strip_spacing": 36
+    },
+    "pad": {
+      "stack": 2.233,
+      "sensor_width": 43.5,
+      "sensor_depth": 40.5
+    },
+    "feedback": {
+      "motor_and_tape": 3.7,
+      "motor_diameter": 8,
+      "motor_y": -3.2
+    },
+    "native": {
+      "port_overhang": 1.26
+    },
+    "usb_c": {
+      "pad_height": 0.06
+    },
+    "screen_zif": {
+      "midplane": 1
+    },
+    "expansion": {
+      "seat": 0.05
+    },
+    "header": {
+      "seat": 0.25
+    },
+    "seat": {
+      "foam_width": 62.55
+    },
+    "ribbon": {
+      "active_flex_length": 13.7,
+      "native_tail_width": 5.5,
+      "native_tail_nominal_thickness": 0.3,
+      "socket_insertion_depth": 2.7,
+      "shoulder_width": 8.74
+    },
+    "driver": {
+      "height": 11,
+      "width": 15,
+      "depth": 2.5
+    },
+    "leads": {
+      "lead_spacing": 4.6,
+      "lead_od": 1.55,
+      "wire_bend": 3,
+      "pad_y": -3.45,
+      "exit_height": 5.56
+    },
+    "bridge": {
+      "pin_square": 0.64,
+      "tip": 0.6,
+      "pitch": 2.54
+    },
+    "imports": {},
+    "thermistor": {
+      "probe_thickness": 2.4,
+      "probe_width": 4,
+      "probe_zone": 6,
+      "insulation": 0.15,
+      "wire_d": 0.85,
+      "wire_pitch": 2.54,
+      "sensor_drop": 1.05
+    },
+    "retainer": {
+      "ring_depth": 41.45,
+      "ring_width": 67.8,
+      "retainer_thickness": 1.3,
+      "flex_relief": 15,
+      "land_width": 1.8,
+      "bond_line": 0.1
+    },
+    "rear_pad": {
+      "foam_outer": 62.35
+    },
+    "population": {
+      "top_model_seat": 0.985,
+      "solder_seat": 0.03
+    }
+  }
+}

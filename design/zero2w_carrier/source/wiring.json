@@ -1,0 +1,962 @@
+{
+  "schema_version": 1,
+  "parts": [
+    {
+      "ref": "PI",
+      "platform": "raspberrypi/raspberry-pi-zero-2-w",
+      "quantity": 1
+    },
+    {
+      "ref": "PCB",
+      "name": "Zero 2 W Slim 专用基板",
+      "quantity": 1
+    },
+    {
+      "ref": "LCD",
+      "name": "LS027B7DH01",
+      "quantity": 1
+    },
+    {
+      "ref": "TP",
+      "name": "TPS43-201A-S",
+      "quantity": 1
+    },
+    {
+      "ref": "SPK",
+      "name": "HDK-151108ZA-6",
+      "quantity": 1
+    },
+    {
+      "ref": "LRA",
+      "name": "LD0832AA-0099F",
+      "quantity": 1
+    },
+    {
+      "ref": "NTC",
+      "name": "103AT-2",
+      "quantity": 1
+    },
+    {
+      "ref": "PACK",
+      "name": "自备 1S 带保护软包锂电池，约 2200 mAh",
+      "quantity": 1
+    }
+  ],
+  "connections": [
+    {
+      "from": {
+        "part": "PI",
+        "pin": "1"
+      },
+      "to": {
+        "part": "PCB",
+        "pin": "J_HOST-1"
+      },
+      "via": "solder",
+      "bus": "power",
+      "evidence": [
+        "https://raw.githubusercontent.com/raspberrypi/documentation/master/documentation/asciidoc/computers/raspberry-pi/images/GPIO-Pinout-Diagram-2.png"
+      ]
+    },
+    {
+      "from": {
+        "part": "PI",
+        "pin": "2"
+      },
+      "to": {
+        "part": "PCB",
+        "pin": "J_HOST-2"
+      },
+      "via": "solder",
+      "bus": "power",
+      "evidence": [
+        "https://raw.githubusercontent.com/raspberrypi/documentation/master/documentation/asciidoc/computers/raspberry-pi/images/GPIO-Pinout-Diagram-2.png"
+      ]
+    },
+    {
+      "from": {
+        "part": "PI",
+        "pin": "3"
+      },
+      "to": {
+        "part": "PCB",
+        "pin": "J_HOST-3"
+      },
+      "via": "solder",
+      "bus": "i2c",
+      "evidence": [
+        "https://raw.githubusercontent.com/raspberrypi/documentation/master/documentation/asciidoc/computers/raspberry-pi/images/GPIO-Pinout-Diagram-2.png"
+      ]
+    },
+    {
+      "from": {
+        "part": "PI",
+        "pin": "4"
+      },
+      "to": {
+        "part": "PCB",
+        "pin": "J_HOST-4"
+      },
+      "via": "solder",
+      "bus": "power",
+      "evidence": [
+        "https://raw.githubusercontent.com/raspberrypi/documentation/master/documentation/asciidoc/computers/raspberry-pi/images/GPIO-Pinout-Diagram-2.png"
+      ]
+    },
+    {
+      "from": {
+        "part": "PI",
+        "pin": "5"
+      },
+      "to": {
+        "part": "PCB",
+        "pin": "J_HOST-5"
+      },
+      "via": "solder",
+      "bus": "i2c",
+      "evidence": [
+        "https://raw.githubusercontent.com/raspberrypi/documentation/master/documentation/asciidoc/computers/raspberry-pi/images/GPIO-Pinout-Diagram-2.png"
+      ]
+    },
+    {
+      "from": {
+        "part": "PI",
+        "pin": "6"
+      },
+      "to": {
+        "part": "PCB",
+        "pin": "J_HOST-6"
+      },
+      "via": "solder",
+      "bus": "power",
+      "evidence": [
+        "https://raw.githubusercontent.com/raspberrypi/documentation/master/documentation/asciidoc/computers/raspberry-pi/images/GPIO-Pinout-Diagram-2.png"
+      ]
+    },
+    {
+      "from": {
+        "part": "PI",
+        "pin": "7"
+      },
+      "to": {
+        "part": "PCB",
+        "pin": "J_HOST-7"
+      },
+      "via": "solder",
+      "bus": "i2c",
+      "evidence": [
+        "https://raw.githubusercontent.com/raspberrypi/documentation/master/documentation/asciidoc/computers/raspberry-pi/images/GPIO-Pinout-Diagram-2.png"
+      ]
+    },
+    {
+      "from": {
+        "part": "PI",
+        "pin": "8"
+      },
+      "to": {
+        "part": "PCB",
+        "pin": "J_HOST-8"
+      },
+      "via": "solder",
+      "bus": "uart",
+      "evidence": [
+        "https://raw.githubusercontent.com/raspberrypi/documentation/master/documentation/asciidoc/computers/raspberry-pi/images/GPIO-Pinout-Diagram-2.png"
+      ]
+    },
+    {
+      "from": {
+        "part": "PI",
+        "pin": "9"
+      },
+      "to": {
+        "part": "PCB",
+        "pin": "J_HOST-9"
+      },
+      "via": "solder",
+      "bus": "power",
+      "evidence": [
+        "https://raw.githubusercontent.com/raspberrypi/documentation/master/documentation/asciidoc/computers/raspberry-pi/images/GPIO-Pinout-Diagram-2.png"
+      ]
+    },
+    {
+      "from": {
+        "part": "PI",
+        "pin": "10"
+      },
+      "to": {
+        "part": "PCB",
+        "pin": "J_HOST-10"
+      },
+      "via": "solder",
+      "bus": "uart",
+      "evidence": [
+        "https://raw.githubusercontent.com/raspberrypi/documentation/master/documentation/asciidoc/computers/raspberry-pi/images/GPIO-Pinout-Diagram-2.png"
+      ]
+    },
+    {
+      "from": {
+        "part": "PI",
+        "pin": "11"
+      },
+      "to": {
+        "part": "PCB",
+        "pin": "J_HOST-11"
+      },
+      "via": "solder",
+      "bus": "gpio",
+      "evidence": [
+        "https://raw.githubusercontent.com/raspberrypi/documentation/master/documentation/asciidoc/computers/raspberry-pi/images/GPIO-Pinout-Diagram-2.png"
+      ]
+    },
+    {
+      "from": {
+        "part": "PI",
+        "pin": "12"
+      },
+      "to": {
+        "part": "PCB",
+        "pin": "J_HOST-12"
+      },
+      "via": "solder",
+      "bus": "other",
+      "evidence": [
+        "https://raw.githubusercontent.com/raspberrypi/documentation/master/documentation/asciidoc/computers/raspberry-pi/images/GPIO-Pinout-Diagram-2.png"
+      ]
+    },
+    {
+      "from": {
+        "part": "PI",
+        "pin": "13"
+      },
+      "to": {
+        "part": "PCB",
+        "pin": "J_HOST-13"
+      },
+      "via": "solder",
+      "bus": "gpio",
+      "evidence": [
+        "https://raw.githubusercontent.com/raspberrypi/documentation/master/documentation/asciidoc/computers/raspberry-pi/images/GPIO-Pinout-Diagram-2.png"
+      ]
+    },
+    {
+      "from": {
+        "part": "PI",
+        "pin": "14"
+      },
+      "to": {
+        "part": "PCB",
+        "pin": "J_HOST-14"
+      },
+      "via": "solder",
+      "bus": "power",
+      "evidence": [
+        "https://raw.githubusercontent.com/raspberrypi/documentation/master/documentation/asciidoc/computers/raspberry-pi/images/GPIO-Pinout-Diagram-2.png"
+      ]
+    },
+    {
+      "from": {
+        "part": "PI",
+        "pin": "15"
+      },
+      "to": {
+        "part": "PCB",
+        "pin": "J_HOST-15"
+      },
+      "via": "solder",
+      "bus": "gpio",
+      "evidence": [
+        "https://raw.githubusercontent.com/raspberrypi/documentation/master/documentation/asciidoc/computers/raspberry-pi/images/GPIO-Pinout-Diagram-2.png"
+      ]
+    },
+    {
+      "from": {
+        "part": "PI",
+        "pin": "16"
+      },
+      "to": {
+        "part": "PCB",
+        "pin": "J_HOST-16"
+      },
+      "via": "solder",
+      "bus": "gpio",
+      "evidence": [
+        "https://raw.githubusercontent.com/raspberrypi/documentation/master/documentation/asciidoc/computers/raspberry-pi/images/GPIO-Pinout-Diagram-2.png"
+      ]
+    },
+    {
+      "from": {
+        "part": "PI",
+        "pin": "17"
+      },
+      "to": {
+        "part": "PCB",
+        "pin": "J_HOST-17"
+      },
+      "via": "solder",
+      "bus": "power",
+      "evidence": [
+        "https://raw.githubusercontent.com/raspberrypi/documentation/master/documentation/asciidoc/computers/raspberry-pi/images/GPIO-Pinout-Diagram-2.png"
+      ]
+    },
+    {
+      "from": {
+        "part": "PI",
+        "pin": "18"
+      },
+      "to": {
+        "part": "PCB",
+        "pin": "J_HOST-18"
+      },
+      "via": "solder",
+      "bus": "gpio",
+      "evidence": [
+        "https://raw.githubusercontent.com/raspberrypi/documentation/master/documentation/asciidoc/computers/raspberry-pi/images/GPIO-Pinout-Diagram-2.png"
+      ]
+    },
+    {
+      "from": {
+        "part": "PI",
+        "pin": "19"
+      },
+      "to": {
+        "part": "PCB",
+        "pin": "J_HOST-19"
+      },
+      "via": "solder",
+      "bus": "spi",
+      "evidence": [
+        "https://raw.githubusercontent.com/raspberrypi/documentation/master/documentation/asciidoc/computers/raspberry-pi/images/GPIO-Pinout-Diagram-2.png"
+      ]
+    },
+    {
+      "from": {
+        "part": "PI",
+        "pin": "20"
+      },
+      "to": {
+        "part": "PCB",
+        "pin": "J_HOST-20"
+      },
+      "via": "solder",
+      "bus": "power",
+      "evidence": [
+        "https://raw.githubusercontent.com/raspberrypi/documentation/master/documentation/asciidoc/computers/raspberry-pi/images/GPIO-Pinout-Diagram-2.png"
+      ]
+    },
+    {
+      "from": {
+        "part": "PI",
+        "pin": "22"
+      },
+      "to": {
+        "part": "PCB",
+        "pin": "J_HOST-22"
+      },
+      "via": "solder",
+      "bus": "gpio",
+      "evidence": [
+        "https://raw.githubusercontent.com/raspberrypi/documentation/master/documentation/asciidoc/computers/raspberry-pi/images/GPIO-Pinout-Diagram-2.png"
+      ]
+    },
+    {
+      "from": {
+        "part": "PI",
+        "pin": "23"
+      },
+      "to": {
+        "part": "PCB",
+        "pin": "J_HOST-23"
+      },
+      "via": "solder",
+      "bus": "spi",
+      "evidence": [
+        "https://raw.githubusercontent.com/raspberrypi/documentation/master/documentation/asciidoc/computers/raspberry-pi/images/GPIO-Pinout-Diagram-2.png"
+      ]
+    },
+    {
+      "from": {
+        "part": "PI",
+        "pin": "24"
+      },
+      "to": {
+        "part": "PCB",
+        "pin": "J_HOST-24"
+      },
+      "via": "solder",
+      "bus": "spi",
+      "evidence": [
+        "https://raw.githubusercontent.com/raspberrypi/documentation/master/documentation/asciidoc/computers/raspberry-pi/images/GPIO-Pinout-Diagram-2.png"
+      ]
+    },
+    {
+      "from": {
+        "part": "PI",
+        "pin": "25"
+      },
+      "to": {
+        "part": "PCB",
+        "pin": "J_HOST-25"
+      },
+      "via": "solder",
+      "bus": "power",
+      "evidence": [
+        "https://raw.githubusercontent.com/raspberrypi/documentation/master/documentation/asciidoc/computers/raspberry-pi/images/GPIO-Pinout-Diagram-2.png"
+      ]
+    },
+    {
+      "from": {
+        "part": "PI",
+        "pin": "26"
+      },
+      "to": {
+        "part": "PCB",
+        "pin": "J_HOST-26"
+      },
+      "via": "solder",
+      "bus": "gpio",
+      "evidence": [
+        "https://raw.githubusercontent.com/raspberrypi/documentation/master/documentation/asciidoc/computers/raspberry-pi/images/GPIO-Pinout-Diagram-2.png"
+      ]
+    },
+    {
+      "from": {
+        "part": "PI",
+        "pin": "29"
+      },
+      "to": {
+        "part": "PCB",
+        "pin": "J_HOST-29"
+      },
+      "via": "solder",
+      "bus": "gpio",
+      "evidence": [
+        "https://raw.githubusercontent.com/raspberrypi/documentation/master/documentation/asciidoc/computers/raspberry-pi/images/GPIO-Pinout-Diagram-2.png"
+      ]
+    },
+    {
+      "from": {
+        "part": "PI",
+        "pin": "30"
+      },
+      "to": {
+        "part": "PCB",
+        "pin": "J_HOST-30"
+      },
+      "via": "solder",
+      "bus": "power",
+      "evidence": [
+        "https://raw.githubusercontent.com/raspberrypi/documentation/master/documentation/asciidoc/computers/raspberry-pi/images/GPIO-Pinout-Diagram-2.png"
+      ]
+    },
+    {
+      "from": {
+        "part": "PI",
+        "pin": "31"
+      },
+      "to": {
+        "part": "PCB",
+        "pin": "J_HOST-31"
+      },
+      "via": "solder",
+      "bus": "gpio",
+      "evidence": [
+        "https://raw.githubusercontent.com/raspberrypi/documentation/master/documentation/asciidoc/computers/raspberry-pi/images/GPIO-Pinout-Diagram-2.png"
+      ]
+    },
+    {
+      "from": {
+        "part": "PI",
+        "pin": "32"
+      },
+      "to": {
+        "part": "PCB",
+        "pin": "J_HOST-32"
+      },
+      "via": "solder",
+      "bus": "gpio",
+      "evidence": [
+        "https://raw.githubusercontent.com/raspberrypi/documentation/master/documentation/asciidoc/computers/raspberry-pi/images/GPIO-Pinout-Diagram-2.png"
+      ]
+    },
+    {
+      "from": {
+        "part": "PI",
+        "pin": "33"
+      },
+      "to": {
+        "part": "PCB",
+        "pin": "J_HOST-33"
+      },
+      "via": "solder",
+      "bus": "gpio",
+      "evidence": [
+        "https://raw.githubusercontent.com/raspberrypi/documentation/master/documentation/asciidoc/computers/raspberry-pi/images/GPIO-Pinout-Diagram-2.png"
+      ]
+    },
+    {
+      "from": {
+        "part": "PI",
+        "pin": "34"
+      },
+      "to": {
+        "part": "PCB",
+        "pin": "J_HOST-34"
+      },
+      "via": "solder",
+      "bus": "power",
+      "evidence": [
+        "https://raw.githubusercontent.com/raspberrypi/documentation/master/documentation/asciidoc/computers/raspberry-pi/images/GPIO-Pinout-Diagram-2.png"
+      ]
+    },
+    {
+      "from": {
+        "part": "PI",
+        "pin": "35"
+      },
+      "to": {
+        "part": "PCB",
+        "pin": "J_HOST-35"
+      },
+      "via": "solder",
+      "bus": "other",
+      "evidence": [
+        "https://raw.githubusercontent.com/raspberrypi/documentation/master/documentation/asciidoc/computers/raspberry-pi/images/GPIO-Pinout-Diagram-2.png"
+      ]
+    },
+    {
+      "from": {
+        "part": "PI",
+        "pin": "36"
+      },
+      "to": {
+        "part": "PCB",
+        "pin": "J_HOST-36"
+      },
+      "via": "solder",
+      "bus": "gpio",
+      "evidence": [
+        "https://raw.githubusercontent.com/raspberrypi/documentation/master/documentation/asciidoc/computers/raspberry-pi/images/GPIO-Pinout-Diagram-2.png"
+      ]
+    },
+    {
+      "from": {
+        "part": "PI",
+        "pin": "37"
+      },
+      "to": {
+        "part": "PCB",
+        "pin": "J_HOST-37"
+      },
+      "via": "solder",
+      "bus": "i2c",
+      "evidence": [
+        "https://raw.githubusercontent.com/raspberrypi/documentation/master/documentation/asciidoc/computers/raspberry-pi/images/GPIO-Pinout-Diagram-2.png"
+      ]
+    },
+    {
+      "from": {
+        "part": "PI",
+        "pin": "38"
+      },
+      "to": {
+        "part": "PCB",
+        "pin": "J_HOST-38"
+      },
+      "via": "solder",
+      "bus": "other",
+      "evidence": [
+        "https://raw.githubusercontent.com/raspberrypi/documentation/master/documentation/asciidoc/computers/raspberry-pi/images/GPIO-Pinout-Diagram-2.png"
+      ]
+    },
+    {
+      "from": {
+        "part": "PI",
+        "pin": "39"
+      },
+      "to": {
+        "part": "PCB",
+        "pin": "J_HOST-39"
+      },
+      "via": "solder",
+      "bus": "power",
+      "evidence": [
+        "https://raw.githubusercontent.com/raspberrypi/documentation/master/documentation/asciidoc/computers/raspberry-pi/images/GPIO-Pinout-Diagram-2.png"
+      ]
+    },
+    {
+      "from": {
+        "part": "PI",
+        "pin": "40"
+      },
+      "to": {
+        "part": "PCB",
+        "pin": "J_HOST-40"
+      },
+      "via": "solder",
+      "bus": "other",
+      "evidence": [
+        "https://raw.githubusercontent.com/raspberrypi/documentation/master/documentation/asciidoc/computers/raspberry-pi/images/GPIO-Pinout-Diagram-2.png"
+      ]
+    },
+    {
+      "from": {
+        "part": "PCB",
+        "pin": "J_LCD-1"
+      },
+      "to": {
+        "part": "LCD",
+        "pin": "10"
+      },
+      "via": "other",
+      "bus": "spi",
+      "evidence": [
+        "https://media.digikey.com/pdf/Data%20Sheets/Sharp%20PDFs/LS027B7DH01.pdf"
+      ]
+    },
+    {
+      "from": {
+        "part": "PCB",
+        "pin": "J_LCD-2"
+      },
+      "to": {
+        "part": "LCD",
+        "pin": "9"
+      },
+      "via": "other",
+      "bus": "spi",
+      "evidence": [
+        "https://media.digikey.com/pdf/Data%20Sheets/Sharp%20PDFs/LS027B7DH01.pdf"
+      ]
+    },
+    {
+      "from": {
+        "part": "PCB",
+        "pin": "J_LCD-3"
+      },
+      "to": {
+        "part": "LCD",
+        "pin": "8"
+      },
+      "via": "other",
+      "bus": "spi",
+      "evidence": [
+        "https://media.digikey.com/pdf/Data%20Sheets/Sharp%20PDFs/LS027B7DH01.pdf"
+      ]
+    },
+    {
+      "from": {
+        "part": "PCB",
+        "pin": "J_LCD-4"
+      },
+      "to": {
+        "part": "LCD",
+        "pin": "7"
+      },
+      "via": "other",
+      "bus": "spi",
+      "evidence": [
+        "https://media.digikey.com/pdf/Data%20Sheets/Sharp%20PDFs/LS027B7DH01.pdf"
+      ]
+    },
+    {
+      "from": {
+        "part": "PCB",
+        "pin": "J_LCD-5"
+      },
+      "to": {
+        "part": "LCD",
+        "pin": "6"
+      },
+      "via": "other",
+      "bus": "spi",
+      "evidence": [
+        "https://media.digikey.com/pdf/Data%20Sheets/Sharp%20PDFs/LS027B7DH01.pdf"
+      ]
+    },
+    {
+      "from": {
+        "part": "PCB",
+        "pin": "J_LCD-6"
+      },
+      "to": {
+        "part": "LCD",
+        "pin": "5"
+      },
+      "via": "other",
+      "bus": "spi",
+      "evidence": [
+        "https://media.digikey.com/pdf/Data%20Sheets/Sharp%20PDFs/LS027B7DH01.pdf"
+      ]
+    },
+    {
+      "from": {
+        "part": "PCB",
+        "pin": "J_LCD-7"
+      },
+      "to": {
+        "part": "LCD",
+        "pin": "4"
+      },
+      "via": "other",
+      "bus": "spi",
+      "evidence": [
+        "https://media.digikey.com/pdf/Data%20Sheets/Sharp%20PDFs/LS027B7DH01.pdf"
+      ]
+    },
+    {
+      "from": {
+        "part": "PCB",
+        "pin": "J_LCD-8"
+      },
+      "to": {
+        "part": "LCD",
+        "pin": "3"
+      },
+      "via": "other",
+      "bus": "spi",
+      "evidence": [
+        "https://media.digikey.com/pdf/Data%20Sheets/Sharp%20PDFs/LS027B7DH01.pdf"
+      ]
+    },
+    {
+      "from": {
+        "part": "PCB",
+        "pin": "J_LCD-9"
+      },
+      "to": {
+        "part": "LCD",
+        "pin": "2"
+      },
+      "via": "other",
+      "bus": "spi",
+      "evidence": [
+        "https://media.digikey.com/pdf/Data%20Sheets/Sharp%20PDFs/LS027B7DH01.pdf"
+      ]
+    },
+    {
+      "from": {
+        "part": "PCB",
+        "pin": "J_LCD-10"
+      },
+      "to": {
+        "part": "LCD",
+        "pin": "1"
+      },
+      "via": "other",
+      "bus": "spi",
+      "evidence": [
+        "https://media.digikey.com/pdf/Data%20Sheets/Sharp%20PDFs/LS027B7DH01.pdf"
+      ]
+    },
+    {
+      "from": {
+        "part": "PCB",
+        "pin": "J_TP-1"
+      },
+      "to": {
+        "part": "TP",
+        "pin": "6"
+      },
+      "via": "other",
+      "bus": "i2c",
+      "evidence": [
+        "https://www.azoteq.com/images/stories/pdf/proxsense_i2c_trackpad_datasheet.pdf"
+      ]
+    },
+    {
+      "from": {
+        "part": "PCB",
+        "pin": "J_TP-2"
+      },
+      "to": {
+        "part": "TP",
+        "pin": "5"
+      },
+      "via": "other",
+      "bus": "i2c",
+      "evidence": [
+        "https://www.azoteq.com/images/stories/pdf/proxsense_i2c_trackpad_datasheet.pdf"
+      ]
+    },
+    {
+      "from": {
+        "part": "PCB",
+        "pin": "J_TP-3"
+      },
+      "to": {
+        "part": "TP",
+        "pin": "4"
+      },
+      "via": "other",
+      "bus": "i2c",
+      "evidence": [
+        "https://www.azoteq.com/images/stories/pdf/proxsense_i2c_trackpad_datasheet.pdf"
+      ]
+    },
+    {
+      "from": {
+        "part": "PCB",
+        "pin": "J_TP-4"
+      },
+      "to": {
+        "part": "TP",
+        "pin": "3"
+      },
+      "via": "other",
+      "bus": "i2c",
+      "evidence": [
+        "https://www.azoteq.com/images/stories/pdf/proxsense_i2c_trackpad_datasheet.pdf"
+      ]
+    },
+    {
+      "from": {
+        "part": "PCB",
+        "pin": "J_TP-5"
+      },
+      "to": {
+        "part": "TP",
+        "pin": "2"
+      },
+      "via": "other",
+      "bus": "i2c",
+      "evidence": [
+        "https://www.azoteq.com/images/stories/pdf/proxsense_i2c_trackpad_datasheet.pdf"
+      ]
+    },
+    {
+      "from": {
+        "part": "PCB",
+        "pin": "J_TP-6"
+      },
+      "to": {
+        "part": "TP",
+        "pin": "1"
+      },
+      "via": "other",
+      "bus": "i2c",
+      "evidence": [
+        "https://www.azoteq.com/images/stories/pdf/proxsense_i2c_trackpad_datasheet.pdf"
+      ]
+    },
+    {
+      "from": {
+        "part": "PCB",
+        "pin": "J_SPK-1"
+      },
+      "to": {
+        "part": "SPK",
+        "pin": "+"
+      },
+      "via": "other",
+      "bus": "other",
+      "evidence": [
+        "https://datasheet.lcsc.com/datasheet/pdf/536554ff2f1c14207416a46063d46777.pdf?productCode=C50198761"
+      ]
+    },
+    {
+      "from": {
+        "part": "PCB",
+        "pin": "J_SPK-2"
+      },
+      "to": {
+        "part": "SPK",
+        "pin": "-"
+      },
+      "via": "other",
+      "bus": "other",
+      "evidence": [
+        "https://datasheet.lcsc.com/datasheet/pdf/536554ff2f1c14207416a46063d46777.pdf?productCode=C50198761"
+      ]
+    },
+    {
+      "from": {
+        "part": "PCB",
+        "pin": "J_HAP-1"
+      },
+      "to": {
+        "part": "LRA",
+        "pin": "+"
+      },
+      "via": "solder",
+      "bus": "analog",
+      "evidence": [
+        "https://datasheet.lcsc.com/datasheet/pdf/580d59942d9a20ef68cfb57a79ad50f2.pdf?productCode=C2682305"
+      ]
+    },
+    {
+      "from": {
+        "part": "PCB",
+        "pin": "J_HAP-2"
+      },
+      "to": {
+        "part": "LRA",
+        "pin": "-"
+      },
+      "via": "solder",
+      "bus": "analog",
+      "evidence": [
+        "https://datasheet.lcsc.com/datasheet/pdf/580d59942d9a20ef68cfb57a79ad50f2.pdf?productCode=C2682305"
+      ]
+    },
+    {
+      "from": {
+        "part": "PCB",
+        "pin": "J_CHG_NTC-1"
+      },
+      "to": {
+        "part": "NTC",
+        "pin": "1"
+      },
+      "via": "solder",
+      "bus": "analog",
+      "evidence": [
+        "https://www.ti.com/cn/lit/ds/symlink/bq25303j.pdf"
+      ]
+    },
+    {
+      "from": {
+        "part": "PCB",
+        "pin": "J_CHG_NTC-2"
+      },
+      "to": {
+        "part": "NTC",
+        "pin": "2"
+      },
+      "via": "solder",
+      "bus": "analog",
+      "evidence": [
+        "https://www.ti.com/cn/lit/ds/symlink/bq25303j.pdf"
+      ]
+    },
+    {
+      "from": {
+        "part": "PCB",
+        "pin": "J_BAT_WIRE-1"
+      },
+      "to": {
+        "part": "PACK",
+        "pin": "P+"
+      },
+      "via": "solder",
+      "bus": "power",
+      "evidence": [
+        "https://www.ti.com/cn/lit/ds/symlink/bq25303j.pdf"
+      ]
+    },
+    {
+      "from": {
+        "part": "PCB",
+        "pin": "J_BAT_WIRE-2"
+      },
+      "to": {
+        "part": "PACK",
+        "pin": "P-"
+      },
+      "via": "solder",
+      "bus": "power",
+      "evidence": [
+        "https://www.ti.com/cn/lit/ds/symlink/bq25303j.pdf"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,196 @@
+(footprint "CL32B226KAJNNNE__4"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 0 -3 270)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "b36bfe92-f902-4cc7-8600-6ee5b76a1f65")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "CL32B226KAJNNNE__4"
+		(at 0 3 270)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "1b07064c-e79c-4d50-8121-6770d774e0b5")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 270)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "765e81d8-d6cd-4a20-bb5a-53ab81154ac2")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" "Capacitor"
+		(at 0 0 270)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "a7bccac0-f77d-4851-b231-47dc3d700dbd")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Supplier Part Number" "C309062"
+		(at 0 0 270)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "00cd53d8-0b9b-2e08-1803-afe8246c31c8")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "MPN" "CL32B226KAJNNNE"
+		(at 0 0 270)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "33498a60-66bb-8edf-00c0-a81e653a3ea3")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -2.563597 -1.42621)
+		(end -2.51896 -1.533973)
+		(stroke
+			(width 0.1524)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "1c0dbfdf-bbe0-4002-b130-c0992d97a5ed")
+	)
+	(fp_line
+		(start -2.51896 -1.533973)
+		(end -2.411197 -1.57861)
+		(stroke
+			(width 0.1524)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "db3928ae-65a6-4fb7-be99-81896ce07a4a")
+	)
+	(fp_line
+		(start -2.51896 1.533973)
+		(end -2.563597 1.42621)
+		(stroke
+			(width 0.1524)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "87d76d66-6624-46bc-bc8c-879c01647653")
+	)
+	(fp_line
+		(start -2.411197 1.57861)
+		(end -2.51896 1.533973)
+		(stroke
+			(width 0.1524)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "58d9e2d3-996f-419d-8fec-9534fb507d6d")
+	)
+	(fp_line
+		(start 2.411197 1.57861)
+		(end 2.51896 1.533973)
+		(stroke
+			(width 0.1524)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "8ef8923c-0f5e-4059-99c4-5823a81a0bad")
+	)
+	(fp_line
+		(start 2.51896 -1.533973)
+		(end 2.411197 -1.57861)
+		(stroke
+			(width 0.1524)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "d47739d0-8d4c-409d-9da7-f6e0a5f4549c")
+	)
+	(fp_line
+		(start 2.51896 1.533973)
+		(end 2.563597 1.42621)
+		(stroke
+			(width 0.1524)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "727284f1-446b-430e-809b-41fa3bc9fe74")
+	)
+	(fp_line
+		(start 2.563597 -1.42621)
+		(end 2.51896 -1.533973)
+		(stroke
+			(width 0.1524)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "f26cd1a5-733f-4e48-ab19-e668fef00e9d")
+	)
+	(fp_poly
+		(pts
+			(xy -2.584895 -1.599997) (xy 2.584895 -1.599997) (xy 2.584895 1.599997) (xy -2.584895 1.599997) (xy -2.584895 -1.599997)
+		)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "2087146a-28ff-d5ea-3178-976a39f158ea")
+	)
+	(pad "1" smd rect
+		(at -1.517396 0 270)
+		(size 2.699995 1.634998)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "6f1cbc88-7d78-50b8-6a0d-5df856a26b38")
+	)
+	(pad "2" smd rect
+		(at 1.517396 0 270)
+		(size 2.699995 1.634998)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "0e71be80-4382-8c3f-6a89-29021894de43")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/3dmodels/zero3w_upper_trial.3dshapes/0f62590f50b54fa48364a4157b2b6286"
+		(offset
+			(xyz 0 0.0000127000000703 1.25)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

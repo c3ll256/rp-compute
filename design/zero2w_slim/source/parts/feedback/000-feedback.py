@@ -1,0 +1,6 @@
+b=part("deck")
+h=param("motor_and_tape",3.7)
+d=param("motor_diameter",8)
+s=Pos(29,param("motor_y",-3.2),b.z0+h/2)*Cylinder(d/2,h)
+s.color=srgb("#78828a")
+publish("motor",s,"马达和减震垫预留",role="reference",material="steel")

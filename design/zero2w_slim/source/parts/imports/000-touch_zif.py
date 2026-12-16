@@ -1,0 +1,1 @@
+publish("touch_zif", asset("design/zero2w_slim/source/assets/b6224f73dad94669acad79f562f5534b16b089f56ddad352df9eafce5cba0189.step"), "触控座")

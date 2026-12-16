@@ -1,0 +1,6 @@
+b=part("deck")
+c=part("carrier")
+offset=param("seat",.25)
+o=Pos(c.lh,b.io_y-.005,b.low-offset)*Rot(0,0,90)*Rot(180,0,0)*asset("design/zero2w_slim/source/assets/69953fb59551d21683244a14c14d7b0fd9aa551f2f25f51a7e28374268fb60f7.step")
+o.color=srgb("#292c2c")
+publish("dupont",o,"八位扩展排母",role="reference")

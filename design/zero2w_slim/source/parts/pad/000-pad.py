@@ -1,0 +1,7 @@
+b=part("deck")
+h=param("stack",2.233)
+w=param("sensor_width",43.5)
+l=param("sensor_depth",40.5)
+s=Pos(0,b.tcy,b.h-b.skin-h/2)*Box(w,l,h)
+s.color=srgb("#33454b")
+publish("touch",s,"触控板最大厚度",role="reference")

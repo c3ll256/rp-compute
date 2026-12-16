@@ -1,0 +1,821 @@
+(version 1)
+# makit-generated-dru
+
+(rule "makit_same_footprint_pad_clearance"
+  (condition "A.Type == 'Pad' && B.Type == 'Pad' && A.Reference != '' && A.Reference == B.Reference")
+  (constraint clearance (min 0.127mm))
+)
+
+(rule "makit_zone_clearance_BAT_RAW"
+  (condition "(A.Type == 'Zone' && A.NetName == 'BAT_RAW') || (B.Type == 'Zone' && B.NetName == 'BAT_RAW')")
+  (constraint clearance (min 0.127mm))
+)
+
+(rule "makit_zone_clearance_CHG_PMID"
+  (condition "(A.Type == 'Zone' && A.NetName == 'CHG_PMID') || (B.Type == 'Zone' && B.NetName == 'CHG_PMID')")
+  (constraint clearance (min 0.127mm))
+)
+
+(rule "makit_zone_clearance_CHG_REGN"
+  (condition "(A.Type == 'Zone' && A.NetName == 'CHG_REGN') || (B.Type == 'Zone' && B.NetName == 'CHG_REGN')")
+  (constraint clearance (min 0.127mm))
+)
+
+(rule "makit_zone_clearance_CHG_SW"
+  (condition "(A.Type == 'Zone' && A.NetName == 'CHG_SW') || (B.Type == 'Zone' && B.NetName == 'CHG_SW')")
+  (constraint clearance (min 0.127mm))
+)
+
+(rule "makit_zone_clearance_CHG_TS"
+  (condition "(A.Type == 'Zone' && A.NetName == 'CHG_TS') || (B.Type == 'Zone' && B.NetName == 'CHG_TS')")
+  (constraint clearance (min 0.15mm))
+)
+
+(rule "makit_zone_clearance_DC_DM"
+  (condition "(A.Type == 'Zone' && A.NetName == 'DC_DM') || (B.Type == 'Zone' && B.NetName == 'DC_DM')")
+  (constraint clearance (min 0.15mm))
+)
+
+(rule "makit_zone_clearance_DC_DP"
+  (condition "(A.Type == 'Zone' && A.NetName == 'DC_DP') || (B.Type == 'Zone' && B.NetName == 'DC_DP')")
+  (constraint clearance (min 0.15mm))
+)
+
+(rule "makit_zone_clearance_GND"
+  (condition "(A.Type == 'Zone' && A.NetName == 'GND') || (B.Type == 'Zone' && B.NetName == 'GND')")
+  (constraint clearance (min 0.15mm))
+)
+
+(rule "makit_zone_clearance_HOST_5V"
+  (condition "(A.Type == 'Zone' && A.NetName == 'HOST_5V') || (B.Type == 'Zone' && B.NetName == 'HOST_5V')")
+  (constraint clearance (min 0.127mm))
+)
+
+(rule "makit_zone_clearance_OUTN"
+  (condition "(A.Type == 'Zone' && A.NetName == 'OUTN') || (B.Type == 'Zone' && B.NetName == 'OUTN')")
+  (constraint clearance (min 0.15mm))
+)
+
+(rule "makit_zone_clearance_OUTP"
+  (condition "(A.Type == 'Zone' && A.NetName == 'OUTP') || (B.Type == 'Zone' && B.NetName == 'OUTP')")
+  (constraint clearance (min 0.15mm))
+)
+
+(rule "makit_zone_clearance_REAR_VBUS"
+  (condition "(A.Type == 'Zone' && A.NetName == 'REAR_VBUS') || (B.Type == 'Zone' && B.NetName == 'REAR_VBUS')")
+  (constraint clearance (min 0.127mm))
+)
+
+(rule "makit_zone_clearance_SYS_IN"
+  (condition "(A.Type == 'Zone' && A.NetName == 'SYS_IN') || (B.Type == 'Zone' && B.NetName == 'SYS_IN')")
+  (constraint clearance (min 0.127mm))
+)
+
+(rule "makit_zone_clearance_SYS_SW1"
+  (condition "(A.Type == 'Zone' && A.NetName == 'SYS_SW1') || (B.Type == 'Zone' && B.NetName == 'SYS_SW1')")
+  (constraint clearance (min 0.127mm))
+)
+
+(rule "makit_zone_clearance_SYS_SW2"
+  (condition "(A.Type == 'Zone' && A.NetName == 'SYS_SW2') || (B.Type == 'Zone' && B.NetName == 'SYS_SW2')")
+  (constraint clearance (min 0.127mm))
+)
+
+(rule "makit_zone_clearance_SYS_VCC"
+  (condition "(A.Type == 'Zone' && A.NetName == 'SYS_VCC') || (B.Type == 'Zone' && B.NetName == 'SYS_VCC')")
+  (constraint clearance (min 0.127mm))
+)
+
+(rule "makit_min_width_BAT_RAW"
+  (condition "A.NetName == 'BAT_RAW'")
+  (constraint track_width (min 0.79mm))
+)
+
+(rule "makit_escape_width_BAT_RAW_U_CHG"
+  (condition "A.NetName == 'BAT_RAW' && A.intersectsCourtyard('U_CHG')")
+  (constraint track_width (min 0.19mm))
+)
+
+(rule "makit_escape_width_BAT_RAW_U_MUX"
+  (condition "A.NetName == 'BAT_RAW' && A.intersectsCourtyard('U_MUX')")
+  (constraint track_width (min 0.19mm))
+)
+
+(rule "makit_branch_width_BAT_RAW_C_BAT"
+  (condition "A.NetName == 'BAT_RAW' && A.intersectsCourtyard('C_BAT')")
+  (constraint track_width (min 0.35mm))
+)
+
+(rule "makit_branch_width_BAT_RAW_C_MUX_BAT"
+  (condition "A.NetName == 'BAT_RAW' && A.intersectsCourtyard('C_MUX_BAT')")
+  (constraint track_width (min 0.28mm))
+)
+
+(rule "makit_branch_width_BAT_RAW_L_CHG"
+  (condition "A.NetName == 'BAT_RAW' && A.intersectsCourtyard('L_CHG')")
+  (constraint track_width (min 0.35mm))
+)
+
+(rule "makit_branch_width_BAT_RAW_R_CP2_H"
+  (condition "A.NetName == 'BAT_RAW' && A.intersectsCourtyard('R_CP2_H')")
+  (constraint track_width (min 0.2mm))
+)
+
+(rule "makit_min_width_CHG_PMID"
+  (condition "A.NetName == 'CHG_PMID'")
+  (constraint track_width (min 0.2mm))
+)
+
+(rule "makit_min_width_CHG_REGN"
+  (condition "A.NetName == 'CHG_REGN'")
+  (constraint track_width (min 0.2mm))
+)
+
+(rule "makit_min_width_CHG_SW"
+  (condition "A.NetName == 'CHG_SW'")
+  (constraint track_width (min 0.2mm))
+)
+
+(rule "makit_min_width_HOST_5V"
+  (condition "A.NetName == 'HOST_5V'")
+  (constraint track_width (min 1.01mm))
+)
+
+(rule "makit_escape_width_HOST_5V_J_HOST"
+  (condition "A.NetName == 'HOST_5V' && A.intersectsCourtyard('J_HOST')")
+  (constraint track_width (min 0.19mm))
+)
+
+(rule "makit_escape_width_HOST_5V_U_SYS"
+  (condition "A.NetName == 'HOST_5V' && A.intersectsCourtyard('U_SYS')")
+  (constraint track_width (min 0.19mm))
+)
+
+(rule "makit_branch_width_HOST_5V_C_AMP_BULK"
+  (condition "A.NetName == 'HOST_5V' && A.intersectsCourtyard('C_AMP_BULK')")
+  (constraint track_width (min 0.42mm))
+)
+
+(rule "makit_branch_width_HOST_5V_C_AMP_HF"
+  (condition "A.NetName == 'HOST_5V' && A.intersectsCourtyard('C_AMP_HF')")
+  (constraint track_width (min 0.42mm))
+)
+
+(rule "makit_branch_width_HOST_5V_C_HOST"
+  (condition "A.NetName == 'HOST_5V' && A.intersectsCourtyard('C_HOST')")
+  (constraint track_width (min 0.32mm))
+)
+
+(rule "makit_branch_width_HOST_5V_C_IO_IN"
+  (condition "A.NetName == 'HOST_5V' && A.intersectsCourtyard('C_IO_IN')")
+  (constraint track_width (min 0.3mm))
+)
+
+(rule "makit_branch_width_HOST_5V_C_LCD_A"
+  (condition "A.NetName == 'HOST_5V' && A.intersectsCourtyard('C_LCD_A')")
+  (constraint track_width (min 0.32mm))
+)
+
+(rule "makit_branch_width_HOST_5V_C_LCD_D"
+  (condition "A.NetName == 'HOST_5V' && A.intersectsCourtyard('C_LCD_D')")
+  (constraint track_width (min 0.32mm))
+)
+
+(rule "makit_branch_width_HOST_5V_C_OUT_HF"
+  (condition "A.NetName == 'HOST_5V' && A.intersectsCourtyard('C_OUT_HF')")
+  (constraint track_width (min 0.25mm))
+)
+
+(rule "makit_branch_width_HOST_5V_J_LCD"
+  (condition "A.NetName == 'HOST_5V' && A.intersectsCourtyard('J_LCD')")
+  (constraint track_width (min 0.32mm))
+)
+
+(rule "makit_branch_width_HOST_5V_R_FB_T"
+  (condition "A.NetName == 'HOST_5V' && A.intersectsCourtyard('R_FB_T')")
+  (constraint track_width (min 0.25mm))
+)
+
+(rule "makit_branch_width_HOST_5V_R_GAIN"
+  (condition "A.NetName == 'HOST_5V' && A.intersectsCourtyard('R_GAIN')")
+  (constraint track_width (min 0.25mm))
+)
+
+(rule "makit_branch_width_HOST_5V_U_AMP"
+  (condition "A.NetName == 'HOST_5V' && A.intersectsCourtyard('U_AMP')")
+  (constraint track_width (min 0.25mm))
+)
+
+(rule "makit_branch_width_HOST_5V_U_IO"
+  (condition "A.NetName == 'HOST_5V' && A.intersectsCourtyard('U_IO')")
+  (constraint track_width (min 0.3mm))
+)
+
+(rule "makit_pad_entry_HOST_5V_J_LCD"
+  (condition "A.NetName == 'HOST_5V' && A.intersectsCourtyard('J_LCD')")
+  (constraint track_width (min 0.3mm))
+)
+
+(rule "makit_min_width_IO_3V3"
+  (condition "A.NetName == 'IO_3V3'")
+  (constraint track_width (min 0.2mm))
+)
+
+(rule "makit_min_width_REAR_VBUS"
+  (condition "A.NetName == 'REAR_VBUS'")
+  (constraint track_width (min 0.91mm))
+)
+
+(rule "makit_escape_width_REAR_VBUS_J_DC_IN"
+  (condition "A.NetName == 'REAR_VBUS' && A.intersectsCourtyard('J_DC_IN')")
+  (constraint track_width (min 0.19mm))
+)
+
+(rule "makit_escape_width_REAR_VBUS_U_CHG"
+  (condition "A.NetName == 'REAR_VBUS' && A.intersectsCourtyard('U_CHG')")
+  (constraint track_width (min 0.19mm))
+)
+
+(rule "makit_escape_width_REAR_VBUS_U_DC_PD"
+  (condition "A.NetName == 'REAR_VBUS' && A.intersectsCourtyard('U_DC_PD')")
+  (constraint track_width (min 0.19mm))
+)
+
+(rule "makit_escape_width_REAR_VBUS_U_MUX"
+  (condition "A.NetName == 'REAR_VBUS' && A.intersectsCourtyard('U_MUX')")
+  (constraint track_width (min 0.19mm))
+)
+
+(rule "makit_escape_width_REAR_VBUS_U_QUAL"
+  (condition "A.NetName == 'REAR_VBUS' && A.intersectsCourtyard('U_QUAL')")
+  (constraint track_width (min 0.19mm))
+)
+
+(rule "makit_branch_width_REAR_VBUS_C_CHG_IN"
+  (condition "A.NetName == 'REAR_VBUS' && A.intersectsCourtyard('C_CHG_IN')")
+  (constraint track_width (min 0.35mm))
+)
+
+(rule "makit_branch_width_REAR_VBUS_C_DC_PD"
+  (condition "A.NetName == 'REAR_VBUS' && A.intersectsCourtyard('C_DC_PD')")
+  (constraint track_width (min 0.25mm))
+)
+
+(rule "makit_branch_width_REAR_VBUS_C_MUX_EXT"
+  (condition "A.NetName == 'REAR_VBUS' && A.intersectsCourtyard('C_MUX_EXT')")
+  (constraint track_width (min 0.28mm))
+)
+
+(rule "makit_branch_width_REAR_VBUS_C_QUAL"
+  (condition "A.NetName == 'REAR_VBUS' && A.intersectsCourtyard('C_QUAL')")
+  (constraint track_width (min 0.25mm))
+)
+
+(rule "makit_branch_width_REAR_VBUS_R_PR1_H"
+  (condition "A.NetName == 'REAR_VBUS' && A.intersectsCourtyard('R_PR1_H')")
+  (constraint track_width (min 0.2mm))
+)
+
+(rule "makit_branch_width_REAR_VBUS_R_QUAL_O1"
+  (condition "A.NetName == 'REAR_VBUS' && A.intersectsCourtyard('R_QUAL_O1')")
+  (constraint track_width (min 0.25mm))
+)
+
+(rule "makit_branch_width_REAR_VBUS_R_QUAL_PU"
+  (condition "A.NetName == 'REAR_VBUS' && A.intersectsCourtyard('R_QUAL_PU')")
+  (constraint track_width (min 0.25mm))
+)
+
+(rule "makit_branch_width_REAR_VBUS_R_QUAL_T"
+  (condition "A.NetName == 'REAR_VBUS' && A.intersectsCourtyard('R_QUAL_T')")
+  (constraint track_width (min 0.25mm))
+)
+
+(rule "makit_min_width_SPK_N"
+  (condition "A.NetName == 'SPK_N'")
+  (constraint track_width (min 0.4mm))
+)
+
+(rule "makit_min_width_SPK_P"
+  (condition "A.NetName == 'SPK_P'")
+  (constraint track_width (min 0.4mm))
+)
+
+(rule "makit_min_width_SYS_IN"
+  (condition "A.NetName == 'SYS_IN'")
+  (constraint track_width (min 0.91mm))
+)
+
+(rule "makit_escape_width_SYS_IN_U_MUX"
+  (condition "A.NetName == 'SYS_IN' && A.intersectsCourtyard('U_MUX')")
+  (constraint track_width (min 0.19mm))
+)
+
+(rule "makit_escape_width_SYS_IN_U_SYS"
+  (condition "A.NetName == 'SYS_IN' && A.intersectsCourtyard('U_SYS')")
+  (constraint track_width (min 0.19mm))
+)
+
+(rule "makit_branch_width_SYS_IN_C_SYS_HF"
+  (condition "A.NetName == 'SYS_IN' && A.intersectsCourtyard('C_SYS_HF')")
+  (constraint track_width (min 0.25mm))
+)
+
+(rule "makit_branch_width_SYS_IN_R_UV_T"
+  (condition "A.NetName == 'SYS_IN' && A.intersectsCourtyard('R_UV_T')")
+  (constraint track_width (min 0.25mm))
+)
+
+(rule "makit_min_width_SYS_SW1"
+  (condition "A.NetName == 'SYS_SW1'")
+  (constraint track_width (min 1.01mm))
+)
+
+(rule "makit_escape_width_SYS_SW1_L_SYS"
+  (condition "A.NetName == 'SYS_SW1' && A.intersectsCourtyard('L_SYS')")
+  (constraint track_width (min 0.19mm))
+)
+
+(rule "makit_escape_width_SYS_SW1_U_SYS"
+  (condition "A.NetName == 'SYS_SW1' && A.intersectsCourtyard('U_SYS')")
+  (constraint track_width (min 0.19mm))
+)
+
+(rule "makit_branch_width_SYS_SW1_C_SYS_BOOT1"
+  (condition "A.NetName == 'SYS_SW1' && A.intersectsCourtyard('C_SYS_BOOT1')")
+  (constraint track_width (min 0.23mm))
+)
+
+(rule "makit_min_width_SYS_SW2"
+  (condition "A.NetName == 'SYS_SW2'")
+  (constraint track_width (min 1.01mm))
+)
+
+(rule "makit_escape_width_SYS_SW2_L_SYS"
+  (condition "A.NetName == 'SYS_SW2' && A.intersectsCourtyard('L_SYS')")
+  (constraint track_width (min 0.19mm))
+)
+
+(rule "makit_escape_width_SYS_SW2_U_SYS"
+  (condition "A.NetName == 'SYS_SW2' && A.intersectsCourtyard('U_SYS')")
+  (constraint track_width (min 0.19mm))
+)
+
+(rule "makit_branch_width_SYS_SW2_C_SYS_BOOT2"
+  (condition "A.NetName == 'SYS_SW2' && A.intersectsCourtyard('C_SYS_BOOT2')")
+  (constraint track_width (min 0.23mm))
+)
+
+(rule "makit_min_width_SYS_VCC"
+  (condition "A.NetName == 'SYS_VCC'")
+  (constraint track_width (min 0.2mm))
+)
+
+(rule "makit_min_width_V3V3_PI"
+  (condition "A.NetName == 'V3V3_PI'")
+  (constraint track_width (min 0.2mm))
+)
+
+(rule "makit_layer_ban_AMP_DIN_In1.Cu"
+  (layer "In1.Cu")
+  (condition "A.NetName == 'AMP_DIN'")
+  (constraint disallow track)
+)
+
+(rule "makit_layer_ban_AMP_DIN_In2.Cu"
+  (layer "In2.Cu")
+  (condition "A.NetName == 'AMP_DIN'")
+  (constraint disallow track)
+)
+
+(rule "makit_layer_ban_BCLK_In1.Cu"
+  (layer "In1.Cu")
+  (condition "A.NetName == 'BCLK'")
+  (constraint disallow track)
+)
+
+(rule "makit_layer_ban_BCLK_In2.Cu"
+  (layer "In2.Cu")
+  (condition "A.NetName == 'BCLK'")
+  (constraint disallow track)
+)
+
+(rule "makit_layer_ban_CHG_REGN_In1.Cu"
+  (layer "In1.Cu")
+  (condition "A.NetName == 'CHG_REGN'")
+  (constraint disallow track)
+)
+
+(rule "makit_layer_ban_CHG_REGN_In2.Cu"
+  (layer "In2.Cu")
+  (condition "A.NetName == 'CHG_REGN'")
+  (constraint disallow track)
+)
+
+(rule "makit_layer_ban_CHG_SW_In1.Cu"
+  (layer "In1.Cu")
+  (condition "A.NetName == 'CHG_SW'")
+  (constraint disallow track)
+)
+
+(rule "makit_layer_ban_CHG_SW_In2.Cu"
+  (layer "In2.Cu")
+  (condition "A.NetName == 'CHG_SW'")
+  (constraint disallow track)
+)
+
+(rule "makit_layer_ban_CHG_SW_B.Cu"
+  (layer "B.Cu")
+  (condition "A.NetName == 'CHG_SW'")
+  (constraint disallow track)
+)
+
+(rule "makit_layer_ban_CHG_TS_In1.Cu"
+  (layer "In1.Cu")
+  (condition "A.NetName == 'CHG_TS'")
+  (constraint disallow track)
+)
+
+(rule "makit_layer_ban_CHG_TS_In2.Cu"
+  (layer "In2.Cu")
+  (condition "A.NetName == 'CHG_TS'")
+  (constraint disallow track)
+)
+
+(rule "makit_layer_ban_DC_DM_In1.Cu"
+  (layer "In1.Cu")
+  (condition "A.NetName == 'DC_DM'")
+  (constraint disallow track)
+)
+
+(rule "makit_layer_ban_DC_DM_In2.Cu"
+  (layer "In2.Cu")
+  (condition "A.NetName == 'DC_DM'")
+  (constraint disallow track)
+)
+
+(rule "makit_layer_ban_DC_DP_In1.Cu"
+  (layer "In1.Cu")
+  (condition "A.NetName == 'DC_DP'")
+  (constraint disallow track)
+)
+
+(rule "makit_layer_ban_DC_DP_In2.Cu"
+  (layer "In2.Cu")
+  (condition "A.NetName == 'DC_DP'")
+  (constraint disallow track)
+)
+
+(rule "makit_layer_ban_DISP_CMD_In1.Cu"
+  (layer "In1.Cu")
+  (condition "A.NetName == 'DISP_CMD'")
+  (constraint disallow track)
+)
+
+(rule "makit_layer_ban_DISP_CMD_In2.Cu"
+  (layer "In2.Cu")
+  (condition "A.NetName == 'DISP_CMD'")
+  (constraint disallow track)
+)
+
+(rule "makit_layer_ban_G_SCL_In1.Cu"
+  (layer "In1.Cu")
+  (condition "A.NetName == 'G_SCL'")
+  (constraint disallow track)
+)
+
+(rule "makit_layer_ban_G_SCL_In2.Cu"
+  (layer "In2.Cu")
+  (condition "A.NetName == 'G_SCL'")
+  (constraint disallow track)
+)
+
+(rule "makit_layer_ban_G_SDA_In1.Cu"
+  (layer "In1.Cu")
+  (condition "A.NetName == 'G_SDA'")
+  (constraint disallow track)
+)
+
+(rule "makit_layer_ban_G_SDA_In2.Cu"
+  (layer "In2.Cu")
+  (condition "A.NetName == 'G_SDA'")
+  (constraint disallow track)
+)
+
+(rule "makit_layer_ban_HAP_N_In1.Cu"
+  (layer "In1.Cu")
+  (condition "A.NetName == 'HAP_N'")
+  (constraint disallow track)
+)
+
+(rule "makit_layer_ban_HAP_N_In2.Cu"
+  (layer "In2.Cu")
+  (condition "A.NetName == 'HAP_N'")
+  (constraint disallow track)
+)
+
+(rule "makit_layer_ban_HAP_P_In1.Cu"
+  (layer "In1.Cu")
+  (condition "A.NetName == 'HAP_P'")
+  (constraint disallow track)
+)
+
+(rule "makit_layer_ban_HAP_P_In2.Cu"
+  (layer "In2.Cu")
+  (condition "A.NetName == 'HAP_P'")
+  (constraint disallow track)
+)
+
+(rule "makit_layer_ban_HAP_REG_In1.Cu"
+  (layer "In1.Cu")
+  (condition "A.NetName == 'HAP_REG'")
+  (constraint disallow track)
+)
+
+(rule "makit_layer_ban_HAP_REG_In2.Cu"
+  (layer "In2.Cu")
+  (condition "A.NetName == 'HAP_REG'")
+  (constraint disallow track)
+)
+
+(rule "makit_layer_ban_IO_3V3_In1.Cu"
+  (layer "In1.Cu")
+  (condition "A.NetName == 'IO_3V3'")
+  (constraint disallow track)
+)
+
+(rule "makit_layer_ban_IO_3V3_In2.Cu"
+  (layer "In2.Cu")
+  (condition "A.NetName == 'IO_3V3'")
+  (constraint disallow track)
+)
+
+(rule "makit_layer_ban_LCD_COM_In1.Cu"
+  (layer "In1.Cu")
+  (condition "A.NetName == 'LCD_COM'")
+  (constraint disallow track)
+)
+
+(rule "makit_layer_ban_LCD_COM_In2.Cu"
+  (layer "In2.Cu")
+  (condition "A.NetName == 'LCD_COM'")
+  (constraint disallow track)
+)
+
+(rule "makit_layer_ban_MIC_SD_In1.Cu"
+  (layer "In1.Cu")
+  (condition "A.NetName == 'MIC_SD'")
+  (constraint disallow track)
+)
+
+(rule "makit_layer_ban_MIC_SD_In2.Cu"
+  (layer "In2.Cu")
+  (condition "A.NetName == 'MIC_SD'")
+  (constraint disallow track)
+)
+
+(rule "makit_layer_ban_PD1_In1.Cu"
+  (layer "In1.Cu")
+  (condition "A.NetName == 'PD1'")
+  (constraint disallow track)
+)
+
+(rule "makit_layer_ban_PD1_In2.Cu"
+  (layer "In2.Cu")
+  (condition "A.NetName == 'PD1'")
+  (constraint disallow track)
+)
+
+(rule "makit_layer_ban_PD3_In1.Cu"
+  (layer "In1.Cu")
+  (condition "A.NetName == 'PD3'")
+  (constraint disallow track)
+)
+
+(rule "makit_layer_ban_PD3_In2.Cu"
+  (layer "In2.Cu")
+  (condition "A.NetName == 'PD3'")
+  (constraint disallow track)
+)
+
+(rule "makit_layer_ban_PL4_In1.Cu"
+  (layer "In1.Cu")
+  (condition "A.NetName == 'PL4'")
+  (constraint disallow track)
+)
+
+(rule "makit_layer_ban_PL4_In2.Cu"
+  (layer "In2.Cu")
+  (condition "A.NetName == 'PL4'")
+  (constraint disallow track)
+)
+
+(rule "makit_layer_ban_PL5_In1.Cu"
+  (layer "In1.Cu")
+  (condition "A.NetName == 'PL5'")
+  (constraint disallow track)
+)
+
+(rule "makit_layer_ban_PL5_In2.Cu"
+  (layer "In2.Cu")
+  (condition "A.NetName == 'PL5'")
+  (constraint disallow track)
+)
+
+(rule "makit_layer_ban_RDY_In1.Cu"
+  (layer "In1.Cu")
+  (condition "A.NetName == 'RDY'")
+  (constraint disallow track)
+)
+
+(rule "makit_layer_ban_RDY_In2.Cu"
+  (layer "In2.Cu")
+  (condition "A.NetName == 'RDY'")
+  (constraint disallow track)
+)
+
+(rule "makit_layer_ban_RX1_In1.Cu"
+  (layer "In1.Cu")
+  (condition "A.NetName == 'RX1'")
+  (constraint disallow track)
+)
+
+(rule "makit_layer_ban_RX1_In2.Cu"
+  (layer "In2.Cu")
+  (condition "A.NetName == 'RX1'")
+  (constraint disallow track)
+)
+
+(rule "makit_layer_ban_SCL_In1.Cu"
+  (layer "In1.Cu")
+  (condition "A.NetName == 'SCL'")
+  (constraint disallow track)
+)
+
+(rule "makit_layer_ban_SCL_In2.Cu"
+  (layer "In2.Cu")
+  (condition "A.NetName == 'SCL'")
+  (constraint disallow track)
+)
+
+(rule "makit_layer_ban_SDA_In1.Cu"
+  (layer "In1.Cu")
+  (condition "A.NetName == 'SDA'")
+  (constraint disallow track)
+)
+
+(rule "makit_layer_ban_SDA_In2.Cu"
+  (layer "In2.Cu")
+  (condition "A.NetName == 'SDA'")
+  (constraint disallow track)
+)
+
+(rule "makit_layer_ban_SPI3_CLK_In1.Cu"
+  (layer "In1.Cu")
+  (condition "A.NetName == 'SPI3_CLK'")
+  (constraint disallow track)
+)
+
+(rule "makit_layer_ban_SPI3_CLK_In2.Cu"
+  (layer "In2.Cu")
+  (condition "A.NetName == 'SPI3_CLK'")
+  (constraint disallow track)
+)
+
+(rule "makit_layer_ban_SPI3_CS0_In1.Cu"
+  (layer "In1.Cu")
+  (condition "A.NetName == 'SPI3_CS0'")
+  (constraint disallow track)
+)
+
+(rule "makit_layer_ban_SPI3_CS0_In2.Cu"
+  (layer "In2.Cu")
+  (condition "A.NetName == 'SPI3_CS0'")
+  (constraint disallow track)
+)
+
+(rule "makit_layer_ban_SPI3_MOSI_In1.Cu"
+  (layer "In1.Cu")
+  (condition "A.NetName == 'SPI3_MOSI'")
+  (constraint disallow track)
+)
+
+(rule "makit_layer_ban_SPI3_MOSI_In2.Cu"
+  (layer "In2.Cu")
+  (condition "A.NetName == 'SPI3_MOSI'")
+  (constraint disallow track)
+)
+
+(rule "makit_layer_ban_SYS_PG_In1.Cu"
+  (layer "In1.Cu")
+  (condition "A.NetName == 'SYS_PG'")
+  (constraint disallow track)
+)
+
+(rule "makit_layer_ban_SYS_PG_In2.Cu"
+  (layer "In2.Cu")
+  (condition "A.NetName == 'SYS_PG'")
+  (constraint disallow track)
+)
+
+(rule "makit_layer_ban_SYS_SW1_In1.Cu"
+  (layer "In1.Cu")
+  (condition "A.NetName == 'SYS_SW1'")
+  (constraint disallow track)
+)
+
+(rule "makit_layer_ban_SYS_SW1_In2.Cu"
+  (layer "In2.Cu")
+  (condition "A.NetName == 'SYS_SW1'")
+  (constraint disallow track)
+)
+
+(rule "makit_layer_ban_SYS_SW1_B.Cu"
+  (layer "B.Cu")
+  (condition "A.NetName == 'SYS_SW1'")
+  (constraint disallow track)
+)
+
+(rule "makit_layer_ban_SYS_SW2_In1.Cu"
+  (layer "In1.Cu")
+  (condition "A.NetName == 'SYS_SW2'")
+  (constraint disallow track)
+)
+
+(rule "makit_layer_ban_SYS_SW2_In2.Cu"
+  (layer "In2.Cu")
+  (condition "A.NetName == 'SYS_SW2'")
+  (constraint disallow track)
+)
+
+(rule "makit_layer_ban_SYS_SW2_B.Cu"
+  (layer "B.Cu")
+  (condition "A.NetName == 'SYS_SW2'")
+  (constraint disallow track)
+)
+
+(rule "makit_layer_ban_TX1_In1.Cu"
+  (layer "In1.Cu")
+  (condition "A.NetName == 'TX1'")
+  (constraint disallow track)
+)
+
+(rule "makit_layer_ban_TX1_In2.Cu"
+  (layer "In2.Cu")
+  (condition "A.NetName == 'TX1'")
+  (constraint disallow track)
+)
+
+(rule "makit_layer_ban_V3V3_PI_In1.Cu"
+  (layer "In1.Cu")
+  (condition "A.NetName == 'V3V3_PI'")
+  (constraint disallow track)
+)
+
+(rule "makit_layer_ban_V3V3_PI_In2.Cu"
+  (layer "In2.Cu")
+  (condition "A.NetName == 'V3V3_PI'")
+  (constraint disallow track)
+)
+
+(rule "makit_layer_ban_WS_In1.Cu"
+  (layer "In1.Cu")
+  (condition "A.NetName == 'WS'")
+  (constraint disallow track)
+)
+
+(rule "makit_layer_ban_WS_In2.Cu"
+  (layer "In2.Cu")
+  (condition "A.NetName == 'WS'")
+  (constraint disallow track)
+)
+
+(rule "Makit pad DFM - NPTH drill"
+  (condition "A.Pad_Type == 'NPTH, mechanical' && A.Hole_Size_X == A.Hole_Size_Y")
+  (constraint hole_size (min 0.5mm))
+  (severity error))
+
+(rule "Makit pad DFM - NPTH slot width"
+  (condition "A.Pad_Type == 'NPTH, mechanical' && A.Hole_Size_X != A.Hole_Size_Y")
+  (constraint hole_size (min 1mm))
+  (severity error))
+
+(rule "Makit pad DFM - plated slot width"
+  (condition "A.Pad_Type == 'Through-hole' && A.Hole_Size_X != A.Hole_Size_Y")
+  (constraint hole_size (min 0.35mm))
+  (severity error))
+
+(rule "Makit pad DFM - plated slot length >= 0.7 mm"
+  (condition "A.Pad_Type == 'Through-hole' && A.Hole_Size_X != A.Hole_Size_Y")
+  (constraint assertion "(A.Hole_Size_X >= 0.7mm || A.Hole_Size_Y >= 0.7mm)")
+  (severity error))
+
+(rule "Makit pad DFM - recommended plated slot length >= 2x width"
+  (condition "A.Pad_Type == 'Through-hole' && A.Hole_Size_X != A.Hole_Size_Y && (A.Hole_Size_X >= 0.7mm || A.Hole_Size_Y >= 0.7mm)")
+  (constraint assertion "A.Hole_Size_X >= A.Hole_Size_Y * 2 || A.Hole_Size_Y >= A.Hole_Size_X * 2")
+  (severity warning))
+
+(rule "Makit pad DFM - PTH annular ring"
+  (condition "A.Pad_Type == 'Through-hole'")
+  (constraint annular_width (min 0.15mm))
+  (severity error))

@@ -1,55 +1,55 @@
 {
   "version": 2,
   "artifact_level": "assembly",
-  "deliverable_intent": "visual_draft",
-  "summary": "紧凑Pi4B终端采用P165-B被动散热片，取消内部风扇及专用固定和线束；保留上壳固定HAT、平底Pi托架及上接触FPC。无风扇温升和实物装配尚需验证。 前平台采用触控板和内置音频。",
+  "deliverable_intent": "printable_part",
+  "summary": "Zero 2 W Slim 薄型终端，前平台 14 mm，保留独立的香橙派 Zero 3W 整机 · Rev E。",
   "required_interfaces": [
     {
       "id": "compute_mount",
       "kind": "internal_fit",
-      "description": "用户自带Pi4B通过用户选用的8mm塑高2×20通孔母座插接基板，并由独立托架固定。按实物针距、插入深度和焊脚重新核对PCB、散热片、端口及外壳高度；允许为便宜和薄型目标调整外壳。",
+      "description": "底盖在计算板四个原装孔处提供支撑，左右板间支架连接两块板。上层基板使用四个原有安装孔固定。连同底盖的两板总成可从下侧装拆。",
       "source": "user_requested",
       "required": true
     },
     {
       "id": "sharp_display_fit",
       "kind": "internal_fit",
-      "description": "LS027B7DH01（主选）或LS027B7DH01A（可替代、每台二选一）显示窗口、无应力固定及FPC空间；屏幕框采用一体前框和等厚后压框两个硬质打印件，软垫和螺丝另计。 两型号均保留排线插接/锁扣、玻璃固定/软垫压力、显示/COM/上下电及实际视角的样机验证要求，资料匹配不代表实物验证通过。",
+      "description": "沿用 Sharp 屏幕 LS027B7DH01 或 LS027B7DH01A，每台一块。两件式窄边屏框、前后软垫和可拆压框固定玻璃。保持基板屏座、机身平面外轮廓及低前平台，允许下壳略微加深，上置基板的十芯屏座直接接受屏幕原生尾线。验收锁扣可操作、排线无挤压、线序逐芯正确，再核对玻璃边缘压力、显示、COM 和上下电。",
       "source": "user_requested",
       "required": true
     },
     {
       "id": "usb_access",
       "kind": "external_access",
-      "description": "精简版：Pi自身USB-C须可用，基板从GPIO取电，无电池/充电/向Pi供电或联锁；原有后侧接口位置原则保留。完整版仍适用以下要求：Pi原生USB-A接口与基板充电USB-C插拔空间；基板不新增USB-A、Hub或USB延长线。开口不能挡住插头外壳和手指操作空间；外设预算仍500mA，不承诺多口同时满载。 用户明确所有对外接口位于后方或侧面，前方不得开接口；本轮按真实Pi模型预留USB/RJ45。",
+      "description": "保留机身外形和后壁三个接口的功能，允许按上下板位置重排开孔及图标。香橙派置于下层，板载 USB-C 提供原生 DisplayPort 视频及 USB 数据，Mini HDMI 提供视频输出。上层基板的独立 USB-C 用于整机受电和电池充电。两只 USB-C 上下对齐。 充电口开孔完全落在后壁，孔顶与屏框分缝之间保留连续材料。",
       "source": "user_requested",
       "required": true
     },
     {
       "id": "battery_fit",
       "kind": "internal_fit",
-      "description": "仅完整版：用户自备3.7V 3300mAh工厂保护Li-ion整包；基板接口按battery-interface.md。电池尚无完整外形，不冻结电池仓，不把待定包画成已适配实体；最终内置安装需核实最大尺寸、出线与温度探头贴合。",
+      "description": "容纳 35 × 66 × 10 mm 的 3000 mAh 保护包及其引线，电池限载，外电时主板支路最高 2 A。",
       "source": "user_requested",
-      "required": false
+      "required": true
     },
     {
       "id": "control_access",
       "kind": "external_access",
-      "description": "仅历史电源完整版的按键方案；当前精简版无侧面电源按钮或按钮孔，系统关机通过软件完成。",
+      "description": "Linux 软件关机，确认主机可读的外电、充电和 5 V 电源良好状态，并验证电池欠压截止。",
       "source": "contract_interface",
       "required": false
     },
     {
       "id": "gpio_dock",
       "kind": "internal_fit",
-      "description": "精简版：Pi自身USB-C须可用，基板从GPIO取电，无电池/充电/向Pi供电或联锁；原有后侧接口位置原则保留。完整版仍适用以下要求：40针GPIO电源/信号插接接口：接触电流、排针方向、完整插入及防偏排，基板受保护5V供电；仅断电插拔，不以GPIO同形宣称兼容其他Pi。 联锁盖打开或联锁断线时硬件禁止基板GPIO供电；释放端口前须断开并处理残留能量，关盖后不得自动重启。",
+      "description": "基板通过现有 40 针排针的第 2、4 脚供应稳压 5 V，香橙派及其 USB 外设合计最多 2 A。断电插拔。",
       "source": "user_requested",
       "required": true
     },
     {
       "id": "pi_native_ports",
       "kind": "external_access",
-      "description": "精简版：Pi自身USB-C须可用，基板从GPIO取电，无电池/充电/向Pi供电或联锁；原有后侧接口位置原则保留。完整版仍适用以下要求：Pi原生USB-A、Ethernet、micro-HDMI和3.5mm接口保留外部插拔空间，microSD保留维护通道，不增加CSI/DSI扩展。Pi自身USB-C在装机状态由防误插联锁盖覆盖，拆下Pi后恢复；基板USB-C是日常唯一充电/供电入口。开口坐标及插拔空间待真实几何验证。 用户明确所有对外接口位于后方或侧面，前方不得开接口；本轮按真实Pi模型预留USB/RJ45。 当前精简版右侧采用外面板与内遮挡片分别平放打印后粘合的遮蔽围板，两片均以内侧小孔面贴床，不再悬空封孔；成组侧向拆卸，主板周边封闭；先拆围板再取Pi，保留原固定与GPIO拔出路径。",
+      "description": "保留机身外形和后壁三个接口的功能，允许按上下板位置重排开孔及图标。香橙派置于下层，板载 USB-C 提供原生 DisplayPort 视频及 USB 数据，Mini HDMI 提供视频输出。上层基板的独立 USB-C 用于整机受电和电池充电。两个板载接口齐平朝后。",
       "source": "user_requested",
       "required": true
     },
@@ -63,21 +63,56 @@
     {
       "id": "single_baseboard_fit",
       "kind": "internal_fit",
-      "description": "精简版一块基板承担Pi40针插接、Sharp屏幕FPC及触控和音频信号连接。需复核水平PCB/短FPC、GPIO堆叠、固定点、散热和Pi USB-C外壳开口；完整版电源电池集成单独保留。",
+      "description": "一款定制 PCB 承担显示、触控、音频和电源，优先减薄。",
       "source": "user_requested",
       "required": true
     },
     {
       "id": "processor_memory_cooling",
       "kind": "internal_fit",
-      "description": "Pi4B保留Geekworm P165-B被动散热片，主板与散热片共用四角螺丝固定到独立平底托架，托架连接上壳。取消风扇、托架、软垫、专用螺丝和线束，现有左侧通风孔保留。无风扇温升须实测。",
+      "description": "依据 Zero 3W 实际热源、天线位置和负载，验证无风扇温升及电池与热源隔离。",
       "source": "user_requested",
       "required": true
     },
     {
       "id": "front_audio",
       "kind": "internal_fit",
-      "description": "喇叭经基板两芯座连接，麦克风直接贴装在唯一一款定制基板。前壁拾音孔经密封导音件接到板底声孔。",
+      "description": "喇叭经基板两芯座连接，麦克风直接贴装在定制基板。左侧外壁拾音孔经密封导音件接到板底声孔。",
+      "source": "user_requested",
+      "required": true
+    },
+    {
+      "id": "side_io",
+      "kind": "external_access",
+      "description": "左右两侧分别接 8 位杜邦线与一个 Grove 插头，保留主板与壳体拆卸路径。",
+      "source": "user_requested",
+      "required": true
+    },
+    {
+      "id": "click_haptic",
+      "kind": "internal_fit",
+      "description": "线性马达贴近触控区，避让电池、按键、两侧端口与屏线。",
+      "source": "user_requested",
+      "required": true
+    },
+    {
+      "id": "slim_profile",
+      "kind": "external_access",
+      "description": "Slim 版前平台 14 mm，保持 76 × 115 mm 轮廓和 25° 屏面。单独评审后部视频、数据、充电口与侧面扩展口。",
+      "source": "user_requested",
+      "required": true
+    },
+    {
+      "id": "slim_power",
+      "kind": "internal_fit",
+      "description": "Slim 由用户提供约 2200 mAh 保护电池，整包不大于 63 × 40 × 7 mm，持续放电至少 3 A。预留绝缘引线、温度探头与固定胶空间，闭盖不压电池。",
+      "source": "user_requested",
+      "required": true
+    },
+    {
+      "id": "slim_carrier",
+      "kind": "internal_fit",
+      "description": "Slim 专用基板连接主机、触控、显示、音频与触觉，屏幕尾线在允许区折回。",
       "source": "user_requested",
       "required": true
     }
@@ -178,15 +213,29 @@
       "source": "user_requested",
       "description": "用户圈出的屏幕下方触控区",
       "path": "product/references/uploads/20261123T095003696Z-1-mark-1.png"
+    },
+    {
+      "id": "zero3w_board",
+      "source": "user_requested",
+      "description": "Orange Pi Zero 3W V1.2，厂商板边连接器和排针方向照片。",
+      "path": "product/references/opi-zero3w-27.webp"
+    },
+    {
+      "id": "slim_pi",
+      "source": "catalog_required",
+      "description": "Raspberry Pi Zero 2 W 机械图 RP-008358-DS，65 × 30 mm 与板边接口横向定位。",
+      "path": "product/references/rp-008358-ds.pdf"
     }
   ],
   "assembly_story": {
-    "installation": "断电装配：Pi与P165-B通过四个原孔固定在独立托架上；从下方竖直插入上壳内的GPIO母座，再以三颗独立螺丝固定托架到上壳，最后安装只负责封闭的底盖。屏舱固定先于Pi/托架装入。没有风扇、风扇电源座或风扇线束。接口位置保留，原生排线与散热实物试装仍需验证。 上壳和接口围板配套使用，底盖装好后，将同色侧围板从右侧推入，用两颗M2.5×4沉头固定。",
-    "maintenance": "先软件关机、断电并拔下全部外部线缆；卸两颗侧围板螺丝，沿右侧向外取下围板，然后单独卸底盖。此时Pi、散热片及GPIO连接保持固定；拆Pi再卸三颗托架螺丝，竖直拔出Pi/托架。拆屏舱须先移出Pi托架。",
+    "installation": "电源断开时安装屏幕、触控及音频、主板和定制基板，检查引线后连接受保护的电池包并合盖。",
+    "maintenance": "软件关机，拔除外部供电，开盖先断电池，再维护主板或屏幕。",
     "user_access": [
-      "Pi 原生接口",
-      "前面板触控、喇叭出声和麦克风拾音",
-      "microSD 维护"
+      "后壁独立充电 USB-C，以及计算板 USB-C 数据/视频与 Mini HDMI",
+      "内部电池接头",
+      "microSD",
+      "前平台触控、喇叭和拾音孔",
+      "Slim 独立版本使用后置 Mini HDMI、Micro USB OTG 与 USB-C 充电，原版接口要求保持。"
     ]
   },
   "cad": {
@@ -194,9 +243,9 @@
     "designs": [
       {
         "role": "computer_enclosure",
-        "design_id": "handheld_computer",
-        "description": "外观及Pi接口布局STEP：后方USB/RJ45，右侧micro-HDMI/AV，精简版右侧Pi原生USB-C供电、左侧连续封闭；未验证紧固、工作联锁、真实插头或电池仓。 屏舱前沿高出平台名义约1.67mm。 用户取消侧面按钮；右侧原按钮位置为连续全厚侧壁。 两件式屏幕框：一体屏舱前框、平板后压框；名义CAD检查不能替代实物打印及玻璃受压试验。",
-        "delivery_target": "visual_review",
+        "design_id": "zero3w_rev_e",
+        "description": "采用名义 20 mm 前平台和橙色斜屏，底盖定位电池、计算板与基板，左右板间支架承托后部，整包及主板装机待实物校核。",
+        "delivery_target": "printable_part",
         "interface_ids": [
           "compute_mount",
           "sharp_display_fit",
@@ -207,24 +256,37 @@
           "front_touchpad",
           "single_baseboard_fit",
           "processor_memory_cooling",
-          "front_audio"
+          "front_audio",
+          "side_io",
+          "click_haptic"
         ],
         "reference_ids": [
           "reference_photo_angled",
           "reference_photo_front",
           "sharp_datasheet",
-          "pi4b_product_brief",
           "correction_reference_1",
           "correction_reference_2",
           "shallow_angle_markup",
           "screen_front_1mm_markup",
           "front_gpio_module_markup",
-          "nidec_f16fb_fan",
-          "pi4_passive_sink_user",
-          "p165_manufacturer_reliefs",
-          "fan_SH_datasheet",
           "sharp_datasheet_alternative_a",
-          "front_touch_mark"
+          "front_touch_mark",
+          "zero3w_board"
+        ]
+      },
+      {
+        "role": "slim_enclosure",
+        "design_id": "zero2w_slim",
+        "description": "Slim 独立结构设计。对位 Zero 2 W、屏幕短排线、薄电池和定制板，预留后部 USB-C 充电、Mini HDMI 与 Micro USB OTG。",
+        "delivery_target": "printable_part",
+        "interface_ids": [
+          "slim_profile",
+          "slim_power",
+          "slim_carrier"
+        ],
+        "reference_ids": [
+          "slim_pi",
+          "sharp_datasheet"
         ]
       }
     ]

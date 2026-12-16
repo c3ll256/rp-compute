@@ -1,0 +1,6 @@
+p=part("pod")
+glass_t=param("measured_glass_thickness",1.8)
+gap=param("compressed_foam",0.18)
+glass=p.facepose*Pos(0,-1.77,-p.lip-gap-glass_t/2)*Box(62.8,42.82,glass_t)
+glass.color=srgb("#9ca89e")
+publish("glass",glass,"Sharp 屏幕玻璃",material="glass",role="reference")

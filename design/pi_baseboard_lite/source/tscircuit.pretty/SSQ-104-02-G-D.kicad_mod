@@ -1,0 +1,291 @@
+(footprint
+  "SSQ-104-02-G-D"
+  (version 20240108)
+  (generator pcbnew)
+  (generator_version "8.0")
+  (layer F.Cu)
+  (at 0 0 0)
+  (descr "")
+  (tags "")
+  (attr through_hole)
+  (embedded_fonts no)
+  (property "Reference" "REF**"
+    (at 0 -5.16 0)
+    (layer F.SilkS)
+    (uuid 64bbf720-0a4b-b93f-5024-84a2556b3d7d)
+    (effects
+      (font
+        (size 1.27 1.27)
+        (thickness 0.15)
+      )
+    )
+  )
+  (property "Value" "Val**"
+    (at 0 5.16 0)
+    (layer F.Fab)
+    (uuid 7fc16c60-32bf-59c1-1abf-e01e683f19fd)
+    (effects
+      (font
+        (size 1.27 1.27)
+        (thickness 0.15)
+      )
+    )
+  )
+  (property "Datasheet" ""
+    (at 0 0 0)
+    (layer F.Fab)
+    (hide yes)
+    (uuid 75813460-1b10-f67f-3f5f-476266307abd)
+    (effects
+      (font
+        (size 1.27 1.27)
+        (thickness 0.15)
+      )
+    )
+  )
+  (property "Description" ""
+    (at 0 0 0)
+    (layer F.Fab)
+    (hide yes)
+    (uuid 00211bc0-7f37-2a01-0170-903e7de7b583)
+    (effects
+      (font
+        (size 1.27 1.27)
+        (thickness 0.15)
+      )
+    )
+  )
+  (fp_line
+    (start -2.600000000000002 -5.140000000000001)
+    (end -2.600000000000001 5.139999999999999)
+    (stroke
+      (width 0.15)
+      (type default)
+    )
+    (layer F.SilkS)
+  )
+  (fp_line
+    (start -2.600000000000002 -5.140000000000001)
+    (end -3.147342273808698e-16 -5.140000000000001)
+    (stroke
+      (width 0.15)
+      (type default)
+    )
+    (layer F.SilkS)
+  )
+  (fp_line
+    (start -2.600000000000001 5.139999999999999)
+    (end 2.5999999999999983 5.139999999999999)
+    (stroke
+      (width 0.15)
+      (type default)
+    )
+    (layer F.SilkS)
+  )
+  (fp_line
+    (start -3.147342273808698e-16 -5.140000000000001)
+    (end -1.5553014349171386e-16 -2.54)
+    (stroke
+      (width 0.15)
+      (type default)
+    )
+    (layer F.SilkS)
+  )
+  (fp_line
+    (start -1.5553014349171386e-16 -2.54)
+    (end 2.6000000000000014 -2.54)
+    (stroke
+      (width 0.15)
+      (type default)
+    )
+    (layer F.SilkS)
+  )
+  (fp_line
+    (start 1.2699999999999994 -5.140000000000001)
+    (end 2.600000000000001 -5.140000000000001)
+    (stroke
+      (width 0.15)
+      (type default)
+    )
+    (layer F.SilkS)
+  )
+  (fp_line
+    (start 2.600000000000001 -5.140000000000001)
+    (end 2.600000000000001 -3.81)
+    (stroke
+      (width 0.15)
+      (type default)
+    )
+    (layer F.SilkS)
+  )
+  (fp_line
+    (start 2.6000000000000014 -2.54)
+    (end 2.5999999999999983 5.139999999999999)
+    (stroke
+      (width 0.15)
+      (type default)
+    )
+    (layer F.SilkS)
+  )
+  (fp_line
+    (start -2.5399999999999996 -5.08)
+    (end 1.539999999999999 -5.08)
+    (stroke
+      (width 0.1)
+      (type default)
+    )
+    (layer F.Fab)
+  )
+  (fp_line
+    (start -2.5399999999999987 5.08)
+    (end -2.5399999999999996 -5.08)
+    (stroke
+      (width 0.1)
+      (type default)
+    )
+    (layer F.Fab)
+  )
+  (fp_line
+    (start 1.539999999999999 -5.08)
+    (end 2.5399999999999987 -4.08)
+    (stroke
+      (width 0.1)
+      (type default)
+    )
+    (layer F.Fab)
+  )
+  (fp_line
+    (start 2.5399999999999987 -4.08)
+    (end 2.5399999999999996 5.08)
+    (stroke
+      (width 0.1)
+      (type default)
+    )
+    (layer F.Fab)
+  )
+  (fp_line
+    (start 2.5399999999999996 5.08)
+    (end -2.5399999999999987 5.08)
+    (stroke
+      (width 0.1)
+      (type default)
+    )
+    (layer F.Fab)
+  )
+  (fp_poly
+    (pts
+      (xy -3.039999999999999 -5.58)
+      (xy 3.039999999999999 -5.58)
+    )
+    (layer F.CrtYd)
+    (stroke
+      (width 0.05)
+      (type default)
+    )
+    (fill no)
+    (uuid 41fd33a0-4aab-dae1-28ab-169e63fdf7e3)
+  )
+  (fp_poly
+    (pts
+      (xy -3.039999999999999 5.58)
+      (xy -3.039999999999999 -5.58)
+    )
+    (layer F.CrtYd)
+    (stroke
+      (width 0.05)
+      (type default)
+    )
+    (fill no)
+    (uuid 3dfec280-4eaa-4c01-24ac-a57e67fc6903)
+  )
+  (fp_poly
+    (pts
+      (xy 3.039999999999999 -5.58)
+      (xy 3.039999999999999 5.58)
+    )
+    (layer F.CrtYd)
+    (stroke
+      (width 0.05)
+      (type default)
+    )
+    (fill no)
+    (uuid 3a005160-52a8-bd21-20ae-345e6bfada23)
+  )
+  (fp_poly
+    (pts
+      (xy 3.039999999999999 5.58)
+      (xy -3.039999999999999 5.58)
+    )
+    (layer F.CrtYd)
+    (stroke
+      (width 0.05)
+      (type default)
+    )
+    (fill no)
+    (uuid 3601e040-56a7-2e41-1caf-c33e6ff94b43)
+  )
+  (pad "1" thru_hole rect
+    (at 1.2699999999999994 -3.81 90)
+    (size 1.7 1.7)
+    (drill 1)
+    (layers *.Cu *.Mask)
+    (uuid 5fc38222-0661-90e2-5300-605e539dae62)
+  )
+  (pad "2" thru_hole circle
+    (at -1.2700000000000033 -3.81 0)
+    (size 1.7 1.7)
+    (drill 1)
+    (layers *.Cu *.Mask)
+    (uuid 6c5c77a4-12fa-8664-4667-6adc6036a3e4)
+  )
+  (pad "3" thru_hole circle
+    (at 1.2699999999999996 -1.27 0)
+    (size 1.7 1.7)
+    (drill 1)
+    (layers *.Cu *.Mask)
+    (uuid 78f56d26-1f93-7be6-39ce-755a6ccf9966)
+  )
+  (pad "4" thru_hole circle
+    (at -1.2700000000000031 -1.27 0)
+    (size 1.7 1.7)
+    (drill 1)
+    (layers *.Cu *.Mask)
+    (uuid 7a719d58-2c2c-7168-2d35-7fd879688ee8)
+  )
+  (pad "5" thru_hole circle
+    (at 1.2699999999999996 1.27 0)
+    (size 1.7 1.7)
+    (drill 1)
+    (layers *.Cu *.Mask)
+    (uuid 6dd8a7d6-38c5-66ea-209c-8a5679fe7b96)
+  )
+  (pad "6" thru_hole circle
+    (at -1.2700000000000031 1.27 0)
+    (size 1.7 1.7)
+    (drill 1)
+    (layers *.Cu *.Mask)
+    (uuid 613fb254-455e-5c6c-1403-94d46d658614)
+  )
+  (pad "7" thru_hole circle
+    (at 1.2699999999999998 3.81 0)
+    (size 1.7 1.7)
+    (drill 1)
+    (layers *.Cu *.Mask)
+    (uuid 54a6bcd2-51f7-51ee-076a-9f5260cc9092)
+  )
+  (pad "8" thru_hole circle
+    (at -1.270000000000003 3.81 0)
+    (size 1.7 1.7)
+    (drill 1)
+    (layers *.Cu *.Mask)
+    (uuid 480dc750-5e90-4770-052e-563054339b10)
+  )
+  (model "../../3dmodels/tscircuit.3dshapes/PinSocket_2x04_P2.54mm_Vertical.step"
+    (offset
+      (xyz 1.27 3.8100000000000005 0)
+    )
+    (rotate
+      (xyz 0 0 0)
+    )
+  )
+)

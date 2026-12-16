@@ -1,6 +1,6 @@
 {
   "formatVersion": 4,
-  "name": "rp-compute",
+  "name": "Makit Compute",
   "title": "Makit Compute",
   "summary": "A handheld terminal hardware design for a user-supplied Raspberry Pi 4B, including a display, an interface board for interchangeable GPIO modules, an enclosure, and a cooling system, intended for Linux terminal access, SSH, and portable utilities.",
   "license": "MIT",

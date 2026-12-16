@@ -1,0 +1,64 @@
+(footprint
+  "hole_circle_holeDiameter2.7mm"
+  (version 20240108)
+  (generator pcbnew)
+  (generator_version "8.0")
+  (layer F.Cu)
+  (at 0 0 0)
+  (descr "")
+  (tags "")
+  (embedded_fonts no)
+  (property "Reference" "REF**"
+    (at 0 -1.85 0)
+    (layer F.SilkS)
+    (uuid 0df402c4-62ce-ffc4-4856-033c0c84f9c4)
+    (effects
+      (font
+        (size 1.27 1.27)
+        (thickness 0.15)
+      )
+    )
+  )
+  (property "Value" "Val**"
+    (at 0 1.85 0)
+    (layer F.Fab)
+    (uuid 0e6d8e10-04fd-64b0-1868-57702bd34a30)
+    (effects
+      (font
+        (size 1.27 1.27)
+        (thickness 0.15)
+      )
+    )
+  )
+  (property "Datasheet" ""
+    (at 0 0 0)
+    (layer F.Fab)
+    (hide yes)
+    (uuid 74fae7e8-201f-eae8-34bb-12187669f0e8)
+    (effects
+      (font
+        (size 1.27 1.27)
+        (thickness 0.15)
+      )
+    )
+  )
+  (property "Description" ""
+    (at 0 0 0)
+    (layer F.Fab)
+    (hide yes)
+    (uuid 3ecf961a-4b40-2ac6-2ab0-145a5f5fac86)
+    (effects
+      (font
+        (size 1.27 1.27)
+        (thickness 0.15)
+      )
+    )
+  )
+  (pad "" np_thru_hole circle
+    (at 0 0 0)
+    (size 2.7 2.7)
+    (drill 2.7)
+    (layers *.Cu *.Mask)
+    (uuid 6214d45a-7d9b-957a-66dd-a9664b56e846)
+  )
+)

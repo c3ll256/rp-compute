@@ -1,0 +1,6 @@
+left=part("front_bar")
+seat_gap=param("laminate_relief",.85)
+rail,screw=left.make_rail(1,seat_gap)
+rail.color=srgb("#e5dece")
+publish("host_rear_bar",rail,"右侧板间支架",material="pla",process="fdm",print_up=(-1,0,0))
+publish("rear_pcb_right_fix",screw,"基板右后 M2 × 4 盘头螺钉",material="steel",role="fastener")

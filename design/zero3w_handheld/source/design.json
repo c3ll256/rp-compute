@@ -1,0 +1,1670 @@
+{
+  "schemaVersion": 1,
+  "units": "mm",
+  "coordinateFrame": "makit-world-z-up",
+  "targets": [
+    {
+      "id": "body",
+      "label": "body",
+      "cells": [
+        {
+          "id": "body",
+          "target": "body",
+          "order": 0,
+          "path": "design/zero3w_handheld/source/parts/body/000-body.py",
+          "sha256": "5c7e3d74ebf4be90cf0173b42231a9fbd75110820c70fedbee7abf59e7ee6d15"
+        }
+      ],
+      "dependencies": []
+    },
+    {
+      "id": "pod",
+      "label": "pod",
+      "cells": [
+        {
+          "id": "pod",
+          "target": "pod",
+          "order": 0,
+          "path": "design/zero3w_handheld/source/parts/pod/000-pod.py",
+          "sha256": "c9f2d7cf2a098c3b724928f5a6cb133ae65945a083c526103f0e6db72a160a0c"
+        }
+      ],
+      "dependencies": [
+        "body"
+      ]
+    },
+    {
+      "id": "bottom",
+      "label": "bottom",
+      "cells": [
+        {
+          "id": "bottom",
+          "target": "bottom",
+          "order": 0,
+          "path": "design/zero3w_handheld/source/parts/bottom/000-bottom.py",
+          "sha256": "6eca98b2c11320c2991663bf9409544ddc1c4c5fc87863a7375a615d27008047"
+        }
+      ],
+      "dependencies": [
+        "body",
+        "compute_reference"
+      ]
+    },
+    {
+      "id": "display",
+      "label": "display",
+      "cells": [
+        {
+          "id": "display",
+          "target": "display",
+          "order": 0,
+          "path": "design/zero3w_handheld/source/parts/display/000-display.py",
+          "sha256": "6863fb646ccd033c81389b592484600950372f87a5f1bf70bd7a47844823e0ab"
+        }
+      ],
+      "dependencies": [
+        "pod"
+      ]
+    },
+    {
+      "id": "pack_fit_gauge",
+      "label": "pack_fit_gauge",
+      "cells": [
+        {
+          "id": "pack_fit_gauge",
+          "target": "pack_fit_gauge",
+          "order": 0,
+          "path": "design/zero3w_handheld/source/parts/pack_fit_gauge/000-pack_fit_gauge.py",
+          "sha256": "065fd256e22faeb181456c86105566539603c5ac2ffe816eb46ba23bca664b8d"
+        }
+      ],
+      "dependencies": [
+        "bottom",
+        "body"
+      ]
+    },
+    {
+      "id": "touch_fit",
+      "label": "touch_fit",
+      "cells": [
+        {
+          "id": "touch_fit",
+          "target": "touch_fit",
+          "order": 0,
+          "path": "design/zero3w_handheld/source/parts/touch_fit/000-touch_fit.py",
+          "sha256": "2b46676ea23622bcf1bb602891bfa0c6780abbb4e401e4f32a1cdbbff1b43fbd"
+        }
+      ],
+      "dependencies": [
+        "body"
+      ]
+    },
+    {
+      "id": "speaker_fit",
+      "label": "speaker_fit",
+      "cells": [
+        {
+          "id": "speaker_fit",
+          "target": "speaker_fit",
+          "order": 0,
+          "path": "design/zero3w_handheld/source/parts/speaker_fit/000-speaker_fit.py",
+          "sha256": "159043918baaf5f6cf57f74e1c13f302eda58433700d8cc6c756efa96254ee86"
+        }
+      ],
+      "dependencies": [
+        "body"
+      ]
+    },
+    {
+      "id": "compute_reference",
+      "label": "compute_reference",
+      "cells": [
+        {
+          "id": "compute_reference",
+          "target": "compute_reference",
+          "order": 0,
+          "path": "design/zero3w_handheld/source/parts/compute_reference/000-compute_reference.py",
+          "sha256": "73695755b654d0faee435323e964b9e4e4f87c710df5a38e274ff874dd30b8cd"
+        }
+      ],
+      "dependencies": [
+        "body"
+      ]
+    },
+    {
+      "id": "cpu_cooler",
+      "label": "cpu_cooler",
+      "cells": [
+        {
+          "id": "cpu_cooler",
+          "target": "cpu_cooler",
+          "order": 0,
+          "path": "design/zero3w_handheld/source/parts/cpu_cooler/000-cpu_cooler.py",
+          "sha256": "5014ca7f20e29dead2deb42c7360cdc478ffeed834f489248be8ec8a24b48ab5"
+        }
+      ],
+      "dependencies": [
+        "body"
+      ]
+    },
+    {
+      "id": "pcb_package_fit",
+      "label": "pcb_package_fit",
+      "cells": [
+        {
+          "id": "pcb_package_fit",
+          "target": "pcb_package_fit",
+          "order": 0,
+          "path": "design/zero3w_handheld/source/parts/pcb_package_fit/000-pcb_package_fit.py",
+          "sha256": "0597de04140a70fa9b8df353075bf405e91cec25e20efcd1d3df574a3ea30af0"
+        }
+      ],
+      "dependencies": [
+        "body"
+      ]
+    },
+    {
+      "id": "screen_retainer",
+      "label": "screen_retainer",
+      "cells": [
+        {
+          "id": "screen_retainer",
+          "target": "screen_retainer",
+          "order": 0,
+          "path": "design/zero3w_handheld/source/parts/screen_retainer/000-screen_retainer.py",
+          "sha256": "61a8b26ccf2e50d673530d4a447500c79535c945aa661335c8af9cf941f4a5a0"
+        }
+      ],
+      "dependencies": [
+        "pod",
+        "body",
+        "bottom"
+      ]
+    },
+    {
+      "id": "screen_foam",
+      "label": "screen_foam",
+      "cells": [
+        {
+          "id": "screen_foam",
+          "target": "screen_foam",
+          "order": 0,
+          "path": "design/zero3w_handheld/source/parts/screen_foam/000-screen_foam.py",
+          "sha256": "089c6d906bbb1120d6e0d77f9c1ecf32bd1a9b994284facfd03a88240a0a0ead"
+        }
+      ],
+      "dependencies": [
+        "pod"
+      ]
+    },
+    {
+      "id": "screen_tail",
+      "label": "screen_tail",
+      "cells": [
+        {
+          "id": "screen_tail",
+          "target": "screen_tail",
+          "order": 0,
+          "path": "design/zero3w_handheld/source/parts/screen_tail/000-screen_tail.py",
+          "sha256": "474f1c15d481f02aa7a297eeb0ed84e3ff3292f2dc24a24666456e575dbee8f9"
+        }
+      ],
+      "dependencies": [
+        "pod",
+        "body"
+      ]
+    },
+    {
+      "id": "xt_reference",
+      "label": "xt_reference",
+      "cells": [
+        {
+          "id": "xt_reference",
+          "target": "xt_reference",
+          "order": 0,
+          "path": "design/zero3w_handheld/source/parts/xt_reference/000-xt_reference.py",
+          "sha256": "f8ddb6d9a4046aa2c7de167dcac34ec603fd12cb855708ed2c0522ec8cca9fc4"
+        }
+      ],
+      "dependencies": [
+        "bottom",
+        "body"
+      ]
+    },
+    {
+      "id": "front_bar",
+      "label": "front_bar",
+      "cells": [
+        {
+          "id": "front_bar",
+          "target": "front_bar",
+          "order": 0,
+          "path": "design/zero3w_handheld/source/parts/front_bar/000-front_bar.py",
+          "sha256": "c0f8d0596bcb8d7bbb04afc5d68e3ab4793a1bf9d6e231ae85f5d4ea4bf9bb4c"
+        }
+      ],
+      "dependencies": [
+        "body",
+        "bottom",
+        "compute_reference"
+      ]
+    },
+    {
+      "id": "rear_bar",
+      "label": "rear_bar",
+      "cells": [
+        {
+          "id": "rear_bar",
+          "target": "rear_bar",
+          "order": 0,
+          "path": "design/zero3w_handheld/source/parts/rear_bar/000-rear_bar.py",
+          "sha256": "579c80b38f79d14b595ece6c86d5fb0a9212809d0454a21834271ca37faf4fca"
+        }
+      ],
+      "dependencies": [
+        "front_bar"
+      ]
+    },
+    {
+      "id": "release_board",
+      "label": "release_board",
+      "cells": [
+        {
+          "id": "release_board",
+          "target": "release_board",
+          "order": 0,
+          "path": "design/zero3w_handheld/source/parts/release_board/000-release_board.py",
+          "sha256": "17a7ab230c3f92331769a251b35c62e8131bb0fee5fe102a0f31686d0614cf7f"
+        }
+      ],
+      "dependencies": []
+    }
+  ],
+  "objects": [
+    {
+      "id": "floor_screw_1",
+      "target": "body",
+      "label": "底盖沉头螺丝",
+      "material": "stainless_steel",
+      "role": "fastener",
+      "kind": "generated",
+      "shapeHash": "7143c226b7273a76a7e949cc87d7da3745070c05420b0ebea6bece926b174a46",
+      "transform": {
+        "positionMm": [
+          0,
+          0,
+          0
+        ],
+        "rotationDeg": [
+          0,
+          0,
+          0
+        ],
+        "rotationOrder": "XYZ",
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "datums": []
+    },
+    {
+      "id": "floor_screw_2",
+      "target": "body",
+      "label": "底盖沉头螺丝",
+      "material": "stainless_steel",
+      "role": "fastener",
+      "kind": "generated",
+      "shapeHash": "0bb291330eea07685abac4401ce94852a74a450b38ff55fe08c567688ae269c0",
+      "transform": {
+        "positionMm": [
+          0,
+          0,
+          0
+        ],
+        "rotationDeg": [
+          0,
+          0,
+          0
+        ],
+        "rotationOrder": "XYZ",
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "datums": []
+    },
+    {
+      "id": "floor_screw_3",
+      "target": "body",
+      "label": "底盖沉头螺丝",
+      "material": "stainless_steel",
+      "role": "fastener",
+      "kind": "generated",
+      "shapeHash": "7ef594027d65a1dd5617d5009e80492a0e6fda1ff4f87a725b420061f074ffec",
+      "transform": {
+        "positionMm": [
+          0,
+          0,
+          0
+        ],
+        "rotationDeg": [
+          0,
+          0,
+          0
+        ],
+        "rotationOrder": "XYZ",
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "datums": []
+    },
+    {
+      "id": "floor_screw_4",
+      "target": "body",
+      "label": "底盖沉头螺丝",
+      "material": "stainless_steel",
+      "role": "fastener",
+      "kind": "generated",
+      "shapeHash": "20548271a249dc0cf8e035f5cd1c9abb4ff17959a062e1e2b1e6e1b5eb140cef",
+      "transform": {
+        "positionMm": [
+          0,
+          0,
+          0
+        ],
+        "rotationDeg": [
+          0,
+          0,
+          0
+        ],
+        "rotationOrder": "XYZ",
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "datums": []
+    },
+    {
+      "id": "upper",
+      "target": "body",
+      "label": "暖白触控上壳",
+      "material": "pla",
+      "kind": "generated",
+      "shapeHash": "245db111644109d06ba390f456290f0b9d7d3931ac5712d84cc84b3bee8d7b4a",
+      "transform": {
+        "positionMm": [
+          0,
+          0,
+          0
+        ],
+        "rotationDeg": [
+          0,
+          0,
+          0
+        ],
+        "rotationOrder": "XYZ",
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "datums": []
+    },
+    {
+      "id": "badge",
+      "target": "pod",
+      "label": "背标饰面",
+      "role": "reference",
+      "kind": "generated",
+      "shapeHash": "468f190b36cd8e6ae9e05c90fb0208f84f51ed58b1dd53f37dc3904abf48037e",
+      "transform": {
+        "positionMm": [
+          0,
+          0,
+          0
+        ],
+        "rotationDeg": [
+          0,
+          0,
+          0
+        ],
+        "rotationOrder": "XYZ",
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "datums": []
+    },
+    {
+      "id": "border",
+      "target": "pod",
+      "label": "屏框内圈涂层",
+      "role": "reference",
+      "kind": "generated",
+      "shapeHash": "4dc88b528c77e31ccb7f0ab477e5a4965bcdd82495c1945aebf5f08c875a6c39",
+      "transform": {
+        "positionMm": [
+          0,
+          0,
+          0
+        ],
+        "rotationDeg": [
+          0,
+          0,
+          0
+        ],
+        "rotationOrder": "XYZ",
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "datums": []
+    },
+    {
+      "id": "hood",
+      "target": "pod",
+      "label": "橙色斜屏框",
+      "material": "pla",
+      "kind": "generated",
+      "shapeHash": "8dbab5247fd99839bc72668eada4df68e39ef75c0fb89d7680fbb5873e56a6ca",
+      "transform": {
+        "positionMm": [
+          0,
+          0,
+          0
+        ],
+        "rotationDeg": [
+          0,
+          0,
+          0
+        ],
+        "rotationOrder": "XYZ",
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "datums": []
+    },
+    {
+      "id": "ret_screw_l",
+      "target": "pod",
+      "label": "屏幕后压框沉头螺丝",
+      "material": "steel",
+      "role": "fastener",
+      "kind": "generated",
+      "shapeHash": "acf49e638b87587803cd1f085dcb07eba9347645c06a69890997b0c51712a9e0",
+      "transform": {
+        "positionMm": [
+          0,
+          0,
+          0
+        ],
+        "rotationDeg": [
+          0,
+          0,
+          0
+        ],
+        "rotationOrder": "XYZ",
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "datums": []
+    },
+    {
+      "id": "ret_screw_r",
+      "target": "pod",
+      "label": "屏幕后压框沉头螺丝",
+      "material": "steel",
+      "role": "fastener",
+      "kind": "generated",
+      "shapeHash": "f986ccc9a3ffd49835aa6c38e5e2ecb977abf08b0a66b1045ef344f4870f55b4",
+      "transform": {
+        "positionMm": [
+          0,
+          0,
+          0
+        ],
+        "rotationDeg": [
+          0,
+          0,
+          0
+        ],
+        "rotationOrder": "XYZ",
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "datums": []
+    },
+    {
+      "id": "base",
+      "target": "bottom",
+      "label": "带电池定位及线束槽的底盖",
+      "material": "pla",
+      "process": "fdm",
+      "printUp": [
+        0,
+        0,
+        1
+      ],
+      "kind": "generated",
+      "shapeHash": "3e5b65d2fd5ff7ef4b6b8804352d4e65c633f10b69b7d2acf5b3b18b42847fcf",
+      "transform": {
+        "positionMm": [
+          0,
+          0,
+          0
+        ],
+        "rotationDeg": [
+          0,
+          0,
+          0
+        ],
+        "rotationOrder": "XYZ",
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "datums": []
+    },
+    {
+      "id": "pcb_front_fix_0",
+      "target": "bottom",
+      "label": "基板前部 M2 × 4 盘头螺钉",
+      "material": "steel",
+      "role": "fastener",
+      "kind": "generated",
+      "shapeHash": "c30382ca92909a004e9beb5527b86a493c40eb7fb950c311a2a50b21f267e854",
+      "transform": {
+        "positionMm": [
+          0,
+          0,
+          0
+        ],
+        "rotationDeg": [
+          0,
+          0,
+          0
+        ],
+        "rotationOrder": "XYZ",
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "datums": []
+    },
+    {
+      "id": "pcb_front_fix_1",
+      "target": "bottom",
+      "label": "基板前部 M2 × 4 盘头螺钉",
+      "material": "steel",
+      "role": "fastener",
+      "kind": "generated",
+      "shapeHash": "12b520e08c67a3b720c5a31456fb6d8a9f0c46737dc34fac0b7ca0fe52237146",
+      "transform": {
+        "positionMm": [
+          0,
+          0,
+          0
+        ],
+        "rotationDeg": [
+          0,
+          0,
+          0
+        ],
+        "rotationOrder": "XYZ",
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "datums": []
+    },
+    {
+      "id": "stack_fix_l0",
+      "target": "bottom",
+      "label": "穿过底盖和计算板的 M2.5 × 10 沉头螺钉",
+      "material": "steel",
+      "role": "fastener",
+      "kind": "generated",
+      "shapeHash": "c7f6cc657a0d1ab141191e9e5ef8daf02216a5e85682ddf3927fe93880a2e04c",
+      "transform": {
+        "positionMm": [
+          0,
+          0,
+          0
+        ],
+        "rotationDeg": [
+          0,
+          0,
+          0
+        ],
+        "rotationOrder": "XYZ",
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "datums": []
+    },
+    {
+      "id": "stack_fix_l1",
+      "target": "bottom",
+      "label": "穿过底盖和计算板的 M2.5 × 10 沉头螺钉",
+      "material": "steel",
+      "role": "fastener",
+      "kind": "generated",
+      "shapeHash": "a6eeab972b8814159e810a955b269e1e7906804a261845f599c7998ece52d294",
+      "transform": {
+        "positionMm": [
+          0,
+          0,
+          0
+        ],
+        "rotationDeg": [
+          0,
+          0,
+          0
+        ],
+        "rotationOrder": "XYZ",
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "datums": []
+    },
+    {
+      "id": "stack_fix_r0",
+      "target": "bottom",
+      "label": "穿过底盖和计算板的 M2.5 × 10 沉头螺钉",
+      "material": "steel",
+      "role": "fastener",
+      "kind": "generated",
+      "shapeHash": "844f5770e6a49ff7c9e3fffaec81b57414a3d4909a953d8c3ff696acc2deee21",
+      "transform": {
+        "positionMm": [
+          0,
+          0,
+          0
+        ],
+        "rotationDeg": [
+          0,
+          0,
+          0
+        ],
+        "rotationOrder": "XYZ",
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "datums": []
+    },
+    {
+      "id": "stack_fix_r1",
+      "target": "bottom",
+      "label": "穿过底盖和计算板的 M2.5 × 10 沉头螺钉",
+      "material": "steel",
+      "role": "fastener",
+      "kind": "generated",
+      "shapeHash": "f06f618bc4d5c8999d5c27a61275c7baba92edc81cc244a546e825fdeba6899c",
+      "transform": {
+        "positionMm": [
+          0,
+          0,
+          0
+        ],
+        "rotationDeg": [
+          0,
+          0,
+          0
+        ],
+        "rotationOrder": "XYZ",
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "datums": []
+    },
+    {
+      "id": "glass",
+      "target": "display",
+      "label": "Sharp 屏幕玻璃",
+      "material": "glass",
+      "role": "reference",
+      "kind": "generated",
+      "shapeHash": "b8ed0deb8f7d265e818f62fd5f7d5d1562d33c7256681ca179931f5adaa34e5a",
+      "transform": {
+        "positionMm": [
+          0,
+          0,
+          0
+        ],
+        "rotationDeg": [
+          0,
+          0,
+          0
+        ],
+        "rotationOrder": "XYZ",
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "datums": []
+    },
+    {
+      "id": "pack_gauge",
+      "target": "pack_fit_gauge",
+      "label": "保护电池包外形量规",
+      "material": "pla",
+      "role": "reference",
+      "kind": "generated",
+      "shapeHash": "361c0c3c31f3595004e522df503d9abc3cb816ab2b936cd8cc7766ec44f10d11",
+      "transform": {
+        "positionMm": [
+          0,
+          0,
+          0
+        ],
+        "rotationDeg": [
+          0,
+          0,
+          0
+        ],
+        "rotationOrder": "XYZ",
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "datums": []
+    },
+    {
+      "id": "touch_module",
+      "target": "touch_fit",
+      "label": "TPS43 触控模块含安装胶的最大外形",
+      "role": "reference",
+      "kind": "generated",
+      "shapeHash": "4ec7e91ae4ba3664ac58eb6a278193f06d095cfd2ba121a4b1ca279d18af2f95",
+      "transform": {
+        "positionMm": [
+          0,
+          0,
+          0
+        ],
+        "rotationDeg": [
+          0,
+          0,
+          0
+        ],
+        "rotationOrder": "XYZ",
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "datums": []
+    },
+    {
+      "id": "speaker",
+      "target": "speaker_fit",
+      "label": "HDK-151108ZA-6 喇叭外形",
+      "role": "reference",
+      "kind": "generated",
+      "shapeHash": "26081e1d87c08c030a3e3f8fc45383594a5a1f364b07b1fbd145859fac6f45d4",
+      "transform": {
+        "positionMm": [
+          0,
+          0,
+          0
+        ],
+        "rotationDeg": [
+          0,
+          0,
+          0
+        ],
+        "rotationOrder": "XYZ",
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "datums": []
+    },
+    {
+      "id": "speaker_seal",
+      "target": "speaker_fit",
+      "label": "前声路密封垫",
+      "role": "reference",
+      "kind": "generated",
+      "shapeHash": "fb811b1e0946724303de7f910761fb08d1e280e52160953a86a469b0545fca6f",
+      "transform": {
+        "positionMm": [
+          0,
+          0,
+          0
+        ],
+        "rotationDeg": [
+          0,
+          0,
+          0
+        ],
+        "rotationOrder": "XYZ",
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "datums": []
+    },
+    {
+      "id": "opi_cpu",
+      "target": "compute_reference",
+      "label": "A733 芯片包络",
+      "role": "reference",
+      "kind": "generated",
+      "shapeHash": "1afcb3e2cf53e8e591d5a9e71219f11c02c62458495725da161948b078c21922",
+      "transform": {
+        "positionMm": [
+          0,
+          0,
+          0
+        ],
+        "rotationDeg": [
+          0,
+          0,
+          0
+        ],
+        "rotationOrder": "XYZ",
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "datums": []
+    },
+    {
+      "id": "opi_gpio",
+      "target": "compute_reference",
+      "label": "JP4 排针绝缘座",
+      "role": "reference",
+      "kind": "generated",
+      "shapeHash": "656f6453f9d18a6a0ad3931a47a3c0f5b5dd0d0c1ed948600007bc1b91582bdb",
+      "transform": {
+        "positionMm": [
+          0,
+          0,
+          0
+        ],
+        "rotationDeg": [
+          0,
+          0,
+          0
+        ],
+        "rotationOrder": "XYZ",
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "datums": []
+    },
+    {
+      "id": "opi_hdmi",
+      "target": "compute_reference",
+      "label": "主板 Mini HDMI",
+      "material": "steel",
+      "role": "reference",
+      "kind": "generated",
+      "shapeHash": "9d7529296740055d602c17e6dc5348e175925d50b7324fc13a6afb35a6604acf",
+      "transform": {
+        "positionMm": [
+          0,
+          0,
+          0
+        ],
+        "rotationDeg": [
+          0,
+          0,
+          0
+        ],
+        "rotationOrder": "XYZ",
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "datums": []
+    },
+    {
+      "id": "opi_pcb",
+      "target": "compute_reference",
+      "label": "Zero 3W V1.2 主板定位参考",
+      "role": "reference",
+      "kind": "generated",
+      "shapeHash": "f6796ef833d60f2ad152cc6d6afc5e0829f243765c4f5e5c4799925ac2832156",
+      "transform": {
+        "positionMm": [
+          0,
+          0,
+          0
+        ],
+        "rotationDeg": [
+          0,
+          0,
+          0
+        ],
+        "rotationOrder": "XYZ",
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "datums": []
+    },
+    {
+      "id": "opi_ram",
+      "target": "compute_reference",
+      "label": "内存包络",
+      "role": "reference",
+      "kind": "generated",
+      "shapeHash": "6ded431fbdb3c1d5c957288ab5e0e7e5a0edec0e097592651c70d7f5275f71a8",
+      "transform": {
+        "positionMm": [
+          0,
+          0,
+          0
+        ],
+        "rotationDeg": [
+          0,
+          0,
+          0
+        ],
+        "rotationOrder": "XYZ",
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "datums": []
+    },
+    {
+      "id": "opi_usb",
+      "target": "compute_reference",
+      "label": "主板数据 USB-C",
+      "material": "steel",
+      "role": "reference",
+      "kind": "generated",
+      "shapeHash": "8a9f839ae531426d3e66a07783e28d90cfbe8838aead21e4d4f17372063c486d",
+      "transform": {
+        "positionMm": [
+          0,
+          0,
+          0
+        ],
+        "rotationDeg": [
+          0,
+          0,
+          0
+        ],
+        "rotationOrder": "XYZ",
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "datums": []
+    },
+    {
+      "id": "cooler",
+      "target": "cpu_cooler",
+      "label": "Fischer ICK S 14 × 14 × 6.5 占位",
+      "role": "reference",
+      "kind": "generated",
+      "shapeHash": "68373e5ab764811d77c388f5b028bd6a5ba3c5e20a73449e67b21b57dfc84911",
+      "transform": {
+        "positionMm": [
+          0,
+          0,
+          0
+        ],
+        "rotationDeg": [
+          0,
+          0,
+          0
+        ],
+        "rotationOrder": "XYZ",
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "datums": []
+    },
+    {
+      "id": "thermal_tape",
+      "target": "cpu_cooler",
+      "label": "3M 8810 导热双面胶",
+      "role": "reference",
+      "kind": "generated",
+      "shapeHash": "591c4849b30882f6638101819843369ea7f3d9707271990971f4c9639c648e40",
+      "transform": {
+        "positionMm": [
+          0,
+          0,
+          0
+        ],
+        "rotationDeg": [
+          0,
+          0,
+          0
+        ],
+        "rotationOrder": "XYZ",
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "datums": []
+    },
+    {
+      "id": "regulator_envelope",
+      "target": "pcb_package_fit",
+      "label": "U_SYS 主稳压器 · 最大封装包络",
+      "role": "reference",
+      "kind": "generated",
+      "shapeHash": "94391995854e107128f4732087dfd7763dc375194bf1e3d6349edf09b03c2b70",
+      "transform": {
+        "positionMm": [
+          0,
+          0,
+          0
+        ],
+        "rotationDeg": [
+          0,
+          0,
+          0
+        ],
+        "rotationOrder": "XYZ",
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "datums": []
+    },
+    {
+      "id": "screen_retainer",
+      "target": "screen_retainer",
+      "label": "直插屏线压框",
+      "material": "pla",
+      "process": "fdm",
+      "printUp": [
+        0,
+        -0.422618,
+        0.906308
+      ],
+      "kind": "generated",
+      "shapeHash": "d5a465773499f7c6fb32aa9f5f8959a1ef03e912a3a771f600833eaf68308206",
+      "transform": {
+        "positionMm": [
+          0,
+          0,
+          0
+        ],
+        "rotationDeg": [
+          0,
+          0,
+          0
+        ],
+        "rotationOrder": "XYZ",
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "datums": []
+    },
+    {
+      "id": "screen_foam_front",
+      "target": "screen_foam",
+      "label": "屏幕前泡棉垫",
+      "role": "reference",
+      "kind": "generated",
+      "shapeHash": "eebd0d45a913412eda6f10c35e3ff9ab021e9c6c58390f5c172adeead00f02a7",
+      "transform": {
+        "positionMm": [
+          0,
+          0,
+          0
+        ],
+        "rotationDeg": [
+          0,
+          0,
+          0
+        ],
+        "rotationOrder": "XYZ",
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "datums": []
+    },
+    {
+      "id": "screen_foam_rear",
+      "target": "screen_foam",
+      "label": "屏幕后泡棉垫",
+      "role": "reference",
+      "kind": "generated",
+      "shapeHash": "6e5af1a997e96423da74c991499bd47a2a86f569180e559b200aa0c5ea7c9a5b",
+      "transform": {
+        "positionMm": [
+          0,
+          0,
+          0
+        ],
+        "rotationDeg": [
+          0,
+          0,
+          0
+        ],
+        "rotationOrder": "XYZ",
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "datums": []
+    },
+    {
+      "id": "glass_tail",
+      "target": "screen_tail",
+      "label": "直接插入基板屏座的原生十芯尾线",
+      "role": "reference",
+      "kind": "generated",
+      "shapeHash": "57657bab473289dc8862dfd12006e2a143064f3afe4cee75585f1f3a2b779349",
+      "transform": {
+        "positionMm": [
+          0,
+          0,
+          0
+        ],
+        "rotationDeg": [
+          0,
+          0,
+          0
+        ],
+        "rotationOrder": "XYZ",
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "datums": []
+    },
+    {
+      "id": "xt_pair",
+      "target": "xt_reference",
+      "label": "电池 XT30U 插合包络",
+      "role": "reference",
+      "kind": "generated",
+      "shapeHash": "6cf63bf0f1954ccbf98826c6e6f69e173674add27884257136b56a997f4548a4",
+      "transform": {
+        "positionMm": [
+          0,
+          0,
+          0
+        ],
+        "rotationDeg": [
+          0,
+          0,
+          0
+        ],
+        "rotationOrder": "XYZ",
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "datums": []
+    },
+    {
+      "id": "host_front_bar",
+      "target": "front_bar",
+      "label": "左侧板间支架",
+      "material": "pla",
+      "process": "fdm",
+      "printUp": [
+        1,
+        0,
+        0
+      ],
+      "kind": "generated",
+      "shapeHash": "861b956e97c28d13eef9ad8576f4cb97549a067d2b6a18b0a3aa9d3eeb55ea23",
+      "transform": {
+        "positionMm": [
+          0,
+          0,
+          0
+        ],
+        "rotationDeg": [
+          0,
+          0,
+          0
+        ],
+        "rotationOrder": "XYZ",
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "datums": []
+    },
+    {
+      "id": "rear_pcb_left_fix",
+      "target": "front_bar",
+      "label": "基板左后 M2 × 4 盘头螺钉",
+      "material": "steel",
+      "role": "fastener",
+      "kind": "generated",
+      "shapeHash": "f5e26a38c40f03544c00b95b17f111c73e8e347e293dea039c18887cc3c2acca",
+      "transform": {
+        "positionMm": [
+          0,
+          0,
+          0
+        ],
+        "rotationDeg": [
+          0,
+          0,
+          0
+        ],
+        "rotationOrder": "XYZ",
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "datums": []
+    },
+    {
+      "id": "host_rear_bar",
+      "target": "rear_bar",
+      "label": "右侧板间支架",
+      "material": "pla",
+      "process": "fdm",
+      "printUp": [
+        -1,
+        0,
+        0
+      ],
+      "kind": "generated",
+      "shapeHash": "ead8a9b8cd3ad01b5f3f53ff0f7b8ca8e937d78a74935b54545de2b240c3ef9b",
+      "transform": {
+        "positionMm": [
+          0,
+          0,
+          0
+        ],
+        "rotationDeg": [
+          0,
+          0,
+          0
+        ],
+        "rotationOrder": "XYZ",
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "datums": []
+    },
+    {
+      "id": "rear_pcb_right_fix",
+      "target": "rear_bar",
+      "label": "基板右后 M2 × 4 盘头螺钉",
+      "material": "steel",
+      "role": "fastener",
+      "kind": "generated",
+      "shapeHash": "ce9fda4e14a73840de36816e7607989e0f97307e7f100feeb5cfeeaf9c5da170",
+      "transform": {
+        "positionMm": [
+          0,
+          0,
+          0
+        ],
+        "rotationDeg": [
+          0,
+          0,
+          0
+        ],
+        "rotationOrder": "XYZ",
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "datums": []
+    },
+    {
+      "id": "released_upper_board",
+      "target": "release_board",
+      "label": "上层基板总成 · e77531c4",
+      "role": "reference",
+      "kind": "generated",
+      "shapeHash": "03b02d7bafdc0c14c120ec8e147e58928b1268abc426fb44c2c84fe5a65e6f6c",
+      "transform": {
+        "positionMm": [
+          -100,
+          100,
+          14.17
+        ],
+        "rotationDeg": [
+          0,
+          0,
+          0
+        ],
+        "rotationOrder": "XYZ",
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "datums": []
+    }
+  ],
+  "assets": [
+    {
+      "id": "raw_lcd_socket",
+      "kind": "step",
+      "path": "design/zero3w_handheld/source/assets/504b9584227db6e9942faceadb3f6e21c08d76d2b1e142ccfa9dea79109cca87.step",
+      "sha256": "504b9584227db6e9942faceadb3f6e21c08d76d2b1e142ccfa9dea79109cca87",
+      "label": "屏座原厂模型基准",
+      "provenance": {
+        "sourcePath": "design/zero3w_upper_trial/source/models/C5373447-easyeda.step",
+        "declaredSha256": "504b9584227db6e9942faceadb3f6e21c08d76d2b1e142ccfa9dea79109cca87"
+      }
+    },
+    {
+      "id": "upper_pcb_e77531c4",
+      "kind": "step",
+      "path": "design/zero3w_handheld/source/assets/4b061ebb598b2194e6e88167bc18b7b2f66f550c0d5410d30e8e4aa4520c6a9a.step",
+      "sha256": "4b061ebb598b2194e6e88167bc18b7b2f66f550c0d5410d30e8e4aa4520c6a9a",
+      "label": "制造版上层板 e77531c4 · 装配复核",
+      "provenance": {
+        "sourcePath": "manufacturing/zero3w_upper_trial/releases/e77531c4c46c49a322db063c0e14cda96fa4064fdbd90c9bdef9af64163bfd5f/package/assembly.step",
+        "declaredSha256": "4b061ebb598b2194e6e88167bc18b7b2f66f550c0d5410d30e8e4aa4520c6a9a"
+      }
+    }
+  ],
+  "fits": [
+    {
+      "kind": "nominal_contact",
+      "budget_mm": 1.75,
+      "budget_mm3": 3,
+      "reason": "屏幕尾线按名义插深进入 J_LCD。发布 STEP 将部分插槽建为实心，模型在此处重叠，实际锁紧和插深待试装。",
+      "a": "glass_tail",
+      "b": "released_upper_board"
+    }
+  ],
+  "updatedAt": "2026-12-01T08:47:24.669Z",
+  "parameters": {
+    "body": {
+      "case_width": 76,
+      "case_depth": 115,
+      "deck_height": 18,
+      "outer_corner": 7,
+      "wall_thickness": 2,
+      "removable_floor": 1.8,
+      "floor_seam": 0.2,
+      "screen_front_y": -5.05,
+      "data_center_x": 9,
+      "video_center_x": -20.1,
+      "port_center_height": 7,
+      "charge_center_y": 11,
+      "speaker_slot_length": 7.5,
+      "touch_skin": 0.48,
+      "touch_center_y": -30.9,
+      "power_board_thickness": 1,
+      "power_inner_x": 23,
+      "power_front_y": -43,
+      "power_rear_y": 21.5,
+      "deck_edge_radius": 1.2,
+      "speaker_center_x": 16,
+      "microphone_inlet_x": -15,
+      "front_sound_center_height": 8.7,
+      "host_center_y": 27.1,
+      "host_top_z": 17.2,
+      "host_laminate_t": 1.2,
+      "power_second_mount_y": 0.8,
+      "charge_shell_recess": 1.475,
+      "tail_entry_width": 9,
+      "tail_entry_depth": 1.05,
+      "right_host_x": 3,
+      "right_host_y": 22.2,
+      "right_host_top": 16.25,
+      "right_charge_y": 29,
+      "right_charge_z": 6.05,
+      "right_variant_speaker_x": 16,
+      "right_variant_mic_x": -17,
+      "front_strip_mount_y": -48.9,
+      "bracket_flange_top": 13.3,
+      "bracket_flange_t": 2.1,
+      "rear_carrier_axis_y": 54.4,
+      "rear_board_offset_x": 0,
+      "rear_board_center_y": 24.8,
+      "side_rail_top": 14.1,
+      "side_rail_seat_z": 13.45,
+      "rear_socket_setback": 0,
+      "rear_peripheral_center_x": -5.5,
+      "peripheral_axis_z": 6.05,
+      "peripheral_face_setback": 1,
+      "peripheral_sill_width": 10.6,
+      "peripheral_tongue_width": 12.3,
+      "rear_port_font_size": 2.8,
+      "rear_port_relief": 0.4,
+      "usb_icon_offset": 11.6,
+      "rear_icon_scale": 1,
+      "dedicated_input_x": -18.5,
+      "lower_component_face": 3.39,
+      "upper_board_seat": 15.12,
+      "original_mount_height": 4.32,
+      "charge_plug_clearance": 0.4,
+      "lower_shell_extra_depth": 2,
+      "lower_cover_extra_skin": 0.2,
+      "rear_floor_screw_x": 34.8,
+      "rear_floor_screw_y": 49,
+      "rear_rim_rise": 4.4
+    },
+    "pod": {
+      "screen_angle": 25,
+      "screen_front_rise": 1.67,
+      "screen_face_depth": 52.48,
+      "pod_wall": 2,
+      "glass_lip": 1.5,
+      "logo_width": 12,
+      "brand_font_height": 5.7,
+      "badge_height_above_deck": 10,
+      "retainer_plate_t": 2,
+      "retainer_outer_width": 63.8,
+      "retainer_outer_depth": 43.4,
+      "retainer_fix_x": 23,
+      "retainer_fix_y": 22.75,
+      "front_tab_x": 19,
+      "front_tab_width": 4.6,
+      "side_variant_front_tab_x": 27,
+      "side_capture_offset": 33.1,
+      "side_capture_tab_w": 2.9
+    },
+    "bottom": {
+      "base_inset": 0.55,
+      "whole_pack_width": 35,
+      "whole_pack_length": 66,
+      "whole_pack_height": 10,
+      "pack_center_x": -16.2,
+      "pack_center_y": -27.1,
+      "removable_adhesive_stack": 0.8,
+      "guide_clearance": 0.6,
+      "guide_width": 1.1,
+      "guide_rise": 1,
+      "harness_center_y": 0,
+      "harness_cross_width": 6.1,
+      "harness_standing_height": 10.8,
+      "harness_mated_length": 21.2,
+      "harness_center_x": 11.4,
+      "solder_tail_recess": 0.55,
+      "right_pack_center_x": 2.4,
+      "right_harness_y": -18,
+      "right_harness_x": -11.4,
+      "pack_well": 0.78,
+      "crosswise_xt30_x": 20,
+      "crosswise_xt30_y": -48.85,
+      "peripheral_sill_clearance": 0.2,
+      "pcb_pillar_radius": 2.55,
+      "interboard_rail_width": 5.2,
+      "compute_hole_seat_radius": 2.5
+    },
+    "display": {
+      "measured_glass_thickness": 1.8,
+      "compressed_foam": 0.18
+    },
+    "pack_fit_gauge": {
+      "gauge_edge_radius": 1
+    },
+    "touch_fit": {
+      "tps43_max_width": 43.5,
+      "tps43_max_depth": 40.5,
+      "tps43_max_stack": 2.233,
+      "tps43_bare_stack": 1.25,
+      "bare_strip": 9
+    },
+    "speaker_fit": {
+      "speaker_width": 15,
+      "speaker_height": 11,
+      "speaker_depth": 2.5,
+      "gasket_thickness": 0.5
+    },
+    "compute_reference": {
+      "pcb_width": 65,
+      "pcb_depth": 32,
+      "pcb_thickness": 1.2,
+      "board_center_y": 31.5,
+      "top_seating_plane": 12.2,
+      "hole_pitch_x": 58,
+      "hole_pitch_y": 23,
+      "hole_diameter_reference": 2.7,
+      "usb_shell_height_reference": 3.2,
+      "hdmi_shell_height_reference": 3.2,
+      "port_overhang_reference": 1.05,
+      "header_height_reference": 8.4,
+      "socket_visual_depth": 2.5
+    },
+    "cpu_cooler": {
+      "heatsink_square": 14,
+      "heatsink_height": 6.5,
+      "base_thickness": 2,
+      "thermal_tape_thickness": 0.25,
+      "estimated_pin_pitch": 3.6,
+      "estimated_pin_diameter": 1.6
+    },
+    "pcb_package_fit": {
+      "regulator_body_x": 5.1,
+      "regulator_body_y": 3.1,
+      "regulator_body_height": 1
+    },
+    "screen_retainer": {
+      "clear_width": 59.8,
+      "clear_depth": 36.5,
+      "tail_relief": 18.4,
+      "coupler_shelf_z": -8.1,
+      "coupler_shelf_t": 1,
+      "coupler_shelf_y": -16.5,
+      "entry_side_relief": 3.2
+    },
+    "screen_foam": {
+      "compressed_foam": 0.18,
+      "foam_width": 62.6,
+      "foam_depth": 42.6
+    },
+    "screen_tail": {
+      "native_tail_width": 5.5,
+      "native_tail_nominal_thickness": 0.3,
+      "active_flex_length": 13.7,
+      "inserted_flex_tip_y": 8.25,
+      "socket_insertion_depth": 2.7
+    },
+    "xt_reference": {
+      "mated_body_width": 6.1,
+      "mated_body_length": 21.2,
+      "standing_height": 10.8
+    },
+    "front_bar": {
+      "laminate_relief": 0.85
+    },
+    "rear_bar": {
+      "laminate_relief": 0.85
+    },
+    "release_board": {
+      "nominal_pcb_thickness_mm": 1,
+      "nominal_unmodelled_slot_length": 1.75
+    }
+  }
+}

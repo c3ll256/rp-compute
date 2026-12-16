@@ -1,0 +1,182 @@
+(version 1)
+# makit-generated-dru
+
+(rule "makit_same_footprint_pad_clearance"
+  (condition "A.Type == 'Pad' && B.Type == 'Pad' && A.Reference != '' && A.Reference == B.Reference")
+  (constraint clearance (min 0.15mm))
+)
+
+(rule "makit_zone_clearance_GND"
+  (condition "(A.Type == 'Zone' && A.NetName == 'GND') || (B.Type == 'Zone' && B.NetName == 'GND')")
+  (constraint clearance (min 0.15mm))
+)
+
+(rule "makit_zone_clearance_V5_PI_IN"
+  (condition "(A.Type == 'Zone' && A.NetName == 'V5_PI_IN') || (B.Type == 'Zone' && B.NetName == 'V5_PI_IN')")
+  (constraint clearance (min 0.15mm))
+)
+
+(rule "makit_footprint_internal_U_MIC"
+  (condition "A.Type == 'Pad' && B.Type == 'Pad' && A.MemberOfFootprint('U_MIC') && B.MemberOfFootprint('U_MIC')")
+  (constraint clearance (min 0.15mm))
+)
+
+(rule "makit_escape_V3V3_LCD_U_BUF1"
+  (condition "(A.NetName == 'V3V3_LCD' && B.MemberOfFootprint('U_BUF1')) || (B.NetName == 'V3V3_LCD' && A.MemberOfFootprint('U_BUF1'))")
+  (constraint clearance (min 0.15mm))
+)
+
+(rule "makit_escape_V3V3_LCD_U_BUF2"
+  (condition "(A.NetName == 'V3V3_LCD' && B.MemberOfFootprint('U_BUF2')) || (B.NetName == 'V3V3_LCD' && A.MemberOfFootprint('U_BUF2'))")
+  (constraint clearance (min 0.15mm))
+)
+
+(rule "makit_min_width_AMP_DIN"
+  (condition "A.NetName == 'AMP_DIN'")
+  (constraint track_width (min 0.25mm))
+)
+
+(rule "makit_min_width_AMP_GAIN"
+  (condition "A.NetName == 'AMP_GAIN'")
+  (constraint track_width (min 0.25mm))
+)
+
+(rule "makit_min_width_BCLK"
+  (condition "A.NetName == 'BCLK'")
+  (constraint track_width (min 0.25mm))
+)
+
+(rule "makit_min_width_FAULT_N"
+  (condition "A.NetName == 'FAULT_N'")
+  (constraint track_width (min 0.25mm))
+)
+
+(rule "makit_min_width_GPIO10"
+  (condition "A.NetName == 'GPIO10'")
+  (constraint track_width (min 0.25mm))
+)
+
+(rule "makit_min_width_GPIO11"
+  (condition "A.NetName == 'GPIO11'")
+  (constraint track_width (min 0.25mm))
+)
+
+(rule "makit_min_width_GPIO12"
+  (condition "A.NetName == 'GPIO12'")
+  (constraint track_width (min 0.25mm))
+)
+
+(rule "makit_min_width_GPIO24"
+  (condition "A.NetName == 'GPIO24'")
+  (constraint track_width (min 0.25mm))
+)
+
+(rule "makit_min_width_GPIO25"
+  (condition "A.NetName == 'GPIO25'")
+  (constraint track_width (min 0.25mm))
+)
+
+(rule "makit_min_width_GPIO8"
+  (condition "A.NetName == 'GPIO8'")
+  (constraint track_width (min 0.25mm))
+)
+
+(rule "makit_min_width_LCD_COM"
+  (condition "A.NetName == 'LCD_COM'")
+  (constraint track_width (min 0.25mm))
+)
+
+(rule "makit_min_width_LCD_DISP"
+  (condition "A.NetName == 'LCD_DISP'")
+  (constraint track_width (min 0.25mm))
+)
+
+(rule "makit_min_width_LCD_ILIM"
+  (condition "A.NetName == 'LCD_ILIM'")
+  (constraint track_width (min 0.25mm))
+)
+
+(rule "makit_min_width_LCD_SCLK"
+  (condition "A.NetName == 'LCD_SCLK'")
+  (constraint track_width (min 0.25mm))
+)
+
+(rule "makit_min_width_LCD_SCS"
+  (condition "A.NetName == 'LCD_SCS'")
+  (constraint track_width (min 0.25mm))
+)
+
+(rule "makit_min_width_LCD_SI"
+  (condition "A.NetName == 'LCD_SI'")
+  (constraint track_width (min 0.25mm))
+)
+
+(rule "makit_min_width_MIC_SD"
+  (condition "A.NetName == 'MIC_SD'")
+  (constraint track_width (min 0.25mm))
+)
+
+(rule "makit_min_width_NRST"
+  (condition "A.NetName == 'NRST'")
+  (constraint track_width (min 0.25mm))
+)
+
+(rule "makit_min_width_OUTN"
+  (condition "A.NetName == 'OUTN'")
+  (constraint track_width (min 0.25mm))
+)
+
+(rule "makit_min_width_OUTP"
+  (condition "A.NetName == 'OUTP'")
+  (constraint track_width (min 0.25mm))
+)
+
+(rule "makit_min_width_RDY"
+  (condition "A.NetName == 'RDY'")
+  (constraint track_width (min 0.25mm))
+)
+
+(rule "makit_min_width_SCL"
+  (condition "A.NetName == 'SCL'")
+  (constraint track_width (min 0.25mm))
+)
+
+(rule "makit_min_width_SDA"
+  (condition "A.NetName == 'SDA'")
+  (constraint track_width (min 0.25mm))
+)
+
+(rule "makit_min_width_SPK_N"
+  (condition "A.NetName == 'SPK_N'")
+  (constraint track_width (min 0.25mm))
+)
+
+(rule "makit_min_width_SPK_P"
+  (condition "A.NetName == 'SPK_P'")
+  (constraint track_width (min 0.25mm))
+)
+
+(rule "makit_min_width_V3V3_LCD"
+  (condition "A.NetName == 'V3V3_LCD'")
+  (constraint track_width (min 0.25mm))
+)
+
+(rule "makit_min_width_V3V3_PI"
+  (condition "A.NetName == 'V3V3_PI'")
+  (constraint track_width (min 0.25mm))
+)
+
+(rule "makit_min_width_V5_LCD"
+  (condition "A.NetName == 'V5_LCD'")
+  (constraint track_width (min 0.25mm))
+)
+
+(rule "makit_min_width_V5_PI_IN"
+  (condition "A.NetName == 'V5_PI_IN'")
+  (constraint track_width (min 0.44mm))
+)
+
+(rule "makit_min_width_WS"
+  (condition "A.NetName == 'WS'")
+  (constraint track_width (min 0.25mm))
+)
