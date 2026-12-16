@@ -1,0 +1,79 @@
+{
+  "source": "LCSC",
+  "looked_up_at": "2026-11-27T18:57:03.159Z",
+  "lcsc_code": "C614136",
+  "manufacturer": "MICROCHIP(美国微芯)",
+  "manufacturer_part_number": "ATTINY1616-SN",
+  "description": "tinyAVR 1系列微控制器",
+  "category": "单片机(MCU/MPU/SOC)",
+  "package": "SOIC-20-300mil",
+  "jlcpcb_part_class": "extended",
+  "parameters": {
+    "Number of I/O": "18",
+    "Operating Temperature": "-40°C~+105°C",
+    "Program Memory Type": "FLASH",
+    "Voltage - Supply": "1.8V~5.5V",
+    "EEPROM": "256Byte",
+    "Program Storage Size": "16KB",
+    "CPU Core": "AVR",
+    "Core Size": "8 Bit",
+    "CPU Maximum Speed": "20MHz",
+    "Oscillator Type": "Built-in"
+  },
+  "lcsc_stock": 103,
+  "price_breaks": [
+    {
+      "quantity": 1,
+      "unitPrice": 16.44,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 10,
+      "unitPrice": 13.98,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 30,
+      "unitPrice": 12.44,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 100,
+      "unitPrice": 10.78,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 1,
+      "unitPrice": 2.7111,
+      "currency": "USD"
+    },
+    {
+      "quantity": 10,
+      "unitPrice": 2.3055,
+      "currency": "USD"
+    },
+    {
+      "quantity": 30,
+      "unitPrice": 2.0515,
+      "currency": "USD"
+    },
+    {
+      "quantity": 100,
+      "unitPrice": 1.7778,
+      "currency": "USD"
+    },
+    {
+      "quantity": 500,
+      "unitPrice": 1.6607,
+      "currency": "USD"
+    },
+    {
+      "quantity": 1000,
+      "unitPrice": 1.6095,
+      "currency": "USD"
+    }
+  ],
+  "product_url": "https://item.szlcsc.com/644144.html",
+  "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/2d6a7b3dd88f0d0867b936fae046eeb8.pdf?productCode=C614136",
+  "datasheet_file": null
+}

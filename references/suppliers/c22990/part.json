@@ -1,0 +1,66 @@
+{
+  "source": "LCSC",
+  "looked_up_at": "2026-11-27T18:49:20.069Z",
+  "lcsc_code": "C22990",
+  "manufacturer": "UNI-ROYAL(厚声)",
+  "manufacturer_part_number": "0603WAF2940T5E",
+  "description": "294Ω ±1% 100mW 0603 Thick Film Resistor",
+  "category": "贴片电阻",
+  "package": "0603",
+  "jlcpcb_part_class": "extended",
+  "parameters": {
+    "Resistance": "294Ω",
+    "Power(Watts)": "100mW",
+    "Voltage Rating": "75V",
+    "Type": "Thick Film Resistor",
+    "Temperature Coefficient": "±100ppm/°C",
+    "Tolerance": "±1%",
+    "Operating Temperature": "-55°C~+155°C"
+  },
+  "lcsc_stock": 84,
+  "price_breaks": [
+    {
+      "quantity": 100,
+      "unitPrice": 0.0177,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 1000,
+      "unitPrice": 0.0136,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 5000,
+      "unitPrice": 0.0115,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 100,
+      "unitPrice": 0.003,
+      "currency": "USD"
+    },
+    {
+      "quantity": 1000,
+      "unitPrice": 0.0023,
+      "currency": "USD"
+    },
+    {
+      "quantity": 5000,
+      "unitPrice": 0.0019,
+      "currency": "USD"
+    },
+    {
+      "quantity": 10000,
+      "unitPrice": 0.0018,
+      "currency": "USD"
+    },
+    {
+      "quantity": 50000,
+      "unitPrice": 0.0016,
+      "currency": "USD"
+    }
+  ],
+  "product_url": "https://item.szlcsc.com/23717.html",
+  "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/0a975aaa49b7c97f38a963127be4a823.pdf?productCode=C22990",
+  "datasheet_file": "references/suppliers/c22990/c22990-datasheet.pdf"
+}

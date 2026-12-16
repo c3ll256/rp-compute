@@ -1,0 +1,91 @@
+{
+  "source": "LCSC",
+  "looked_up_at": "2026-11-27T15:39:30.207Z",
+  "lcsc_code": "C841386",
+  "manufacturer": "TI(德州仪器)",
+  "manufacturer_part_number": "TPS56637RPAR",
+  "description": "Buck Switching Regulator IC Adjustable 0.6V~13V 1 Output 6A VQFN-10-HR(3x3)",
+  "category": "DC-DC电源芯片",
+  "package": "VQFN-10-HR(3x3)",
+  "jlcpcb_part_class": "extended",
+  "parameters": {
+    "Operating Temperature": "-40°C~+150°C@(TJ)",
+    "Frequency - Switching": "500kHz",
+    "Function": "Step-down type",
+    "Number of Outputs": "1",
+    "Features": "Cycle-by-cycle current limiting;Hiccup current limiting;Output discharge;Operating status indication;Light load efficient mode;Overcurrent Protection",
+    "Output Type": "Adjustable",
+    "Topology": "Buck",
+    "Operating Voltage": "4.5V~28V",
+    "Switch tube (built-in/external)": "Built-in",
+    "Output Voltage": "600mV~13V",
+    "Output Current": "6A",
+    "Quiescent Current": "140uA"
+  },
+  "lcsc_stock": 1302,
+  "price_breaks": [
+    {
+      "quantity": 1,
+      "unitPrice": 17.02,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 10,
+      "unitPrice": 14.63,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 30,
+      "unitPrice": 13.14,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 100,
+      "unitPrice": 10.28,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 500,
+      "unitPrice": 9.59,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 1000,
+      "unitPrice": 9.29,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 1,
+      "unitPrice": 2.8123,
+      "currency": "USD"
+    },
+    {
+      "quantity": 10,
+      "unitPrice": 2.4174,
+      "currency": "USD"
+    },
+    {
+      "quantity": 30,
+      "unitPrice": 2.1712,
+      "currency": "USD"
+    },
+    {
+      "quantity": 100,
+      "unitPrice": 1.6986,
+      "currency": "USD"
+    },
+    {
+      "quantity": 500,
+      "unitPrice": 1.5846,
+      "currency": "USD"
+    },
+    {
+      "quantity": 1000,
+      "unitPrice": 1.5351,
+      "currency": "USD"
+    }
+  ],
+  "product_url": "https://item.szlcsc.com/899225.html",
+  "datasheet_url": "https://www.ti.com/cn/lit/ds/symlink/tps56637.pdf",
+  "datasheet_file": "references/suppliers/c841386/c841386-datasheet.pdf"
+}

@@ -1,0 +1,86 @@
+{
+  "source": "LCSC",
+  "looked_up_at": "2026-11-27T15:41:00.282Z",
+  "lcsc_code": "C167218",
+  "manufacturer": "cjiang(长江微电)",
+  "manufacturer_part_number": "FXL0630-2R2-M",
+  "description": "2.2uH ±20% 10A",
+  "category": "一体成型电感",
+  "package": "SMD,7x6.6mm",
+  "jlcpcb_part_class": "extended",
+  "parameters": {
+    "Current Rating": "9.5A",
+    "Inductance": "2.2uH",
+    "Tolerance": "±20%",
+    "Current - Saturation(Isat)": "10A",
+    "DC Resistance(DCR)": "15mΩ",
+    "Type": "Molded inductor",
+    "Application Grade": "Consumer grade"
+  },
+  "lcsc_stock": 17972,
+  "price_breaks": [
+    {
+      "quantity": 5,
+      "unitPrice": 0.6152,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 50,
+      "unitPrice": 0.4989,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 150,
+      "unitPrice": 0.4391,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 1500,
+      "unitPrice": 0.345,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 3000,
+      "unitPrice": 0.3278,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 4500,
+      "unitPrice": 0.3162,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 5,
+      "unitPrice": 0.1695,
+      "currency": "USD"
+    },
+    {
+      "quantity": 50,
+      "unitPrice": 0.1323,
+      "currency": "USD"
+    },
+    {
+      "quantity": 150,
+      "unitPrice": 0.1117,
+      "currency": "USD"
+    },
+    {
+      "quantity": 1500,
+      "unitPrice": 0.0993,
+      "currency": "USD"
+    },
+    {
+      "quantity": 3000,
+      "unitPrice": 0.0885,
+      "currency": "USD"
+    },
+    {
+      "quantity": 4500,
+      "unitPrice": 0.0827,
+      "currency": "USD"
+    }
+  ],
+  "product_url": "https://item.szlcsc.com/178601.html",
+  "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/cdeaf11c37761d852f97ebb5746bffdf.pdf?productCode=C167218",
+  "datasheet_file": null
+}

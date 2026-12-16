@@ -1,0 +1,93 @@
+{
+  "source": "LCSC",
+  "looked_up_at": "2026-12-01T21:19:17.691Z",
+  "lcsc_code": "C42400252",
+  "manufacturer": "HOAUC(华宇创)",
+  "manufacturer_part_number": "HYCW498-USBC16-735B",
+  "description": "USB-C (USB TYPE-C) Receptacle Connector 16 Position Surface Mount, Right Angle",
+  "category": "USB连接器",
+  "package": "SMD",
+  "jlcpcb_part_class": "extended",
+  "parameters": {
+    "Protocol Standard": "USB 3.1",
+    "Number of Ports": "1",
+    "Number of Contacts": "16P",
+    "Connector Type": "Type-C",
+    "Operating Temperature": "-30°C~+85°C",
+    "Length": "7.35mm",
+    "Gender": "Female",
+    "Mounting Type": "Surface Mount, Right Angle"
+  },
+  "lcsc_stock": 13440,
+  "price_breaks": [
+    {
+      "quantity": 10,
+      "unitPrice": 0.3233,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 100,
+      "unitPrice": 0.2561,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 300,
+      "unitPrice": 0.2225,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 1000,
+      "unitPrice": 0.1973,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 5000,
+      "unitPrice": 0.1771,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 10000,
+      "unitPrice": 0.167,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 10,
+      "unitPrice": 0.0534,
+      "currency": "USD"
+    },
+    {
+      "quantity": 100,
+      "unitPrice": 0.0423,
+      "currency": "USD"
+    },
+    {
+      "quantity": 300,
+      "unitPrice": 0.0368,
+      "currency": "USD"
+    },
+    {
+      "quantity": 1000,
+      "unitPrice": 0.0326,
+      "currency": "USD"
+    },
+    {
+      "quantity": 5000,
+      "unitPrice": 0.0293,
+      "currency": "USD"
+    },
+    {
+      "quantity": 10000,
+      "unitPrice": 0.0276,
+      "currency": "USD"
+    }
+  ],
+  "product_url": "https://item.szlcsc.com/44352785.html",
+  "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/4b6d0e528ebcd707a0610c378743aba6.pdf?productCode=C42400252",
+  "datasheet_file": "references/suppliers/c42400252/c42400252-datasheet.pdf",
+  "datasheet_markdown": "references/suppliers/c42400252/c42400252-datasheet.md",
+  "datasheet_sha256": "9ea2a721a5626b46287b7573e5265ca4947b5d260db96f64e33387877841c1fe",
+  "datasheet_language": "none",
+  "datasheet_pages": 1,
+  "datasheet_scanned": true,
+  "datasheet_parser": "poppler-layout@1.1"
+}

@@ -1,0 +1,96 @@
+{
+  "source": "LCSC",
+  "looked_up_at": "2026-11-24T09:46:10.115Z",
+  "lcsc_code": "C160409",
+  "manufacturer": "JST",
+  "manufacturer_part_number": "SM10B-SRSS-TB(LF)(SN)",
+  "description": "Connector Header 10 position 1mm Pitch 1A Surface Mount, Right Angle -25°C~+85°C",
+  "category": "线对板针座",
+  "package": "SMD,P=1mm,Surface Mount,Right Angle",
+  "jlcpcb_part_class": "extended",
+  "parameters": {
+    "Connector Type": "Surface Mount, Right Angle",
+    "Reference Series": "SH",
+    "Voltage Rating (Max)": "50V",
+    "Contact Material": "Copper Alloy",
+    "Number of PINs Per Row": "10",
+    "Number of Rows": "1",
+    "Pitch": "1mm",
+    "Flame Retardant Rating": "UL94V-0",
+    "Current Rating": "1A",
+    "Supplementary Features": "Auxiliary Solder Pin",
+    "Number of PINs": "10P",
+    "Operating Temperature": "-25°C~+85°C",
+    "Contact Plating": "Tin",
+    "Plastic Material": "PA",
+    "Color": "White",
+    "X-Length of Bottom Edge on Board (Spacing Line)": "12mm",
+    "Pin Structure": "1x10P"
+  },
+  "lcsc_stock": 74447,
+  "price_breaks": [
+    {
+      "quantity": 1,
+      "unitPrice": 2.65,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 10,
+      "unitPrice": 2.13,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 30,
+      "unitPrice": 1.9,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 100,
+      "unitPrice": 1.62,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 500,
+      "unitPrice": 1.5,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 1000,
+      "unitPrice": 1.42,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 1,
+      "unitPrice": 0.4353,
+      "currency": "USD"
+    },
+    {
+      "quantity": 10,
+      "unitPrice": 0.3499,
+      "currency": "USD"
+    },
+    {
+      "quantity": 30,
+      "unitPrice": 0.3121,
+      "currency": "USD"
+    },
+    {
+      "quantity": 100,
+      "unitPrice": 0.2661,
+      "currency": "USD"
+    },
+    {
+      "quantity": 500,
+      "unitPrice": 0.2464,
+      "currency": "USD"
+    },
+    {
+      "quantity": 1000,
+      "unitPrice": 0.2333,
+      "currency": "USD"
+    }
+  ],
+  "product_url": "https://item.szlcsc.com/171789.html",
+  "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/40c649e22fa9bda892cfec952005fd51.pdf?productCode=C160409",
+  "datasheet_file": "references/suppliers/c160409/c160409-datasheet.pdf"
+}

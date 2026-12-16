@@ -1,0 +1,89 @@
+{
+  "source": "LCSC",
+  "looked_up_at": "2026-11-29T20:41:07.525Z",
+  "lcsc_code": "C6290353",
+  "manufacturer": "TI(德州仪器)",
+  "manufacturer_part_number": "TPS3840PL33DBVR",
+  "description": "汽车纳安级IQ电压监控器,带MR和可编程延迟",
+  "category": "监控和复位芯片",
+  "package": "SOT-23-5",
+  "jlcpcb_part_class": "extended",
+  "parameters": {
+    "Operating Temperature": "-40°C~+125°C",
+    "Reset Timeout": "50us",
+    "output type": "Push-pull",
+    "Function": "Manual reset input",
+    "Reset Active Level": "Active Low",
+    "standby current": "350nA",
+    "Voltage - Supply": "1.5V~10V",
+    "ChipType": "Voltage monitor",
+    "Threshold Voltage": "3.3V",
+    "Number of Voltages Monitored": "1"
+  },
+  "lcsc_stock": 33,
+  "price_breaks": [
+    {
+      "quantity": 1,
+      "unitPrice": 10.09,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 10,
+      "unitPrice": 8.42,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 30,
+      "unitPrice": 7.5,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 100,
+      "unitPrice": 6.46,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 500,
+      "unitPrice": 6,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 1000,
+      "unitPrice": 5.79,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 1,
+      "unitPrice": 1.6584,
+      "currency": "USD"
+    },
+    {
+      "quantity": 10,
+      "unitPrice": 1.3839,
+      "currency": "USD"
+    },
+    {
+      "quantity": 30,
+      "unitPrice": 1.2327,
+      "currency": "USD"
+    },
+    {
+      "quantity": 100,
+      "unitPrice": 1.0618,
+      "currency": "USD"
+    },
+    {
+      "quantity": 500,
+      "unitPrice": 0.9862,
+      "currency": "USD"
+    },
+    {
+      "quantity": 1000,
+      "unitPrice": 0.9517,
+      "currency": "USD"
+    }
+  ],
+  "product_url": "https://item.szlcsc.com/7237234.html",
+  "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/03adbabb3a737f3e96665e560ff2764e.pdf?productCode=C6290353",
+  "datasheet_file": "references/suppliers/c6290353/c6290353-datasheet.pdf"
+}

@@ -1,0 +1,48 @@
+{
+  "source": "LCSC",
+  "looked_up_at": "2026-11-29T20:44:21.468Z",
+  "lcsc_code": "C370436",
+  "manufacturer": "Sunlord(顺络)",
+  "manufacturer_part_number": "SPH4018H2R2MT",
+  "description": "2.2uH ±20% 3A",
+  "category": "功率电感",
+  "package": "SMD,4x4mm",
+  "jlcpcb_part_class": "extended",
+  "parameters": {},
+  "lcsc_stock": 1962,
+  "price_breaks": [
+    {
+      "quantity": 10,
+      "unitPrice": 0.4877,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 100,
+      "unitPrice": 0.3982,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 300,
+      "unitPrice": 0.3535,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 3000,
+      "unitPrice": 0.3199,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 6000,
+      "unitPrice": 0.2931,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 9000,
+      "unitPrice": 0.2796,
+      "currency": "CNY"
+    }
+  ],
+  "product_url": "https://item.szlcsc.com/344187.html",
+  "datasheet_url": "https://atta.szlcsc.com/upload/public/pdf/source/20250613/ACB2314ED53D2527A89366A49163B0F0.pdf",
+  "datasheet_file": "references/suppliers/c370436/c370436-datasheet.pdf"
+}

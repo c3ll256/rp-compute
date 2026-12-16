@@ -1,0 +1,83 @@
+{
+  "source": "LCSC",
+  "looked_up_at": "2026-11-27T18:59:00.207Z",
+  "lcsc_code": "C1779",
+  "manufacturer": "SAMSUNG(三星)",
+  "manufacturer_part_number": "CL21A475KAQNNNE",
+  "description": "4.7uF ±10% 25V Ceramic Capacitor X5R 0805",
+  "category": "贴片电容(MLCC)",
+  "package": "0805",
+  "jlcpcb_part_class": "basic",
+  "parameters": {
+    "Capacitance": "4.7uF",
+    "Temperature Coefficient": "X5R",
+    "Tolerance": "±10%",
+    "Voltage Rating": "25V"
+  },
+  "lcsc_stock": 42468,
+  "price_breaks": [
+    {
+      "quantity": 20,
+      "unitPrice": 0.1345,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 200,
+      "unitPrice": 0.1048,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 600,
+      "unitPrice": 0.0916,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 2000,
+      "unitPrice": 0.0817,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 10000,
+      "unitPrice": 0.0778,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 20000,
+      "unitPrice": 0.0751,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 20,
+      "unitPrice": 0.0223,
+      "currency": "USD"
+    },
+    {
+      "quantity": 200,
+      "unitPrice": 0.0174,
+      "currency": "USD"
+    },
+    {
+      "quantity": 600,
+      "unitPrice": 0.0152,
+      "currency": "USD"
+    },
+    {
+      "quantity": 2000,
+      "unitPrice": 0.0136,
+      "currency": "USD"
+    },
+    {
+      "quantity": 10000,
+      "unitPrice": 0.0129,
+      "currency": "USD"
+    },
+    {
+      "quantity": 20000,
+      "unitPrice": 0.0125,
+      "currency": "USD"
+    }
+  ],
+  "product_url": "https://item.szlcsc.com/2131.html",
+  "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/02336ea48ea44ca18c72517dd3cb7b47.pdf?productCode=C1779",
+  "datasheet_file": null
+}

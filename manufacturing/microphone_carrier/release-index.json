@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "releases": [
+    {
+      "releaseId": "4a6e8a112a896f63461e6394f7bc5cd4d484be8586699fee5b120370bf61ccc2",
+      "designId": "microphone_carrier",
+      "buildId": "b61e1dd873c4bf5c938b3c1cb16695ab18426fb0b4e3b34d73f35567ee14dfdc",
+      "candidateId": "adbf84838a5361752075a9908614af3a6d3b8d0a1f2eaf0cd2971016e2d9d35a",
+      "approvedAt": "2026-11-23T21:02:20.806Z"
+    }
+  ]
+}

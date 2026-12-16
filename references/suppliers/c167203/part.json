@@ -1,0 +1,92 @@
+{
+  "source": "LCSC",
+  "looked_up_at": "2026-12-14T16:38:33.097Z",
+  "lcsc_code": "C167203",
+  "manufacturer": "cjiang(长江微电)",
+  "manufacturer_part_number": "FXL0420-1R0-M",
+  "description": "1uH ±20% 7A",
+  "category": "一体成型电感",
+  "package": "SMD,4.4x4.2mm",
+  "jlcpcb_part_class": "extended",
+  "parameters": {
+    "Current Rating": "6A",
+    "Inductance": "1uH",
+    "Tolerance": "±20%",
+    "DC Resistance(DCR)": "27mΩ",
+    "Current - Saturation(Isat)": "7A",
+    "Type": "Molded inductor",
+    "Application Grade": "Consumer grade"
+  },
+  "lcsc_stock": 118590,
+  "price_breaks": [
+    {
+      "quantity": 5,
+      "unitPrice": 0.7396,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 50,
+      "unitPrice": 0.601,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 150,
+      "unitPrice": 0.5297,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 500,
+      "unitPrice": 0.471,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 3000,
+      "unitPrice": 0.3596,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 6000,
+      "unitPrice": 0.3458,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 5,
+      "unitPrice": 0.2076,
+      "currency": "USD"
+    },
+    {
+      "quantity": 50,
+      "unitPrice": 0.1621,
+      "currency": "USD"
+    },
+    {
+      "quantity": 150,
+      "unitPrice": 0.1368,
+      "currency": "USD"
+    },
+    {
+      "quantity": 500,
+      "unitPrice": 0.1216,
+      "currency": "USD"
+    },
+    {
+      "quantity": 3000,
+      "unitPrice": 0.1084,
+      "currency": "USD"
+    },
+    {
+      "quantity": 6000,
+      "unitPrice": 0.1013,
+      "currency": "USD"
+    }
+  ],
+  "product_url": "https://item.szlcsc.com/178586.html",
+  "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/cdeaf11c37761d852f97ebb5746bffdf.pdf?productCode=C167203",
+  "datasheet_file": "references/suppliers/c167203/c167203-datasheet.pdf",
+  "datasheet_markdown": "references/suppliers/c167203/c167203-datasheet.md",
+  "datasheet_sha256": "08581db7f8aec514acbd7cfbbe06b5677638edb607a749c2bb9527b590f6b7dd",
+  "datasheet_language": "mixed",
+  "datasheet_pages": 110,
+  "datasheet_scanned": false,
+  "datasheet_parser": "poppler-layout@1.1"
+}

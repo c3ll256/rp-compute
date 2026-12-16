@@ -1,0 +1,92 @@
+{
+  "source": "LCSC",
+  "looked_up_at": "2026-12-14T16:36:54.374Z",
+  "lcsc_code": "C485916",
+  "manufacturer": "TI(德州仪器)",
+  "manufacturer_part_number": "TPS2121RUXR",
+  "description": "2.8-V至22-V优先级电源多路复用器,具备无缝切换功能",
+  "category": "理想二极管/ORing控制器",
+  "package": "VQFN-HR-12(2x2.5)",
+  "jlcpcb_part_class": "extended",
+  "parameters": {
+    "Quiescent Current": "200uA",
+    "Operating temperature": "-40°C~+125°C",
+    "FET Type": "Integrated FET",
+    "RDS(on)": "56mΩ",
+    "Input Voltage (Vin)": "2.8V~22V",
+    "Function": "Reverse current blocking;Overvoltage lockout;Under-voltage lockout;Over temperature protection;Short-Circuit Protection",
+    "Number of Channels": "2"
+  },
+  "lcsc_stock": 39688,
+  "price_breaks": [
+    {
+      "quantity": 1,
+      "unitPrice": 5.2,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 10,
+      "unitPrice": 4.51,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 30,
+      "unitPrice": 3.85,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 100,
+      "unitPrice": 3.36,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 500,
+      "unitPrice": 3.16,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 1000,
+      "unitPrice": 3.06,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 1,
+      "unitPrice": 0.8608,
+      "currency": "USD"
+    },
+    {
+      "quantity": 10,
+      "unitPrice": 0.7465,
+      "currency": "USD"
+    },
+    {
+      "quantity": 30,
+      "unitPrice": 0.6373,
+      "currency": "USD"
+    },
+    {
+      "quantity": 100,
+      "unitPrice": 0.5562,
+      "currency": "USD"
+    },
+    {
+      "quantity": 500,
+      "unitPrice": 0.5231,
+      "currency": "USD"
+    },
+    {
+      "quantity": 1000,
+      "unitPrice": 0.5065,
+      "currency": "USD"
+    }
+  ],
+  "product_url": "https://item.szlcsc.com/494503.html",
+  "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/6b301e0b310a4591adcc6f0e831b8655.pdf?productCode=C485916",
+  "datasheet_file": "references/suppliers/c485916/c485916-datasheet.pdf",
+  "datasheet_markdown": "references/suppliers/c485916/c485916-datasheet.md",
+  "datasheet_sha256": "7834a5c64f1d73c9ea1df1362b78508dcd8267ac85cf3a0b1cfa29834466873f",
+  "datasheet_language": "en",
+  "datasheet_pages": 44,
+  "datasheet_scanned": false,
+  "datasheet_parser": "poppler-layout@1.1"
+}

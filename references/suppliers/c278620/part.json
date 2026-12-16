@@ -1,0 +1,70 @@
+{
+  "source": "LCSC",
+  "looked_up_at": "2026-11-27T19:00:08.535Z",
+  "lcsc_code": "C278620",
+  "manufacturer": "PANASONIC(松下)",
+  "manufacturer_part_number": "ERJ3EKF3321V",
+  "description": "厚膜电阻 3.32kΩ ±1% 100mW",
+  "category": "贴片电阻",
+  "package": "0603",
+  "jlcpcb_part_class": "extended",
+  "parameters": {
+    "Resistance": "3.32kΩ",
+    "Power(Watts)": "100mW",
+    "Type": "Thick Film Resistor",
+    "Temperature Coefficient": "±100ppm/°C",
+    "Tolerance": "±1%",
+    "Operating Temperature": "-55°C~+155°C"
+  },
+  "lcsc_stock": 89,
+  "price_breaks": [
+    {
+      "quantity": 100,
+      "unitPrice": 0.0353,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 1000,
+      "unitPrice": 0.0283,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 5000,
+      "unitPrice": 0.0233,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 100,
+      "unitPrice": 0.0059,
+      "currency": "USD"
+    },
+    {
+      "quantity": 1000,
+      "unitPrice": 0.0047,
+      "currency": "USD"
+    },
+    {
+      "quantity": 5000,
+      "unitPrice": 0.0039,
+      "currency": "USD"
+    },
+    {
+      "quantity": 10000,
+      "unitPrice": 0.0035,
+      "currency": "USD"
+    },
+    {
+      "quantity": 50000,
+      "unitPrice": 0.0032,
+      "currency": "USD"
+    },
+    {
+      "quantity": 100000,
+      "unitPrice": 0.003,
+      "currency": "USD"
+    }
+  ],
+  "product_url": "https://item.szlcsc.com/265787.html",
+  "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/88e23eaf37b325cc731b5b29c6fcf9a5.pdf?productCode=C278620",
+  "datasheet_file": null
+}

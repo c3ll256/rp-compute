@@ -1,0 +1,96 @@
+{
+  "source": "LCSC",
+  "looked_up_at": "2026-12-14T16:37:20.222Z",
+  "lcsc_code": "C35479683",
+  "manufacturer": "TI(德州仪器)",
+  "manufacturer_part_number": "TPS61033QDRLRQ1",
+  "description": "5.5-V 5.5-A 2.4-MHz 完全集成同步升压转换器,带输出放电功能",
+  "category": "DC-DC电源芯片",
+  "package": "SOT-563",
+  "jlcpcb_part_class": "extended",
+  "parameters": {
+    "Operating Temperature": "-40°C~+125°C",
+    "Frequency - Switching": "2MHz~2.8MHz",
+    "Function": "Boost",
+    "Number of Outputs": "1",
+    "Features": "Output discharge;Operating status indication;Light load efficient mode;EMI optimization (spread spectrum);Overcurrent Protection",
+    "Output Type": "Adjustable and Fixed",
+    "Topology": "Boost",
+    "Operating Voltage": "1.8V~5.5V",
+    "Switch tube (built-in/external)": "Built-in",
+    "Output Voltage": "2.2V~5.5V",
+    "Quiescent Current": "20uA"
+  },
+  "lcsc_stock": 3526,
+  "price_breaks": [
+    {
+      "quantity": 1,
+      "unitPrice": 11.19,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 10,
+      "unitPrice": 9.85,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 30,
+      "unitPrice": 8.91,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 100,
+      "unitPrice": 8.05,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 500,
+      "unitPrice": 7.65,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 1000,
+      "unitPrice": 7.49,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 1,
+      "unitPrice": 1.8501,
+      "currency": "USD"
+    },
+    {
+      "quantity": 10,
+      "unitPrice": 1.6285,
+      "currency": "USD"
+    },
+    {
+      "quantity": 30,
+      "unitPrice": 1.4731,
+      "currency": "USD"
+    },
+    {
+      "quantity": 100,
+      "unitPrice": 1.3309,
+      "currency": "USD"
+    },
+    {
+      "quantity": 500,
+      "unitPrice": 1.2648,
+      "currency": "USD"
+    },
+    {
+      "quantity": 1000,
+      "unitPrice": 1.2384,
+      "currency": "USD"
+    }
+  ],
+  "product_url": "https://item.szlcsc.com/37204217.html",
+  "datasheet_url": "https://www.ti.com/lit/ds/symlink/tps61033-q1.pdf",
+  "datasheet_file": "references/suppliers/c35479683/c35479683-datasheet.pdf",
+  "datasheet_markdown": "references/suppliers/c35479683/c35479683-datasheet.md",
+  "datasheet_sha256": "5b80c67cf80dd6ef999cea645380cd309a21350f7ea3d7035c25ecedf9e9d528",
+  "datasheet_language": "en",
+  "datasheet_pages": 30,
+  "datasheet_scanned": false,
+  "datasheet_parser": "poppler-layout@1.1"
+}

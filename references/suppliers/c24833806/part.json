@@ -1,0 +1,81 @@
+{
+  "source": "LCSC",
+  "looked_up_at": "2026-11-29T19:38:06.740Z",
+  "lcsc_code": "C24833806",
+  "manufacturer": "Hynetek(慧能泰)",
+  "manufacturer_part_number": "HUSB238A-BB001-QN16R",
+  "description": "USB Type-C 和 Power Delivery (PD) Sink 控制器",
+  "category": "快充协议芯片",
+  "package": "QFN-16L-EP(3x3)",
+  "jlcpcb_part_class": "extended",
+  "parameters": {
+    "Type": "Power Receiver Controller",
+    "Features": "Overvoltage Protection;Undervoltage Protection;Thermal Protection;Under-voltage lockout;With enable",
+    "Number of Lines": "1C",
+    "Protocol": "PD 3.1;QC 2.0;BC 1.2",
+    "Operating Temperature": "-40°C~+125°C",
+    "Voltage - Supply": "3.15V~29.4V",
+    "Output Voltage": "5V;9V;12V;15V;20V;28V;48V"
+  },
+  "lcsc_stock": 767,
+  "price_breaks": [
+    {
+      "quantity": 1,
+      "unitPrice": 3.93,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 10,
+      "unitPrice": 3.19,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 30,
+      "unitPrice": 2.82,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 100,
+      "unitPrice": 2.46,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 500,
+      "unitPrice": 2.24,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 1,
+      "unitPrice": 0.6468,
+      "currency": "USD"
+    },
+    {
+      "quantity": 10,
+      "unitPrice": 0.525,
+      "currency": "USD"
+    },
+    {
+      "quantity": 30,
+      "unitPrice": 0.4641,
+      "currency": "USD"
+    },
+    {
+      "quantity": 100,
+      "unitPrice": 0.4049,
+      "currency": "USD"
+    },
+    {
+      "quantity": 500,
+      "unitPrice": 0.3687,
+      "currency": "USD"
+    },
+    {
+      "quantity": 1000,
+      "unitPrice": 0.3506,
+      "currency": "USD"
+    }
+  ],
+  "product_url": "https://item.szlcsc.com/26562539.html",
+  "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/4ea6514a52a5c41dd654270022eda65d.pdf?productCode=C24833806",
+  "datasheet_file": "references/suppliers/c24833806/c24833806-datasheet.pdf"
+}

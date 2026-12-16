@@ -1,0 +1,83 @@
+{
+  "source": "LCSC",
+  "looked_up_at": "2026-11-27T18:58:47.844Z",
+  "lcsc_code": "C1653",
+  "manufacturer": "SAMSUNG(三星)",
+  "manufacturer_part_number": "CL10C220JB8NNNC",
+  "description": "22pF ±5% 50V Ceramic Capacitor C0G 0603",
+  "category": "贴片电容(MLCC)",
+  "package": "0603",
+  "jlcpcb_part_class": "basic",
+  "parameters": {
+    "Capacitance": "22pF",
+    "Temperature Coefficient": "C0G",
+    "Tolerance": "±5%",
+    "Voltage Rating": "50V"
+  },
+  "lcsc_stock": 11252,
+  "price_breaks": [
+    {
+      "quantity": 100,
+      "unitPrice": 0.054,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 1000,
+      "unitPrice": 0.0415,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 3000,
+      "unitPrice": 0.0359,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 8000,
+      "unitPrice": 0.0317,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 48000,
+      "unitPrice": 0.03,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 96000,
+      "unitPrice": 0.0289,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 100,
+      "unitPrice": 0.009,
+      "currency": "USD"
+    },
+    {
+      "quantity": 1000,
+      "unitPrice": 0.0069,
+      "currency": "USD"
+    },
+    {
+      "quantity": 3000,
+      "unitPrice": 0.006,
+      "currency": "USD"
+    },
+    {
+      "quantity": 8000,
+      "unitPrice": 0.0053,
+      "currency": "USD"
+    },
+    {
+      "quantity": 48000,
+      "unitPrice": 0.005,
+      "currency": "USD"
+    },
+    {
+      "quantity": 96000,
+      "unitPrice": 0.0048,
+      "currency": "USD"
+    }
+  ],
+  "product_url": "https://item.szlcsc.com/2005.html",
+  "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/02336ea48ea44ca18c72517dd3cb7b47.pdf?productCode=C1653",
+  "datasheet_file": null
+}

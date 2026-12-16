@@ -1,0 +1,53 @@
+{
+  "source": "LCSC",
+  "looked_up_at": "2026-11-29T19:35:50.854Z",
+  "lcsc_code": "C53283867",
+  "manufacturer": "TI(德州仪器)",
+  "manufacturer_part_number": "BQ25630YBGR",
+  "description": "BQ25630YBGR",
+  "category": "电池管理",
+  "package": "DSBGA-30(2.3x2.4)",
+  "jlcpcb_part_class": "extended",
+  "parameters": {},
+  "lcsc_stock": 50,
+  "price_breaks": [
+    {
+      "quantity": 1,
+      "unitPrice": 33.67,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 10,
+      "unitPrice": 30.22,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 30,
+      "unitPrice": 28.01,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 1,
+      "unitPrice": 5.5634,
+      "currency": "USD"
+    },
+    {
+      "quantity": 10,
+      "unitPrice": 4.9934,
+      "currency": "USD"
+    },
+    {
+      "quantity": 30,
+      "unitPrice": 4.6282,
+      "currency": "USD"
+    },
+    {
+      "quantity": 100,
+      "unitPrice": 4.2763,
+      "currency": "USD"
+    }
+  ],
+  "product_url": "https://item.szlcsc.com/56356094.html",
+  "datasheet_url": null,
+  "datasheet_file": null
+}

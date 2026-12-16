@@ -1,0 +1,87 @@
+{
+  "source": "LCSC",
+  "looked_up_at": "2026-11-27T18:56:59.951Z",
+  "lcsc_code": "C962990",
+  "manufacturer": "TI(德州仪器)",
+  "manufacturer_part_number": "TPS22990DMLR",
+  "description": "5.5V、10A、导通电阻为3.9mΩ的负载开关",
+  "category": "功率电子开关",
+  "package": "WSON-10-EP(2x3)",
+  "jlcpcb_part_class": "extended",
+  "parameters": {
+    "Operating Temperature": "-40°C~+105°C",
+    "Features": "Soft-start;Output discharge function",
+    "number of channels": "1",
+    "Maximum Continuous Current": "10A",
+    "Control Input Logic": "Active High",
+    "RDS(on)": "3.9mΩ",
+    "Operating Voltage": "600mV~5.5V",
+    "Type": "Load Switch"
+  },
+  "lcsc_stock": 1420,
+  "price_breaks": [
+    {
+      "quantity": 1,
+      "unitPrice": 8.3,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 10,
+      "unitPrice": 7.28,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 30,
+      "unitPrice": 6.78,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 100,
+      "unitPrice": 6.28,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 500,
+      "unitPrice": 5.55,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 1000,
+      "unitPrice": 5.4,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 1,
+      "unitPrice": 1.3694,
+      "currency": "USD"
+    },
+    {
+      "quantity": 10,
+      "unitPrice": 1.2012,
+      "currency": "USD"
+    },
+    {
+      "quantity": 30,
+      "unitPrice": 1.1187,
+      "currency": "USD"
+    },
+    {
+      "quantity": 100,
+      "unitPrice": 1.0362,
+      "currency": "USD"
+    },
+    {
+      "quantity": 500,
+      "unitPrice": 0.9157,
+      "currency": "USD"
+    },
+    {
+      "quantity": 1000,
+      "unitPrice": 0.891,
+      "currency": "USD"
+    }
+  ],
+  "product_url": "https://item.szlcsc.com/1046089.html",
+  "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/e61f6a3aa892222fb6fe21352cf98eca.pdf?productCode=C962990",
+  "datasheet_file": null
+}

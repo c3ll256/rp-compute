@@ -1,0 +1,38 @@
+{
+  "source": "LCSC",
+  "looked_up_at": "2026-11-27T18:49:29.531Z",
+  "lcsc_code": "C1332247",
+  "manufacturer": "Wurth(伍尔特)",
+  "manufacturer_part_number": "74437349010",
+  "description": "1uH ±20% 19.5A",
+  "category": "功率电感",
+  "package": "SMD,7.3x6.6mm",
+  "jlcpcb_part_class": "unknown",
+  "parameters": {},
+  "lcsc_stock": 371,
+  "price_breaks": [
+    {
+      "quantity": 1,
+      "unitPrice": 9.74,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 10,
+      "unitPrice": 8.87,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 30,
+      "unitPrice": 8.32,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 100,
+      "unitPrice": 7.76,
+      "currency": "CNY"
+    }
+  ],
+  "product_url": "https://item.szlcsc.com/1422526.html",
+  "datasheet_url": "https://atta.szlcsc.comhttps//www.we-online.com/components/products/datasheet/74437349010.pdf",
+  "datasheet_file": "references/suppliers/c1332247/c1332247-datasheet.pdf"
+}

@@ -1,0 +1,93 @@
+{
+  "source": "LCSC",
+  "looked_up_at": "2026-12-01T21:18:03.364Z",
+  "lcsc_code": "C393939",
+  "manufacturer": "SHOU HAN(首韩)",
+  "manufacturer_part_number": "TYPE-C16PIN",
+  "description": "USB-C (USB TYPE-C) Receptacle Connector 16 Position Surface Mount, Right Angle",
+  "category": "USB连接器",
+  "package": "SMD",
+  "jlcpcb_part_class": "extended",
+  "parameters": {
+    "Number of Ports": "1",
+    "Number of Contacts": "16P",
+    "Connector Type": "Type-C",
+    "Voltage Rating": "5V",
+    "Operating Temperature": "-25°C~+85°C",
+    "Length": "7.35mm",
+    "Mounting Type": "Surface Mount, Right Angle",
+    "Gender": "Female"
+  },
+  "lcsc_stock": 300190,
+  "price_breaks": [
+    {
+      "quantity": 10,
+      "unitPrice": 0.4218,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 100,
+      "unitPrice": 0.3378,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 300,
+      "unitPrice": 0.2946,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 1000,
+      "unitPrice": 0.2509,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 5000,
+      "unitPrice": 0.2385,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 10000,
+      "unitPrice": 0.23,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 10,
+      "unitPrice": 0.0627,
+      "currency": "USD"
+    },
+    {
+      "quantity": 100,
+      "unitPrice": 0.0491,
+      "currency": "USD"
+    },
+    {
+      "quantity": 300,
+      "unitPrice": 0.0431,
+      "currency": "USD"
+    },
+    {
+      "quantity": 1000,
+      "unitPrice": 0.04,
+      "currency": "USD"
+    },
+    {
+      "quantity": 5000,
+      "unitPrice": 0.0382,
+      "currency": "USD"
+    },
+    {
+      "quantity": 10000,
+      "unitPrice": 0.037,
+      "currency": "USD"
+    }
+  ],
+  "product_url": "https://item.szlcsc.com/372551.html",
+  "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/f886749313cb521b2d277b2ec9b06308.pdf?productCode=C393939",
+  "datasheet_file": "references/suppliers/c393939/c393939-datasheet.pdf",
+  "datasheet_markdown": "references/suppliers/c393939/c393939-datasheet.md",
+  "datasheet_sha256": "5cc6b14f300e1a2df12239804e46340a3a9c07169bcfd225ee0c977ff33fac14",
+  "datasheet_language": "mixed",
+  "datasheet_pages": 6,
+  "datasheet_scanned": false,
+  "datasheet_parser": "poppler-layout@1.1"
+}

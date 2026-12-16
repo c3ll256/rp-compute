@@ -1,0 +1,75 @@
+{
+  "source": "LCSC",
+  "looked_up_at": "2026-11-25T10:17:39.750Z",
+  "lcsc_code": "C293534",
+  "manufacturer": "MOLEX",
+  "manufacturer_part_number": "430310007",
+  "description": "Connector Terminal Micro-Fit(MX 3.0) Tin 20~24 AWG Crimp",
+  "category": "胶壳端子",
+  "package": "-",
+  "jlcpcb_part_class": "unknown",
+  "parameters": {
+    "Gender": "Male",
+    "Wire Gauge - AWG": "20~24",
+    "Contact Plating": "Tin",
+    "Contact Material": "Phosphor Bronze",
+    "Reference Series": "Micro-Fit(MX 3.0)",
+    "Insulation OD": "1.85mm"
+  },
+  "lcsc_stock": 191,
+  "price_breaks": [
+    {
+      "quantity": 100,
+      "unitPrice": 0.7179,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 1000,
+      "unitPrice": 0.5789,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 4000,
+      "unitPrice": 0.5094,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 10000,
+      "unitPrice": 0.4573,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 100,
+      "unitPrice": 0.118,
+      "currency": "USD"
+    },
+    {
+      "quantity": 1000,
+      "unitPrice": 0.0951,
+      "currency": "USD"
+    },
+    {
+      "quantity": 4000,
+      "unitPrice": 0.0837,
+      "currency": "USD"
+    },
+    {
+      "quantity": 10000,
+      "unitPrice": 0.0752,
+      "currency": "USD"
+    },
+    {
+      "quantity": 50000,
+      "unitPrice": 0.0683,
+      "currency": "USD"
+    },
+    {
+      "quantity": 100000,
+      "unitPrice": 0.0649,
+      "currency": "USD"
+    }
+  ],
+  "product_url": "https://item.szlcsc.com/278450.html",
+  "datasheet_url": "https://www.molex.com/content/dam/molex/molex-dot-com/products/automated/en-us/salesdrawingpdf/430/43031/430310007_sd.pdf?inline\\",
+  "datasheet_file": "references/suppliers/c293534/c293534-datasheet.pdf"
+}

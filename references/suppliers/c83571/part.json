@@ -1,0 +1,90 @@
+{
+  "source": "LCSC",
+  "looked_up_at": "2026-11-29T20:05:03.951Z",
+  "lcsc_code": "C83571",
+  "manufacturer": "DIODES(美台)",
+  "manufacturer_part_number": "2N7002DW-7-F",
+  "description": "N-Channel Array 60V 0.23A 0.4W Surface Mount SOT-363",
+  "category": "场效应管(MOSFET)",
+  "package": "SOT-363",
+  "jlcpcb_part_class": "extended",
+  "parameters": {
+    "Drain to Source Voltage": "60V",
+    "Current - Continuous Drain(Id)": "230mA",
+    "Reverse Transfer Capacitance (Crss)": "2pF",
+    "RDS(on)": "7.5Ω@5V",
+    "Pd - Power Dissipation": "400mW",
+    "Ciss-Input Capacitance": "22pF",
+    "Type": "N-Channel",
+    "Number": "2 N-Channel",
+    "Operating Temperature": "-55°C~+150°C",
+    "Gate Threshold Voltage (Vgs(th))": "2V",
+    "Output Capacitance(Coss)": "11pF"
+  },
+  "lcsc_stock": 17386,
+  "price_breaks": [
+    {
+      "quantity": 5,
+      "unitPrice": 0.6291,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 50,
+      "unitPrice": 0.5075,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 150,
+      "unitPrice": 0.4466,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 500,
+      "unitPrice": 0.401,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 3000,
+      "unitPrice": 0.3645,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 6000,
+      "unitPrice": 0.3463,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 5,
+      "unitPrice": 0.1041,
+      "currency": "USD"
+    },
+    {
+      "quantity": 50,
+      "unitPrice": 0.084,
+      "currency": "USD"
+    },
+    {
+      "quantity": 150,
+      "unitPrice": 0.0739,
+      "currency": "USD"
+    },
+    {
+      "quantity": 500,
+      "unitPrice": 0.0664,
+      "currency": "USD"
+    },
+    {
+      "quantity": 3000,
+      "unitPrice": 0.0603,
+      "currency": "USD"
+    },
+    {
+      "quantity": 6000,
+      "unitPrice": 0.0573,
+      "currency": "USD"
+    }
+  ],
+  "product_url": "https://item.szlcsc.com/84736.html",
+  "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/9c1c3e0c83e8857e0cefaaf043d6d4ec.pdf?productCode=C83571",
+  "datasheet_file": "references/suppliers/c83571/c83571-datasheet.pdf"
+}

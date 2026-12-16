@@ -23,10 +23,24 @@
       "share": false
     },
     {
+      "file": "LS027B7DH01-sharp-2010.md",
+      "sha256": "abbc2a9a55db9df6803d633c4a6f672dac16fef02f5dc04483d22ade4cb05b6b",
+      "bytes": 58649,
+      "addedAt": "2026-11-30T11:38:33.453Z",
+      "share": false
+    },
+    {
       "file": "LS027B7DH01-sharp-2010.pdf",
       "sha256": "997ecbcb7f020fbe077632dc90f6bf82d9e0e49ccf2211484093dec348965d98",
       "bytes": 790088,
       "addedAt": "2026-09-20T08:36:09.159Z",
+      "share": false
+    },
+    {
+      "file": "LS027B7DH01A-sharp-2012.md",
+      "sha256": "62aad055a7a07ae5f2bdfc9327be28c8e034961aa31ccab2f4e9666a29b321af",
+      "bytes": 54062,
+      "addedAt": "2026-12-12T17:12:21.764Z",
       "share": false
     },
     {
@@ -69,6 +83,13 @@
       "sha256": "acffce31269dd180c9010560f3a8b5499bd491469d2be85334c43cc40c17b5f6",
       "bytes": 94459,
       "addedAt": "2026-09-20T16:58:57.647Z",
+      "share": false
+    },
+    {
+      "file": "azoteq-tps43-v1.06.md",
+      "sha256": "ffccd7617bb9df8716047827f95a1c4a344352b5574dac04929ba3a6c811e3a0",
+      "bytes": 22101,
+      "addedAt": "2026-11-30T17:52:28.278Z",
       "share": false
     },
     {
@@ -223,6 +244,20 @@
       "sha256": "f95fb670e0ad13adddf1a4595d932fbfb00dc5e09fe6e1008406d500ae16a5af",
       "bytes": 33079,
       "addedAt": "2026-10-02T04:14:37.405Z",
+      "share": false
+    },
+    {
+      "file": "grove-320110032.md",
+      "sha256": "d3c201273a57e6cce7b7d0732f65d3247b819033ed42cd345d32b4ce4592a188",
+      "bytes": 816,
+      "addedAt": "2026-12-14T15:59:45.933Z",
+      "share": false
+    },
+    {
+      "file": "grove-320110032.pdf",
+      "sha256": "910586c9d386804e0a33d9978fc13f1c342e8f3194139810d24582474ae816f3",
+      "bytes": 172114,
+      "addedAt": "2026-12-14T15:59:45.939Z",
       "share": false
     },
     {
@@ -401,6 +436,34 @@
       "share": false
     },
     {
+      "file": "opi-zero3w-24.webp",
+      "sha256": "d342f7a1a858f6ead167bf3c258e641379b74e52a339f84496785ad15c33990f",
+      "bytes": 66344,
+      "addedAt": "2026-11-24T08:01:24.538Z",
+      "share": false
+    },
+    {
+      "file": "opi-zero3w-27.webp",
+      "sha256": "1c038ba7f9dfc6cb30e27aea13374d72fdf7563d6b58238c05309c2575708b9e",
+      "bytes": 75654,
+      "addedAt": "2026-11-24T08:01:24.538Z",
+      "share": false
+    },
+    {
+      "file": "opi-zero3w-28.webp",
+      "sha256": "264681b4098cda4bf80260280aebb9452222bd7708e7387107842bcd7301aff0",
+      "bytes": 89346,
+      "addedAt": "2026-11-24T08:01:24.539Z",
+      "share": false
+    },
+    {
+      "file": "opi-zero3w-29.webp",
+      "sha256": "a11783a5adc10bb0453e78cf244fdf85b926f2547dd1098794ec48b5bd72ef3f",
+      "bytes": 84518,
+      "addedAt": "2026-11-24T08:01:24.539Z",
+      "share": false
+    },
+    {
       "file": "orangepi-zero3w-pinout.webp",
       "sha256": "d342f7a1a858f6ead167bf3c258e641379b74e52a339f84496785ad15c33990f",
       "bytes": 66344,
@@ -489,6 +552,34 @@
       "sha256": "a5c88057563016631ebca26666fd672614fc9aaa1c59128a541612c7798e9809",
       "bytes": 22819,
       "addedAt": "2026-09-26T10:11:18.494Z",
+      "share": false
+    },
+    {
+      "file": "rp-008358-ds.md",
+      "sha256": "68f501bc0e061e90b2bd1425dafb07c8f42d441dde20dcd52943f9cba8c8339e",
+      "bytes": 593,
+      "addedAt": "2026-12-15T05:47:41.245Z",
+      "share": false
+    },
+    {
+      "file": "rp-008358-ds.pdf",
+      "sha256": "58a9cb559ec2747af2581b0e0a95890fabc3d2c627c8192b7b485f612345692d",
+      "bytes": 163618,
+      "addedAt": "2026-12-15T05:47:41.245Z",
+      "share": false
+    },
+    {
+      "file": "rp-008360-ds.md",
+      "sha256": "1ec516b6b6be328e4a7aa8b081fb282e1290a34f547e1e8b212ed1adf17906c5",
+      "bytes": 35972,
+      "addedAt": "2026-12-15T05:47:41.246Z",
+      "share": false
+    },
+    {
+      "file": "rp-008360-ds.pdf",
+      "sha256": "ea9b808fce2cb6cada3f2364bf020afce86cb58f592b029c76e68e44c5806395",
+      "bytes": 308723,
+      "addedAt": "2026-12-15T05:47:41.246Z",
       "share": false
     },
     {
@@ -590,6 +681,13 @@
       "share": false
     },
     {
+      "file": "tps2121.md",
+      "sha256": "348d1e3b4e9192db2b1599f60e6824b285c6231e1435418e0d9c17b1aecbdbaf",
+      "bytes": 131365,
+      "addedAt": "2026-12-15T05:47:41.264Z",
+      "share": false
+    },
+    {
       "file": "tps2121.pdf",
       "sha256": "b2f5950f596dc2c4ca33e4ebac27fd35e4dcc68ea63e173466123e1118e91a06",
       "bytes": 3341505,
@@ -601,6 +699,13 @@
       "sha256": "88e453700cea2b263cdb5b44fce1e883e0f6d3b975457f879ac1423eeea42071",
       "bytes": 2091666,
       "addedAt": "2026-09-23T17:21:17.223Z",
+      "share": false
+    },
+    {
+      "file": "tps25751-ti.pdf",
+      "sha256": "1cbfd53db9072862d279a71d7678f822aa8d601ea3f201af658996d8b80fb3ef",
+      "bytes": 4255585,
+      "addedAt": "2026-11-25T10:03:29.838Z",
       "share": false
     },
     {
@@ -898,6 +1003,83 @@
       "share": false
     },
     {
+      "file": "uploads/20261124T084805993Z-1-mark-1.png",
+      "sha256": "b60f9120901fae1378424bc51ef8384fc0480fb279f5df58fb6e140d091c059c",
+      "bytes": 187491,
+      "addedAt": "2026-11-24T08:50:32.535Z",
+      "share": false
+    },
+    {
+      "file": "uploads/20261124T092141962Z-1-cleanshot-2026-11-24-at-17-20-22-2x.png",
+      "sha256": "fe6eceb02e7e1ac6ee7cdfc469ccb1b2991fcf16229d0cdceb65dbe84467b1fd",
+      "bytes": 853592,
+      "addedAt": "2026-11-24T09:21:55.763Z",
+      "share": false
+    },
+    {
+      "file": "uploads/20261125T110111897Z-1-mark-1.png",
+      "sha256": "2192843f7c9fbc63e3de5ee94d6a47e9a48d5e61de8f3ba54e72ec5e87cac974",
+      "bytes": 130329,
+      "addedAt": "2026-11-25T11:01:20.733Z",
+      "share": false
+    },
+    {
+      "file": "uploads/20261125T110426362Z-1-mark-1.png",
+      "sha256": "4edf2304e1c1e12985cff99f10f5d972353d8a98e8b0720bac51ccd634a52277",
+      "bytes": 196548,
+      "addedAt": "2026-11-25T11:04:30.846Z",
+      "share": false
+    },
+    {
+      "file": "uploads/20261201T090518063Z-1-mark-1.png",
+      "sha256": "f3adbd9d261653de13eb07138803ba38c8e286aa0fb109ed029eae9891c9ca50",
+      "bytes": 543828,
+      "addedAt": "2026-12-01T09:08:24.624Z",
+      "share": false
+    },
+    {
+      "file": "uploads/20261201T090518063Z-2-mark-2.png",
+      "sha256": "31eeb65b3b758ffa3b8c69116f99b754aaed152a428b22579abe3cdd7f3e62bb",
+      "bytes": 290372,
+      "addedAt": "2026-12-01T09:08:24.625Z",
+      "share": false
+    },
+    {
+      "file": "uploads/20261202T185802001Z-1-mark-1.png",
+      "sha256": "71dffca70ad06ac0b6e9bd7f4dab0e6772f60e9736e6d2de11f40b3eb351ed4f",
+      "bytes": 614505,
+      "addedAt": "2026-12-02T18:58:02.237Z",
+      "share": false
+    },
+    {
+      "file": "uploads/20261211T074305949Z-1-mark-1.png",
+      "sha256": "682aeb72516d8e6fc0e4567e4ed9f707f5253644bb6bd84209236ca710f60647",
+      "bytes": 676480,
+      "addedAt": "2026-12-11T09:09:02.663Z",
+      "share": false
+    },
+    {
+      "file": "uploads/20261216T054427580Z-1-cleanshot-2026-12-16-at-13-37-29-2x.png",
+      "sha256": "56f215725a1d732f692f5c8f2865144deb2810febefa162e36fffe10d6031693",
+      "bytes": 222110,
+      "addedAt": "2026-12-16T06:04:21.443Z",
+      "share": false
+    },
+    {
+      "file": "uploads/20261216T054427580Z-2-cleanshot-2026-12-16-at-13-37-39-2x.png",
+      "sha256": "8fbbb07ae433ac7f70bd0a7b9ca389aab383131ef3c4b834eec04b77a533acf9",
+      "bytes": 54635,
+      "addedAt": "2026-12-16T06:04:21.444Z",
+      "share": false
+    },
+    {
+      "file": "uploads/20261216T085420933Z-1-cleanshot-2026-12-16-at-16-54-14-2x.png",
+      "sha256": "b78a0bbf7a613332641c12246690a34dfaff992885f199fe24de914e709a02d4",
+      "bytes": 230839,
+      "addedAt": "2026-12-16T09:03:39.062Z",
+      "share": false
+    },
+    {
       "file": "usb2cc50cm.pdf",
       "sha256": "6d050e77a3f863bebbf1965b9b8fb870b8dac00d42310f6e3ea6e74eb160b0f9",
       "bytes": 66875,
@@ -916,6 +1098,55 @@
       "sha256": "fb331fbabee8392ed2937ed757c1610cb0f174b84625147c0b580a18eea8c0e5",
       "bytes": 164547,
       "addedAt": "2026-09-20T16:57:47.652Z",
+      "share": false
+    },
+    {
+      "file": "zero2w-carrier-thermal-comparison.png",
+      "sha256": "d9e3ac0855ee0b9957bbf9d0619e37b82dcfcf5987252426eeabec16e463b99b",
+      "bytes": 183238,
+      "addedAt": "2026-12-16T12:06:21.860Z",
+      "share": false
+    },
+    {
+      "file": "zero3w-cost-options.json",
+      "sha256": "a145d68fe2dbc6e60097784e5160431681c4f90a3713add68c03fdb436d1ce6f",
+      "bytes": 5408,
+      "addedAt": "2026-11-27T15:50:23.965Z",
+      "share": false
+    },
+    {
+      "file": "zero3w-v12-front.webp",
+      "sha256": "ef6cd1dd34cb6e431087ebd78cdf9cd26cb2224462a9406713dd87a1e10260fc",
+      "bytes": 85720,
+      "addedAt": "2026-11-24T08:24:10.447Z",
+      "share": false
+    },
+    {
+      "file": "zero3w-v12-placements.pdf",
+      "sha256": "78f7013dae441d5bae42a2c7bed3c0d13eaaef5a88b665cb38e892649b73059a",
+      "bytes": 300341,
+      "addedAt": "2026-11-24T09:16:49.276Z",
+      "share": false
+    },
+    {
+      "file": "zero3w-v12-schematic.md",
+      "sha256": "67d2c3e2fbad3f368fa61282ee3481eaf6d2aadd0db154d04c86b3ad17c00cc2",
+      "bytes": 381823,
+      "addedAt": "2026-11-30T11:36:13.276Z",
+      "share": false
+    },
+    {
+      "file": "zero3w-v12-schematic.pdf",
+      "sha256": "0c03f43ba3931310c23876fcdafd4a25a851de979ca836535f210640344db9fc",
+      "bytes": 1132858,
+      "addedAt": "2026-11-24T09:16:49.281Z",
+      "share": false
+    },
+    {
+      "file": "zero3w-v12-top-view.pdf",
+      "sha256": "6832784ac04365b1edd25ea27da73e1a29e26978420dcbac6fe54e366b3c41d2",
+      "bytes": 331607,
+      "addedAt": "2026-11-24T09:16:49.284Z",
       "share": false
     }
   ]

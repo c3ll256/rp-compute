@@ -1,0 +1,840 @@
+{
+  "schemaVersion": 3,
+  "backend": "tscircuit-kicad",
+  "designId": "microphone_carrier",
+  "candidateId": "b7dce24ff62d11fb4cf7da28ed89f6a4a312fff912bfb47a8bb59dc031af93ff",
+  "exportId": "b7dce24ff62d11fb4cf7da28ed89f6a4a312fff912bfb47a8bb59dc031af93ff",
+  "status": "ready",
+  "readyForFabrication": true,
+  "sections": [
+    {
+      "id": "fabrication",
+      "status": "ready",
+      "files": [
+        "manufacturing/drill/board-NPTH.drl",
+        "manufacturing/drill/board-PTH.drl",
+        "manufacturing/drill/microphone_carrier-drill-report.txt",
+        "manufacturing/gerbers/board-B_Cu.gbl",
+        "manufacturing/gerbers/board-B_Mask.gbs",
+        "manufacturing/gerbers/board-B_Paste.gbp",
+        "manufacturing/gerbers/board-B_Silkscreen.gbo",
+        "manufacturing/gerbers/board-Edge_Cuts.gm1",
+        "manufacturing/gerbers/board-F_Cu.gtl",
+        "manufacturing/gerbers/board-F_Mask.gts",
+        "manufacturing/gerbers/board-F_Paste.gtp",
+        "manufacturing/gerbers/board-F_Silkscreen.gto",
+        "manufacturing/gerbers/board-job.gbrjob"
+      ],
+      "blockingCodes": []
+    },
+    {
+      "id": "assembly",
+      "status": "ready",
+      "files": [
+        "manufacturing/jlc-smt-bom.csv",
+        "manufacturing/jlc-smt-placement.csv"
+      ],
+      "blockingCodes": []
+    },
+    {
+      "id": "mechanical",
+      "status": "ready",
+      "files": [
+        "manufacturing/3dmodels/microphone_carrier.3dshapes/InvenSense_ICS-43434-6_3.5x2.65mm.step",
+        "manufacturing/assembly.glb",
+        "manufacturing/assembly.step"
+      ],
+      "blockingCodes": []
+    }
+  ],
+  "generatedAt": "2026-11-23T21:02:20.727Z",
+  "files": [
+    {
+      "type": "step",
+      "path": "manufacturing/3dmodels/microphone_carrier.3dshapes/InvenSense_ICS-43434-6_3.5x2.65mm.step",
+      "sha256": "f02a7427658e9b815639a8599501b47d22fa9c90982458b2b8627ea69254b506",
+      "sizeBytes": 37283
+    },
+    {
+      "type": "glb",
+      "path": "manufacturing/assembly.glb",
+      "sha256": "baf8b2e8ee83e0758f533e5beae1e690c476faebb4fda67d52901c0ac135e42c",
+      "sizeBytes": 3889676
+    },
+    {
+      "type": "step",
+      "path": "manufacturing/assembly.step",
+      "sha256": "1cbce8794d0100147c4e6811f3d57ce656a34ef82245b05a8900a658de5083f2",
+      "sizeBytes": 1372261
+    },
+    {
+      "type": "manifest",
+      "path": "manufacturing/circuit.json",
+      "sha256": "411ce251c550c97cfebf99968177e66934072a578ec20917e847d76c2f9e6f55",
+      "sizeBytes": 122654
+    },
+    {
+      "type": "drill",
+      "path": "manufacturing/drill/board-NPTH.drl",
+      "sha256": "d17fd48b5701ca907a9686bb5614b4671d117b6154770bad76fc1d5917675ab9",
+      "sizeBytes": 342
+    },
+    {
+      "type": "drill",
+      "path": "manufacturing/drill/board-PTH.drl",
+      "sha256": "db1854fe2d57d95826c4f5ff2b95f4d7b994bcaed3e1d61c84a62d59e2a9f58b",
+      "sizeBytes": 372
+    },
+    {
+      "type": "drill",
+      "path": "manufacturing/drill/microphone_carrier-drill-report.txt",
+      "sha256": "bfd9ff8229048730c422cdfdcc2b4d5f32c93da82b622e641968e99d73cb054e",
+      "sizeBytes": 637
+    },
+    {
+      "type": "gerber",
+      "path": "manufacturing/gerbers/board-B_Cu.gbl",
+      "sha256": "a608635e7f924aec99465ca504f25c3bfda3192f9a3d7f2a99ca5911cd01530a",
+      "sizeBytes": 4347
+    },
+    {
+      "type": "gerber",
+      "path": "manufacturing/gerbers/board-B_Mask.gbs",
+      "sha256": "92aefb547313e9602a8a941b143b77735d60bd21bbce92e016115e2d888fbfe5",
+      "sizeBytes": 525
+    },
+    {
+      "type": "gerber",
+      "path": "manufacturing/gerbers/board-B_Paste.gbp",
+      "sha256": "e30926592119720a4bf718638f8066493c2116c29ef182327c388ad654dcc934",
+      "sizeBytes": 450
+    },
+    {
+      "type": "gerber",
+      "path": "manufacturing/gerbers/board-B_Silkscreen.gbo",
+      "sha256": "3a485bbf2247586f4707b50d2586cba6c36e5c18729161cd2c070c6496dfd870",
+      "sizeBytes": 451
+    },
+    {
+      "type": "gerber",
+      "path": "manufacturing/gerbers/board-Edge_Cuts.gm1",
+      "sha256": "7ff2b6ea7feff247b179d9beb9d67eab4a554f1079c043fafbf722eea62a6e57",
+      "sizeBytes": 680
+    },
+    {
+      "type": "gerber",
+      "path": "manufacturing/gerbers/board-F_Cu.gtl",
+      "sha256": "1f099fea22e303c605086559c2a2b063c412cbc520cfcbd81443af92c8953376",
+      "sizeBytes": 11323
+    },
+    {
+      "type": "gerber",
+      "path": "manufacturing/gerbers/board-F_Mask.gts",
+      "sha256": "7c66d47b9dc242e1a32a65d86c9eab3896dd934ccf12fa8cb1ae1cd3f6895a60",
+      "sizeBytes": 3093
+    },
+    {
+      "type": "gerber",
+      "path": "manufacturing/gerbers/board-F_Paste.gtp",
+      "sha256": "cdaeed701b9c20a8aa18e109a19dd37425261cd466a23e7e956b7da94f133712",
+      "sizeBytes": 3038
+    },
+    {
+      "type": "gerber",
+      "path": "manufacturing/gerbers/board-F_Silkscreen.gto",
+      "sha256": "17123610d433e4705171a367bf1ac120a97fb6cde545d91d516a2f2a17c151ce",
+      "sizeBytes": 2037
+    },
+    {
+      "type": "gerber",
+      "path": "manufacturing/gerbers/board-job.gbrjob",
+      "sha256": "d15f11aad6daa577e6b891c9349ca300985d454dae8260aee81e8c18f7eb7ec8",
+      "sizeBytes": 2655
+    },
+    {
+      "type": "bom",
+      "path": "manufacturing/jlc-smt-bom.csv",
+      "sha256": "b18ba47d5575b0f9864c67ba5b9c981dc67e44ee4975b6cd9b44ea54767c1cb4",
+      "sizeBytes": 191
+    },
+    {
+      "type": "pick-and-place",
+      "path": "manufacturing/jlc-smt-placement.csv",
+      "sha256": "2f4a50109c78d2918aa2af9559a1df821cb03f183a1852e4d4272b2af61988bf",
+      "sizeBytes": 219
+    }
+  ],
+  "diagnostics": [
+    {
+      "stage": "fabrication-export",
+      "severity": "warning",
+      "tier": "advisory",
+      "code": "hardware.bom.image_url_missing",
+      "message": "BOM item \"display\" has an LCSC/JLC supplier code but no image_url.",
+      "file": "product/bom.json",
+      "jsonPointer": "/items/1",
+      "nextAction": "Preserve image_url from electronics.search or supplier detail lookup when returned; do not drop it when writing component-selection.json or deriving product/bom.json.",
+      "details": {
+        "line": 67
+      }
+    },
+    {
+      "stage": "fabrication-export",
+      "severity": "warning",
+      "tier": "advisory",
+      "code": "hardware.bom.jlc_smt_extended_library",
+      "message": "JLC SMT BOM item \"display_fpc\" uses an Extended library part.",
+      "file": "product/bom.json",
+      "jsonPointer": "/items/2/jlc_smt_library",
+      "nextAction": "Search for a Basic JLC SMT substitute with matching electrical, package, footprint, and pinout constraints. Keep the Extended part only when no credible Basic substitute exists, or move the part to manual assembly when that is cheaper.",
+      "details": {
+        "line": 123,
+        "expected": "Prefer jlc_smt_library: \"basic\" when a compatible Basic library substitute exists."
+      }
+    },
+    {
+      "stage": "fabrication-export",
+      "severity": "warning",
+      "tier": "advisory",
+      "code": "hardware.bom.jlc_smt_extended_library",
+      "message": "JLC SMT BOM item \"ldo_3v3\" uses an Extended library part.",
+      "file": "product/bom.json",
+      "jsonPointer": "/items/3/jlc_smt_library",
+      "nextAction": "Search for a Basic JLC SMT substitute with matching electrical, package, footprint, and pinout constraints. Keep the Extended part only when no credible Basic substitute exists, or move the part to manual assembly when that is cheaper.",
+      "details": {
+        "line": 201,
+        "expected": "Prefer jlc_smt_library: \"basic\" when a compatible Basic library substitute exists."
+      }
+    },
+    {
+      "stage": "fabrication-export",
+      "severity": "warning",
+      "tier": "advisory",
+      "code": "hardware.bom.jlc_smt_extended_library",
+      "message": "JLC SMT BOM item \"display_buffer\" uses an Extended library part.",
+      "file": "product/bom.json",
+      "jsonPointer": "/items/4/jlc_smt_library",
+      "nextAction": "Search for a Basic JLC SMT substitute with matching electrical, package, footprint, and pinout constraints. Keep the Extended part only when no credible Basic substitute exists, or move the part to manual assembly when that is cheaper.",
+      "details": {
+        "line": 248,
+        "expected": "Prefer jlc_smt_library: \"basic\" when a compatible Basic library substitute exists."
+      }
+    },
+    {
+      "stage": "fabrication-export",
+      "severity": "warning",
+      "tier": "advisory",
+      "code": "hardware.bom.external_procurement_evidence_missing",
+      "message": "BOM item \"gpio_dock\" is populated on the PCB and marked for external procurement, but does not list the design evidence still needed.",
+      "file": "product/bom.json",
+      "jsonPointer": "/items/5",
+      "nextAction": "List only the design-critical evidence still missing for this PCB part (datasheet or spec PDF, package/footprint drawing, pinout). Supplier link, stock, and price are procurement reminders, not entries here.",
+      "details": {
+        "line": 272,
+        "expected": "required_user_evidence names the missing datasheet, footprint, or pinout facts"
+      }
+    },
+    {
+      "stage": "fabrication-export",
+      "severity": "warning",
+      "tier": "advisory",
+      "code": "hardware.bom.jlc_smt_extended_library",
+      "message": "JLC SMT BOM item \"gpio_aux_limiter\" uses an Extended library part.",
+      "file": "product/bom.json",
+      "jsonPointer": "/items/6/jlc_smt_library",
+      "nextAction": "Search for a Basic JLC SMT substitute with matching electrical, package, footprint, and pinout constraints. Keep the Extended part only when no credible Basic substitute exists, or move the part to manual assembly when that is cheaper.",
+      "details": {
+        "line": 408,
+        "expected": "Prefer jlc_smt_library: \"basic\" when a compatible Basic library substitute exists."
+      }
+    },
+    {
+      "stage": "fabrication-export",
+      "severity": "warning",
+      "tier": "advisory",
+      "code": "hardware.bom.jlc_smt_extended_library",
+      "message": "JLC SMT BOM item \"lite_r169k\" uses an Extended library part.",
+      "file": "product/bom.json",
+      "jsonPointer": "/items/10/jlc_smt_library",
+      "nextAction": "Search for a Basic JLC SMT substitute with matching electrical, package, footprint, and pinout constraints. Keep the Extended part only when no credible Basic substitute exists, or move the part to manual assembly when that is cheaper.",
+      "details": {
+        "line": 637,
+        "expected": "Prefer jlc_smt_library: \"basic\" when a compatible Basic library substitute exists."
+      }
+    },
+    {
+      "stage": "fabrication-export",
+      "severity": "warning",
+      "tier": "advisory",
+      "code": "hardware.bom.image_url_missing",
+      "message": "BOM item \"touch_sensor\" has an LCSC/JLC supplier code but no image_url.",
+      "file": "product/bom.json",
+      "jsonPointer": "/items/31",
+      "nextAction": "Preserve image_url from electronics.search or supplier detail lookup when returned; do not drop it when writing component-selection.json or deriving product/bom.json.",
+      "details": {
+        "line": 1481
+      }
+    },
+    {
+      "stage": "fabrication-export",
+      "severity": "warning",
+      "tier": "advisory",
+      "code": "hardware.bom.image_url_missing",
+      "message": "BOM item \"speaker\" has an LCSC/JLC supplier code but no image_url.",
+      "file": "product/bom.json",
+      "jsonPointer": "/items/32",
+      "nextAction": "Preserve image_url from electronics.search or supplier detail lookup when returned; do not drop it when writing component-selection.json or deriving product/bom.json.",
+      "details": {
+        "line": 1513
+      }
+    },
+    {
+      "stage": "fabrication-export",
+      "severity": "warning",
+      "tier": "advisory",
+      "code": "hardware.bom.image_url_missing",
+      "message": "BOM item \"speaker_amp\" has an LCSC/JLC supplier code but no image_url.",
+      "file": "product/bom.json",
+      "jsonPointer": "/items/33",
+      "nextAction": "Preserve image_url from electronics.search or supplier detail lookup when returned; do not drop it when writing component-selection.json or deriving product/bom.json.",
+      "details": {
+        "line": 1534
+      }
+    },
+    {
+      "stage": "fabrication-export",
+      "severity": "warning",
+      "tier": "advisory",
+      "code": "hardware.bom.jlc_smt_extended_library",
+      "message": "JLC SMT BOM item \"speaker_amp\" uses an Extended library part.",
+      "file": "product/bom.json",
+      "jsonPointer": "/items/33/jlc_smt_library",
+      "nextAction": "Search for a Basic JLC SMT substitute with matching electrical, package, footprint, and pinout constraints. Keep the Extended part only when no credible Basic substitute exists, or move the part to manual assembly when that is cheaper.",
+      "details": {
+        "line": 1548,
+        "expected": "Prefer jlc_smt_library: \"basic\" when a compatible Basic library substitute exists."
+      }
+    },
+    {
+      "stage": "fabrication-export",
+      "severity": "warning",
+      "tier": "advisory",
+      "code": "hardware.bom.image_url_missing",
+      "message": "BOM item \"microphone\" has an LCSC/JLC supplier code but no image_url.",
+      "file": "product/bom.json",
+      "jsonPointer": "/items/34",
+      "nextAction": "Preserve image_url from electronics.search or supplier detail lookup when returned; do not drop it when writing component-selection.json or deriving product/bom.json.",
+      "details": {
+        "line": 1566
+      }
+    },
+    {
+      "stage": "fabrication-export",
+      "severity": "warning",
+      "tier": "advisory",
+      "code": "hardware.bom.jlc_smt_extended_library",
+      "message": "JLC SMT BOM item \"microphone\" uses an Extended library part.",
+      "file": "product/bom.json",
+      "jsonPointer": "/items/34/jlc_smt_library",
+      "nextAction": "Search for a Basic JLC SMT substitute with matching electrical, package, footprint, and pinout constraints. Keep the Extended part only when no credible Basic substitute exists, or move the part to manual assembly when that is cheaper.",
+      "details": {
+        "line": 1580,
+        "expected": "Prefer jlc_smt_library: \"basic\" when a compatible Basic library substitute exists."
+      }
+    },
+    {
+      "stage": "fabrication-export",
+      "severity": "warning",
+      "tier": "advisory",
+      "code": "hardware.bom.image_url_missing",
+      "message": "BOM item \"touch_host_zif\" has an LCSC/JLC supplier code but no image_url.",
+      "file": "product/bom.json",
+      "jsonPointer": "/items/37",
+      "nextAction": "Preserve image_url from electronics.search or supplier detail lookup when returned; do not drop it when writing component-selection.json or deriving product/bom.json.",
+      "details": {
+        "line": 1629
+      }
+    },
+    {
+      "stage": "fabrication-export",
+      "severity": "warning",
+      "tier": "advisory",
+      "code": "hardware.bom.image_url_missing",
+      "message": "BOM item \"touch_flex\" has an LCSC/JLC supplier code but no image_url.",
+      "file": "product/bom.json",
+      "jsonPointer": "/items/38",
+      "nextAction": "Preserve image_url from electronics.search or supplier detail lookup when returned; do not drop it when writing component-selection.json or deriving product/bom.json.",
+      "details": {
+        "line": 1668
+      }
+    },
+    {
+      "stage": "fabrication-export",
+      "severity": "warning",
+      "tier": "advisory",
+      "code": "hardware.bom.image_url_missing",
+      "message": "BOM item \"mic_header\" has an LCSC/JLC supplier code but no image_url.",
+      "file": "product/bom.json",
+      "jsonPointer": "/items/39",
+      "nextAction": "Preserve image_url from electronics.search or supplier detail lookup when returned; do not drop it when writing component-selection.json or deriving product/bom.json.",
+      "details": {
+        "line": 1685
+      }
+    },
+    {
+      "stage": "fabrication-export",
+      "severity": "warning",
+      "tier": "advisory",
+      "code": "hardware.bom.jlc_smt_extended_library",
+      "message": "JLC SMT BOM item \"mic_header\" uses an Extended library part.",
+      "file": "product/bom.json",
+      "jsonPointer": "/items/39/jlc_smt_library",
+      "nextAction": "Search for a Basic JLC SMT substitute with matching electrical, package, footprint, and pinout constraints. Keep the Extended part only when no credible Basic substitute exists, or move the part to manual assembly when that is cheaper.",
+      "details": {
+        "line": 1701,
+        "expected": "Prefer jlc_smt_library: \"basic\" when a compatible Basic library substitute exists."
+      }
+    },
+    {
+      "stage": "fabrication-export",
+      "severity": "warning",
+      "tier": "advisory",
+      "code": "hardware.bom.image_url_missing",
+      "message": "BOM item \"spk_header\" has an LCSC/JLC supplier code but no image_url.",
+      "file": "product/bom.json",
+      "jsonPointer": "/items/40",
+      "nextAction": "Preserve image_url from electronics.search or supplier detail lookup when returned; do not drop it when writing component-selection.json or deriving product/bom.json.",
+      "details": {
+        "line": 1717
+      }
+    },
+    {
+      "stage": "fabrication-export",
+      "severity": "warning",
+      "tier": "advisory",
+      "code": "hardware.bom.jlc_smt_extended_library",
+      "message": "JLC SMT BOM item \"spk_header\" uses an Extended library part.",
+      "file": "product/bom.json",
+      "jsonPointer": "/items/40/jlc_smt_library",
+      "nextAction": "Search for a Basic JLC SMT substitute with matching electrical, package, footprint, and pinout constraints. Keep the Extended part only when no credible Basic substitute exists, or move the part to manual assembly when that is cheaper.",
+      "details": {
+        "line": 1733,
+        "expected": "Prefer jlc_smt_library: \"basic\" when a compatible Basic library substitute exists."
+      }
+    },
+    {
+      "stage": "fabrication-export",
+      "severity": "warning",
+      "tier": "advisory",
+      "code": "hardware.bom.image_url_missing",
+      "message": "BOM item \"spk_limit\" has an LCSC/JLC supplier code but no image_url.",
+      "file": "product/bom.json",
+      "jsonPointer": "/items/41",
+      "nextAction": "Preserve image_url from electronics.search or supplier detail lookup when returned; do not drop it when writing component-selection.json or deriving product/bom.json.",
+      "details": {
+        "line": 1749
+      }
+    },
+    {
+      "stage": "fabrication-export",
+      "severity": "warning",
+      "tier": "advisory",
+      "code": "hardware.bom.jlc_smt_extended_library",
+      "message": "JLC SMT BOM item \"spk_limit\" uses an Extended library part.",
+      "file": "product/bom.json",
+      "jsonPointer": "/items/41/jlc_smt_library",
+      "nextAction": "Search for a Basic JLC SMT substitute with matching electrical, package, footprint, and pinout constraints. Keep the Extended part only when no credible Basic substitute exists, or move the part to manual assembly when that is cheaper.",
+      "details": {
+        "line": 1765,
+        "expected": "Prefer jlc_smt_library: \"basic\" when a compatible Basic library substitute exists."
+      }
+    },
+    {
+      "stage": "fabrication-export",
+      "severity": "warning",
+      "tier": "advisory",
+      "code": "hardware.bom.image_url_missing",
+      "message": "BOM item \"amp_bulk\" has an LCSC/JLC supplier code but no image_url.",
+      "file": "product/bom.json",
+      "jsonPointer": "/items/42",
+      "nextAction": "Preserve image_url from electronics.search or supplier detail lookup when returned; do not drop it when writing component-selection.json or deriving product/bom.json.",
+      "details": {
+        "line": 1781
+      }
+    },
+    {
+      "stage": "fabrication-export",
+      "severity": "warning",
+      "tier": "advisory",
+      "code": "hardware.bom.jlc_smt_extended_library",
+      "message": "JLC SMT BOM item \"amp_bulk\" uses an Extended library part.",
+      "file": "product/bom.json",
+      "jsonPointer": "/items/42/jlc_smt_library",
+      "nextAction": "Search for a Basic JLC SMT substitute with matching electrical, package, footprint, and pinout constraints. Keep the Extended part only when no credible Basic substitute exists, or move the part to manual assembly when that is cheaper.",
+      "details": {
+        "line": 1797,
+        "expected": "Prefer jlc_smt_library: \"basic\" when a compatible Basic library substitute exists."
+      }
+    },
+    {
+      "stage": "fabrication-export",
+      "severity": "warning",
+      "tier": "advisory",
+      "code": "hardware.bom.image_url_missing",
+      "message": "BOM item \"mic_plug\" has an LCSC/JLC supplier code but no image_url.",
+      "file": "product/bom.json",
+      "jsonPointer": "/items/43",
+      "nextAction": "Preserve image_url from electronics.search or supplier detail lookup when returned; do not drop it when writing component-selection.json or deriving product/bom.json.",
+      "details": {
+        "line": 1812
+      }
+    },
+    {
+      "stage": "fabrication-export",
+      "severity": "warning",
+      "tier": "advisory",
+      "code": "hardware.bom.image_url_missing",
+      "message": "BOM item \"spk_plug\" has an LCSC/JLC supplier code but no image_url.",
+      "file": "product/bom.json",
+      "jsonPointer": "/items/44",
+      "nextAction": "Preserve image_url from electronics.search or supplier detail lookup when returned; do not drop it when writing component-selection.json or deriving product/bom.json.",
+      "details": {
+        "line": 1837
+      }
+    },
+    {
+      "stage": "fabrication-export",
+      "severity": "warning",
+      "tier": "advisory",
+      "code": "hardware.bom.image_url_missing",
+      "message": "BOM item \"audio_crimps\" has an LCSC/JLC supplier code but no image_url.",
+      "file": "product/bom.json",
+      "jsonPointer": "/items/45",
+      "nextAction": "Preserve image_url from electronics.search or supplier detail lookup when returned; do not drop it when writing component-selection.json or deriving product/bom.json.",
+      "details": {
+        "line": 1862
+      }
+    },
+    {
+      "stage": "fabrication-export",
+      "severity": "warning",
+      "tier": "advisory",
+      "code": "hardware.bom.image_url_missing",
+      "message": "BOM item \"display\" has an LCSC/JLC supplier code but no image_url.",
+      "file": "product/component-selection.json",
+      "jsonPointer": "/selected_components/1",
+      "nextAction": "Preserve image_url from electronics.search or supplier detail lookup when returned; do not drop it when writing component-selection.json or deriving product/bom.json.",
+      "details": {
+        "line": 74
+      }
+    },
+    {
+      "stage": "fabrication-export",
+      "severity": "warning",
+      "tier": "advisory",
+      "code": "hardware.bom.jlc_smt_extended_library",
+      "message": "JLC SMT BOM item \"display_fpc\" uses an Extended library part.",
+      "file": "product/component-selection.json",
+      "jsonPointer": "/selected_components/2/jlc_smt_library",
+      "nextAction": "Search for a Basic JLC SMT substitute with matching electrical, package, footprint, and pinout constraints. Keep the Extended part only when no credible Basic substitute exists, or move the part to manual assembly when that is cheaper.",
+      "details": {
+        "line": 126,
+        "expected": "Prefer jlc_smt_library: \"basic\" when a compatible Basic library substitute exists."
+      }
+    },
+    {
+      "stage": "fabrication-export",
+      "severity": "warning",
+      "tier": "advisory",
+      "code": "hardware.bom.jlc_smt_extended_library",
+      "message": "JLC SMT BOM item \"ldo_3v3\" uses an Extended library part.",
+      "file": "product/component-selection.json",
+      "jsonPointer": "/selected_components/3/jlc_smt_library",
+      "nextAction": "Search for a Basic JLC SMT substitute with matching electrical, package, footprint, and pinout constraints. Keep the Extended part only when no credible Basic substitute exists, or move the part to manual assembly when that is cheaper.",
+      "details": {
+        "line": 205,
+        "expected": "Prefer jlc_smt_library: \"basic\" when a compatible Basic library substitute exists."
+      }
+    },
+    {
+      "stage": "fabrication-export",
+      "severity": "warning",
+      "tier": "advisory",
+      "code": "hardware.bom.jlc_smt_extended_library",
+      "message": "JLC SMT BOM item \"display_buffer\" uses an Extended library part.",
+      "file": "product/component-selection.json",
+      "jsonPointer": "/selected_components/4/jlc_smt_library",
+      "nextAction": "Search for a Basic JLC SMT substitute with matching electrical, package, footprint, and pinout constraints. Keep the Extended part only when no credible Basic substitute exists, or move the part to manual assembly when that is cheaper.",
+      "details": {
+        "line": 253,
+        "expected": "Prefer jlc_smt_library: \"basic\" when a compatible Basic library substitute exists."
+      }
+    },
+    {
+      "stage": "fabrication-export",
+      "severity": "warning",
+      "tier": "advisory",
+      "code": "hardware.bom.external_procurement_evidence_missing",
+      "message": "BOM item \"gpio_dock\" is populated on the PCB and marked for external procurement, but does not list the design evidence still needed.",
+      "file": "product/component-selection.json",
+      "jsonPointer": "/selected_components/5",
+      "nextAction": "List only the design-critical evidence still missing for this PCB part (datasheet or spec PDF, package/footprint drawing, pinout). Supplier link, stock, and price are procurement reminders, not entries here.",
+      "details": {
+        "line": 277,
+        "expected": "required_user_evidence names the missing datasheet, footprint, or pinout facts"
+      }
+    },
+    {
+      "stage": "fabrication-export",
+      "severity": "warning",
+      "tier": "advisory",
+      "code": "hardware.bom.jlc_smt_extended_library",
+      "message": "JLC SMT BOM item \"gpio_aux_limiter\" uses an Extended library part.",
+      "file": "product/component-selection.json",
+      "jsonPointer": "/selected_components/8/jlc_smt_library",
+      "nextAction": "Search for a Basic JLC SMT substitute with matching electrical, package, footprint, and pinout constraints. Keep the Extended part only when no credible Basic substitute exists, or move the part to manual assembly when that is cheaper.",
+      "details": {
+        "line": 479,
+        "expected": "Prefer jlc_smt_library: \"basic\" when a compatible Basic library substitute exists."
+      }
+    },
+    {
+      "stage": "fabrication-export",
+      "severity": "warning",
+      "tier": "advisory",
+      "code": "hardware.bom.external_procurement_evidence_missing",
+      "message": "BOM item \"lite_header\" is populated on the PCB and marked for external procurement, but does not list the design evidence still needed.",
+      "file": "product/component-selection.json",
+      "jsonPointer": "/selected_components/9",
+      "nextAction": "List only the design-critical evidence still missing for this PCB part (datasheet or spec PDF, package/footprint drawing, pinout). Supplier link, stock, and price are procurement reminders, not entries here.",
+      "details": {
+        "line": 494,
+        "expected": "required_user_evidence names the missing datasheet, footprint, or pinout facts"
+      }
+    },
+    {
+      "stage": "fabrication-export",
+      "severity": "warning",
+      "tier": "advisory",
+      "code": "hardware.bom.jlc_smt_extended_library",
+      "message": "JLC SMT BOM item \"lite_r169k\" uses an Extended library part.",
+      "file": "product/component-selection.json",
+      "jsonPointer": "/selected_components/13/jlc_smt_library",
+      "nextAction": "Search for a Basic JLC SMT substitute with matching electrical, package, footprint, and pinout constraints. Keep the Extended part only when no credible Basic substitute exists, or move the part to manual assembly when that is cheaper.",
+      "details": {
+        "line": 762,
+        "expected": "Prefer jlc_smt_library: \"basic\" when a compatible Basic library substitute exists."
+      }
+    },
+    {
+      "stage": "fabrication-export",
+      "severity": "info",
+      "tier": "advisory",
+      "code": "command_output",
+      "message": "Plotted to '/Users/c3ll256/Documents/Replicator/rp-compute/manufacturing/microphone_carrier/exports/.staging/b7dce24ff62d11fb4cf7da28ed89f6a4a312fff912bfb47a8bb59dc031af93ff-fd699f2f-8020-4cc8-a3df-3f8937925743/gerbers/board-F_Cu.gtl'.\nPlotted to '/Users/c3ll256/Documents/Replicator/rp-compute/manufacturing/microphone_carrier/exports/.staging/b7dce24ff62d11fb4cf7da28ed89f6a4a312fff912bfb47a8bb59dc031af93ff-fd699f2f-8020-4cc8-a3df-3f8937925743/gerbers/board-B_Cu.gbl'.\nPlotted to '/Users/c3ll256/Documents/Replicator/rp-compute/manufacturing/microphone_carrier/exports/.staging/b7dce24ff62d11fb4cf7da28ed89f6a4a312fff912bfb47a8bb59dc031af93ff-fd699f2f-8020-4cc8-a3df-3f8937925743/gerbers/board-F_Paste.gtp'.\nPlotted to '/Users/c3ll256/Documents/Replicator/rp-compute/manufacturing/microphone_carrier/exports/.staging/b7dce24ff62d11fb4cf7da28ed89f6a4a312fff912bfb47a8bb59dc031af93ff-fd699f2f-8020-4cc8-a3df-3f8937925743/gerbers/board-B_Paste.gbp'.\nPlotted to '/Users/c3ll256/Documents/Replicator/rp-compute/manufacturing/microphone_carrier/exports/.staging/b7dce24ff62d11fb4cf7da28ed89f6a4a312fff912bfb47a8bb59dc031af93ff-fd699f2f-8020-4cc8-a3df-3f8937925743/gerbers/board-F_Silkscreen.gto'.\nPlotted to '/Users/c3ll256/Documents/Replicator/rp-compute/manufacturing/microphone_carrier/exports/.staging/b7dce24ff62d11fb4cf7da28ed89f6a4a312fff912bfb47a8bb59dc031af93ff-fd699f2f-8020-4cc8-a3df-3f8937925743/gerbers/board-B_Silkscreen.gbo'.\nPlotted to '/Users/c3ll256/Documents/Replicator/rp-compute/manufacturing/microphone_carrier/exports/.staging/b7dce24ff62d11fb4cf7da28ed89f6a4a312fff912bfb47a8bb59dc031af93ff-fd699f2f-8020-4cc8-a3df-3f8937925743/gerbers/board-F_Mask.gts'.\nPlotted to '/Users/c3ll256/Documents/Replicator/rp-compute/manufacturing/microphone_carrier/exports/.staging/b7dce24ff62d11fb4cf7da28ed89f6a4a312fff912bfb47a8bb59dc031af93ff-fd699f2f-8020-4cc8-a3df-3f8937925743/gerbers/board-B_Mask.gbs'.\nPlotted to '/Users/c3ll256/Documents/Replicator/rp-compute/manufacturing/microphone_carrier/exports/.staging/b7dce24ff62d11fb4cf7da28ed89f6a4a312fff912bfb47a8bb59dc031af93ff-fd699f2f-8020-4cc8-a3df-3f8937925743/gerbers/board-Edge_Cuts.gm1'.",
+      "file": "manufacturing/gerbers",
+      "details": {
+        "exitCode": 0
+      }
+    },
+    {
+      "stage": "fabrication-export",
+      "severity": "info",
+      "tier": "advisory",
+      "code": "command_output",
+      "message": "Created file '/Users/c3ll256/Documents/Replicator/rp-compute/manufacturing/microphone_carrier/exports/.staging/b7dce24ff62d11fb4cf7da28ed89f6a4a312fff912bfb47a8bb59dc031af93ff-fd699f2f-8020-4cc8-a3df-3f8937925743/drill/board-PTH.drl'\nCreated file '/Users/c3ll256/Documents/Replicator/rp-compute/manufacturing/microphone_carrier/exports/.staging/b7dce24ff62d11fb4cf7da28ed89f6a4a312fff912bfb47a8bb59dc031af93ff-fd699f2f-8020-4cc8-a3df-3f8937925743/drill/board-NPTH.drl'\nDone.",
+      "file": "manufacturing/drill",
+      "details": {
+        "exitCode": 0
+      }
+    },
+    {
+      "stage": "fabrication-export",
+      "severity": "info",
+      "tier": "advisory",
+      "code": "command_output",
+      "message": "Fontconfig error: Cannot load default config file: No such file: (null)\nWarning: schematic has annotation errors, please use the schematic editor to fix them\nWrote bill of materials to '/Users/c3ll256/Documents/Replicator/rp-compute/manufacturing/microphone_carrier/exports/.staging/b7dce24ff62d11fb4cf7da28ed89f6a4a312fff912bfb47a8bb59dc031af93ff-fd699f2f-8020-4cc8-a3df-3f8937925743/bom.csv'.",
+      "file": "manufacturing/bom.csv",
+      "details": {
+        "exitCode": 0
+      }
+    },
+    {
+      "stage": "fabrication-export",
+      "severity": "info",
+      "tier": "advisory",
+      "code": "command_output",
+      "message": "Wrote position data to '/Users/c3ll256/Documents/Replicator/rp-compute/manufacturing/microphone_carrier/exports/.staging/b7dce24ff62d11fb4cf7da28ed89f6a4a312fff912bfb47a8bb59dc031af93ff-fd699f2f-8020-4cc8-a3df-3f8937925743/placement.csv'.",
+      "file": "manufacturing/placement.csv",
+      "details": {
+        "exitCode": 0
+      }
+    },
+    {
+      "stage": "fabrication-export",
+      "severity": "info",
+      "tier": "advisory",
+      "code": "command_output",
+      "message": "STEP file '/Users/c3ll256/Documents/Replicator/rp-compute/manufacturing/microphone_carrier/exports/.staging/b7dce24ff62d11fb4cf7da28ed89f6a4a312fff912bfb47a8bb59dc031af93ff-fd699f2f-8020-4cc8-a3df-3f8937925743/assembly.step' created.\n\nExport time 0.313 s",
+      "file": "manufacturing/assembly.step",
+      "details": {
+        "exitCode": 0
+      }
+    },
+    {
+      "stage": "fabrication-export",
+      "severity": "info",
+      "tier": "advisory",
+      "code": "assembly_step_required_models_verified",
+      "message": "Verified 2 required mounted assembly model occurrence(s) in the final KiCad STEP: C_MIC, U_MIC.",
+      "file": "manufacturing/assembly.step",
+      "details": {
+        "checked_model_refs": [
+          "C_MIC",
+          "U_MIC"
+        ]
+      }
+    },
+    {
+      "stage": "fabrication-export",
+      "severity": "info",
+      "tier": "advisory",
+      "code": "assembly_surface_appearance_built",
+      "message": "Prepared deterministic board appearance for the main PCB.",
+      "file": "manufacturing/assembly-appearance.json",
+      "details": {
+        "spec_sha256": "e51436957c2a742ce3ef128010349f9ed4a3145884a02e9d427018bd89f977ab",
+        "overlay_ids": [
+          "main-pcb:microphone_carrier"
+        ]
+      }
+    },
+    {
+      "stage": "fabrication-export",
+      "severity": "info",
+      "tier": "advisory",
+      "code": "assembly_glb_derived_from_step",
+      "message": "assembly.glb was generated from the final KiCad assembly.step, so the fabrication preview and released solid share one geometry source.",
+      "file": "manufacturing/assembly.glb",
+      "details": {
+        "source": "assembly-step",
+        "source_path": "manufacturing/assembly.step",
+        "source_step_sha256": "1cbce8794d0100147c4e6811f3d57ce656a34ef82245b05a8900a658de5083f2",
+        "preview_sha256": "baf8b2e8ee83e0758f533e5beae1e690c476faebb4fda67d52901c0ac135e42c",
+        "appearance_spec_sha256": "e51436957c2a742ce3ef128010349f9ed4a3145884a02e9d427018bd89f977ab",
+        "surface_texture_overlay_ids": [
+          "main-pcb:microphone_carrier"
+        ],
+        "surface_decal_ids": [],
+        "material_override_ids": [],
+        "verified_source_material_ids": []
+      }
+    },
+    {
+      "stage": "fabrication-export",
+      "severity": "info",
+      "tier": "advisory",
+      "code": "fab_jlc_thin_board_pcba_surcharge",
+      "message": "Board thickness 0.8 mm triggers JLCPCB Standard PCBA pricing (~$18+ extra over Economic PCBA, which requires >= 1.0 mm).",
+      "file": "source/pcb.config.json",
+      "nextAction": "If assembly cost matters, consider setting manufacturing.finishedThicknessMm >= 1.0 in source/pcb.config.json; otherwise keep this thickness for mechanical fit.",
+      "details": {
+        "thickness_mm": 0.8,
+        "minimum_economic_pcba_mm": 1,
+        "provenance": {
+          "kind": "source-derived",
+          "repo": "easyeda/eext-jlc-order-dfm-checker",
+          "path": "source/dfm/standards.ts",
+          "ref": "main",
+          "retrievedOn": "2026-07-26",
+          "detail": "JLCPCB Economic PCBA thickness threshold (>= 1.0 mm required for Economic tier)"
+        }
+      }
+    },
+    {
+      "stage": "fabrication-export",
+      "severity": "info",
+      "tier": "advisory",
+      "code": "fab_jlc_extended_bom_parts",
+      "message": "11 BOM parts use JLCPCB Extended library (~$3 feeder fee each: display_fpc, ldo_3v3, display_buffer, gpio_aux_limiter, lite_r169k, speaker_amp, ...).",
+      "file": "product/bom.json",
+      "nextAction": "Swap Extended library parts for Basic library equivalents in the BOM when low prototype cost is a priority.",
+      "details": {
+        "extended_count": 11,
+        "extended_parts": [
+          "display_fpc",
+          "ldo_3v3",
+          "display_buffer",
+          "gpio_aux_limiter",
+          "lite_r169k",
+          "speaker_amp",
+          "microphone",
+          "mic_header",
+          "spk_header",
+          "spk_limit",
+          "amp_bulk"
+        ],
+        "provenance": {
+          "kind": "source-derived",
+          "repo": "easyeda/eext-jlc-order-dfm-checker",
+          "path": "source/dfm/standards.ts",
+          "ref": "main",
+          "retrievedOn": "2026-07-26",
+          "detail": "JLCPCB PCBA extended component feeder loading fee (~$3 per unique extended part)"
+        }
+      }
+    }
+  ],
+  "previews": [
+    {
+      "type": "gerber-preview-svg",
+      "path": "manufacturing/previews/gerber-top.svg",
+      "role": "fabrication",
+      "side": "top"
+    },
+    {
+      "type": "gerber-preview-png",
+      "path": "manufacturing/previews/gerber-top.png",
+      "role": "fabrication",
+      "side": "top"
+    },
+    {
+      "type": "gerber-preview-svg",
+      "path": "manufacturing/previews/gerber-bottom.svg",
+      "role": "fabrication",
+      "side": "bottom"
+    },
+    {
+      "type": "gerber-preview-png",
+      "path": "manufacturing/previews/gerber-bottom.png",
+      "role": "fabrication",
+      "side": "bottom"
+    },
+    {
+      "type": "three-d-glb",
+      "path": "manufacturing/assembly.glb",
+      "role": "assembly"
+    }
+  ],
+  "finishedThicknessMm": 0.8,
+  "validatedBoardSpec": {
+    "layers": 2,
+    "material": "FR4",
+    "materialNote": "FR4 is the only substrate this system fabricates designs for; source/pcb.config.json has no material field to override it.",
+    "copperThicknessOz": {
+      "outer": 1
+    },
+    "capabilityProfileName": "jlcpcb-2layer-1oz",
+    "capabilityLimits": {
+      "minTrackWidthMm": 0.1,
+      "minViaDrillMm": 0.15,
+      "minViaDiameterMm": 0.25,
+      "minAnnularRingMm": 0.05,
+      "minPlatedHoleDrillMm": 0.15,
+      "minSilkLineWidthMm": 0.15,
+      "minSilkTextHeightMm": 1,
+      "minSilkPadClearanceMm": 0.15
+    },
+    "reorderWarning": "This design was DFM-validated as a 2-layer board at 1 oz outer copper (capability profile \"jlcpcb-2layer-1oz\", minimum trace width 0.1 mm). Ordering the board at a different layer count or copper weight invalidates this DFM check, because the real fabrication minimums (trace width, via drill/diameter, annular ring, plated-hole drill) change with both. To change either, edit manufacturing.layers or manufacturing.copperThicknessOz in source/pcb.config.json and re-run pcb.run(profile=\"check\")."
+  }
+}

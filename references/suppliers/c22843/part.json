@@ -1,0 +1,82 @@
+{
+  "source": "LCSC",
+  "looked_up_at": "2026-12-16T03:14:56.588Z",
+  "lcsc_code": "C22843",
+  "manufacturer": "UNI-ROYAL(厚声)",
+  "manufacturer_part_number": "0603WAF1501T5E",
+  "description": "1.5kΩ ±1% 100mW 0603 Thick Film Resistor",
+  "category": "贴片电阻",
+  "package": "0603",
+  "jlcpcb_part_class": "basic",
+  "parameters": {
+    "Power(Watts)": "100mW",
+    "Resistance": "1.5kΩ",
+    "Voltage Rating": "75V",
+    "Type": "Thick Film Resistor",
+    "Temperature Coefficient": "±100ppm/°C",
+    "Tolerance": "±1%",
+    "Operating Temperature": "-55°C~+155°C"
+  },
+  "lcsc_stock": 1340700,
+  "price_breaks": [
+    {
+      "quantity": 100,
+      "unitPrice": 0.0091,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 1000,
+      "unitPrice": 0.0069,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 5000,
+      "unitPrice": 0.0057,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 10000,
+      "unitPrice": 0.005,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 50000,
+      "unitPrice": 0.0043,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 100,
+      "unitPrice": 0.0015,
+      "currency": "USD"
+    },
+    {
+      "quantity": 1000,
+      "unitPrice": 0.0012,
+      "currency": "USD"
+    },
+    {
+      "quantity": 5000,
+      "unitPrice": 0.001,
+      "currency": "USD"
+    },
+    {
+      "quantity": 10000,
+      "unitPrice": 0.0009,
+      "currency": "USD"
+    },
+    {
+      "quantity": 50000,
+      "unitPrice": 0.0008,
+      "currency": "USD"
+    }
+  ],
+  "product_url": "https://item.szlcsc.com/23570.html",
+  "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/0a975aaa49b7c97f38a963127be4a823.pdf?productCode=C22843",
+  "datasheet_file": "references/suppliers/c22843/c22843-datasheet.pdf",
+  "datasheet_markdown": "references/suppliers/c22843/c22843-datasheet.md",
+  "datasheet_sha256": "11cd644d5d8a34a6d12775afb80bf58d8fc11f0c3b700dbd0f7a59942ceaa5ef",
+  "datasheet_language": "en",
+  "datasheet_pages": 9,
+  "datasheet_scanned": false,
+  "datasheet_parser": "poppler-layout@1.1"
+}

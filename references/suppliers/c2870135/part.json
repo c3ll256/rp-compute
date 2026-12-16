@@ -1,0 +1,91 @@
+{
+  "source": "LCSC",
+  "looked_up_at": "2026-11-27T18:03:03.347Z",
+  "lcsc_code": "C2870135",
+  "manufacturer": "TI(德州仪器)",
+  "manufacturer_part_number": "TPS566231RQFR",
+  "description": "Buck Switching Regulator IC Adjustable 0.6V~7V 1 Output 6A VQFN-9-HR(1.5x2)",
+  "category": "DC-DC电源芯片",
+  "package": "VQFN-9-HR(1.5x2)",
+  "jlcpcb_part_class": "extended",
+  "parameters": {
+    "Operating Temperature": "-40°C~+125°C@(TJ)",
+    "Frequency - Switching": "600kHz",
+    "Function": "Step-down type",
+    "Number of Outputs": "1",
+    "Features": "Adjustable soft-start;Output discharge;Light load efficient mode;Cycle-by-cycle current limiting;Overcurrent Protection;Built-in LDO regulator;Operating status indication",
+    "Output Type": "Adjustable",
+    "Topology": "Buck",
+    "Operating Voltage": "3V~18V",
+    "Switch tube (built-in/external)": "Built-in",
+    "Output Voltage": "600mV~7V",
+    "Output Current": "6A",
+    "Quiescent Current": "50uA"
+  },
+  "lcsc_stock": 1199,
+  "price_breaks": [
+    {
+      "quantity": 1,
+      "unitPrice": 5.01,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 10,
+      "unitPrice": 4.27,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 30,
+      "unitPrice": 3.75,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 100,
+      "unitPrice": 3.32,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 500,
+      "unitPrice": 3.18,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 1000,
+      "unitPrice": 3.1,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 1,
+      "unitPrice": 0.8258,
+      "currency": "USD"
+    },
+    {
+      "quantity": 10,
+      "unitPrice": 0.7038,
+      "currency": "USD"
+    },
+    {
+      "quantity": 30,
+      "unitPrice": 0.6181,
+      "currency": "USD"
+    },
+    {
+      "quantity": 100,
+      "unitPrice": 0.5472,
+      "currency": "USD"
+    },
+    {
+      "quantity": 500,
+      "unitPrice": 0.5242,
+      "currency": "USD"
+    },
+    {
+      "quantity": 1000,
+      "unitPrice": 0.511,
+      "currency": "USD"
+    }
+  ],
+  "product_url": "https://item.szlcsc.com/3074812.html",
+  "datasheet_url": "https://www.ti.com/cn/lit/ds/symlink/tps566231.pdf",
+  "datasheet_file": null
+}

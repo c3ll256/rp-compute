@@ -1,0 +1,89 @@
+{
+  "source": "LCSC",
+  "looked_up_at": "2026-11-24T09:36:31.857Z",
+  "lcsc_code": "C3001295",
+  "manufacturer": "G-Switch(品赞)",
+  "manufacturer_part_number": "GT-USB-8016B",
+  "description": "USB-C (USB TYPE-C) Receptacle Connector 12 Position Recessed Mount",
+  "category": "USB连接器",
+  "package": "SMD",
+  "jlcpcb_part_class": "extended",
+  "parameters": {
+    "Protocol Standard": "USB 2.0",
+    "Number of Ports": "1",
+    "Number of Contacts": "12P",
+    "Connector Type": "Type-C",
+    "Center Height": "0.15mm",
+    "Voltage Rating": "5V",
+    "Operating Temperature": "-40°C~+85°C",
+    "Length": "12.2mm",
+    "Mounting Type": "Recessed",
+    "Gender": "Male"
+  },
+  "lcsc_stock": 476,
+  "price_breaks": [
+    {
+      "quantity": 1,
+      "unitPrice": 4.32,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 10,
+      "unitPrice": 3.54,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 30,
+      "unitPrice": 3.15,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 100,
+      "unitPrice": 2.77,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 500,
+      "unitPrice": 2.31,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 1200,
+      "unitPrice": 2.2,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 1,
+      "unitPrice": 0.7102,
+      "currency": "USD"
+    },
+    {
+      "quantity": 10,
+      "unitPrice": 0.582,
+      "currency": "USD"
+    },
+    {
+      "quantity": 30,
+      "unitPrice": 0.5179,
+      "currency": "USD"
+    },
+    {
+      "quantity": 100,
+      "unitPrice": 0.4554,
+      "currency": "USD"
+    },
+    {
+      "quantity": 500,
+      "unitPrice": 0.3798,
+      "currency": "USD"
+    },
+    {
+      "quantity": 1200,
+      "unitPrice": 0.3617,
+      "currency": "USD"
+    }
+  ],
+  "product_url": "https://item.szlcsc.com/3484118.html",
+  "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/ea96392f2786c3e74a9fc7f595bfbb6b.pdf?productCode=C3001295",
+  "datasheet_file": "references/suppliers/c3001295/c3001295-datasheet.pdf"
+}

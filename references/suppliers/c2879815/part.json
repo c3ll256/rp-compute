@@ -1,0 +1,87 @@
+{
+  "source": "LCSC",
+  "looked_up_at": "2026-11-24T09:48:52.875Z",
+  "lcsc_code": "C2879815",
+  "manufacturer": "XKB Connection(中国星坤)",
+  "manufacturer_part_number": "U261-2422N-4B0343",
+  "description": "USB-C (USB TYPE-C) Receptacle Connector 24 Position",
+  "category": "USB连接器",
+  "package": "-",
+  "jlcpcb_part_class": "unknown",
+  "parameters": {
+    "Protocol Standard": "USB 3.1",
+    "Number of Ports": "1",
+    "Number of Contacts": "24P",
+    "Connector Type": "Type-C",
+    "Operating Temperature": "-55°C~+85°C",
+    "Length": "11.7mm",
+    "Mounting Type": "Wire Soldering",
+    "Gender": "Male"
+  },
+  "lcsc_stock": 540,
+  "price_breaks": [
+    {
+      "quantity": 1,
+      "unitPrice": 4.32,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 10,
+      "unitPrice": 3.91,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 50,
+      "unitPrice": 3.32,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 100,
+      "unitPrice": 3.12,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 500,
+      "unitPrice": 3,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 1000,
+      "unitPrice": 2.94,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 1,
+      "unitPrice": 0.6998,
+      "currency": "USD"
+    },
+    {
+      "quantity": 10,
+      "unitPrice": 0.6334,
+      "currency": "USD"
+    },
+    {
+      "quantity": 50,
+      "unitPrice": 0.5378,
+      "currency": "USD"
+    },
+    {
+      "quantity": 100,
+      "unitPrice": 0.5054,
+      "currency": "USD"
+    },
+    {
+      "quantity": 500,
+      "unitPrice": 0.486,
+      "currency": "USD"
+    },
+    {
+      "quantity": 1000,
+      "unitPrice": 0.4762,
+      "currency": "USD"
+    }
+  ],
+  "product_url": "https://item.szlcsc.com/3089111.html",
+  "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/e7bf86b9dc48b0a49eccc8aef92237c4.pdf?productCode=C2879815",
+  "datasheet_file": "references/suppliers/c2879815/c2879815-datasheet.pdf"
+}

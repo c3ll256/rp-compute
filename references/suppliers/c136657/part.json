@@ -1,0 +1,86 @@
+{
+  "source": "LCSC",
+  "looked_up_at": "2026-11-23T17:47:42.620Z",
+  "lcsc_code": "C136657",
+  "manufacturer": "JST",
+  "manufacturer_part_number": "SM05B-SRSS-TB(LF)(SN)",
+  "description": "Connector Header 5 position 1mm Pitch 1A Surface Mount, Right Angle -25°C~+85°C",
+  "category": "线对板针座",
+  "package": "SMD,P=1mm,Surface Mount,Right Angle",
+  "jlcpcb_part_class": "extended",
+  "parameters": {
+    "Connector Type": "Surface Mount, Right Angle",
+    "Reference Series": "SH",
+    "Voltage Rating (Max)": "50V",
+    "Contact Material": "Copper Alloy",
+    "Number of PINs Per Row": "5",
+    "Number of Rows": "1",
+    "Pitch": "1mm",
+    "Flame Retardant Rating": "UL94V-0",
+    "Current Rating": "1A",
+    "Supplementary Features": "Auxiliary Solder Pin",
+    "Number of PINs": "5P",
+    "Operating Temperature": "-25°C~+85°C",
+    "Contact Plating": "Tin",
+    "Plastic Material": "PA",
+    "Color": "White",
+    "X-Length of Bottom Edge on Board (Spacing Line)": "7mm",
+    "Pin Structure": "1x5P"
+  },
+  "lcsc_stock": 545,
+  "price_breaks": [
+    {
+      "quantity": 5,
+      "unitPrice": 1.777,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 50,
+      "unitPrice": 1.445,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 150,
+      "unitPrice": 1.3028,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 500,
+      "unitPrice": 1.1253,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 5,
+      "unitPrice": 0.2937,
+      "currency": "USD"
+    },
+    {
+      "quantity": 50,
+      "unitPrice": 0.2388,
+      "currency": "USD"
+    },
+    {
+      "quantity": 150,
+      "unitPrice": 0.2153,
+      "currency": "USD"
+    },
+    {
+      "quantity": 500,
+      "unitPrice": 0.186,
+      "currency": "USD"
+    },
+    {
+      "quantity": 3000,
+      "unitPrice": 0.1685,
+      "currency": "USD"
+    },
+    {
+      "quantity": 6000,
+      "unitPrice": 0.1607,
+      "currency": "USD"
+    }
+  ],
+  "product_url": "https://item.szlcsc.com/147973.html",
+  "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/e03a82bcc66e3c3589917313e54d45e2.pdf?productCode=C136657",
+  "datasheet_file": "references/suppliers/c136657/c136657-datasheet.pdf"
+}

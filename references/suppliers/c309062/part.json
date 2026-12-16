@@ -1,0 +1,83 @@
+{
+  "source": "LCSC",
+  "looked_up_at": "2026-11-29T20:44:12.891Z",
+  "lcsc_code": "C309062",
+  "manufacturer": "SAMSUNG(三星)",
+  "manufacturer_part_number": "CL32B226KAJNNNE",
+  "description": "22uF ±10% 25V Ceramic Capacitor X7R 1210",
+  "category": "贴片电容(MLCC)",
+  "package": "1210",
+  "jlcpcb_part_class": "extended",
+  "parameters": {
+    "Capacitance": "22uF",
+    "Temperature Coefficient": "X7R",
+    "Tolerance": "±10%",
+    "Voltage Rating": "25V"
+  },
+  "lcsc_stock": 127213,
+  "price_breaks": [
+    {
+      "quantity": 1,
+      "unitPrice": 1.0448,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 10,
+      "unitPrice": 0.7925,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 30,
+      "unitPrice": 0.6693,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 100,
+      "unitPrice": 0.5594,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 500,
+      "unitPrice": 0.5292,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 1000,
+      "unitPrice": 0.5111,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 1,
+      "unitPrice": 0.1729,
+      "currency": "USD"
+    },
+    {
+      "quantity": 10,
+      "unitPrice": 0.1311,
+      "currency": "USD"
+    },
+    {
+      "quantity": 30,
+      "unitPrice": 0.1108,
+      "currency": "USD"
+    },
+    {
+      "quantity": 100,
+      "unitPrice": 0.0926,
+      "currency": "USD"
+    },
+    {
+      "quantity": 500,
+      "unitPrice": 0.0876,
+      "currency": "USD"
+    },
+    {
+      "quantity": 1000,
+      "unitPrice": 0.0846,
+      "currency": "USD"
+    }
+  ],
+  "product_url": "https://item.szlcsc.com/292813.html",
+  "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/02336ea48ea44ca18c72517dd3cb7b47.pdf?productCode=C309062",
+  "datasheet_file": "references/suppliers/c309062/c309062-datasheet.pdf"
+}

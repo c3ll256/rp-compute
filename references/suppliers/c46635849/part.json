@@ -1,0 +1,99 @@
+{
+  "source": "LCSC",
+  "looked_up_at": "2026-12-14T12:49:21.495Z",
+  "lcsc_code": "C46635849",
+  "manufacturer": "hanxia(韩下)",
+  "manufacturer_part_number": "HX PM2.54-2x4P WT",
+  "description": "2x4P 间距:2.54mm 卧贴",
+  "category": "排母",
+  "package": "SMD,P=2.54mm,Surface Mount,Right Angle",
+  "jlcpcb_part_class": "extended",
+  "parameters": {
+    "Current Rating": "3A",
+    "Number of Pins": "8P",
+    "Voltage Rating": "1kV",
+    "Operating Temperature": "-40°C~+105°C",
+    "Mounting Type": "Surface Mount, Right Angle",
+    "Insulation Height": "8.5mm",
+    "Holes Structure": "2x4P",
+    "Pitch": "2.54mm",
+    "Holes Direction": "Side",
+    "Number of Rows": "2",
+    "Contact Plating": "Gold",
+    "Row Spacing": "2.54mm",
+    "Circular Hole / Square Hole": "Square Hole",
+    "Contact Material": "Brass"
+  },
+  "lcsc_stock": 921,
+  "price_breaks": [
+    {
+      "quantity": 1,
+      "unitPrice": 3.35,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 10,
+      "unitPrice": 2.68,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 58,
+      "unitPrice": 2.4,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 116,
+      "unitPrice": 2.04,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 522,
+      "unitPrice": 1.88,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 986,
+      "unitPrice": 1.79,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 1,
+      "unitPrice": 0.5491,
+      "currency": "USD"
+    },
+    {
+      "quantity": 10,
+      "unitPrice": 0.4393,
+      "currency": "USD"
+    },
+    {
+      "quantity": 58,
+      "unitPrice": 0.3934,
+      "currency": "USD"
+    },
+    {
+      "quantity": 116,
+      "unitPrice": 0.3344,
+      "currency": "USD"
+    },
+    {
+      "quantity": 522,
+      "unitPrice": 0.3081,
+      "currency": "USD"
+    },
+    {
+      "quantity": 986,
+      "unitPrice": 0.2934,
+      "currency": "USD"
+    }
+  ],
+  "product_url": "https://item.szlcsc.com/48791566.html",
+  "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/994f5d1717d27f5fcf7b7aab5a8f770f.pdf?productCode=C46635849",
+  "datasheet_file": "references/suppliers/c46635849/c46635849-datasheet.pdf",
+  "datasheet_markdown": "references/suppliers/c46635849/c46635849-datasheet.md",
+  "datasheet_sha256": "702c71f9ca26e42e8400416e34e5327c67eb0031c764038de1b65944f0661fda",
+  "datasheet_language": "none",
+  "datasheet_pages": 1,
+  "datasheet_scanned": true,
+  "datasheet_parser": "poppler-layout@1.1"
+}

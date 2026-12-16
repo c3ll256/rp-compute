@@ -1,0 +1,93 @@
+{
+  "source": "LCSC",
+  "looked_up_at": "2026-12-01T21:17:59.136Z",
+  "lcsc_code": "C2765186",
+  "manufacturer": "SHOU HAN(首韩)",
+  "manufacturer_part_number": "TYPE-C 16PIN 2MD(073)",
+  "description": "USB-C (USB TYPE-C) Receptacle Connector 16 Position Surface Mount, Right Angle",
+  "category": "USB连接器",
+  "package": "SMD",
+  "jlcpcb_part_class": "extended",
+  "parameters": {
+    "Number of Ports": "1",
+    "Number of Contacts": "16P",
+    "Connector Type": "Type-C",
+    "Voltage Rating": "5V",
+    "Operating Temperature": "-25°C~+85°C",
+    "Length": "7.35mm",
+    "Mounting Type": "Surface Mount, Right Angle",
+    "Gender": "Female"
+  },
+  "lcsc_stock": 1081760,
+  "price_breaks": [
+    {
+      "quantity": 20,
+      "unitPrice": 0.442,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 200,
+      "unitPrice": 0.3526,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 1000,
+      "unitPrice": 0.296,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 2000,
+      "unitPrice": 0.2581,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 10000,
+      "unitPrice": 0.2449,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 20000,
+      "unitPrice": 0.236,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 20,
+      "unitPrice": 0.0731,
+      "currency": "USD"
+    },
+    {
+      "quantity": 200,
+      "unitPrice": 0.0583,
+      "currency": "USD"
+    },
+    {
+      "quantity": 1000,
+      "unitPrice": 0.049,
+      "currency": "USD"
+    },
+    {
+      "quantity": 2000,
+      "unitPrice": 0.0427,
+      "currency": "USD"
+    },
+    {
+      "quantity": 10000,
+      "unitPrice": 0.0405,
+      "currency": "USD"
+    },
+    {
+      "quantity": 20000,
+      "unitPrice": 0.0391,
+      "currency": "USD"
+    }
+  ],
+  "product_url": "https://item.szlcsc.com/2901843.html",
+  "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/2d53d8d8199c9dd6666d9bc9ac7c3a1e.pdf?productCode=C2765186",
+  "datasheet_file": "references/suppliers/c2765186/c2765186-datasheet.pdf",
+  "datasheet_markdown": "references/suppliers/c2765186/c2765186-datasheet.md",
+  "datasheet_sha256": "fe10da58945c9782ffe489b2079893a9baf90ff234efa4906e5e02744735e8f5",
+  "datasheet_language": "mixed",
+  "datasheet_pages": 6,
+  "datasheet_scanned": false,
+  "datasheet_parser": "poppler-layout@1.1"
+}

@@ -1,0 +1,86 @@
+{
+  "source": "LCSC",
+  "looked_up_at": "2026-11-30T18:35:05.671Z",
+  "lcsc_code": "C192933",
+  "manufacturer": "YAGEO(国巨)",
+  "manufacturer_part_number": "YC164-JR-07100KL",
+  "description": "100kΩ ±5%",
+  "category": "排阻",
+  "package": "0603x4",
+  "jlcpcb_part_class": "extended",
+  "parameters": {
+    "Number of Resistors": "4",
+    "Number of Pins": "8",
+    "Tolerance": "±5%",
+    "Resistance": "100kΩ",
+    "Power(Watts)": "62.5mW",
+    "Temperature Coefficient": "±200ppm/°C"
+  },
+  "lcsc_stock": 851,
+  "price_breaks": [
+    {
+      "quantity": 50,
+      "unitPrice": 0.0877,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 500,
+      "unitPrice": 0.072,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 1500,
+      "unitPrice": 0.0633,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 5000,
+      "unitPrice": 0.0564,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 25000,
+      "unitPrice": 0.0519,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 50,
+      "unitPrice": 0.0146,
+      "currency": "USD"
+    },
+    {
+      "quantity": 500,
+      "unitPrice": 0.012,
+      "currency": "USD"
+    },
+    {
+      "quantity": 1500,
+      "unitPrice": 0.0105,
+      "currency": "USD"
+    },
+    {
+      "quantity": 5000,
+      "unitPrice": 0.0094,
+      "currency": "USD"
+    },
+    {
+      "quantity": 25000,
+      "unitPrice": 0.0086,
+      "currency": "USD"
+    },
+    {
+      "quantity": 50000,
+      "unitPrice": 0.0082,
+      "currency": "USD"
+    }
+  ],
+  "product_url": "https://item.szlcsc.com/225903.html",
+  "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/63385612cd4755da2330a030269c8f6e.pdf?productCode=C192933",
+  "datasheet_file": "references/suppliers/c192933/c192933-datasheet.pdf",
+  "datasheet_markdown": "references/suppliers/c192933/c192933-datasheet.md",
+  "datasheet_sha256": "5bdf9b18c106780d3716a6596719631ce96cb254325759e9974112bd8dfc0bb0",
+  "datasheet_language": "en",
+  "datasheet_pages": 12,
+  "datasheet_scanned": false,
+  "datasheet_parser": "poppler-layout@1.1"
+}

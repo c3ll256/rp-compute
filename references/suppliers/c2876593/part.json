@@ -1,0 +1,89 @@
+{
+  "source": "LCSC",
+  "looked_up_at": "2026-11-27T18:51:22.640Z",
+  "lcsc_code": "C2876593",
+  "manufacturer": "TI(德州仪器)",
+  "manufacturer_part_number": "BQ25798RQMR",
+  "description": "Battery Charging IC Lithium Battery QFN-29(4x4)",
+  "category": "电池管理",
+  "package": "QFN-29(4x4)",
+  "jlcpcb_part_class": "extended",
+  "parameters": {
+    "Interface": "I2C",
+    "Features": "Trickle charging;Constant current charging;Constant voltage charging;Charge termination;Automatic recharge;Programmable charging current;Overcurrent Protection;Overvoltage Protection",
+    "Voltage - Supply": "3.6V~24V",
+    "Quiescent Current": "17uA",
+    "Battery Temperature Detection": "Support",
+    "Operating Temperature": "-40°C~+85°C",
+    "Type of Battery": "Lithium Battery",
+    "The Chip Type": "Charging IC",
+    "Number of Cells": "1~4",
+    "Charge Current - Max": "5A"
+  },
+  "lcsc_stock": 6769,
+  "price_breaks": [
+    {
+      "quantity": 1,
+      "unitPrice": 18.21,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 10,
+      "unitPrice": 15.62,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 30,
+      "unitPrice": 14.01,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 100,
+      "unitPrice": 12.35,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 500,
+      "unitPrice": 11.6,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 1000,
+      "unitPrice": 11.28,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 1,
+      "unitPrice": 3.0089,
+      "currency": "USD"
+    },
+    {
+      "quantity": 10,
+      "unitPrice": 2.581,
+      "currency": "USD"
+    },
+    {
+      "quantity": 30,
+      "unitPrice": 2.315,
+      "currency": "USD"
+    },
+    {
+      "quantity": 100,
+      "unitPrice": 2.0407,
+      "currency": "USD"
+    },
+    {
+      "quantity": 500,
+      "unitPrice": 1.9167,
+      "currency": "USD"
+    },
+    {
+      "quantity": 1000,
+      "unitPrice": 1.8639,
+      "currency": "USD"
+    }
+  ],
+  "product_url": "https://item.szlcsc.com/3085205.html",
+  "datasheet_url": "https://www.ti.com/cn/lit/ds/symlink/bq25798.pdf",
+  "datasheet_file": "references/suppliers/c2876593/c2876593-datasheet.pdf"
+}

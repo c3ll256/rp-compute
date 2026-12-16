@@ -1,0 +1,93 @@
+{
+  "source": "LCSC",
+  "looked_up_at": "2026-12-16T03:14:05.567Z",
+  "lcsc_code": "C2682616",
+  "manufacturer": "ADI(亚德诺)/MAXIM(美信)",
+  "manufacturer_part_number": "MAX17048G+T10",
+  "description": "3uA单节/双节电池电量计,带ModelGauge算法",
+  "category": "电池管理",
+  "package": "DFN-8-EP(2x2)",
+  "jlcpcb_part_class": "extended",
+  "parameters": {
+    "Operating Temperature": "-40°C~+85°C",
+    "Interface": "I2C",
+    "Quiescent Current": "3uA",
+    "0V Battery Charge": "Not supported",
+    "Operating Voltage": "2.5V~4.5V",
+    "Type of Battery": "Lithium Battery",
+    "Features": "Automatic recharge;Overcharge protection;Over-discharge protection;Programmable charging current",
+    "The Chip Type": "Monitoring IC"
+  },
+  "lcsc_stock": 41392,
+  "price_breaks": [
+    {
+      "quantity": 1,
+      "unitPrice": 11.68,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 10,
+      "unitPrice": 10.19,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 30,
+      "unitPrice": 9.14,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 100,
+      "unitPrice": 8.18,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 500,
+      "unitPrice": 7.05,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 1000,
+      "unitPrice": 6.87,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 1,
+      "unitPrice": 1.9292,
+      "currency": "USD"
+    },
+    {
+      "quantity": 10,
+      "unitPrice": 1.6831,
+      "currency": "USD"
+    },
+    {
+      "quantity": 30,
+      "unitPrice": 1.5097,
+      "currency": "USD"
+    },
+    {
+      "quantity": 100,
+      "unitPrice": 1.3511,
+      "currency": "USD"
+    },
+    {
+      "quantity": 500,
+      "unitPrice": 1.1645,
+      "currency": "USD"
+    },
+    {
+      "quantity": 1000,
+      "unitPrice": 1.1348,
+      "currency": "USD"
+    }
+  ],
+  "product_url": "https://item.szlcsc.com/2777647.html",
+  "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/6ea2434b9fcbd476e93afe7bcb1f53c0.pdf?productCode=C2682616",
+  "datasheet_file": "references/suppliers/c2682616/c2682616-datasheet.pdf",
+  "datasheet_markdown": "references/suppliers/c2682616/c2682616-datasheet.md",
+  "datasheet_sha256": "70dc8eef0e012276dcdc58b6dce64af08258304bcf865ceace64e856b8029330",
+  "datasheet_language": "en",
+  "datasheet_pages": 19,
+  "datasheet_scanned": false,
+  "datasheet_parser": "poppler-layout@1.1"
+}

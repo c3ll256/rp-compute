@@ -1,0 +1,95 @@
+{
+  "source": "LCSC",
+  "looked_up_at": "2026-12-01T21:20:02.326Z",
+  "lcsc_code": "C963370",
+  "manufacturer": "G-Switch(品赞)",
+  "manufacturer_part_number": "GT-USB-7010AN",
+  "description": "USB-C (USB TYPE-C) Receptacle Connector 16 Position Surface Mount, Right Angle",
+  "category": "USB连接器",
+  "package": "SMD",
+  "jlcpcb_part_class": "extended",
+  "parameters": {
+    "Protocol Standard": "USB 2.0",
+    "Number of Ports": "1",
+    "Number of Contacts": "16P",
+    "Connector Type": "Type-C",
+    "Center Height": "1.68mm",
+    "Voltage Rating": "24V",
+    "Operating Temperature": "-40°C~+85°C",
+    "Length": "7.35mm",
+    "Mounting Type": "Surface Mount, Right Angle",
+    "Gender": "Female"
+  },
+  "lcsc_stock": 2415,
+  "price_breaks": [
+    {
+      "quantity": 5,
+      "unitPrice": 1.3836,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 50,
+      "unitPrice": 1.0913,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 150,
+      "unitPrice": 0.966,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 1000,
+      "unitPrice": 0.8097,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 2000,
+      "unitPrice": 0.7401,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 5000,
+      "unitPrice": 0.6984,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 5,
+      "unitPrice": 0.2289,
+      "currency": "USD"
+    },
+    {
+      "quantity": 50,
+      "unitPrice": 0.1806,
+      "currency": "USD"
+    },
+    {
+      "quantity": 150,
+      "unitPrice": 0.1598,
+      "currency": "USD"
+    },
+    {
+      "quantity": 1000,
+      "unitPrice": 0.134,
+      "currency": "USD"
+    },
+    {
+      "quantity": 2000,
+      "unitPrice": 0.1225,
+      "currency": "USD"
+    },
+    {
+      "quantity": 5000,
+      "unitPrice": 0.1156,
+      "currency": "USD"
+    }
+  ],
+  "product_url": "https://item.szlcsc.com/1047055.html",
+  "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/a2e08323d292c505cc293bc01a6cb7d5.pdf?productCode=C963370",
+  "datasheet_file": "references/suppliers/c963370/c963370-datasheet.pdf",
+  "datasheet_markdown": "references/suppliers/c963370/c963370-datasheet.md",
+  "datasheet_sha256": "2f5232bcdf0477408b2b54e53702344f47e58f27237819dd902123c235d4fac4",
+  "datasheet_language": "none",
+  "datasheet_pages": 1,
+  "datasheet_scanned": true,
+  "datasheet_parser": "poppler-layout@1.1"
+}

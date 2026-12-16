@@ -1,0 +1,88 @@
+{
+  "source": "LCSC",
+  "looked_up_at": "2026-11-30T18:33:14.044Z",
+  "lcsc_code": "C42459160",
+  "manufacturer": "WCH(沁恒)",
+  "manufacturer_part_number": "CH224A",
+  "description": "USBPD多快充协议受电芯片",
+  "category": "快充协议芯片",
+  "package": "ESSOP-10",
+  "jlcpcb_part_class": "extended",
+  "parameters": {
+    "Type": "Power Receiver Controller",
+    "Features": "Overvoltage Protection;Automatic protocol detection",
+    "Number of Lines": "1C",
+    "Protocol": "PD 3.2;AVS;PPS;SPR;BC 1.2",
+    "Operating Temperature": "-40°C~+105°C",
+    "Output Power": "140W",
+    "Voltage - Supply": "4V~30V",
+    "Output Voltage": "5V;9V;12V;15V;20V;28V"
+  },
+  "lcsc_stock": 865,
+  "price_breaks": [
+    {
+      "quantity": 1,
+      "unitPrice": 2.69,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 10,
+      "unitPrice": 2.12,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 30,
+      "unitPrice": 1.87,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 100,
+      "unitPrice": 1.56,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 500,
+      "unitPrice": 1.42,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 1,
+      "unitPrice": 0.4445,
+      "currency": "USD"
+    },
+    {
+      "quantity": 10,
+      "unitPrice": 0.3503,
+      "currency": "USD"
+    },
+    {
+      "quantity": 30,
+      "unitPrice": 0.309,
+      "currency": "USD"
+    },
+    {
+      "quantity": 100,
+      "unitPrice": 0.2578,
+      "currency": "USD"
+    },
+    {
+      "quantity": 500,
+      "unitPrice": 0.2347,
+      "currency": "USD"
+    },
+    {
+      "quantity": 1000,
+      "unitPrice": 0.2214,
+      "currency": "USD"
+    }
+  ],
+  "product_url": "https://item.szlcsc.com/44538670.html",
+  "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/f56dde934d16c45798d3e354825a31c3.pdf?productCode=C42459160",
+  "datasheet_file": "references/suppliers/c42459160/c42459160-datasheet.pdf",
+  "datasheet_markdown": "references/suppliers/c42459160/c42459160-datasheet.md",
+  "datasheet_sha256": "3961c67d7f277764ad3e095e2e83fc497ec1850bfc3d887e96198db312b1bfb8",
+  "datasheet_language": "en",
+  "datasheet_pages": 19,
+  "datasheet_scanned": false,
+  "datasheet_parser": "poppler-layout@1.1"
+}

@@ -1,0 +1,97 @@
+{
+  "source": "LCSC",
+  "looked_up_at": "2026-12-14T16:37:20.222Z",
+  "lcsc_code": "C919459",
+  "manufacturer": "TI(德州仪器)",
+  "manufacturer_part_number": "TPS61023DRLR",
+  "description": "Boost Switching Regulator IC Adjustable 2.2V~5.5V 1 Output 3A SOT-563",
+  "category": "DC-DC电源芯片",
+  "package": "SOT-563",
+  "jlcpcb_part_class": "extended",
+  "parameters": {
+    "Operating Temperature": "-40°C~+125°C@(TJ)",
+    "Frequency - Switching": "1MHz",
+    "Function": "Boost",
+    "Number of Outputs": "1",
+    "Features": "Overcurrent Protection;Light load efficient mode;Load disconnect",
+    "Output Type": "Adjustable",
+    "Topology": "Boost",
+    "Operating Voltage": "500mV~5.5V",
+    "Switch tube (built-in/external)": "Built-in",
+    "Output Voltage": "2.2V~5.5V",
+    "Output Current": "3A",
+    "Quiescent Current": "3uA"
+  },
+  "lcsc_stock": 37710,
+  "price_breaks": [
+    {
+      "quantity": 5,
+      "unitPrice": 1.8147,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 50,
+      "unitPrice": 1.4228,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 150,
+      "unitPrice": 1.2315,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 500,
+      "unitPrice": 1.0608,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 2500,
+      "unitPrice": 1.0139,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 4000,
+      "unitPrice": 0.9857,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 5,
+      "unitPrice": 0.2992,
+      "currency": "USD"
+    },
+    {
+      "quantity": 50,
+      "unitPrice": 0.2346,
+      "currency": "USD"
+    },
+    {
+      "quantity": 150,
+      "unitPrice": 0.2031,
+      "currency": "USD"
+    },
+    {
+      "quantity": 500,
+      "unitPrice": 0.1749,
+      "currency": "USD"
+    },
+    {
+      "quantity": 2500,
+      "unitPrice": 0.1672,
+      "currency": "USD"
+    },
+    {
+      "quantity": 4000,
+      "unitPrice": 0.1625,
+      "currency": "USD"
+    }
+  ],
+  "product_url": "https://item.szlcsc.com/997354.html",
+  "datasheet_url": "https://www.ti.com.cn/cn/lit/ds/symlink/tps61023.pdf?ts=1728812468331&ref_url=https%253A%252F%252Fwww.ti.com.cn%252Fproduct%252Fcn%252FTPS61023",
+  "datasheet_file": "references/suppliers/c919459/c919459-datasheet.pdf",
+  "datasheet_markdown": "references/suppliers/c919459/c919459-datasheet.md",
+  "datasheet_sha256": "19322da4be380ab426b43d15335e5d39d34c577e6adf1153f19d72e9092f8ca7",
+  "datasheet_language": "en",
+  "datasheet_pages": 28,
+  "datasheet_scanned": false,
+  "datasheet_parser": "poppler-layout@1.1"
+}

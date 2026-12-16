@@ -1,0 +1,83 @@
+{
+  "source": "LCSC",
+  "looked_up_at": "2026-11-29T20:44:23.755Z",
+  "lcsc_code": "C96123",
+  "manufacturer": "SAMSUNG(三星)",
+  "manufacturer_part_number": "CL31A476MPHNNNE",
+  "description": "47uF ±20% 10V Ceramic Capacitor X5R 1206",
+  "category": "贴片电容(MLCC)",
+  "package": "1206",
+  "jlcpcb_part_class": "basic",
+  "parameters": {
+    "Capacitance": "47uF",
+    "Temperature Coefficient": "X5R",
+    "Tolerance": "±20%",
+    "Voltage Rating": "10V"
+  },
+  "lcsc_stock": 11863,
+  "price_breaks": [
+    {
+      "quantity": 5,
+      "unitPrice": 0.5877,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 50,
+      "unitPrice": 0.4696,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 150,
+      "unitPrice": 0.4089,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 500,
+      "unitPrice": 0.359,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 2000,
+      "unitPrice": 0.2981,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 4000,
+      "unitPrice": 0.2863,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 5,
+      "unitPrice": 0.0973,
+      "currency": "USD"
+    },
+    {
+      "quantity": 50,
+      "unitPrice": 0.0777,
+      "currency": "USD"
+    },
+    {
+      "quantity": 150,
+      "unitPrice": 0.0677,
+      "currency": "USD"
+    },
+    {
+      "quantity": 500,
+      "unitPrice": 0.0594,
+      "currency": "USD"
+    },
+    {
+      "quantity": 2000,
+      "unitPrice": 0.0494,
+      "currency": "USD"
+    },
+    {
+      "quantity": 4000,
+      "unitPrice": 0.0474,
+      "currency": "USD"
+    }
+  ],
+  "product_url": "https://item.szlcsc.com/97327.html",
+  "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/02336ea48ea44ca18c72517dd3cb7b47.pdf?productCode=C96123",
+  "datasheet_file": null
+}

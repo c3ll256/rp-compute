@@ -1,0 +1,101 @@
+{
+  "source": "LCSC",
+  "looked_up_at": "2026-12-14T12:49:12.725Z",
+  "lcsc_code": "C3029460",
+  "manufacturer": "XUNPU(讯普)",
+  "manufacturer_part_number": "WAFER-HY2.0-4PWB",
+  "description": "Connector Header 4 position 2mm Pitch 2A Surface Mount, Right Angle -25°C~+85°C",
+  "category": "线对板针座",
+  "package": "SMD,P=2mm,Surface Mount,Right Angle",
+  "jlcpcb_part_class": "extended",
+  "parameters": {
+    "Connector Type": "Surface Mount, Right Angle",
+    "Reference Series": "HY",
+    "Voltage Rating (Max)": "250V",
+    "Contact Material": "Brass",
+    "Number of PINs Per Row": "4",
+    "Number of Rows": "1",
+    "Pitch": "2mm",
+    "Current Rating": "2A",
+    "Supplementary Features": "Auxiliary Solder Pin",
+    "Contact Plating": "Tin",
+    "Number of PINs": "4P",
+    "Operating Temperature": "-25°C~+85°C",
+    "Plastic Material": "LCP",
+    "Color": "Beige",
+    "X-Length of Bottom Edge on Board (Spacing Line)": "12mm",
+    "Pin Structure": "1x4P"
+  },
+  "lcsc_stock": 12880,
+  "price_breaks": [
+    {
+      "quantity": 5,
+      "unitPrice": 0.748,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 50,
+      "unitPrice": 0.6061,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 150,
+      "unitPrice": 0.5351,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 800,
+      "unitPrice": 0.4182,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 2400,
+      "unitPrice": 0.3756,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 4800,
+      "unitPrice": 0.3543,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 5,
+      "unitPrice": 0.1237,
+      "currency": "USD"
+    },
+    {
+      "quantity": 50,
+      "unitPrice": 0.1003,
+      "currency": "USD"
+    },
+    {
+      "quantity": 150,
+      "unitPrice": 0.0885,
+      "currency": "USD"
+    },
+    {
+      "quantity": 800,
+      "unitPrice": 0.0692,
+      "currency": "USD"
+    },
+    {
+      "quantity": 2400,
+      "unitPrice": 0.0621,
+      "currency": "USD"
+    },
+    {
+      "quantity": 4800,
+      "unitPrice": 0.0586,
+      "currency": "USD"
+    }
+  ],
+  "product_url": "https://item.szlcsc.com/3561472.html",
+  "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/8f5aa88d52b481b4f5cdc6518541cd71.pdf?productCode=C3029460",
+  "datasheet_file": "references/suppliers/c3029460/c3029460-datasheet.pdf",
+  "datasheet_markdown": "references/suppliers/c3029460/c3029460-datasheet.md",
+  "datasheet_sha256": "0af3515ac8b1c21d2c065bb1eeeff0f3be5ca40465ebf95071413a0d1cce50ee",
+  "datasheet_language": "none",
+  "datasheet_pages": 1,
+  "datasheet_scanned": true,
+  "datasheet_parser": "poppler-layout@1.1"
+}

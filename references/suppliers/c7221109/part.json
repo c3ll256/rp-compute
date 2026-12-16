@@ -1,0 +1,82 @@
+{
+  "source": "LCSC",
+  "looked_up_at": "2026-11-24T10:00:53.839Z",
+  "lcsc_code": "C7221109",
+  "manufacturer": "Harwin",
+  "manufacturer_part_number": "M20-1160042",
+  "description": "Connector Terminal Gold Crimp",
+  "category": "胶壳端子",
+  "package": "-",
+  "jlcpcb_part_class": "unknown",
+  "parameters": {
+    "Wire Gauge - AWG": "22~30",
+    "Contact Plating": "Gold",
+    "Contact Material": "Copper Alloy"
+  },
+  "lcsc_stock": 368,
+  "price_breaks": [
+    {
+      "quantity": 5,
+      "unitPrice": 1.1006,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 50,
+      "unitPrice": 0.8768,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 150,
+      "unitPrice": 0.7809,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 500,
+      "unitPrice": 0.6612,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 2500,
+      "unitPrice": 0.608,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 5000,
+      "unitPrice": 0.576,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 5,
+      "unitPrice": 0.1819,
+      "currency": "USD"
+    },
+    {
+      "quantity": 50,
+      "unitPrice": 0.1449,
+      "currency": "USD"
+    },
+    {
+      "quantity": 150,
+      "unitPrice": 0.1291,
+      "currency": "USD"
+    },
+    {
+      "quantity": 500,
+      "unitPrice": 0.1093,
+      "currency": "USD"
+    },
+    {
+      "quantity": 2500,
+      "unitPrice": 0.1005,
+      "currency": "USD"
+    },
+    {
+      "quantity": 5000,
+      "unitPrice": 0.0952,
+      "currency": "USD"
+    }
+  ],
+  "product_url": "https://item.szlcsc.com/8189727.html",
+  "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/3f3f8d21670a6afff9220cdd8a0f23f6.pdf?productCode=C7221109",
+  "datasheet_file": "references/suppliers/c7221109/c7221109-datasheet.pdf"
+}

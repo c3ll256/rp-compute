@@ -1,0 +1,89 @@
+{
+  "source": "LCSC",
+  "looked_up_at": "2026-11-29T21:05:20.220Z",
+  "lcsc_code": "C374063",
+  "manufacturer": "TI(德州仪器)",
+  "manufacturer_part_number": "BQ25606RGER",
+  "description": "用于高输入电压和窄电压直流电源路径管理的独立3.0A单节电池充电器",
+  "category": "电池管理",
+  "package": "VQFN-24-EP(4x4)",
+  "jlcpcb_part_class": "extended",
+  "parameters": {
+    "Voltage - Supply": "3.9V~13.5V",
+    "Quiescent Current": "58uA",
+    "Operating Temperature": "-40°C~+85°C",
+    "Number of Cells": "1",
+    "Battery Temperature Detection": "Support",
+    "0V Battery Charge": "Support",
+    "Type of Battery": "Lithium Battery",
+    "The Chip Type": "Charging IC",
+    "Charge Current - Max": "3A",
+    "Charging Saturation Voltage": "4.208V"
+  },
+  "lcsc_stock": 5612,
+  "price_breaks": [
+    {
+      "quantity": 1,
+      "unitPrice": 9.97,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 10,
+      "unitPrice": 8.41,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 30,
+      "unitPrice": 7.43,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 100,
+      "unitPrice": 6.42,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 500,
+      "unitPrice": 5.97,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 1000,
+      "unitPrice": 5.78,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 1,
+      "unitPrice": 1.6474,
+      "currency": "USD"
+    },
+    {
+      "quantity": 10,
+      "unitPrice": 1.3897,
+      "currency": "USD"
+    },
+    {
+      "quantity": 30,
+      "unitPrice": 1.2277,
+      "currency": "USD"
+    },
+    {
+      "quantity": 100,
+      "unitPrice": 1.0608,
+      "currency": "USD"
+    },
+    {
+      "quantity": 500,
+      "unitPrice": 0.9865,
+      "currency": "USD"
+    },
+    {
+      "quantity": 1000,
+      "unitPrice": 0.9551,
+      "currency": "USD"
+    }
+  ],
+  "product_url": "https://item.szlcsc.com/346252.html",
+  "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/c4b4f573048e8c2c64191db8510fa4f4.pdf?productCode=C374063",
+  "datasheet_file": "references/suppliers/c374063/c374063-datasheet.pdf"
+}

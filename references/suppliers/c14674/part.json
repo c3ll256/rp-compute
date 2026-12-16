@@ -1,0 +1,71 @@
+{
+  "source": "LCSC",
+  "looked_up_at": "2026-11-25T10:12:53.198Z",
+  "lcsc_code": "C14674",
+  "manufacturer": "NXP(恩智浦)",
+  "manufacturer_part_number": "PCA9536DP,118",
+  "description": "4位I2C总线和SMBus输入/输出端口",
+  "category": "I/O扩展器",
+  "package": "TSSOP-8",
+  "jlcpcb_part_class": "extended",
+  "parameters": {
+    "Operating Temperature": "-40°C~+85°C",
+    "Number of I/O": "4",
+    "Features": "Reset function",
+    "Voltage - Supply": "2.3V~5.5V",
+    "Quiescent Supply Current": "250nA",
+    "Number of Supporting Devices": "1",
+    "Interface": "I2C;SMBus"
+  },
+  "lcsc_stock": 2,
+  "price_breaks": [
+    {
+      "quantity": 1,
+      "unitPrice": 13.62,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 10,
+      "unitPrice": 11.45,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 30,
+      "unitPrice": 10.08,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 1,
+      "unitPrice": 2.2321,
+      "currency": "USD"
+    },
+    {
+      "quantity": 10,
+      "unitPrice": 1.8765,
+      "currency": "USD"
+    },
+    {
+      "quantity": 30,
+      "unitPrice": 1.652,
+      "currency": "USD"
+    },
+    {
+      "quantity": 100,
+      "unitPrice": 1.4242,
+      "currency": "USD"
+    },
+    {
+      "quantity": 500,
+      "unitPrice": 1.3193,
+      "currency": "USD"
+    },
+    {
+      "quantity": 1000,
+      "unitPrice": 1.275,
+      "currency": "USD"
+    }
+  ],
+  "product_url": "https://item.szlcsc.com/15344.html",
+  "datasheet_url": "https://www.nxp.com/docs/en/data-sheet/PCA9536.pdf",
+  "datasheet_file": "references/suppliers/c14674/c14674-datasheet.pdf"
+}

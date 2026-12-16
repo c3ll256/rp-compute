@@ -1,0 +1,48 @@
+{
+  "source": "LCSC",
+  "looked_up_at": "2026-11-27T18:59:12.433Z",
+  "lcsc_code": "C5346323",
+  "manufacturer": "SEMITEC",
+  "manufacturer_part_number": "103AT-2",
+  "description": null,
+  "category": "NTC Thermistors",
+  "package": "Throughhole",
+  "jlcpcb_part_class": "extended",
+  "parameters": {
+    "Resistance @ 25°C": "10kΩ",
+    "Width": "2.4mm",
+    "Power(Watts)": "10mW",
+    "Pitch": "5mm",
+    "Operating Temperature": "-50°C~+110°C",
+    "Diameter (φD)": "3.5mm",
+    "Thermal Time Constant": "15s",
+    "B Constant (25°C/85°C)": "3435K",
+    "B Constant Tolerance": "±1%"
+  },
+  "lcsc_stock": null,
+  "price_breaks": [
+    {
+      "quantity": 5,
+      "unitPrice": 0.1657,
+      "currency": "USD"
+    },
+    {
+      "quantity": 50,
+      "unitPrice": 0.1621,
+      "currency": "USD"
+    },
+    {
+      "quantity": 150,
+      "unitPrice": 0.1597,
+      "currency": "USD"
+    },
+    {
+      "quantity": 500,
+      "unitPrice": 0.1573,
+      "currency": "USD"
+    }
+  ],
+  "product_url": "https://www.lcsc.com/product-detail/C5346323.html",
+  "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/e938d2a9aa19145b6544bdfd26c83c27.pdf?productCode=C5346323",
+  "datasheet_file": null
+}

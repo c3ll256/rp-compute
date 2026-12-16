@@ -1,0 +1,45 @@
+{
+  "source": "LCSC",
+  "looked_up_at": "2026-11-25T10:17:29.805Z",
+  "lcsc_code": "C293530",
+  "manufacturer": "MOLEX",
+  "manufacturer_part_number": "430300007",
+  "description": "Connector Terminal Micro-Fit(MX 3.0) Tin 20~24 AWG Crimp",
+  "category": "胶壳端子",
+  "package": "-",
+  "jlcpcb_part_class": "unknown",
+  "parameters": {
+    "Gender": "Female",
+    "Wire Gauge - AWG": "20~24",
+    "Contact Plating": "Tin",
+    "Contact Material": "Phosphor Bronze",
+    "Reference Series": "Micro-Fit(MX 3.0)",
+    "Insulation OD": "1.85mm"
+  },
+  "lcsc_stock": 10280,
+  "price_breaks": [
+    {
+      "quantity": 5,
+      "unitPrice": 0.4668,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 2500,
+      "unitPrice": 0.4563,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 5,
+      "unitPrice": 0.0771,
+      "currency": "USD"
+    },
+    {
+      "quantity": 2500,
+      "unitPrice": 0.0754,
+      "currency": "USD"
+    }
+  ],
+  "product_url": "https://item.szlcsc.com/278446.html",
+  "datasheet_url": "https://www.molex.com/content/dam/molex/molex-dot-com/products/automated/en-us/salesdrawingpdf/430/43030/430300007_sd.pdf?inline\\",
+  "datasheet_file": "references/suppliers/c293530/c293530-datasheet.pdf"
+}

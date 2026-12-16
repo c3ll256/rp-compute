@@ -1,0 +1,83 @@
+{
+  "source": "LCSC",
+  "looked_up_at": "2026-11-27T18:58:38.447Z",
+  "lcsc_code": "C107035",
+  "manufacturer": "YAGEO(国巨)",
+  "manufacturer_part_number": "CC0603JRNPO9BN121",
+  "description": "120pF ±5% 50V Ceramic Capacitor NP0 0603",
+  "category": "贴片电容(MLCC)",
+  "package": "0603",
+  "jlcpcb_part_class": "extended",
+  "parameters": {
+    "Capacitance": "120pF",
+    "Temperature Coefficient": "NP0",
+    "Tolerance": "±5%",
+    "Voltage Rating": "50V"
+  },
+  "lcsc_stock": 9725,
+  "price_breaks": [
+    {
+      "quantity": 100,
+      "unitPrice": 0.0272,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 1000,
+      "unitPrice": 0.0214,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 4000,
+      "unitPrice": 0.0172,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 8000,
+      "unitPrice": 0.0152,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 48000,
+      "unitPrice": 0.0135,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 100000,
+      "unitPrice": 0.0126,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 100,
+      "unitPrice": 0.0045,
+      "currency": "USD"
+    },
+    {
+      "quantity": 1000,
+      "unitPrice": 0.0036,
+      "currency": "USD"
+    },
+    {
+      "quantity": 4000,
+      "unitPrice": 0.0029,
+      "currency": "USD"
+    },
+    {
+      "quantity": 8000,
+      "unitPrice": 0.0026,
+      "currency": "USD"
+    },
+    {
+      "quantity": 48000,
+      "unitPrice": 0.0023,
+      "currency": "USD"
+    },
+    {
+      "quantity": 100000,
+      "unitPrice": 0.0021,
+      "currency": "USD"
+    }
+  ],
+  "product_url": "https://item.szlcsc.com/108251.html",
+  "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/4eca2bb4b507f1633db47e922d632b95.pdf?productCode=C107035",
+  "datasheet_file": null
+}

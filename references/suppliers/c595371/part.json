@@ -1,0 +1,89 @@
+{
+  "source": "LCSC",
+  "looked_up_at": "2026-11-24T19:56:26.306Z",
+  "lcsc_code": "C595371",
+  "manufacturer": "JST",
+  "manufacturer_part_number": "SYR-02T",
+  "description": "1x2P 2.5mm",
+  "category": "胶壳(线对板/线对线)",
+  "package": "P=2.5mm",
+  "jlcpcb_part_class": "unknown",
+  "parameters": {
+    "Pitch": "2.5mm",
+    "Gender": "Female",
+    "Flame Retardant Rating": "UL94V-2",
+    "Number of Rows": "1",
+    "Operating Temperature": "-25°C~+85°C",
+    "With Wings": "Without Fins",
+    "Holes Structure": "1x2P",
+    "Color": "Red",
+    "Plastic Material": "PA66",
+    "Number of PINs Per Row": "2"
+  },
+  "lcsc_stock": 2823,
+  "price_breaks": [
+    {
+      "quantity": 5,
+      "unitPrice": 0.7623,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 50,
+      "unitPrice": 0.6338,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 150,
+      "unitPrice": 0.5695,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 1000,
+      "unitPrice": 0.5213,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 2000,
+      "unitPrice": 0.4827,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 5000,
+      "unitPrice": 0.4634,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 5,
+      "unitPrice": 0.1257,
+      "currency": "USD"
+    },
+    {
+      "quantity": 50,
+      "unitPrice": 0.1045,
+      "currency": "USD"
+    },
+    {
+      "quantity": 150,
+      "unitPrice": 0.0939,
+      "currency": "USD"
+    },
+    {
+      "quantity": 1000,
+      "unitPrice": 0.086,
+      "currency": "USD"
+    },
+    {
+      "quantity": 2000,
+      "unitPrice": 0.0796,
+      "currency": "USD"
+    },
+    {
+      "quantity": 5000,
+      "unitPrice": 0.0764,
+      "currency": "USD"
+    }
+  ],
+  "product_url": "https://item.szlcsc.com/623190.html",
+  "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/63389444ed12dc20d5595b0969f9d759.pdf?productCode=C595371",
+  "datasheet_file": "references/suppliers/c595371/c595371-datasheet.pdf"
+}

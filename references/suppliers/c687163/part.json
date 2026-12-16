@@ -1,0 +1,65 @@
+{
+  "source": "LCSC",
+  "looked_up_at": "2026-11-29T19:33:25.129Z",
+  "lcsc_code": "C687163",
+  "manufacturer": "ADI(亚德诺)",
+  "manufacturer_part_number": "LTC4040EUFD#TRPBF",
+  "description": "2.5A 电池备份电源管理系统",
+  "category": "电池管理",
+  "package": "VQFN-24-EP(4x5)",
+  "jlcpcb_part_class": "extended",
+  "parameters": {
+    "Operating Temperature": "-40°C~+125°C",
+    "0V Battery Charge": "Not supported",
+    "Operating Voltage": "3.5V~5.5V",
+    "Type of Battery": "Lithium Battery;LiFePO4 Battery",
+    "The Chip Type": "Charging IC",
+    "Charge Current - Max": "2.5A"
+  },
+  "lcsc_stock": 2166,
+  "price_breaks": [
+    {
+      "quantity": 1,
+      "unitPrice": 43.56,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 10,
+      "unitPrice": 41.77,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 30,
+      "unitPrice": 40.68,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 100,
+      "unitPrice": 39.76,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 1,
+      "unitPrice": 7.1948,
+      "currency": "USD"
+    },
+    {
+      "quantity": 10,
+      "unitPrice": 6.8991,
+      "currency": "USD"
+    },
+    {
+      "quantity": 30,
+      "unitPrice": 6.7191,
+      "currency": "USD"
+    },
+    {
+      "quantity": 100,
+      "unitPrice": 6.5671,
+      "currency": "USD"
+    }
+  ],
+  "product_url": "https://item.szlcsc.com/717871.html",
+  "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/a5b9b479524fb90078802c02c8d504bf.pdf?productCode=C687163",
+  "datasheet_file": "references/suppliers/c687163/c687163-datasheet.pdf"
+}

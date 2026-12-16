@@ -1,0 +1,95 @@
+{
+  "source": "LCSC",
+  "looked_up_at": "2026-12-01T21:19:53.202Z",
+  "lcsc_code": "C2988366",
+  "manufacturer": "G-Switch(品赞)",
+  "manufacturer_part_number": "GT-USB-9010AB",
+  "description": "USB-C (USB TYPE-C) Receptacle Connector 16 Position Surface Mount, Right Angle",
+  "category": "USB连接器",
+  "package": "SMD",
+  "jlcpcb_part_class": "extended",
+  "parameters": {
+    "Protocol Standard": "USB 2.0",
+    "Number of Ports": "1",
+    "Number of Contacts": "16P",
+    "Connector Type": "Type-C",
+    "Center Height": "1.68mm",
+    "Voltage Rating": "24V",
+    "Operating Temperature": "-40°C~+85°C",
+    "Length": "7.35mm",
+    "Mounting Type": "Surface Mount, Right Angle",
+    "Gender": "Female"
+  },
+  "lcsc_stock": 1660,
+  "price_breaks": [
+    {
+      "quantity": 5,
+      "unitPrice": 1.8301,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 50,
+      "unitPrice": 1.4521,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 150,
+      "unitPrice": 1.2901,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 1000,
+      "unitPrice": 1.0651,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 2000,
+      "unitPrice": 0.9751,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 5000,
+      "unitPrice": 0.921,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 5,
+      "unitPrice": 0.3024,
+      "currency": "USD"
+    },
+    {
+      "quantity": 50,
+      "unitPrice": 0.24,
+      "currency": "USD"
+    },
+    {
+      "quantity": 150,
+      "unitPrice": 0.2132,
+      "currency": "USD"
+    },
+    {
+      "quantity": 1000,
+      "unitPrice": 0.176,
+      "currency": "USD"
+    },
+    {
+      "quantity": 2000,
+      "unitPrice": 0.1612,
+      "currency": "USD"
+    },
+    {
+      "quantity": 5000,
+      "unitPrice": 0.1522,
+      "currency": "USD"
+    }
+  ],
+  "product_url": "https://item.szlcsc.com/3445592.html",
+  "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/0c45ba53764da8ba3fc7101351c83436.pdf?productCode=C2988366",
+  "datasheet_file": "references/suppliers/c2988366/c2988366-datasheet.pdf",
+  "datasheet_markdown": "references/suppliers/c2988366/c2988366-datasheet.md",
+  "datasheet_sha256": "e06f2632e1354118c0420f19d13a0471b93c790bc2b234ad7367b01147eb2fac",
+  "datasheet_language": "none",
+  "datasheet_pages": 2,
+  "datasheet_scanned": true,
+  "datasheet_parser": "poppler-layout@1.1"
+}

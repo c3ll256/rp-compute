@@ -1,6 +1,6 @@
 {
   "source": "LCSC",
-  "looked_up_at": "2026-11-23T17:45:07.940Z",
+  "looked_up_at": "2026-11-27T19:00:14.670Z",
   "lcsc_code": "C47971",
   "manufacturer": "SAMSUNG(三星)",
   "manufacturer_part_number": "CL31B106KOHNNNE",
@@ -14,7 +14,7 @@
     "Tolerance": "±10%",
     "Voltage Rating": "16V"
   },
-  "lcsc_stock": 11382,
+  "lcsc_stock": 10480,
   "price_breaks": [
     {
       "quantity": 10,
@@ -79,5 +79,5 @@
   ],
   "product_url": "https://item.szlcsc.com/48977.html",
   "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/02336ea48ea44ca18c72517dd3cb7b47.pdf?productCode=C47971",
-  "datasheet_file": "references/suppliers/c47971/c47971-datasheet.pdf"
+  "datasheet_file": null
 }

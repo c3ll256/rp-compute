@@ -1,0 +1,62 @@
+{
+  "source": "LCSC",
+  "looked_up_at": "2026-11-27T18:59:15.385Z",
+  "lcsc_code": "C99101",
+  "manufacturer": "AMASS(艾迈斯)",
+  "manufacturer_part_number": "XT30U-M",
+  "description": "Connector XT30U-M Male Plug Lightweight",
+  "category": "电源连接器/插头",
+  "package": "-",
+  "jlcpcb_part_class": "extended",
+  "parameters": {
+    "colour": "Yellow",
+    "Connector type": "Plug",
+    "interface form": "Male"
+  },
+  "lcsc_stock": 9936,
+  "price_breaks": [
+    {
+      "quantity": 5,
+      "unitPrice": 1.3972,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 50,
+      "unitPrice": 1.3042,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 1000,
+      "unitPrice": 1.0717,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 5000,
+      "unitPrice": 1.0252,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 5,
+      "unitPrice": 0.2308,
+      "currency": "USD"
+    },
+    {
+      "quantity": 50,
+      "unitPrice": 0.2155,
+      "currency": "USD"
+    },
+    {
+      "quantity": 1000,
+      "unitPrice": 0.1771,
+      "currency": "USD"
+    },
+    {
+      "quantity": 5000,
+      "unitPrice": 0.1694,
+      "currency": "USD"
+    }
+  ],
+  "product_url": "https://item.szlcsc.com/100314.html",
+  "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/266fd4de8ced439ab8f3a91fc5a49212.pdf?productCode=C99101",
+  "datasheet_file": null
+}

@@ -1,0 +1,89 @@
+{
+  "source": "LCSC",
+  "looked_up_at": "2026-12-16T03:14:22.749Z",
+  "lcsc_code": "C189685",
+  "manufacturer": "CJ(江苏长电/长晶)",
+  "manufacturer_part_number": "CESD12VD5",
+  "description": "24VC Clamp 9A@8/20us Ipp ESD DIODE SOD-523",
+  "category": "静电和浪涌保护(TVS/ESD)",
+  "package": "SOD-523",
+  "jlcpcb_part_class": "extended",
+  "parameters": {
+    "Clamping Voltage": "24V",
+    "Peak Pulse Current (Ipp)": "9A@8/20us",
+    "Peak Pulse Power Dissipation (Ppp)": "220W@8/20us",
+    "Number of Channels": "Single-channel",
+    "Voltage - Breakdown": "16.5V",
+    "type": "ESD",
+    "Reverse Leakage Current (Ir)": "1uA",
+    "Polarity": "Unidirectional",
+    "Reverse Stand-Off Voltage (Vrwm)": "12V"
+  },
+  "lcsc_stock": 11040,
+  "price_breaks": [
+    {
+      "quantity": 20,
+      "unitPrice": 0.2019,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 200,
+      "unitPrice": 0.169,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 600,
+      "unitPrice": 0.1507,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 2000,
+      "unitPrice": 0.1397,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 8000,
+      "unitPrice": 0.1302,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 20,
+      "unitPrice": 0.0334,
+      "currency": "USD"
+    },
+    {
+      "quantity": 200,
+      "unitPrice": 0.028,
+      "currency": "USD"
+    },
+    {
+      "quantity": 600,
+      "unitPrice": 0.0249,
+      "currency": "USD"
+    },
+    {
+      "quantity": 2000,
+      "unitPrice": 0.0231,
+      "currency": "USD"
+    },
+    {
+      "quantity": 8000,
+      "unitPrice": 0.0216,
+      "currency": "USD"
+    },
+    {
+      "quantity": 16000,
+      "unitPrice": 0.0207,
+      "currency": "USD"
+    }
+  ],
+  "product_url": "https://item.szlcsc.com/202535.html",
+  "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/94e82a6bcee040fc30f3aa97bafb201b.pdf?productCode=C189685",
+  "datasheet_file": "references/suppliers/c189685/c189685-datasheet.pdf",
+  "datasheet_markdown": "references/suppliers/c189685/c189685-datasheet.md",
+  "datasheet_sha256": "a72d7770e876ecbf11fef8c7b9486cf78a065c3c6785e2ab3b96e7f3e6b1f1e7",
+  "datasheet_language": "en",
+  "datasheet_pages": 6,
+  "datasheet_scanned": false,
+  "datasheet_parser": "poppler-layout@1.1"
+}

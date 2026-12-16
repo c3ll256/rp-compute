@@ -1,0 +1,53 @@
+{
+  "source": "LCSC",
+  "looked_up_at": "2026-11-24T10:22:30.442Z",
+  "lcsc_code": "C20011",
+  "manufacturer": "Samsung Electro-Mechanics",
+  "manufacturer_part_number": "CL32A476MPJNNNE",
+  "description": "47uF ±20% 10V Ceramic Capacitor X5R 1210",
+  "category": "Ceramic Capacitors",
+  "package": "1210",
+  "jlcpcb_part_class": "extended",
+  "parameters": {
+    "Capacitance": "47uF",
+    "Temperature Coefficient": "X5R",
+    "Tolerance": "±20%",
+    "Voltage Rating": "10V"
+  },
+  "lcsc_stock": null,
+  "price_breaks": [
+    {
+      "quantity": 1,
+      "unitPrice": 0.4527,
+      "currency": "USD"
+    },
+    {
+      "quantity": 10,
+      "unitPrice": 0.3682,
+      "currency": "USD"
+    },
+    {
+      "quantity": 30,
+      "unitPrice": 0.332,
+      "currency": "USD"
+    },
+    {
+      "quantity": 100,
+      "unitPrice": 0.2867,
+      "currency": "USD"
+    },
+    {
+      "quantity": 500,
+      "unitPrice": 0.2595,
+      "currency": "USD"
+    },
+    {
+      "quantity": 1000,
+      "unitPrice": 0.2475,
+      "currency": "USD"
+    }
+  ],
+  "product_url": "https://www.lcsc.com/product-detail/C20011.html",
+  "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/02336ea48ea44ca18c72517dd3cb7b47.pdf?productCode=C20011",
+  "datasheet_file": null
+}

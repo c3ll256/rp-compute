@@ -1,0 +1,85 @@
+{
+  "source": "LCSC",
+  "looked_up_at": "2026-11-29T20:44:03.551Z",
+  "lcsc_code": "C37704",
+  "manufacturer": "Nexperia(安世)",
+  "manufacturer_part_number": "BAT54C,215",
+  "description": "Diode Array 1 Pair Common Cathode 30V 200mA Surface Mount SOT-23",
+  "category": "肖特基二极管",
+  "package": "SOT-23",
+  "jlcpcb_part_class": "extended",
+  "parameters": {
+    "Non-Repetitive Peak Forward Surge Current": "600mA",
+    "Diode Configuration": "1 Pair Common Cathode",
+    "Current - Rectified": "200mA",
+    "Voltage - DC Reverse(Vr)": "30V",
+    "Reverse Leakage Current (Ir)": "2uA@25V",
+    "Voltage - Forward(Vf@If)": "800mV@100mA"
+  },
+  "lcsc_stock": 6698,
+  "price_breaks": [
+    {
+      "quantity": 50,
+      "unitPrice": 0.0858,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 500,
+      "unitPrice": 0.0636,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 3000,
+      "unitPrice": 0.0537,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 6000,
+      "unitPrice": 0.0463,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 24000,
+      "unitPrice": 0.0434,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 51000,
+      "unitPrice": 0.0414,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 50,
+      "unitPrice": 0.0142,
+      "currency": "USD"
+    },
+    {
+      "quantity": 500,
+      "unitPrice": 0.0106,
+      "currency": "USD"
+    },
+    {
+      "quantity": 3000,
+      "unitPrice": 0.0089,
+      "currency": "USD"
+    },
+    {
+      "quantity": 6000,
+      "unitPrice": 0.0077,
+      "currency": "USD"
+    },
+    {
+      "quantity": 24000,
+      "unitPrice": 0.0072,
+      "currency": "USD"
+    },
+    {
+      "quantity": 51000,
+      "unitPrice": 0.0069,
+      "currency": "USD"
+    }
+  ],
+  "product_url": "https://item.szlcsc.com/38684.html",
+  "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/753e903e66757b8dda706efd5e61ce1e.pdf?productCode=C37704",
+  "datasheet_file": "references/suppliers/c37704/c37704-datasheet.pdf"
+}

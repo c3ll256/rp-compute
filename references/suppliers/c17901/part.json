@@ -1,0 +1,86 @@
+{
+  "source": "LCSC",
+  "looked_up_at": "2026-11-27T18:51:24.852Z",
+  "lcsc_code": "C17901",
+  "manufacturer": "UNI-ROYAL(厚声)",
+  "manufacturer_part_number": "1206W4F1000T5E",
+  "description": "100Ω ±1% 250mW 1206 Thick Film Resistor",
+  "category": "贴片电阻",
+  "package": "1206",
+  "jlcpcb_part_class": "basic",
+  "parameters": {
+    "Resistance": "100Ω",
+    "Power(Watts)": "250mW",
+    "Voltage Rating": "200V",
+    "Type": "Thick Film Resistor",
+    "Temperature Coefficient": "±100ppm/°C",
+    "Tolerance": "±1%",
+    "Operating Temperature": "-55°C~+155°C"
+  },
+  "lcsc_stock": 7078,
+  "price_breaks": [
+    {
+      "quantity": 100,
+      "unitPrice": 0.0296,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 1000,
+      "unitPrice": 0.0215,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 5000,
+      "unitPrice": 0.0173,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 10000,
+      "unitPrice": 0.0146,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 50000,
+      "unitPrice": 0.0136,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 100000,
+      "unitPrice": 0.0128,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 100,
+      "unitPrice": 0.0049,
+      "currency": "USD"
+    },
+    {
+      "quantity": 1000,
+      "unitPrice": 0.0036,
+      "currency": "USD"
+    },
+    {
+      "quantity": 5000,
+      "unitPrice": 0.0029,
+      "currency": "USD"
+    },
+    {
+      "quantity": 10000,
+      "unitPrice": 0.0025,
+      "currency": "USD"
+    },
+    {
+      "quantity": 50000,
+      "unitPrice": 0.0023,
+      "currency": "USD"
+    },
+    {
+      "quantity": 100000,
+      "unitPrice": 0.0022,
+      "currency": "USD"
+    }
+  ],
+  "product_url": "https://item.szlcsc.com/18589.html",
+  "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/0a975aaa49b7c97f38a963127be4a823.pdf?productCode=C17901",
+  "datasheet_file": "references/suppliers/c17901/c17901-datasheet.pdf"
+}

@@ -1,0 +1,65 @@
+{
+  "source": "LCSC",
+  "looked_up_at": "2026-11-23T09:55:05.911Z",
+  "lcsc_code": "C6639997",
+  "manufacturer": "Azoteq",
+  "manufacturer_part_number": "IQS7211A101QNR",
+  "description": "多功能触控板/触摸屏控制器,具备接近感应、触摸、触控板和手势输出功能",
+  "category": "触摸芯片",
+  "package": "QFN-20(3x3)",
+  "jlcpcb_part_class": "extended",
+  "parameters": {
+    "ESD Protection Voltage": "4kV",
+    "Features": "Proximity detection;Sliding touch;Gesture detection;Capacitive Touch;Automatic sensitivity calibration;Waterproof anti-interference touch",
+    "Operating Temperature": "-40°C~+85°C",
+    "Whether the Lock": "No",
+    "Number of Channels": "13",
+    "Voltage - Supply": "1.71V~3.5V"
+  },
+  "lcsc_stock": null,
+  "price_breaks": [
+    {
+      "quantity": 1,
+      "unitPrice": 3.73,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 10,
+      "unitPrice": 3.65,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 30,
+      "unitPrice": 3.6,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 100,
+      "unitPrice": 3.54,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 1,
+      "unitPrice": 0.612,
+      "currency": "USD"
+    },
+    {
+      "quantity": 10,
+      "unitPrice": 0.5988,
+      "currency": "USD"
+    },
+    {
+      "quantity": 30,
+      "unitPrice": 0.5906,
+      "currency": "USD"
+    },
+    {
+      "quantity": 100,
+      "unitPrice": 0.5808,
+      "currency": "USD"
+    }
+  ],
+  "product_url": "https://item.szlcsc.com/7594978.html",
+  "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/37e828eff75612bb1965bcf770c0b96f.pdf?productCode=C6639997",
+  "datasheet_file": "references/suppliers/c6639997/c6639997-datasheet.pdf"
+}

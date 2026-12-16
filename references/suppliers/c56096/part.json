@@ -1,0 +1,90 @@
+{
+  "source": "LCSC",
+  "looked_up_at": "2026-11-25T10:00:59.013Z",
+  "lcsc_code": "C56096",
+  "manufacturer": "onsemi(安森美)",
+  "manufacturer_part_number": "CAT24C512YI-GT3",
+  "description": "512 Kb I2C CM0S 串行 EEPROM",
+  "category": "EEPROM",
+  "package": "TSSOP-8",
+  "jlcpcb_part_class": "extended",
+  "parameters": {
+    "Operating Temperature": "-40°C~+85°C",
+    "Features": "Hardware write protection function;Built-in error correction code (ECC) function;Built-in power-on reset (POR);Noise suppression function",
+    "Memory Size": "512Kbit",
+    "Voltage - Supply": "1.8V~5.5V;2.5mA",
+    "Clock Frequency": "1MHz",
+    "Access Time": "3.5us;0.9us;0.4us",
+    "Data Retention - TDR (Year)": "100 years",
+    "Write Cycle Time(tWC)": "5ms",
+    "Standby Supply Current": "5uA",
+    "Write Cycle Endurance": "1,000,000 cycles",
+    "Interface": "I2C"
+  },
+  "lcsc_stock": 2779,
+  "price_breaks": [
+    {
+      "quantity": 1,
+      "unitPrice": 6.53,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 10,
+      "unitPrice": 5.32,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 30,
+      "unitPrice": 4.72,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 100,
+      "unitPrice": 4.12,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 500,
+      "unitPrice": 3.54,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 1000,
+      "unitPrice": 3.35,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 1,
+      "unitPrice": 1.0797,
+      "currency": "USD"
+    },
+    {
+      "quantity": 10,
+      "unitPrice": 0.8796,
+      "currency": "USD"
+    },
+    {
+      "quantity": 30,
+      "unitPrice": 0.7804,
+      "currency": "USD"
+    },
+    {
+      "quantity": 100,
+      "unitPrice": 0.6812,
+      "currency": "USD"
+    },
+    {
+      "quantity": 500,
+      "unitPrice": 0.5853,
+      "currency": "USD"
+    },
+    {
+      "quantity": 1000,
+      "unitPrice": 0.5539,
+      "currency": "USD"
+    }
+  ],
+  "product_url": "https://item.szlcsc.com/57125.html",
+  "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/98e441cceb234a75b2508e8309a453ca.pdf?productCode=C56096",
+  "datasheet_file": "references/suppliers/c56096/c56096-datasheet.pdf"
+}

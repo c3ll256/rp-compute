@@ -1,0 +1,387 @@
+{
+  "schemaVersion": 1,
+  "releaseId": "1f1784a13d27d97b5d89e2dbcd9d593ca126fb5adbeefb720fb961b1abf172dd",
+  "designId": "zero2w_carrier",
+  "buildId": "fa48f7aec51b9636a0552ddcd7c7d591303a31bb2180faa46b38fb57d93b860a",
+  "candidateId": "1bdc28653c3e10ad4f16413eab17319048062b1f0fbba070f653f426fd396e9b",
+  "approvedAt": "2026-12-16T08:01:12.508Z",
+  "sections": [
+    {
+      "id": "fabrication",
+      "status": "ready",
+      "files": [
+        "drill/board-NPTH.drl",
+        "drill/board-PTH.drl",
+        "drill/zero2w_carrier-drill-report.txt",
+        "gerbers/board-B_Cu.gbl",
+        "gerbers/board-B_Mask.gbs",
+        "gerbers/board-B_Paste.gbp",
+        "gerbers/board-B_Silkscreen.gbo",
+        "gerbers/board-Edge_Cuts.gm1",
+        "gerbers/board-F_Cu.gtl",
+        "gerbers/board-F_Mask.gts",
+        "gerbers/board-F_Paste.gtp",
+        "gerbers/board-F_Silkscreen.gto",
+        "gerbers/board-In1_Cu.g1",
+        "gerbers/board-In2_Cu.g2",
+        "gerbers/board-job.gbrjob"
+      ],
+      "blockingCodes": []
+    },
+    {
+      "id": "assembly",
+      "status": "ready",
+      "files": [
+        "jlc-smt-bom.csv",
+        "jlc-smt-placement.csv"
+      ],
+      "blockingCodes": []
+    },
+    {
+      "id": "mechanical",
+      "status": "ready",
+      "files": [
+        "3dmodels/C0402_L1.0-W0.5-H0.5.step",
+        "3dmodels/C0603_L1.6-W0.8-H0.8.step",
+        "3dmodels/C0805_L2.0-W1.3-H1.3.step",
+        "3dmodels/C1206_L3.2-W1.6-H1.3.step",
+        "3dmodels/C1210_L3.2-W2.5-H2.5.step",
+        "3dmodels/CONN-SMD_4P-P2.00_ZX-HY2.0-4PWT.step",
+        "3dmodels/CONN-SMD_SR1.00-WS-2P.step",
+        "3dmodels/DFN-10_L3.0-W3.0-P0.50-BL-EP2.5.step",
+        "3dmodels/FPC-SMD_10P-P0.50_0.5-10P-CTSJ-H2.0-119.step",
+        "3dmodels/FPC-SMD_FH12-6S-0.5SH-55.step",
+        "3dmodels/HDR-TH_8P-P2.54-H-F-R2-C4-S2.54-W8.5.step",
+        "3dmodels/IND-SMD_L4.0-W4.0-H1.9.step",
+        "3dmodels/IND-SMD_L5.7-W5.2-H2.8.step",
+        "3dmodels/MIC-SMD_6P-L3.5-W2.7-P0.90-BL.step",
+        "3dmodels/R0603-8P_L3.2-W1.6-H0.6.step",
+        "3dmodels/R0603.step",
+        "3dmodels/R2512_L6.3-W3.2-H0.6.step",
+        "3dmodels/SOD-523_L1.2-W0.8-H0.7-LS1.6.step",
+        "3dmodels/SOT-23-3P_L2.9-W1.3-H1.0-LS2.4-P0.95.step",
+        "3dmodels/SOT-23-5_L2.9-W1.6-H1.1-LS2.8-P0.95.step",
+        "3dmodels/TDFN-8_L2.0-W2.0-P0.50-BL-EP1.2.step",
+        "3dmodels/TI_RYQ0021A_max_envelope.step",
+        "3dmodels/TQFN-16_L3.0-W3.0-P0.50-BL-EP1.5.step",
+        "3dmodels/TSOT-23-6_L2.9-W1.6-H1.1-LS2.8-P0.95.step",
+        "3dmodels/USB-C-SMD_TYPE-C16PIN.step",
+        "3dmodels/USON-10_L2.5-W1.0-H0.6-P0.50.step",
+        "3dmodels/VQFN-HR-12_L2.5-W2.0-H1.0-P0.50-BL.step",
+        "3dmodels/VSSOP-10_L3.0-W3.0-H1.1-LS4.9-P0.50.step",
+        "3dmodels/WQFN-16_L3.0-W3.0-P0.50-BL-EP1.7.step",
+        "3dmodels/zero3w_upper_trial.3dshapes/C2858270.step",
+        "3dmodels/zero3w_upper_trial.3dshapes/C5373447-easyeda.step",
+        "3dmodels/zero3w_upper_trial.3dshapes/generic_40pin-nominal.step",
+        "3dmodels/zero3w_upper_trial.3dshapes/Hirose_FH12-6S-0.5SH_1x06-1MP_P0.50mm_Horizontal.step",
+        "3dmodels/zero3w_upper_trial.3dshapes/InvenSense_ICS-43434-6_3.5x2.65mm.step",
+        "3dmodels/zero3w_upper_trial.3dshapes/JST_SH_SM02B-SRSS-TB_1x02-1MP_P1.00mm_Horizontal.step",
+        "assembly.glb",
+        "assembly.step"
+      ],
+      "blockingCodes": []
+    }
+  ],
+  "package": [
+    {
+      "path": "3dmodels/C0402_L1.0-W0.5-H0.5.step",
+      "sha256": "0ca13e031cb175d8dc5c0393959392c0e3213eb099cc9b61fe4118feffcebad8",
+      "sizeBytes": 1481973
+    },
+    {
+      "path": "3dmodels/C0603_L1.6-W0.8-H0.8.step",
+      "sha256": "f9918dd3888f5ca8b9c906b8cb10b9d8e335f6855513b3e235a18123ae353a78",
+      "sizeBytes": 1468144
+    },
+    {
+      "path": "3dmodels/C0805_L2.0-W1.3-H1.3.step",
+      "sha256": "99acc6b12df8e17000d6e7529bddac9ea44e1240f5635482742aae256f49b5df",
+      "sizeBytes": 1480675
+    },
+    {
+      "path": "3dmodels/C1206_L3.2-W1.6-H1.3.step",
+      "sha256": "8c99630f2bb86b653b57c467d723383db2a61971d491692b1eb2a5768df02cef",
+      "sizeBytes": 1169787
+    },
+    {
+      "path": "3dmodels/C1210_L3.2-W2.5-H2.5.step",
+      "sha256": "8a9bdc5145436e36ff7bbe00fc010c78c7d7be7dc50bd29ebd824c39672ce66b",
+      "sizeBytes": 1136736
+    },
+    {
+      "path": "3dmodels/CONN-SMD_4P-P2.00_ZX-HY2.0-4PWT.step",
+      "sha256": "eabdddb21e4f8e7312ce836d13a194eee175259b59956f326853185b04fad679",
+      "sizeBytes": 1894415
+    },
+    {
+      "path": "3dmodels/CONN-SMD_SR1.00-WS-2P.step",
+      "sha256": "f22d846673f1afc4257cafb06a414f4a861d0fc4af56405162922a9563018e53",
+      "sizeBytes": 1645125
+    },
+    {
+      "path": "3dmodels/DFN-10_L3.0-W3.0-P0.50-BL-EP2.5.step",
+      "sha256": "71244a1550be23b133620832a62265af18f33fcc6e9b64ae85896f5c94d1606a",
+      "sizeBytes": 1170150
+    },
+    {
+      "path": "3dmodels/FPC-SMD_10P-P0.50_0.5-10P-CTSJ-H2.0-119.step",
+      "sha256": "504b9584227db6e9942faceadb3f6e21c08d76d2b1e142ccfa9dea79109cca87",
+      "sizeBytes": 1948246
+    },
+    {
+      "path": "3dmodels/FPC-SMD_FH12-6S-0.5SH-55.step",
+      "sha256": "b6224f73dad94669acad79f562f5534b16b089f56ddad352df9eafce5cba0189",
+      "sizeBytes": 2824710
+    },
+    {
+      "path": "3dmodels/HDR-TH_8P-P2.54-H-F-R2-C4-S2.54-W8.5.step",
+      "sha256": "69953fb59551d21683244a14c14d7b0fd9aa551f2f25f51a7e28374268fb60f7",
+      "sizeBytes": 1448416
+    },
+    {
+      "path": "3dmodels/IND-SMD_L4.0-W4.0-H1.9.step",
+      "sha256": "2fea655bdf2e7558c64e45b196447145aa25695be01b52d278a24db3755d8baf",
+      "sizeBytes": 2047443
+    },
+    {
+      "path": "3dmodels/IND-SMD_L5.7-W5.2-H2.8.step",
+      "sha256": "4067fe38d945965aed9c01d3b1518234a8cee49fd7d3699fa6230968b27b4871",
+      "sizeBytes": 2153994
+    },
+    {
+      "path": "3dmodels/MIC-SMD_6P-L3.5-W2.7-P0.90-BL.step",
+      "sha256": "12ee2ae3e37eb5022b2c3ddfb3bc907b39b6bd1ebecbab4cecc197a6d0f19db5",
+      "sizeBytes": 1142940
+    },
+    {
+      "path": "3dmodels/R0603-8P_L3.2-W1.6-H0.6.step",
+      "sha256": "707b409dad0bc81e342cde3bc884afdeaa6dc1df7afd711ff034d174afc105ad",
+      "sizeBytes": 1401820
+    },
+    {
+      "path": "3dmodels/R0603.step",
+      "sha256": "e52f17888a8c6c2cb8d56dccf25e2ed131a12a241311657622543c405e42826c",
+      "sizeBytes": 1046656
+    },
+    {
+      "path": "3dmodels/R2512_L6.3-W3.2-H0.6.step",
+      "sha256": "d34780eb5085295fb4a1eb5b1f5acc10fb14adc5438cd630e13497305530862e",
+      "sizeBytes": 1063279
+    },
+    {
+      "path": "3dmodels/SOD-523_L1.2-W0.8-H0.7-LS1.6.step",
+      "sha256": "db577ce0ad0cfe606d0ba741eaca8f8f2e7b49fb55b6e87bd33aacd80d3fb808",
+      "sizeBytes": 1204456
+    },
+    {
+      "path": "3dmodels/SOT-23-3P_L2.9-W1.3-H1.0-LS2.4-P0.95.step",
+      "sha256": "77ba908a82212855f2a6d38b120604e403137808eaba47113ce858f1831017e5",
+      "sizeBytes": 2773949
+    },
+    {
+      "path": "3dmodels/SOT-23-5_L2.9-W1.6-H1.1-LS2.8-P0.95.step",
+      "sha256": "428abdfbc472055993422a992aaa8df42fe862d74021d8cd7cbee9d7277f41b1",
+      "sizeBytes": 2944507
+    },
+    {
+      "path": "3dmodels/TDFN-8_L2.0-W2.0-P0.50-BL-EP1.2.step",
+      "sha256": "9311ae3b0047f4ddf2f1efebbcbcc4660633caa09edeb5604e50502315e4b1e6",
+      "sizeBytes": 1135099
+    },
+    {
+      "path": "3dmodels/TI_RYQ0021A_max_envelope.step",
+      "sha256": "d495ff1424648c63dcec98c788e78fa34b70553b89e1ff638ed4a0418614ddcc",
+      "sizeBytes": 15523
+    },
+    {
+      "path": "3dmodels/TQFN-16_L3.0-W3.0-P0.50-BL-EP1.5.step",
+      "sha256": "28160c80f36cc6db18e6d073c1167cfd79da711a4a7d3d680689c4a913f545ff",
+      "sizeBytes": 1662662
+    },
+    {
+      "path": "3dmodels/TSOT-23-6_L2.9-W1.6-H1.1-LS2.8-P0.95.step",
+      "sha256": "dd29784c04129b052f7e155281493d618169bcca7010a3be75a40dc34da74ce1",
+      "sizeBytes": 3189520
+    },
+    {
+      "path": "3dmodels/USB-C-SMD_TYPE-C16PIN.step",
+      "sha256": "bbc2fffa2da5a089c0b081bc4628d274a0cbd3ac6f2fd7a6f36199c09c954f45",
+      "sizeBytes": 3046242
+    },
+    {
+      "path": "3dmodels/USON-10_L2.5-W1.0-H0.6-P0.50.step",
+      "sha256": "99ac7c9288b630b945a8a1bd96e999bb848feb97bb49138f0359a1fcd93c92e2",
+      "sizeBytes": 1951679
+    },
+    {
+      "path": "3dmodels/VQFN-HR-12_L2.5-W2.0-H1.0-P0.50-BL.step",
+      "sha256": "30dbc85fb39f923a47172ddcbf71edf12f9d11a6085291065eb2f5cb4e93d36b",
+      "sizeBytes": 2110038
+    },
+    {
+      "path": "3dmodels/VSSOP-10_L3.0-W3.0-H1.1-LS4.9-P0.50.step",
+      "sha256": "568f930fa7bb6cfd8a9d673b6736d3fe41355dd21fabfb72d905fa65ebd28c23",
+      "sizeBytes": 3725997
+    },
+    {
+      "path": "3dmodels/WQFN-16_L3.0-W3.0-P0.50-BL-EP1.7.step",
+      "sha256": "b62ddc34651b6b3e970e8077629dadf11c0b25631a05e5f55a27b4066bbb9a01",
+      "sizeBytes": 1597297
+    },
+    {
+      "path": "3dmodels/zero3w_upper_trial.3dshapes/C2858270.step",
+      "sha256": "bbc2fffa2da5a089c0b081bc4628d274a0cbd3ac6f2fd7a6f36199c09c954f45",
+      "sizeBytes": 3046242
+    },
+    {
+      "path": "3dmodels/zero3w_upper_trial.3dshapes/C5373447-easyeda.step",
+      "sha256": "504b9584227db6e9942faceadb3f6e21c08d76d2b1e142ccfa9dea79109cca87",
+      "sizeBytes": 1948246
+    },
+    {
+      "path": "3dmodels/zero3w_upper_trial.3dshapes/Hirose_FH12-6S-0.5SH_1x06-1MP_P0.50mm_Horizontal.step",
+      "sha256": "169f57e63174da73fc359b969a8c5aca9728c3333f0fe82f6fa2b0a618990b68",
+      "sizeBytes": 185440
+    },
+    {
+      "path": "3dmodels/zero3w_upper_trial.3dshapes/InvenSense_ICS-43434-6_3.5x2.65mm.step",
+      "sha256": "f02a7427658e9b815639a8599501b47d22fa9c90982458b2b8627ea69254b506",
+      "sizeBytes": 37283
+    },
+    {
+      "path": "3dmodels/zero3w_upper_trial.3dshapes/JST_SH_SM02B-SRSS-TB_1x02-1MP_P1.00mm_Horizontal.step",
+      "sha256": "c7580ba6320b5978fc3e659ad51a0c3ae8aba7e2d06dfd92fed391446fa3c525",
+      "sizeBytes": 54957
+    },
+    {
+      "path": "3dmodels/zero3w_upper_trial.3dshapes/generic_40pin-nominal.step",
+      "sha256": "c7ef264d36d631912814677c176948b2dfb1b1a075a17c38fc87943e1fce1f3c",
+      "sizeBytes": 1406483
+    },
+    {
+      "path": "assembly.glb",
+      "sha256": "ead772c26e89b532b191ba81ee461b244f89282876afc1a73df567f9753f1054",
+      "sizeBytes": 146794616
+    },
+    {
+      "path": "assembly.step",
+      "sha256": "d11cdd7b4386c910d1b361b5a1ffd04f478ccd30a9470b402563b7f39e505719",
+      "sizeBytes": 66948405
+    },
+    {
+      "path": "circuit.json",
+      "sha256": "bbd715d0ac7880aff73d55ff2d33892156f287361519891977a9e058bff20eb2",
+      "sizeBytes": 3305679
+    },
+    {
+      "path": "drill/board-NPTH.drl",
+      "sha256": "213e2cd3585bd112c6fdc40332e1858dbd9e897ca887fb98e80f01d1b5cc8fb4",
+      "sizeBytes": 575
+    },
+    {
+      "path": "drill/board-PTH.drl",
+      "sha256": "d286b5257fd5cac796b6524c8f63a2885695ff1cbcefbcba46b98cb41e99ff58",
+      "sizeBytes": 5861
+    },
+    {
+      "path": "drill/zero2w_carrier-drill-report.txt",
+      "sha256": "8d64cc13eb8e21a7a0067ce6b9a61d9a938c4f3bf652eb74197d6e6eaf01ecf4",
+      "sizeBytes": 1147
+    },
+    {
+      "path": "gerbers/board-B_Cu.gbl",
+      "sha256": "89d8183da8c26289cfd36f7c596aecfd62897c48925b7b9866add1a7151e4bc7",
+      "sizeBytes": 316706
+    },
+    {
+      "path": "gerbers/board-B_Mask.gbs",
+      "sha256": "91912160e870f9c46191fe59646d55f733f0068112bf62e6da4f52d9cb41f7bc",
+      "sizeBytes": 3488
+    },
+    {
+      "path": "gerbers/board-B_Paste.gbp",
+      "sha256": "5d91581af99d2facf0a8a7cec1a27120d08d10961f05fcbb757c0379b96dfd2e",
+      "sizeBytes": 1285
+    },
+    {
+      "path": "gerbers/board-B_Silkscreen.gbo",
+      "sha256": "20634c4833a2a4b9db27b9a442833e02cf535149546c91f68222dd0d803c4987",
+      "sizeBytes": 7082
+    },
+    {
+      "path": "gerbers/board-Edge_Cuts.gm1",
+      "sha256": "4ac8a3e927f14de19151e10d53a26a9d6e60740d0658fc4a8cc77bfe39d39df0",
+      "sizeBytes": 1998
+    },
+    {
+      "path": "gerbers/board-F_Cu.gtl",
+      "sha256": "0c70736d3510c872cc17bb1287f2c08085d3ea47a7ce62224ead125dd1b23f8e",
+      "sizeBytes": 542503
+    },
+    {
+      "path": "gerbers/board-F_Mask.gts",
+      "sha256": "e8b2e911bad9642fb43b5bf9d701cd4141d93f15b08eb4d1c74f84d49e8f46fb",
+      "sizeBytes": 18532
+    },
+    {
+      "path": "gerbers/board-F_Paste.gtp",
+      "sha256": "4c08b37e3c3965b7a0bfa0d1c8248e06c440e760918b3e4209507304cd45cedb",
+      "sizeBytes": 16164
+    },
+    {
+      "path": "gerbers/board-F_Silkscreen.gto",
+      "sha256": "333fab180d51804d77d1ece1f9796b862175313faacef3028d9524ddb8bfbd09",
+      "sizeBytes": 90975
+    },
+    {
+      "path": "gerbers/board-In1_Cu.g1",
+      "sha256": "0bc790fc385277455917cec3570b2dde4dedf2a1ef0f36ff1e98a6d1b355e707",
+      "sizeBytes": 252461
+    },
+    {
+      "path": "gerbers/board-In2_Cu.g2",
+      "sha256": "0260cab1a5ae4f14eb346b65bfd9977b25ad48acbc1c958bc3ba4fd7eea824d6",
+      "sizeBytes": 491964
+    },
+    {
+      "path": "gerbers/board-job.gbrjob",
+      "sha256": "b7b4d0c8df8adc3799749fcb96517c65ce0faa23294eec5580a8301986f68fab",
+      "sizeBytes": 3629
+    },
+    {
+      "path": "jlc-smt-bom.csv",
+      "sha256": "37c725bdbee2fbae1b652566046b9a8b279ad3597f78477a19df8bcb6d26b6e5",
+      "sizeBytes": 4873
+    },
+    {
+      "path": "jlc-smt-placement.csv",
+      "sha256": "1f63f9311fa38d50e0426e8fbcc3114a8804060cea858dfefc13698ee6403efc",
+      "sizeBytes": 7373
+    },
+    {
+      "path": "manifest.json",
+      "sha256": "6db46e1d05a72802b9f8eef0bd5b0b25a8676e5a5cab30f55cf25a205a4c50f9",
+      "sizeBytes": 136335
+    },
+    {
+      "path": "previews/gerber-bottom.png",
+      "sha256": "b1f6d89a666646795ec7a1f7869a4dd7ce355ad75c4f8bee09b75ac3c7ee66b8",
+      "sizeBytes": 285663
+    },
+    {
+      "path": "previews/gerber-bottom.svg",
+      "sha256": "b3a21c2546508978e0d462c765d1cf92e89580fa34f65bb79f355db3f9e14f5c",
+      "sizeBytes": 319467
+    },
+    {
+      "path": "previews/gerber-top.png",
+      "sha256": "1316309402adf0303494fb92c8f6e6483ea0fa7aceebb889d082e5a17dd64ad9",
+      "sizeBytes": 384396
+    },
+    {
+      "path": "previews/gerber-top.svg",
+      "sha256": "eba2dd30abb15edee838e74f424b8b0f79106fdca51ed7b51ca0e22709ab13ef",
+      "sizeBytes": 644388
+    }
+  ]
+}

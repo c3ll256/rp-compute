@@ -1,0 +1,91 @@
+{
+  "source": "LCSC",
+  "looked_up_at": "2026-12-14T16:36:54.372Z",
+  "lcsc_code": "C191176",
+  "manufacturer": "INJOINIC(英集芯)",
+  "manufacturer_part_number": "IP5310",
+  "description": "Lithium-ion/Polymer QFN-32-EP(5x5)",
+  "category": "电池管理",
+  "package": "QFN-32-EP(5x5)",
+  "jlcpcb_part_class": "extended",
+  "parameters": {
+    "Quiescent Current": "50uA",
+    "0V Battery Charge": "Support",
+    "Type of Battery": "Lithium Battery",
+    "Operating Voltage": "4.65V~5.5V",
+    "The Chip Type": "Charging IC",
+    "Charge Current - Max": "3.2A"
+  },
+  "lcsc_stock": 4626,
+  "price_breaks": [
+    {
+      "quantity": 1,
+      "unitPrice": 4.08,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 10,
+      "unitPrice": 3.38,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 30,
+      "unitPrice": 3.04,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 100,
+      "unitPrice": 2.7,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 500,
+      "unitPrice": 2.03,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 1000,
+      "unitPrice": 1.92,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 1,
+      "unitPrice": 0.6758,
+      "currency": "USD"
+    },
+    {
+      "quantity": 10,
+      "unitPrice": 0.5598,
+      "currency": "USD"
+    },
+    {
+      "quantity": 30,
+      "unitPrice": 0.5035,
+      "currency": "USD"
+    },
+    {
+      "quantity": 100,
+      "unitPrice": 0.4472,
+      "currency": "USD"
+    },
+    {
+      "quantity": 500,
+      "unitPrice": 0.3363,
+      "currency": "USD"
+    },
+    {
+      "quantity": 1000,
+      "unitPrice": 0.318,
+      "currency": "USD"
+    }
+  ],
+  "product_url": "https://item.szlcsc.com/214272.html",
+  "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/3dd1af71344a625deee23d5fd2ad6846.pdf?productCode=C191176",
+  "datasheet_file": "references/suppliers/c191176/c191176-datasheet.pdf",
+  "datasheet_markdown": "references/suppliers/c191176/c191176-datasheet.md",
+  "datasheet_sha256": "fc20ac3b8e5de0e749a55563bfef8f0e72a1fb944cc1f3fd8391504f619414bc",
+  "datasheet_language": "zh",
+  "datasheet_pages": 22,
+  "datasheet_scanned": false,
+  "datasheet_parser": "poppler-layout@1.1"
+}

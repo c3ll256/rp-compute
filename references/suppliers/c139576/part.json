@@ -1,0 +1,84 @@
+{
+  "source": "LCSC",
+  "looked_up_at": "2026-11-27T18:49:15.865Z",
+  "lcsc_code": "C139576",
+  "manufacturer": "PANASONIC(松下)",
+  "manufacturer_part_number": "16TQC33MYFB",
+  "description": "33uF ±20% 16V Tantalum Capacitors 90mΩ@100kHz",
+  "category": "钽电容",
+  "package": "SMD,3.5x2.8mm",
+  "jlcpcb_part_class": "extended",
+  "parameters": {
+    "Capacitance": "33uF",
+    "Voltage Rating": "16V",
+    "Operating Temperature": "-55°C~+105°C",
+    "Equivalent Series Resistance(ESR)": "90mΩ@100kHz",
+    "Tolerance": "±20%"
+  },
+  "lcsc_stock": 3153,
+  "price_breaks": [
+    {
+      "quantity": 1,
+      "unitPrice": 4.11,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 10,
+      "unitPrice": 3.16,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 30,
+      "unitPrice": 2.75,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 100,
+      "unitPrice": 2.25,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 500,
+      "unitPrice": 2.02,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 1000,
+      "unitPrice": 1.88,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 1,
+      "unitPrice": 0.6793,
+      "currency": "USD"
+    },
+    {
+      "quantity": 10,
+      "unitPrice": 0.5223,
+      "currency": "USD"
+    },
+    {
+      "quantity": 30,
+      "unitPrice": 0.4545,
+      "currency": "USD"
+    },
+    {
+      "quantity": 100,
+      "unitPrice": 0.3719,
+      "currency": "USD"
+    },
+    {
+      "quantity": 500,
+      "unitPrice": 0.3339,
+      "currency": "USD"
+    },
+    {
+      "quantity": 1000,
+      "unitPrice": 0.3108,
+      "currency": "USD"
+    }
+  ],
+  "product_url": "https://item.szlcsc.com/150901.html",
+  "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/96b8702b617a22f9bb07f798129b6420.pdf?productCode=C139576",
+  "datasheet_file": "references/suppliers/c139576/c139576-datasheet.pdf"
+}

@@ -1,0 +1,85 @@
+{
+  "source": "LCSC",
+  "looked_up_at": "2026-11-29T20:20:26.003Z",
+  "lcsc_code": "C22427333",
+  "manufacturer": "TI(德州仪器)",
+  "manufacturer_part_number": "BQ25638YBGR",
+  "description": "I2C控制、5A、最大18V输入充电器,具备NVDC电源路径管理和USB OTG升压输出",
+  "category": "电池管理",
+  "package": "DSBGA-30(2x2.5)",
+  "jlcpcb_part_class": "extended",
+  "parameters": {
+    "Voltage - Supply": "3.9V~18V",
+    "Quiescent Current": "1.5uA",
+    "Operating Temperature": "-40°C~+125°C",
+    "Number of Cells": "1",
+    "Interface": "I2C",
+    "Features": "Constant current charging;Constant voltage charging;Trickle charging;Automatic recharge;Charge termination;Programmable charging current;Overcurrent Protection;Overvoltage Protection;Under-voltage lockout",
+    "Battery Temperature Detection": "Support",
+    "Type of Battery": "Lithium Battery",
+    "The Chip Type": "Charging IC",
+    "Charge Current - Max": "5A",
+    "Charging Saturation Voltage": "4.8V"
+  },
+  "lcsc_stock": 969,
+  "price_breaks": [
+    {
+      "quantity": 1,
+      "unitPrice": 23.08,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 10,
+      "unitPrice": 20.4,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 30,
+      "unitPrice": 19.03,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 100,
+      "unitPrice": 17.19,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 500,
+      "unitPrice": 16.53,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 1,
+      "unitPrice": 3.8178,
+      "currency": "USD"
+    },
+    {
+      "quantity": 10,
+      "unitPrice": 3.3745,
+      "currency": "USD"
+    },
+    {
+      "quantity": 30,
+      "unitPrice": 3.1479,
+      "currency": "USD"
+    },
+    {
+      "quantity": 100,
+      "unitPrice": 2.8435,
+      "currency": "USD"
+    },
+    {
+      "quantity": 500,
+      "unitPrice": 2.7343,
+      "currency": "USD"
+    },
+    {
+      "quantity": 1000,
+      "unitPrice": 2.688,
+      "currency": "USD"
+    }
+  ],
+  "product_url": "https://item.szlcsc.com/24050977.html",
+  "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/b44a2c81ff7178ebbf1e71c09a05d4d0.pdf?productCode=C22427333",
+  "datasheet_file": "references/suppliers/c22427333/c22427333-datasheet.pdf"
+}

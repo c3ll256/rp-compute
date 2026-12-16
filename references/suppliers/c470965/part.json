@@ -1,0 +1,81 @@
+{
+  "source": "LCSC",
+  "looked_up_at": "2026-11-27T19:00:20.924Z",
+  "lcsc_code": "C470965",
+  "manufacturer": "TI(德州仪器)",
+  "manufacturer_part_number": "TPS25221DBVR",
+  "description": "2.5-V至5.5-V、2-A连续电流限制开关",
+  "category": "功率电子开关",
+  "package": "SOT-23-6",
+  "jlcpcb_part_class": "extended",
+  "parameters": {
+    "Features": "Overcurrent Protection;Short-Circuit Protection;Over temperature protection;Under-voltage lockout;Reverse current blocking;Soft-start;Integrated charge pump",
+    "Number of Channels": "1",
+    "Control Input Logic": "Active High",
+    "Voltage - Supply": "2.5V~5.5V",
+    "Maximum Continuous Current": "2A",
+    "RDS(on)": "70mΩ",
+    "Operating Temperature": "-40°C~+125°C"
+  },
+  "lcsc_stock": 793,
+  "price_breaks": [
+    {
+      "quantity": 5,
+      "unitPrice": 1.5092,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 50,
+      "unitPrice": 1.2172,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 150,
+      "unitPrice": 1.0921,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 500,
+      "unitPrice": 0.936,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 3000,
+      "unitPrice": 0.8665,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 5,
+      "unitPrice": 0.2494,
+      "currency": "USD"
+    },
+    {
+      "quantity": 50,
+      "unitPrice": 0.2012,
+      "currency": "USD"
+    },
+    {
+      "quantity": 150,
+      "unitPrice": 0.1805,
+      "currency": "USD"
+    },
+    {
+      "quantity": 500,
+      "unitPrice": 0.1547,
+      "currency": "USD"
+    },
+    {
+      "quantity": 3000,
+      "unitPrice": 0.1432,
+      "currency": "USD"
+    },
+    {
+      "quantity": 6000,
+      "unitPrice": 0.1363,
+      "currency": "USD"
+    }
+  ],
+  "product_url": "https://item.szlcsc.com/477074.html",
+  "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/8bd57c6ac9d6231cc8de007cad63a11c.pdf?productCode=C470965",
+  "datasheet_file": null
+}

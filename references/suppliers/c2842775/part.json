@@ -1,0 +1,88 @@
+{
+  "source": "LCSC",
+  "looked_up_at": "2026-11-29T21:08:56.491Z",
+  "lcsc_code": "C2842775",
+  "manufacturer": "TI(德州仪器)",
+  "manufacturer_part_number": "BQ25303JRTER",
+  "description": "Battery Charging IC Lithium-ion/Polymer WQFN-16-EP(3x3)",
+  "category": "电池管理",
+  "package": "WQFN-16-EP(3x3)",
+  "jlcpcb_part_class": "extended",
+  "parameters": {
+    "Voltage - Supply": "17V",
+    "Quiescent Current": "4.25uA",
+    "Battery Temperature Detection": "Support",
+    "Operating Temperature": "-40°C~+85°C",
+    "Type of Battery": "Lithium Battery",
+    "The Chip Type": "Charging IC",
+    "Number of Cells": "1",
+    "Charge Current - Max": "3A",
+    "Charging Saturation Voltage": "4.4V"
+  },
+  "lcsc_stock": 3198,
+  "price_breaks": [
+    {
+      "quantity": 1,
+      "unitPrice": 6.04,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 10,
+      "unitPrice": 5.53,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 30,
+      "unitPrice": 5.25,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 100,
+      "unitPrice": 4.93,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 500,
+      "unitPrice": 4.79,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 1000,
+      "unitPrice": 4.73,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 1,
+      "unitPrice": 0.998,
+      "currency": "USD"
+    },
+    {
+      "quantity": 10,
+      "unitPrice": 0.9137,
+      "currency": "USD"
+    },
+    {
+      "quantity": 30,
+      "unitPrice": 0.8675,
+      "currency": "USD"
+    },
+    {
+      "quantity": 100,
+      "unitPrice": 0.8146,
+      "currency": "USD"
+    },
+    {
+      "quantity": 500,
+      "unitPrice": 0.7915,
+      "currency": "USD"
+    },
+    {
+      "quantity": 1000,
+      "unitPrice": 0.7815,
+      "currency": "USD"
+    }
+  ],
+  "product_url": "https://item.szlcsc.com/3028835.html",
+  "datasheet_url": "https://www.ti.com/cn/lit/ds/symlink/bq25303j.pdf",
+  "datasheet_file": null
+}

@@ -1,0 +1,90 @@
+{
+  "source": "LCSC",
+  "looked_up_at": "2026-11-27T19:00:39.101Z",
+  "lcsc_code": "C7829",
+  "manufacturer": "TI(德州仪器)",
+  "manufacturer_part_number": "SN74LVC1G07DBVR",
+  "description": "单路缓冲器/驱动器,漏极开路输出",
+  "category": "缓冲器/驱动器/收发器",
+  "package": "SOT-23-5",
+  "jlcpcb_part_class": "extended",
+  "parameters": {
+    "Voltage - Supply": "1.65V~5.5V",
+    "Output Type": "Open-drain",
+    "Operating Temperature": "-40°C~+125°C",
+    "Quiescent Supply Current": "10uA",
+    "Function": "Power-off isolation;Level shifting",
+    "Series": "74LVC",
+    "Current - Output Low(IOL)": "32mA",
+    "Number of Bits per Element": "1",
+    "Channel Type": "Unidirectional",
+    "Number of Elements": "1",
+    "Propagation Delay": "4.2ns@3.3V,50pF"
+  },
+  "lcsc_stock": 5099,
+  "price_breaks": [
+    {
+      "quantity": 5,
+      "unitPrice": 0.5556,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 50,
+      "unitPrice": 0.4409,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 150,
+      "unitPrice": 0.3836,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 500,
+      "unitPrice": 0.3405,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 3000,
+      "unitPrice": 0.2814,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 6000,
+      "unitPrice": 0.2641,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 5,
+      "unitPrice": 0.0918,
+      "currency": "USD"
+    },
+    {
+      "quantity": 50,
+      "unitPrice": 0.0729,
+      "currency": "USD"
+    },
+    {
+      "quantity": 150,
+      "unitPrice": 0.0634,
+      "currency": "USD"
+    },
+    {
+      "quantity": 500,
+      "unitPrice": 0.0563,
+      "currency": "USD"
+    },
+    {
+      "quantity": 3000,
+      "unitPrice": 0.0465,
+      "currency": "USD"
+    },
+    {
+      "quantity": 6000,
+      "unitPrice": 0.0437,
+      "currency": "USD"
+    }
+  ],
+  "product_url": "https://item.szlcsc.com/8306.html",
+  "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/6f896d1c1ffd4b57b0374722142f037c.pdf?productCode=C7829",
+  "datasheet_file": null
+}

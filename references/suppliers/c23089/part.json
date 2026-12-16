@@ -1,0 +1,82 @@
+{
+  "source": "LCSC",
+  "looked_up_at": "2026-12-14T16:57:31.751Z",
+  "lcsc_code": "C23089",
+  "manufacturer": "UNI-ROYAL(厚声)",
+  "manufacturer_part_number": "0603WAF6042T5E",
+  "description": "60.4kΩ ±1% 100mW 0603 Thick Film Resistor",
+  "category": "贴片电阻",
+  "package": "0603",
+  "jlcpcb_part_class": "extended",
+  "parameters": {
+    "Power(Watts)": "100mW",
+    "Resistance": "60.4kΩ",
+    "Voltage Rating": "75V",
+    "Type": "Thick Film Resistor",
+    "Temperature Coefficient": "±100ppm/°C",
+    "Tolerance": "±1%",
+    "Operating Temperature": "-55°C~+155°C"
+  },
+  "lcsc_stock": 100300,
+  "price_breaks": [
+    {
+      "quantity": 100,
+      "unitPrice": 0.0095,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 1000,
+      "unitPrice": 0.0073,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 5000,
+      "unitPrice": 0.0062,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 10000,
+      "unitPrice": 0.0056,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 50000,
+      "unitPrice": 0.0049,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 100,
+      "unitPrice": 0.0016,
+      "currency": "USD"
+    },
+    {
+      "quantity": 1000,
+      "unitPrice": 0.0013,
+      "currency": "USD"
+    },
+    {
+      "quantity": 5000,
+      "unitPrice": 0.0011,
+      "currency": "USD"
+    },
+    {
+      "quantity": 10000,
+      "unitPrice": 0.001,
+      "currency": "USD"
+    },
+    {
+      "quantity": 50000,
+      "unitPrice": 0.0009,
+      "currency": "USD"
+    }
+  ],
+  "product_url": "https://item.szlcsc.com/23816.html",
+  "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/0a975aaa49b7c97f38a963127be4a823.pdf?productCode=C23089",
+  "datasheet_file": "references/suppliers/c23089/c23089-datasheet.pdf",
+  "datasheet_markdown": "references/suppliers/c23089/c23089-datasheet.md",
+  "datasheet_sha256": "11cd644d5d8a34a6d12775afb80bf58d8fc11f0c3b700dbd0f7a59942ceaa5ef",
+  "datasheet_language": "en",
+  "datasheet_pages": 9,
+  "datasheet_scanned": false,
+  "datasheet_parser": "poppler-layout@1.1"
+}

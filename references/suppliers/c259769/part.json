@@ -1,0 +1,91 @@
+{
+  "source": "LCSC",
+  "looked_up_at": "2026-11-25T10:17:34.516Z",
+  "lcsc_code": "C259769",
+  "manufacturer": "MOLEX",
+  "manufacturer_part_number": "430200400",
+  "description": "Connector Housing 4 Position 3mm Pitch Dual Row Micro-Fit(MX 3.0) Series -40°C~+105°C",
+  "category": "胶壳(线对板/线对线)",
+  "package": "P=3mm",
+  "jlcpcb_part_class": "unknown",
+  "parameters": {
+    "Pitch": "3mm",
+    "Row Spacing": "3mm",
+    "Flame Retardant Rating": "UL94V-0",
+    "Number of Rows": "2",
+    "With Wings": "With Fins",
+    "Operating Temperature": "-40°C~+105°C",
+    "Reference Series": "Micro-Fit(MX 3.0)",
+    "Holes Structure": "2x2P",
+    "Color": "Black",
+    "Plastic Material": "PA",
+    "Number of PINs Per Row": "2",
+    "With Locker": "Non-Latching"
+  },
+  "lcsc_stock": 6444,
+  "price_breaks": [
+    {
+      "quantity": 5,
+      "unitPrice": 0.8753,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 50,
+      "unitPrice": 0.7014,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 150,
+      "unitPrice": 0.6144,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 500,
+      "unitPrice": 0.5492,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 2500,
+      "unitPrice": 0.4971,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 5000,
+      "unitPrice": 0.471,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 5,
+      "unitPrice": 0.1448,
+      "currency": "USD"
+    },
+    {
+      "quantity": 50,
+      "unitPrice": 0.116,
+      "currency": "USD"
+    },
+    {
+      "quantity": 150,
+      "unitPrice": 0.1016,
+      "currency": "USD"
+    },
+    {
+      "quantity": 500,
+      "unitPrice": 0.0909,
+      "currency": "USD"
+    },
+    {
+      "quantity": 2500,
+      "unitPrice": 0.0822,
+      "currency": "USD"
+    },
+    {
+      "quantity": 5000,
+      "unitPrice": 0.0779,
+      "currency": "USD"
+    }
+  ],
+  "product_url": "https://item.szlcsc.com/252246.html",
+  "datasheet_url": "https://www.molex.com/content/dam/molex/molex-dot-com/products/automated/en-us/salesdrawingpdf/430/43020/430200400_sd.pdf?inline\\",
+  "datasheet_file": "references/suppliers/c259769/c259769-datasheet.pdf"
+}

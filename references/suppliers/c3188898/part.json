@@ -1,0 +1,71 @@
+{
+  "source": "LCSC",
+  "looked_up_at": "2026-11-29T20:40:39.760Z",
+  "lcsc_code": "C3188898",
+  "manufacturer": "TI(德州仪器)",
+  "manufacturer_part_number": "TPS552882RPMR",
+  "description": "Buck-Boost Switching Regulator IC Adjustable 0.8V~22V 1 Output 16A VQFN-26-HR(4x3.5)",
+  "category": "DC-DC电源芯片",
+  "package": "VQFN-26-HR(4x3.5)",
+  "jlcpcb_part_class": "extended",
+  "parameters": {
+    "Operating Temperature": "-40°C~+125°C@(TJ)",
+    "Frequency - Switching": "2.2MHz",
+    "Function": "Buck-Boost",
+    "Number of Outputs": "1",
+    "Features": "Adjustable current limiting;Cycle-by-cycle current limiting;Hiccup current limiting;Frequency synchronization;EMI optimization (spread spectrum);Light load efficient mode;Cable compensation;Built-in LDO regulator;Operating status indication;Overcurrent Protection",
+    "Output Type": "Adjustable",
+    "Topology": "Buck-Boost",
+    "Operating Voltage": "2.7V~36V",
+    "Switch tube (built-in/external)": "Built-in;External",
+    "Output Current": "16A",
+    "Output Voltage": "800mV~22V",
+    "Quiescent Current": "860uA"
+  },
+  "lcsc_stock": 2058,
+  "price_breaks": [
+    {
+      "quantity": 1,
+      "unitPrice": 37.55,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 10,
+      "unitPrice": 34.14,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 30,
+      "unitPrice": 31.96,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 100,
+      "unitPrice": 29.85,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 1,
+      "unitPrice": 6.2045,
+      "currency": "USD"
+    },
+    {
+      "quantity": 10,
+      "unitPrice": 5.6411,
+      "currency": "USD"
+    },
+    {
+      "quantity": 30,
+      "unitPrice": 5.2809,
+      "currency": "USD"
+    },
+    {
+      "quantity": 100,
+      "unitPrice": 4.9322,
+      "currency": "USD"
+    }
+  ],
+  "product_url": "https://item.szlcsc.com/3750840.html",
+  "datasheet_url": "https://www.ti.com/cn/lit/ds/symlink/tps552882.pdf",
+  "datasheet_file": "references/suppliers/c3188898/c3188898-datasheet.pdf"
+}

@@ -1,0 +1,87 @@
+{
+  "source": "LCSC",
+  "looked_up_at": "2026-11-29T19:33:28.811Z",
+  "lcsc_code": "C46550235",
+  "manufacturer": "INJOINIC(英集芯)",
+  "manufacturer_part_number": "IP5353_I2C_AABC_DWDKO",
+  "description": "支持高压SCP、双向PD3.0等全部快充协议的移动电源SOC",
+  "category": "快充协议芯片",
+  "package": "QFN-32-EP(5x5)",
+  "jlcpcb_part_class": "extended",
+  "parameters": {
+    "Type": "Power Supply Controller;Power Receiver Controller",
+    "Features": "Soft-start;Undervoltage Protection;Overvoltage Protection;Overcurrent Protection;Short-Circuit Protection;Thermal Protection;Automatic protocol detection",
+    "Operating Temperature": "-40°C~+150°C",
+    "Number of Lines": "1C2A",
+    "Protocol": "QC 2.0;QC 3.0;FCP;AFC;SCP;PD 2.0;PD 3.0;PPS",
+    "Output Power": "22.5W",
+    "Output Voltage": "5.05V;9.1V;12.1V",
+    "Voltage - Supply": "4.5V~13V"
+  },
+  "lcsc_stock": 205,
+  "price_breaks": [
+    {
+      "quantity": 1,
+      "unitPrice": 5.98,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 10,
+      "unitPrice": 4.78,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 30,
+      "unitPrice": 4.17,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 100,
+      "unitPrice": 3.57,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 500,
+      "unitPrice": 3.4,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 1000,
+      "unitPrice": 3.21,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 1,
+      "unitPrice": 0.9822,
+      "currency": "USD"
+    },
+    {
+      "quantity": 10,
+      "unitPrice": 0.7851,
+      "currency": "USD"
+    },
+    {
+      "quantity": 30,
+      "unitPrice": 0.685,
+      "currency": "USD"
+    },
+    {
+      "quantity": 100,
+      "unitPrice": 0.5864,
+      "currency": "USD"
+    },
+    {
+      "quantity": 500,
+      "unitPrice": 0.5585,
+      "currency": "USD"
+    },
+    {
+      "quantity": 1000,
+      "unitPrice": 0.5273,
+      "currency": "USD"
+    }
+  ],
+  "product_url": "https://item.szlcsc.com/48679959.html",
+  "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/d728093157488d12bab8e2175bee4549.pdf?productCode=C46550235",
+  "datasheet_file": "references/suppliers/c46550235/c46550235-datasheet.pdf"
+}

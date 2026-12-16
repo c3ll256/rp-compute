@@ -1,0 +1,87 @@
+{
+  "source": "LCSC",
+  "looked_up_at": "2026-11-25T12:11:41.499Z",
+  "lcsc_code": "C46506",
+  "manufacturer": "TI(德州仪器)",
+  "manufacturer_part_number": "TPS2552DBVR",
+  "description": "精密可调限流电源分配开关",
+  "category": "功率电子开关",
+  "package": "SOT-23-6",
+  "jlcpcb_part_class": "extended",
+  "parameters": {
+    "Operating Temperature": "-40°C~+150°C",
+    "Features": "Overcurrent Protection;Short-Circuit Protection;Over temperature protection;Reverse voltage protection;Under-voltage lockout;Soft-start;Integrated charge pump;Latch protection",
+    "number of channels": "1",
+    "Control Input Logic": "Active Low",
+    "Maximum Continuous Current": "1.5A",
+    "RDS(on)": "85mΩ",
+    "Operating Voltage": "2.5V~6.5V",
+    "Type": "High Side Switch"
+  },
+  "lcsc_stock": 8892,
+  "price_breaks": [
+    {
+      "quantity": 1,
+      "unitPrice": 3.41,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 10,
+      "unitPrice": 2.73,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 30,
+      "unitPrice": 2.39,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 100,
+      "unitPrice": 2.05,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 500,
+      "unitPrice": 1.85,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 1000,
+      "unitPrice": 1.74,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 1,
+      "unitPrice": 0.5632,
+      "currency": "USD"
+    },
+    {
+      "quantity": 10,
+      "unitPrice": 0.4509,
+      "currency": "USD"
+    },
+    {
+      "quantity": 30,
+      "unitPrice": 0.3947,
+      "currency": "USD"
+    },
+    {
+      "quantity": 100,
+      "unitPrice": 0.3386,
+      "currency": "USD"
+    },
+    {
+      "quantity": 500,
+      "unitPrice": 0.3056,
+      "currency": "USD"
+    },
+    {
+      "quantity": 1000,
+      "unitPrice": 0.2874,
+      "currency": "USD"
+    }
+  ],
+  "product_url": "https://item.szlcsc.com/47510.html",
+  "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/3f52aa0e50da4026aed12c215a8c407a.pdf?productCode=C46506",
+  "datasheet_file": "references/suppliers/c46506/c46506-datasheet.pdf"
+}

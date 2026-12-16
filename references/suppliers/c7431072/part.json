@@ -1,0 +1,94 @@
+{
+  "source": "LCSC",
+  "looked_up_at": "2026-12-01T21:19:56.088Z",
+  "lcsc_code": "C7431072",
+  "manufacturer": "SHOU HAN(首韩)",
+  "manufacturer_part_number": "TYPE-C 16PIN 5A 143",
+  "description": "USB-C (USB TYPE-C) Receptacle Connector 16 Position Surface Mount, Right Angle",
+  "category": "USB连接器",
+  "package": "SMD",
+  "jlcpcb_part_class": "extended",
+  "parameters": {
+    "Protocol Standard": "USB 3.1",
+    "Number of Ports": "1",
+    "Number of Contacts": "16P",
+    "Connector Type": "Type-C",
+    "Voltage Rating": "20V",
+    "Operating Temperature": "-30°C~+80°C",
+    "Length": "7.35mm",
+    "Mounting Type": "Surface Mount, Right Angle",
+    "Gender": "Female"
+  },
+  "lcsc_stock": 20280,
+  "price_breaks": [
+    {
+      "quantity": 5,
+      "unitPrice": 0.7715,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 50,
+      "unitPrice": 0.6059,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 150,
+      "unitPrice": 0.5231,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 1000,
+      "unitPrice": 0.461,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 2000,
+      "unitPrice": 0.4113,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 5000,
+      "unitPrice": 0.3864,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 5,
+      "unitPrice": 0.1272,
+      "currency": "USD"
+    },
+    {
+      "quantity": 50,
+      "unitPrice": 0.0999,
+      "currency": "USD"
+    },
+    {
+      "quantity": 150,
+      "unitPrice": 0.0863,
+      "currency": "USD"
+    },
+    {
+      "quantity": 1000,
+      "unitPrice": 0.076,
+      "currency": "USD"
+    },
+    {
+      "quantity": 2000,
+      "unitPrice": 0.0678,
+      "currency": "USD"
+    },
+    {
+      "quantity": 5000,
+      "unitPrice": 0.0637,
+      "currency": "USD"
+    }
+  ],
+  "product_url": "https://item.szlcsc.com/8431424.html",
+  "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/698d745629a652fd890a5b7613d095a3.pdf?productCode=C7431072",
+  "datasheet_file": "references/suppliers/c7431072/c7431072-datasheet.pdf",
+  "datasheet_markdown": "references/suppliers/c7431072/c7431072-datasheet.md",
+  "datasheet_sha256": "1cdeded73f876de90667b142787c1e9237368625216c1196b70559c01453d0fe",
+  "datasheet_language": "mixed",
+  "datasheet_pages": 6,
+  "datasheet_scanned": false,
+  "datasheet_parser": "poppler-layout@1.1"
+}

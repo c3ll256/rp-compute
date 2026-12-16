@@ -1,0 +1,38 @@
+{
+  "source": "LCSC",
+  "looked_up_at": "2026-11-29T20:39:40.732Z",
+  "lcsc_code": "C5800310",
+  "manufacturer": "MPS(芯源)",
+  "manufacturer_part_number": "MP2696AGQ-0000-Z",
+  "description": "I2C控制的单节开关充电器,具备电源路径管理和3.6A升压输出",
+  "category": "专业电源管理(PMIC)",
+  "package": "QFN-21(3x3)",
+  "jlcpcb_part_class": "unknown",
+  "parameters": {},
+  "lcsc_stock": 20,
+  "price_breaks": [
+    {
+      "quantity": 1,
+      "unitPrice": 11.7691,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 100,
+      "unitPrice": 11.0582,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 500,
+      "unitPrice": 10.5053,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 1000,
+      "unitPrice": 9.8734,
+      "currency": "CNY"
+    }
+  ],
+  "product_url": "https://item.szlcsc.com/6728708.html",
+  "datasheet_url": "https://atta.szlcsc.com/upload/public/pdf/source/20240322/D1B16FEE40F3FD3605620A1A9A0E837A.pdf",
+  "datasheet_file": "references/suppliers/c5800310/c5800310-datasheet.pdf"
+}

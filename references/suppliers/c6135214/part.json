@@ -1,0 +1,69 @@
+{
+  "source": "LCSC",
+  "looked_up_at": "2026-11-29T19:35:15.424Z",
+  "lcsc_code": "C6135214",
+  "manufacturer": "TI(德州仪器)",
+  "manufacturer_part_number": "BQ25622RYKR",
+  "description": "I2C控制、3.5A、最大18V输入、带NVDC电源路径管理和OTG输出的充电器",
+  "category": "电池管理",
+  "package": "WQFN-18(2.5x3)",
+  "jlcpcb_part_class": "extended",
+  "parameters": {
+    "Voltage - Supply": "3.9V~18V",
+    "Quiescent Current": "1.5uA",
+    "Operating Temperature": "-40°C~+125°C",
+    "Number of Cells": "1",
+    "Interface": "I2C",
+    "Features": "Trickle charging;Constant current charging;Constant voltage charging;Charge termination;Programmable charging current;Overcurrent Protection;Overvoltage Protection;Under-voltage lockout",
+    "Battery Temperature Detection": "Support",
+    "Type of Battery": "Lithium Battery",
+    "The Chip Type": "Charging IC",
+    "Charge Current - Max": "3.5A"
+  },
+  "lcsc_stock": 5363,
+  "price_breaks": [
+    {
+      "quantity": 1,
+      "unitPrice": 49,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 10,
+      "unitPrice": 43.69,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 30,
+      "unitPrice": 40.3,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 100,
+      "unitPrice": 37.02,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 1,
+      "unitPrice": 8.0958,
+      "currency": "USD"
+    },
+    {
+      "quantity": 10,
+      "unitPrice": 7.2185,
+      "currency": "USD"
+    },
+    {
+      "quantity": 30,
+      "unitPrice": 6.6584,
+      "currency": "USD"
+    },
+    {
+      "quantity": 100,
+      "unitPrice": 6.1165,
+      "currency": "USD"
+    }
+  ],
+  "product_url": "https://item.szlcsc.com/7078398.html",
+  "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/e49fb51a67ac8c284a6282a606c7180a.pdf?productCode=C6135214",
+  "datasheet_file": "references/suppliers/c6135214/c6135214-datasheet.pdf"
+}

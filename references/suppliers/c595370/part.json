@@ -1,0 +1,90 @@
+{
+  "source": "LCSC",
+  "looked_up_at": "2026-11-24T19:56:23.693Z",
+  "lcsc_code": "C595370",
+  "manufacturer": "JST",
+  "manufacturer_part_number": "SYP-02T-1",
+  "description": "Connector Housing 2 Position 2.5mm Pitch Single Row -25°C~+85°C",
+  "category": "胶壳(线对板/线对线)",
+  "package": "P=2.5mm",
+  "jlcpcb_part_class": "unknown",
+  "parameters": {
+    "Pitch": "2.5mm",
+    "Gender": "Male",
+    "Flame Retardant Rating": "UL94V-2",
+    "Number of Rows": "1",
+    "With Wings": "Without Fins",
+    "Operating Temperature": "-25°C~+85°C",
+    "Holes Structure": "1x2P",
+    "Color": "Red",
+    "Plastic Material": "PA66",
+    "Number of PINs Per Row": "2",
+    "With Locker": "Non-Latching"
+  },
+  "lcsc_stock": 7775,
+  "price_breaks": [
+    {
+      "quantity": 5,
+      "unitPrice": 0.553,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 50,
+      "unitPrice": 0.4378,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 150,
+      "unitPrice": 0.3802,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 1000,
+      "unitPrice": 0.3355,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 2000,
+      "unitPrice": 0.3009,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 5000,
+      "unitPrice": 0.2836,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 5,
+      "unitPrice": 0.0914,
+      "currency": "USD"
+    },
+    {
+      "quantity": 50,
+      "unitPrice": 0.0724,
+      "currency": "USD"
+    },
+    {
+      "quantity": 150,
+      "unitPrice": 0.0629,
+      "currency": "USD"
+    },
+    {
+      "quantity": 1000,
+      "unitPrice": 0.0555,
+      "currency": "USD"
+    },
+    {
+      "quantity": 2000,
+      "unitPrice": 0.0498,
+      "currency": "USD"
+    },
+    {
+      "quantity": 5000,
+      "unitPrice": 0.0469,
+      "currency": "USD"
+    }
+  ],
+  "product_url": "https://item.szlcsc.com/623189.html",
+  "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/57dccbc65556a14d2e2dd93434df23ba.pdf?productCode=C595370",
+  "datasheet_file": "references/suppliers/c595370/c595370-datasheet.pdf"
+}

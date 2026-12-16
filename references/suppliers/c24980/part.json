@@ -1,0 +1,92 @@
+{
+  "source": "LCSC",
+  "looked_up_at": "2026-11-27T18:51:35.527Z",
+  "lcsc_code": "C24980",
+  "manufacturer": "BOOMELE(博穆精密)",
+  "manufacturer_part_number": "1.27-1*3P针",
+  "description": "Pin Header 3 Position 1.27mm Pitch Single Row Through Hole -55°C~+105°C",
+  "category": "排针",
+  "package": "Through Hole,P=1.27mm",
+  "jlcpcb_part_class": "extended",
+  "parameters": {
+    "Connector Type": "Through Hole",
+    "Contact Material": "Brass",
+    "Number of Rows": "1",
+    "Pitch": "1.27mm",
+    "Circluar Pins/Square Pins": "Square pin",
+    "Current Rating": "3A",
+    "Insulation Height": "1.7mm",
+    "Length of Mating Pin": "3mm",
+    "Number of PINs": "3P",
+    "Length of End Connection Pin": "2.5mm",
+    "Operating Temperature": "-55°C~+105°C",
+    "Color": "Black",
+    "Pin Structure": "1x3P"
+  },
+  "lcsc_stock": 147,
+  "price_breaks": [
+    {
+      "quantity": 20,
+      "unitPrice": 0.1757,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 200,
+      "unitPrice": 0.1384,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 600,
+      "unitPrice": 0.1177,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 2000,
+      "unitPrice": 0.0937,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 10000,
+      "unitPrice": 0.0829,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 20000,
+      "unitPrice": 0.0771,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 20,
+      "unitPrice": 0.0289,
+      "currency": "USD"
+    },
+    {
+      "quantity": 200,
+      "unitPrice": 0.0228,
+      "currency": "USD"
+    },
+    {
+      "quantity": 600,
+      "unitPrice": 0.0194,
+      "currency": "USD"
+    },
+    {
+      "quantity": 2000,
+      "unitPrice": 0.0155,
+      "currency": "USD"
+    },
+    {
+      "quantity": 10000,
+      "unitPrice": 0.0137,
+      "currency": "USD"
+    },
+    {
+      "quantity": 20000,
+      "unitPrice": 0.0127,
+      "currency": "USD"
+    }
+  ],
+  "product_url": "https://item.szlcsc.com/25717.html",
+  "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/15a2498a2f69d1cda3e8b09f8b8fd6fb.pdf?productCode=C24980",
+  "datasheet_file": "references/suppliers/c24980/c24980-datasheet.pdf"
+}

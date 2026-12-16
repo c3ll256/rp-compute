@@ -1,0 +1,85 @@
+{
+  "source": "LCSC",
+  "looked_up_at": "2026-11-29T20:04:42.918Z",
+  "lcsc_code": "C49261451",
+  "manufacturer": "Coilank(驰兴电感)",
+  "manufacturer_part_number": "AAPS0530M1R0F",
+  "description": "1uH ±20% 14.3A",
+  "category": "一体成型电感",
+  "package": "SMD,5.5x5.3mm",
+  "jlcpcb_part_class": "extended",
+  "parameters": {
+    "Current Rating": "12.2A",
+    "Inductance": "1uH",
+    "Tolerance": "±20%",
+    "Current - Saturation(Isat)": "14.3A",
+    "DC Resistance(DCR)": "7.6mΩ",
+    "Application Grade": "Automotive Grade"
+  },
+  "lcsc_stock": 6823,
+  "price_breaks": [
+    {
+      "quantity": 1,
+      "unitPrice": 4.63,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 10,
+      "unitPrice": 4.11,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 30,
+      "unitPrice": 3.85,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 100,
+      "unitPrice": 3.59,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 500,
+      "unitPrice": 3.43,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 1000,
+      "unitPrice": 3.35,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 1,
+      "unitPrice": 0.7658,
+      "currency": "USD"
+    },
+    {
+      "quantity": 10,
+      "unitPrice": 0.6798,
+      "currency": "USD"
+    },
+    {
+      "quantity": 30,
+      "unitPrice": 0.6368,
+      "currency": "USD"
+    },
+    {
+      "quantity": 100,
+      "unitPrice": 0.5938,
+      "currency": "USD"
+    },
+    {
+      "quantity": 500,
+      "unitPrice": 0.5673,
+      "currency": "USD"
+    },
+    {
+      "quantity": 1000,
+      "unitPrice": 0.5541,
+      "currency": "USD"
+    }
+  ],
+  "product_url": "https://item.szlcsc.com/51704322.html",
+  "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/db0306ba92d8c07b239ddfd67f0cd388.pdf?productCode=C49261451",
+  "datasheet_file": "references/suppliers/c49261451/c49261451-datasheet.pdf"
+}

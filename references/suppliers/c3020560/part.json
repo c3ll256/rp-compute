@@ -1,0 +1,78 @@
+{
+  "source": "LCSC",
+  "looked_up_at": "2026-12-14T16:36:54.374Z",
+  "lcsc_code": "C3020560",
+  "manufacturer": "GCT",
+  "manufacturer_part_number": "USB4105-GF-A",
+  "description": "Type-C 母 卧贴",
+  "category": "USB连接器",
+  "package": "SMD",
+  "jlcpcb_part_class": "extended",
+  "parameters": {
+    "Protocol Standard": "USB 2.0",
+    "Number of Ports": "1",
+    "Number of Contacts": "12P",
+    "Connector Type": "Type-C",
+    "Voltage Rating": "48V",
+    "Operating Temperature": "-40°C~+85°C",
+    "Mounting Type": "Surface Mount, Right Angle",
+    "Gender": "Female"
+  },
+  "lcsc_stock": 0,
+  "price_breaks": [
+    {
+      "quantity": 800,
+      "unitPrice": 3.8646,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 1600,
+      "unitPrice": 3.7968,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 2400,
+      "unitPrice": 3.729,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 1,
+      "unitPrice": 1.2948,
+      "currency": "USD"
+    },
+    {
+      "quantity": 10,
+      "unitPrice": 1.0785,
+      "currency": "USD"
+    },
+    {
+      "quantity": 30,
+      "unitPrice": 0.9596,
+      "currency": "USD"
+    },
+    {
+      "quantity": 100,
+      "unitPrice": 0.8242,
+      "currency": "USD"
+    },
+    {
+      "quantity": 500,
+      "unitPrice": 0.7647,
+      "currency": "USD"
+    },
+    {
+      "quantity": 800,
+      "unitPrice": 0.7383,
+      "currency": "USD"
+    }
+  ],
+  "product_url": "https://item.szlcsc.com/3542626.html",
+  "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/76718c6dacc0a6125953c12b5ebc82df.pdf?productCode=C3020560",
+  "datasheet_file": "references/suppliers/c3020560/c3020560-datasheet.pdf",
+  "datasheet_markdown": "references/suppliers/c3020560/c3020560-datasheet.md",
+  "datasheet_sha256": "0ff2526fc28bbfdcb46a61fd394454be865854212c677e5aa55fc305368a01b1",
+  "datasheet_language": "en",
+  "datasheet_pages": 2,
+  "datasheet_scanned": false,
+  "datasheet_parser": "poppler-layout@1.1"
+}

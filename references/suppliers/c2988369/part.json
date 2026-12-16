@@ -1,0 +1,95 @@
+{
+  "source": "LCSC",
+  "looked_up_at": "2026-12-01T21:19:23.844Z",
+  "lcsc_code": "C2988369",
+  "manufacturer": "G-Switch(品赞)",
+  "manufacturer_part_number": "GT-USB-7010ASV",
+  "description": "USB-C (USB TYPE-C) Receptacle Connector 16 Position Surface Mount, Right Angle",
+  "category": "USB连接器",
+  "package": "SMD",
+  "jlcpcb_part_class": "extended",
+  "parameters": {
+    "Protocol Standard": "USB 2.0",
+    "Number of Ports": "1",
+    "Number of Contacts": "16P",
+    "Connector Type": "Type-C",
+    "Center Height": "1.68mm",
+    "Voltage Rating": "24V",
+    "Operating Temperature": "-40°C~+85°C",
+    "Length": "7.35mm",
+    "Mounting Type": "Surface Mount, Right Angle",
+    "Gender": "Female"
+  },
+  "lcsc_stock": 42040,
+  "price_breaks": [
+    {
+      "quantity": 5,
+      "unitPrice": 0.5093,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 50,
+      "unitPrice": 0.4085,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 150,
+      "unitPrice": 0.3567,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 1000,
+      "unitPrice": 0.2854,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 2000,
+      "unitPrice": 0.2705,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 5000,
+      "unitPrice": 0.2604,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 5,
+      "unitPrice": 0.0843,
+      "currency": "USD"
+    },
+    {
+      "quantity": 50,
+      "unitPrice": 0.0676,
+      "currency": "USD"
+    },
+    {
+      "quantity": 150,
+      "unitPrice": 0.059,
+      "currency": "USD"
+    },
+    {
+      "quantity": 1000,
+      "unitPrice": 0.0472,
+      "currency": "USD"
+    },
+    {
+      "quantity": 2000,
+      "unitPrice": 0.0448,
+      "currency": "USD"
+    },
+    {
+      "quantity": 5000,
+      "unitPrice": 0.0431,
+      "currency": "USD"
+    }
+  ],
+  "product_url": "https://item.szlcsc.com/3445595.html",
+  "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/a1d5a66cf718dd88763ab794dba802b2.pdf?productCode=C2988369",
+  "datasheet_file": "references/suppliers/c2988369/c2988369-datasheet.pdf",
+  "datasheet_markdown": "references/suppliers/c2988369/c2988369-datasheet.md",
+  "datasheet_sha256": "fdb258c83ca4e678d2c834a233abecef2aa72dee45b36e3361fd7e8abb8fe54c",
+  "datasheet_language": "none",
+  "datasheet_pages": 1,
+  "datasheet_scanned": true,
+  "datasheet_parser": "poppler-layout@1.1"
+}

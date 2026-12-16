@@ -1,0 +1,85 @@
+{
+  "source": "LCSC",
+  "looked_up_at": "2026-11-27T19:00:36.135Z",
+  "lcsc_code": "C7471904",
+  "manufacturer": "Hynetek(慧能泰)",
+  "manufacturer_part_number": "HUSB238_002DD",
+  "description": "USB Type-C PD受电端控制芯片",
+  "category": "USB转换芯片",
+  "package": "DFN-10L(3x3)",
+  "jlcpcb_part_class": "extended",
+  "parameters": {
+    "Operating Temperature": "-40°C~+85°C",
+    "Voltage - Supply": "3V~25V",
+    "Number of ports": "1",
+    "Features": "Power-on reset",
+    "Applications Function": "USB Charging IC",
+    "Current - Supply": "3.1mA"
+  },
+  "lcsc_stock": 10845,
+  "price_breaks": [
+    {
+      "quantity": 1,
+      "unitPrice": 3.59,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 10,
+      "unitPrice": 2.87,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 30,
+      "unitPrice": 2.5,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 100,
+      "unitPrice": 2.14,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 500,
+      "unitPrice": 1.86,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 1000,
+      "unitPrice": 1.75,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 1,
+      "unitPrice": 0.593,
+      "currency": "USD"
+    },
+    {
+      "quantity": 10,
+      "unitPrice": 0.4741,
+      "currency": "USD"
+    },
+    {
+      "quantity": 30,
+      "unitPrice": 0.413,
+      "currency": "USD"
+    },
+    {
+      "quantity": 100,
+      "unitPrice": 0.3535,
+      "currency": "USD"
+    },
+    {
+      "quantity": 500,
+      "unitPrice": 0.3073,
+      "currency": "USD"
+    },
+    {
+      "quantity": 1000,
+      "unitPrice": 0.2891,
+      "currency": "USD"
+    }
+  ],
+  "product_url": "https://item.szlcsc.com/8528237.html",
+  "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/72674abb911931466c12eb9f8308fbe2.pdf?productCode=C7471904",
+  "datasheet_file": null
+}

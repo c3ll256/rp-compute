@@ -1,0 +1,91 @@
+{
+  "source": "LCSC",
+  "looked_up_at": "2026-11-29T19:34:35.196Z",
+  "lcsc_code": "C87357",
+  "manufacturer": "TI(德州仪器)",
+  "manufacturer_part_number": "TPS61088RHLR",
+  "description": "Boost Switching Regulator IC Adjustable 4.5V~12.6V 1 Output 10A VQFN-20-EP(3.6x4.6)",
+  "category": "DC-DC电源芯片",
+  "package": "VQFN-20-EP(3.6x4.6)",
+  "jlcpcb_part_class": "extended",
+  "parameters": {
+    "Operating Temperature": "-40°C~+85°C@(TA)",
+    "Frequency - Switching": "2.2MHz",
+    "Function": "Boost",
+    "Number of Outputs": "1",
+    "Features": "Adjustable current limiting;Cycle-by-cycle current limiting;Adjustable soft-start;Light load efficient mode;External compensation",
+    "Output Type": "Adjustable",
+    "Topology": "Boost",
+    "Operating Voltage": "2.7V~12V",
+    "Switch tube (built-in/external)": "Built-in",
+    "Output Voltage": "4.5V~12.6V",
+    "Output Current": "10A",
+    "Quiescent Current": "1uA"
+  },
+  "lcsc_stock": 3947,
+  "price_breaks": [
+    {
+      "quantity": 1,
+      "unitPrice": 8.74,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 10,
+      "unitPrice": 7.62,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 30,
+      "unitPrice": 6.56,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 100,
+      "unitPrice": 5.78,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 500,
+      "unitPrice": 5.46,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 1000,
+      "unitPrice": 5.3,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 1,
+      "unitPrice": 1.4441,
+      "currency": "USD"
+    },
+    {
+      "quantity": 10,
+      "unitPrice": 1.259,
+      "currency": "USD"
+    },
+    {
+      "quantity": 30,
+      "unitPrice": 1.0839,
+      "currency": "USD"
+    },
+    {
+      "quantity": 100,
+      "unitPrice": 0.955,
+      "currency": "USD"
+    },
+    {
+      "quantity": 500,
+      "unitPrice": 0.9022,
+      "currency": "USD"
+    },
+    {
+      "quantity": 1000,
+      "unitPrice": 0.8757,
+      "currency": "USD"
+    }
+  ],
+  "product_url": "https://item.szlcsc.com/88535.html",
+  "datasheet_url": null,
+  "datasheet_file": null
+}

@@ -1,0 +1,92 @@
+{
+  "source": "LCSC",
+  "looked_up_at": "2026-11-29T21:23:15.368Z",
+  "lcsc_code": "C7420339",
+  "manufacturer": "R+O(宏嘉诚)",
+  "manufacturer_part_number": "BSS138",
+  "description": "N-Channel 50V 340mA 350mW Surface Mount SOT-23",
+  "category": "场效应管(MOSFET)",
+  "package": "SOT-23",
+  "jlcpcb_part_class": "extended",
+  "parameters": {
+    "Output Capacitance(Coss)": "15pF",
+    "Ciss-Input Capacitance": "60pF",
+    "Pd - Power Dissipation": "350mW",
+    "Drain to Source Voltage": "50V",
+    "Operating Temperature": "-55°C~+150°C",
+    "Current - Continuous Drain(Id)": "340mA",
+    "Reverse Transfer Capacitance (Crss)": "15pF",
+    "RDS(on)": "1.1Ω@10V;1.2Ω@4.5V",
+    "Number": "1 N-channel",
+    "Gate Charge(Qg)": "1.7nC@10V",
+    "Vgs": "±20V",
+    "Gate Threshold Voltage (Vgs(th))": "1.2V",
+    "Type": "N-Channel"
+  },
+  "lcsc_stock": 28832,
+  "price_breaks": [
+    {
+      "quantity": 20,
+      "unitPrice": 0.1619,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 200,
+      "unitPrice": 0.1351,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 600,
+      "unitPrice": 0.1203,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 3000,
+      "unitPrice": 0.0911,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 9000,
+      "unitPrice": 0.0834,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 21000,
+      "unitPrice": 0.0792,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 20,
+      "unitPrice": 0.0268,
+      "currency": "USD"
+    },
+    {
+      "quantity": 200,
+      "unitPrice": 0.0224,
+      "currency": "USD"
+    },
+    {
+      "quantity": 600,
+      "unitPrice": 0.0199,
+      "currency": "USD"
+    },
+    {
+      "quantity": 3000,
+      "unitPrice": 0.0151,
+      "currency": "USD"
+    },
+    {
+      "quantity": 9000,
+      "unitPrice": 0.0138,
+      "currency": "USD"
+    },
+    {
+      "quantity": 21000,
+      "unitPrice": 0.0131,
+      "currency": "USD"
+    }
+  ],
+  "product_url": "https://item.szlcsc.com/8397161.html",
+  "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/514e3e5ec4f4cdec2b1076b59af25652.pdf?productCode=C7420339",
+  "datasheet_file": "references/suppliers/c7420339/c7420339-datasheet.pdf"
+}

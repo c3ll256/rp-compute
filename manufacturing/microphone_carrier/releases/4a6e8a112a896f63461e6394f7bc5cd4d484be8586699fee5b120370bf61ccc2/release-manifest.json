@@ -1,0 +1,171 @@
+{
+  "schemaVersion": 1,
+  "releaseId": "4a6e8a112a896f63461e6394f7bc5cd4d484be8586699fee5b120370bf61ccc2",
+  "designId": "microphone_carrier",
+  "buildId": "b61e1dd873c4bf5c938b3c1cb16695ab18426fb0b4e3b34d73f35567ee14dfdc",
+  "candidateId": "adbf84838a5361752075a9908614af3a6d3b8d0a1f2eaf0cd2971016e2d9d35a",
+  "approvedAt": "2026-11-23T21:02:20.806Z",
+  "sections": [
+    {
+      "id": "fabrication",
+      "status": "ready",
+      "files": [
+        "drill/board-NPTH.drl",
+        "drill/board-PTH.drl",
+        "drill/microphone_carrier-drill-report.txt",
+        "gerbers/board-B_Cu.gbl",
+        "gerbers/board-B_Mask.gbs",
+        "gerbers/board-B_Paste.gbp",
+        "gerbers/board-B_Silkscreen.gbo",
+        "gerbers/board-Edge_Cuts.gm1",
+        "gerbers/board-F_Cu.gtl",
+        "gerbers/board-F_Mask.gts",
+        "gerbers/board-F_Paste.gtp",
+        "gerbers/board-F_Silkscreen.gto",
+        "gerbers/board-job.gbrjob"
+      ],
+      "blockingCodes": []
+    },
+    {
+      "id": "assembly",
+      "status": "ready",
+      "files": [
+        "jlc-smt-bom.csv",
+        "jlc-smt-placement.csv"
+      ],
+      "blockingCodes": []
+    },
+    {
+      "id": "mechanical",
+      "status": "ready",
+      "files": [
+        "3dmodels/microphone_carrier.3dshapes/InvenSense_ICS-43434-6_3.5x2.65mm.step",
+        "assembly.glb",
+        "assembly.step"
+      ],
+      "blockingCodes": []
+    }
+  ],
+  "package": [
+    {
+      "path": "3dmodels/microphone_carrier.3dshapes/InvenSense_ICS-43434-6_3.5x2.65mm.step",
+      "sha256": "f02a7427658e9b815639a8599501b47d22fa9c90982458b2b8627ea69254b506",
+      "sizeBytes": 37283
+    },
+    {
+      "path": "assembly.glb",
+      "sha256": "baf8b2e8ee83e0758f533e5beae1e690c476faebb4fda67d52901c0ac135e42c",
+      "sizeBytes": 3889676
+    },
+    {
+      "path": "assembly.step",
+      "sha256": "1cbce8794d0100147c4e6811f3d57ce656a34ef82245b05a8900a658de5083f2",
+      "sizeBytes": 1372261
+    },
+    {
+      "path": "circuit.json",
+      "sha256": "411ce251c550c97cfebf99968177e66934072a578ec20917e847d76c2f9e6f55",
+      "sizeBytes": 122654
+    },
+    {
+      "path": "drill/board-NPTH.drl",
+      "sha256": "d17fd48b5701ca907a9686bb5614b4671d117b6154770bad76fc1d5917675ab9",
+      "sizeBytes": 342
+    },
+    {
+      "path": "drill/board-PTH.drl",
+      "sha256": "db1854fe2d57d95826c4f5ff2b95f4d7b994bcaed3e1d61c84a62d59e2a9f58b",
+      "sizeBytes": 372
+    },
+    {
+      "path": "drill/microphone_carrier-drill-report.txt",
+      "sha256": "bfd9ff8229048730c422cdfdcc2b4d5f32c93da82b622e641968e99d73cb054e",
+      "sizeBytes": 637
+    },
+    {
+      "path": "gerbers/board-B_Cu.gbl",
+      "sha256": "a608635e7f924aec99465ca504f25c3bfda3192f9a3d7f2a99ca5911cd01530a",
+      "sizeBytes": 4347
+    },
+    {
+      "path": "gerbers/board-B_Mask.gbs",
+      "sha256": "92aefb547313e9602a8a941b143b77735d60bd21bbce92e016115e2d888fbfe5",
+      "sizeBytes": 525
+    },
+    {
+      "path": "gerbers/board-B_Paste.gbp",
+      "sha256": "e30926592119720a4bf718638f8066493c2116c29ef182327c388ad654dcc934",
+      "sizeBytes": 450
+    },
+    {
+      "path": "gerbers/board-B_Silkscreen.gbo",
+      "sha256": "3a485bbf2247586f4707b50d2586cba6c36e5c18729161cd2c070c6496dfd870",
+      "sizeBytes": 451
+    },
+    {
+      "path": "gerbers/board-Edge_Cuts.gm1",
+      "sha256": "7ff2b6ea7feff247b179d9beb9d67eab4a554f1079c043fafbf722eea62a6e57",
+      "sizeBytes": 680
+    },
+    {
+      "path": "gerbers/board-F_Cu.gtl",
+      "sha256": "1f099fea22e303c605086559c2a2b063c412cbc520cfcbd81443af92c8953376",
+      "sizeBytes": 11323
+    },
+    {
+      "path": "gerbers/board-F_Mask.gts",
+      "sha256": "7c66d47b9dc242e1a32a65d86c9eab3896dd934ccf12fa8cb1ae1cd3f6895a60",
+      "sizeBytes": 3093
+    },
+    {
+      "path": "gerbers/board-F_Paste.gtp",
+      "sha256": "cdaeed701b9c20a8aa18e109a19dd37425261cd466a23e7e956b7da94f133712",
+      "sizeBytes": 3038
+    },
+    {
+      "path": "gerbers/board-F_Silkscreen.gto",
+      "sha256": "17123610d433e4705171a367bf1ac120a97fb6cde545d91d516a2f2a17c151ce",
+      "sizeBytes": 2037
+    },
+    {
+      "path": "gerbers/board-job.gbrjob",
+      "sha256": "d15f11aad6daa577e6b891c9349ca300985d454dae8260aee81e8c18f7eb7ec8",
+      "sizeBytes": 2655
+    },
+    {
+      "path": "jlc-smt-bom.csv",
+      "sha256": "b18ba47d5575b0f9864c67ba5b9c981dc67e44ee4975b6cd9b44ea54767c1cb4",
+      "sizeBytes": 191
+    },
+    {
+      "path": "jlc-smt-placement.csv",
+      "sha256": "2f4a50109c78d2918aa2af9559a1df821cb03f183a1852e4d4272b2af61988bf",
+      "sizeBytes": 219
+    },
+    {
+      "path": "manifest.json",
+      "sha256": "1f9f6fd9638b292f0673d0e981e21be8d1fb4f6a78d407be22603bdb07ac4def",
+      "sizeBytes": 38908
+    },
+    {
+      "path": "previews/gerber-bottom.png",
+      "sha256": "d3a389c820981a727d7f2bba315bd7263b82d4546671bad33168026281e9e589",
+      "sizeBytes": 40431
+    },
+    {
+      "path": "previews/gerber-bottom.svg",
+      "sha256": "158967afa0004472c6661ddb3e16254448cc955c3bd8cd926295e20418943123",
+      "sizeBytes": 6398
+    },
+    {
+      "path": "previews/gerber-top.png",
+      "sha256": "9e12e2bd7f8eefc490800bc2ebe65ac64cd04934c4edcc901fb7838f5e5390af",
+      "sizeBytes": 88021
+    },
+    {
+      "path": "previews/gerber-top.svg",
+      "sha256": "e769b18eca9ee268099de441e0ebcd72b576e1f3fb2bc48a73f84c7bf10c39f3",
+      "sizeBytes": 18484
+    }
+  ]
+}

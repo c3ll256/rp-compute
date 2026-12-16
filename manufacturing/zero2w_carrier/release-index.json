@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "releases": [
+    {
+      "releaseId": "1f1784a13d27d97b5d89e2dbcd9d593ca126fb5adbeefb720fb961b1abf172dd",
+      "designId": "zero2w_carrier",
+      "buildId": "fa48f7aec51b9636a0552ddcd7c7d591303a31bb2180faa46b38fb57d93b860a",
+      "candidateId": "1bdc28653c3e10ad4f16413eab17319048062b1f0fbba070f653f426fd396e9b",
+      "approvedAt": "2026-12-16T08:01:12.508Z"
+    }
+  ]
+}

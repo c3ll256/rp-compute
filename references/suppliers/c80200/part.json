@@ -1,0 +1,90 @@
+{
+  "source": "LCSC",
+  "looked_up_at": "2026-11-29T19:33:08.111Z",
+  "lcsc_code": "C80200",
+  "manufacturer": "TI(德州仪器)",
+  "manufacturer_part_number": "BQ25895RTWR",
+  "description": "I2C控制单节5A快充充电器,支持高输入电压和可调电压3.1A升压操作",
+  "category": "电池管理",
+  "package": "QFN-24-EP(4x4)",
+  "jlcpcb_part_class": "extended",
+  "parameters": {
+    "Voltage - Supply": "3.9V~14V",
+    "Quiescent Current": "12uA",
+    "Operating Temperature": "-40°C~+85°C",
+    "Number of Cells": "1",
+    "Interface": "I2C",
+    "Battery Temperature Detection": "Support",
+    "0V Battery Charge": "Support",
+    "Type of Battery": "Lithium Battery",
+    "The Chip Type": "Charging IC",
+    "Charge Current - Max": "5A",
+    "Charging Saturation Voltage": "4.608V"
+  },
+  "lcsc_stock": 5896,
+  "price_breaks": [
+    {
+      "quantity": 1,
+      "unitPrice": 10.52,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 10,
+      "unitPrice": 8.88,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 30,
+      "unitPrice": 7.86,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 100,
+      "unitPrice": 6.81,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 500,
+      "unitPrice": 6.2,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 1000,
+      "unitPrice": 5.99,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 1,
+      "unitPrice": 1.7376,
+      "currency": "USD"
+    },
+    {
+      "quantity": 10,
+      "unitPrice": 1.4667,
+      "currency": "USD"
+    },
+    {
+      "quantity": 30,
+      "unitPrice": 1.2982,
+      "currency": "USD"
+    },
+    {
+      "quantity": 100,
+      "unitPrice": 1.1248,
+      "currency": "USD"
+    },
+    {
+      "quantity": 500,
+      "unitPrice": 1.0241,
+      "currency": "USD"
+    },
+    {
+      "quantity": 1000,
+      "unitPrice": 0.9894,
+      "currency": "USD"
+    }
+  ],
+  "product_url": "https://item.szlcsc.com/81345.html",
+  "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/1d85fb1995a346dfa25678e5b019d3f2.pdf?productCode=C80200",
+  "datasheet_file": "references/suppliers/c80200/c80200-datasheet.pdf"
+}

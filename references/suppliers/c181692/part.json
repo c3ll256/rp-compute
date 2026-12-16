@@ -1,0 +1,88 @@
+{
+  "source": "LCSC",
+  "looked_up_at": "2026-11-29T20:39:38.651Z",
+  "lcsc_code": "C181692",
+  "manufacturer": "INJOINIC(英集芯)",
+  "manufacturer_part_number": "IP5306",
+  "description": "集成2.1A充电器和2.1A放电器的移动电源系统级芯片",
+  "category": "电池管理",
+  "package": "ESOP-8",
+  "jlcpcb_part_class": "extended",
+  "parameters": {
+    "Operating Temperature": "0°C~+70°C",
+    "Interface": "I2C",
+    "Quiescent Current": "100uA",
+    "0V Battery Charge": "Not supported",
+    "Type of Battery": "Lithium Battery",
+    "Operating Voltage": "4.65V~5.5V",
+    "Features": "Constant current charging;Trickle charging;Automatic recharge;Charge termination;Overcharge protection;Over-discharge protection;Overcurrent Protection;Short-Circuit Protection;Overvoltage Protection;Under-voltage lockout",
+    "The Chip Type": "Charging IC;Protection IC",
+    "Charge Current - Max": "2.1A"
+  },
+  "lcsc_stock": 6676,
+  "price_breaks": [
+    {
+      "quantity": 5,
+      "unitPrice": 2.1076,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 50,
+      "unitPrice": 1.7094,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 150,
+      "unitPrice": 1.515,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 500,
+      "unitPrice": 1.3416,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 2500,
+      "unitPrice": 1.0391,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 4000,
+      "unitPrice": 1.0105,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 5,
+      "unitPrice": 0.3482,
+      "currency": "USD"
+    },
+    {
+      "quantity": 50,
+      "unitPrice": 0.2824,
+      "currency": "USD"
+    },
+    {
+      "quantity": 150,
+      "unitPrice": 0.2503,
+      "currency": "USD"
+    },
+    {
+      "quantity": 500,
+      "unitPrice": 0.2217,
+      "currency": "USD"
+    },
+    {
+      "quantity": 2500,
+      "unitPrice": 0.1717,
+      "currency": "USD"
+    },
+    {
+      "quantity": 4000,
+      "unitPrice": 0.167,
+      "currency": "USD"
+    }
+  ],
+  "product_url": "https://item.szlcsc.com/193089.html",
+  "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/309666add984eaea02a8f06d99102496.pdf?productCode=C181692",
+  "datasheet_file": "references/suppliers/c181692/c181692-datasheet.pdf"
+}

@@ -1,0 +1,92 @@
+{
+  "source": "LCSC",
+  "looked_up_at": "2026-12-14T16:37:20.221Z",
+  "lcsc_code": "C16581",
+  "manufacturer": "TOPPOWER(南京拓微)",
+  "manufacturer_part_number": "TP4056-42-ESOP8",
+  "description": "1A线性锂离子电池充电器",
+  "category": "电池管理",
+  "package": "ESOP-8",
+  "jlcpcb_part_class": "extended",
+  "parameters": {
+    "Operating Temperature": "-40°C~+85°C",
+    "Quiescent Current": "2uA",
+    "Type of Battery": "Lithium Battery",
+    "Operating Voltage": "4V~8V",
+    "Features": "Constant current charging;Constant voltage charging;Trickle charging;Automatic recharge;Charge termination;Programmable charging current;Soft-start;Under-voltage lockout",
+    "The Chip Type": "Charging IC",
+    "Charge Current - Max": "1A"
+  },
+  "lcsc_stock": 123795,
+  "price_breaks": [
+    {
+      "quantity": 5,
+      "unitPrice": 1.121,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 50,
+      "unitPrice": 0.8852,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 150,
+      "unitPrice": 0.7701,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 500,
+      "unitPrice": 0.6674,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 2500,
+      "unitPrice": 0.5461,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 4000,
+      "unitPrice": 0.5291,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 5,
+      "unitPrice": 0.1848,
+      "currency": "USD"
+    },
+    {
+      "quantity": 50,
+      "unitPrice": 0.1459,
+      "currency": "USD"
+    },
+    {
+      "quantity": 150,
+      "unitPrice": 0.127,
+      "currency": "USD"
+    },
+    {
+      "quantity": 500,
+      "unitPrice": 0.11,
+      "currency": "USD"
+    },
+    {
+      "quantity": 2500,
+      "unitPrice": 0.0901,
+      "currency": "USD"
+    },
+    {
+      "quantity": 4000,
+      "unitPrice": 0.0873,
+      "currency": "USD"
+    }
+  ],
+  "product_url": "https://item.szlcsc.com/17264.html",
+  "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/d328ee101cbb1f3719611cd61db479c2.pdf?productCode=C16581",
+  "datasheet_file": "references/suppliers/c16581/c16581-datasheet.pdf",
+  "datasheet_markdown": "references/suppliers/c16581/c16581-datasheet.md",
+  "datasheet_sha256": "10cf357f93b118dfc2154080f76f2440516f7b1881821dbbebfaf6b70338e4bf",
+  "datasheet_language": "en",
+  "datasheet_pages": 15,
+  "datasheet_scanned": false,
+  "datasheet_parser": "poppler-layout@1.1"
+}

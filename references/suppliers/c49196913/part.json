@@ -1,0 +1,86 @@
+{
+  "source": "LCSC",
+  "looked_up_at": "2026-11-24T10:32:02.987Z",
+  "lcsc_code": "C49196913",
+  "manufacturer": "FOJAN(富捷)",
+  "manufacturer_part_number": "FRH0603B1212TS",
+  "description": "厚膜电阻 12.1kΩ ±0.1% 100mW",
+  "category": "贴片电阻",
+  "package": "0603",
+  "jlcpcb_part_class": "unknown",
+  "parameters": {
+    "Power(Watts)": "100mW",
+    "Resistance": "12.1kΩ",
+    "Voltage Rating": "75V",
+    "Type": "Thick Film Resistor",
+    "Temperature Coefficient": "±100ppm/°C",
+    "Tolerance": "±0.1%",
+    "Operating Temperature": "-55°C~+155°C"
+  },
+  "lcsc_stock": 112,
+  "price_breaks": [
+    {
+      "quantity": 100,
+      "unitPrice": 0.0461,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 1000,
+      "unitPrice": 0.0364,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 5000,
+      "unitPrice": 0.031,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 10000,
+      "unitPrice": 0.0278,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 50000,
+      "unitPrice": 0.025,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 100000,
+      "unitPrice": 0.0234,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 100,
+      "unitPrice": 0.0076,
+      "currency": "USD"
+    },
+    {
+      "quantity": 1000,
+      "unitPrice": 0.006,
+      "currency": "USD"
+    },
+    {
+      "quantity": 5000,
+      "unitPrice": 0.0051,
+      "currency": "USD"
+    },
+    {
+      "quantity": 10000,
+      "unitPrice": 0.0046,
+      "currency": "USD"
+    },
+    {
+      "quantity": 50000,
+      "unitPrice": 0.0042,
+      "currency": "USD"
+    },
+    {
+      "quantity": 100000,
+      "unitPrice": 0.0039,
+      "currency": "USD"
+    }
+  ],
+  "product_url": "https://item.szlcsc.com/51599161.html",
+  "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/dcb62c832dd79d37c154ec20e16fb58d.pdf?productCode=C49196913",
+  "datasheet_file": null
+}

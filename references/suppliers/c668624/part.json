@@ -1,0 +1,94 @@
+{
+  "source": "LCSC",
+  "looked_up_at": "2026-12-01T21:19:26.216Z",
+  "lcsc_code": "C668624",
+  "manufacturer": "SHOU HAN(首韩)",
+  "manufacturer_part_number": "TYPE-C 16P(073)",
+  "description": "USB-C (USB TYPE-C) Receptacle Connector 16 Position Surface Mount, Right Angle",
+  "category": "USB连接器",
+  "package": "SMD",
+  "jlcpcb_part_class": "extended",
+  "parameters": {
+    "Protocol Standard": "USB 3.1",
+    "Number of Ports": "1",
+    "Number of Contacts": "16P",
+    "Connector Type": "Type-C",
+    "Voltage Rating": "5V",
+    "Operating Temperature": "-25°C~+85°C",
+    "Length": "7.35mm",
+    "Mounting Type": "Surface Mount, Right Angle",
+    "Gender": "Female"
+  },
+  "lcsc_stock": 67405,
+  "price_breaks": [
+    {
+      "quantity": 5,
+      "unitPrice": 0.5924,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 50,
+      "unitPrice": 0.4629,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 150,
+      "unitPrice": 0.3981,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 1000,
+      "unitPrice": 0.3525,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 2000,
+      "unitPrice": 0.3136,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 5000,
+      "unitPrice": 0.2942,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 5,
+      "unitPrice": 0.0982,
+      "currency": "USD"
+    },
+    {
+      "quantity": 50,
+      "unitPrice": 0.0767,
+      "currency": "USD"
+    },
+    {
+      "quantity": 150,
+      "unitPrice": 0.066,
+      "currency": "USD"
+    },
+    {
+      "quantity": 1000,
+      "unitPrice": 0.0584,
+      "currency": "USD"
+    },
+    {
+      "quantity": 2000,
+      "unitPrice": 0.052,
+      "currency": "USD"
+    },
+    {
+      "quantity": 5000,
+      "unitPrice": 0.0488,
+      "currency": "USD"
+    }
+  ],
+  "product_url": "https://item.szlcsc.com/698567.html",
+  "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/9dda4aa5d404a8a801b6605bcb304a5c.pdf?productCode=C668624",
+  "datasheet_file": "references/suppliers/c668624/c668624-datasheet.pdf",
+  "datasheet_markdown": "references/suppliers/c668624/c668624-datasheet.md",
+  "datasheet_sha256": "6e4cb1e770cbcc14a9f7626ffeaad6abb2d4614e5af05020e51a6b79700fc606",
+  "datasheet_language": "mixed",
+  "datasheet_pages": 6,
+  "datasheet_scanned": false,
+  "datasheet_parser": "poppler-layout@1.1"
+}

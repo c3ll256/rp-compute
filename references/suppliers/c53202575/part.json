@@ -1,0 +1,91 @@
+{
+  "source": "LCSC",
+  "looked_up_at": "2026-12-14T16:39:20.119Z",
+  "lcsc_code": "C53202575",
+  "manufacturer": "CAX(创都)",
+  "manufacturer_part_number": "TYPE-C-6P-CB1.6",
+  "description": "Type-C 母 卧贴",
+  "category": "USB连接器",
+  "package": "SMD",
+  "jlcpcb_part_class": "extended",
+  "parameters": {
+    "Mounting Type": "Surface Mount, Right Angle",
+    "Connector Type": "Type-C",
+    "Voltage Rating": "5V",
+    "Gender": "Female",
+    "Connect-Disconnect Life": "10,000 cycles",
+    "Number of Ports": "1"
+  },
+  "lcsc_stock": 930,
+  "price_breaks": [
+    {
+      "quantity": 10,
+      "unitPrice": 0.4471,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 100,
+      "unitPrice": 0.3535,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 300,
+      "unitPrice": 0.3067,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 1000,
+      "unitPrice": 0.2716,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 5000,
+      "unitPrice": 0.2435,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 10000,
+      "unitPrice": 0.2294,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 10,
+      "unitPrice": 0.0726,
+      "currency": "USD"
+    },
+    {
+      "quantity": 100,
+      "unitPrice": 0.0574,
+      "currency": "USD"
+    },
+    {
+      "quantity": 300,
+      "unitPrice": 0.0498,
+      "currency": "USD"
+    },
+    {
+      "quantity": 1000,
+      "unitPrice": 0.0441,
+      "currency": "USD"
+    },
+    {
+      "quantity": 5000,
+      "unitPrice": 0.0395,
+      "currency": "USD"
+    },
+    {
+      "quantity": 10000,
+      "unitPrice": 0.0373,
+      "currency": "USD"
+    }
+  ],
+  "product_url": "https://item.szlcsc.com/56234659.html",
+  "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/b2b63f2bc913d0c45e78ccd0a8aea315.pdf?productCode=C53202575",
+  "datasheet_file": "references/suppliers/c53202575/c53202575-datasheet.pdf",
+  "datasheet_markdown": "references/suppliers/c53202575/c53202575-datasheet.md",
+  "datasheet_sha256": "4fec80b1ecad89a64eba28857bba981104b5d3b057a0588b1ac8dde4b3e01e75",
+  "datasheet_language": "none",
+  "datasheet_pages": 1,
+  "datasheet_scanned": true,
+  "datasheet_parser": "poppler-layout@1.1"
+}

@@ -1,0 +1,1037 @@
+{
+  "version": 2,
+  "routerVersion": "router-v7",
+  "boardRulesHash": "883b825d35f2815b73c240c3debfc2277476f88dc60b3074b9c9b28085c47a5f",
+  "outlineBBoxMm": {
+    "minX": 64.45,
+    "minY": 43.2,
+    "maxX": 135.55,
+    "maxY": 103
+  },
+  "padsByNet": {
+    "AMP_DIN": "d180ca195811126daf84a5ff32a3d43f721756e851f6bf0eb05bc4142c95e09a",
+    "AMP_GAIN": "b5a1a59a006858334623afcdb1c0be7d8aa969391996b7c2cead9ef5d37f692c",
+    "BAT_RAW": "9fda091d82647415aa12c460d59d7db571556a5032693f717a5fcb8b7d9df7a9",
+    "BCLK": "fb1095f29467009bda028b5e9c4948adc2bd4042173bc791dd8cb6572eb5fc44",
+    "CHG_BOOT": "42d98460f1a6735d10e84bdc12d8a42dbfc1900feda7cfdb9c5c0de2138bfcaa",
+    "CHG_ISET": "eea69d26bff9513f4ceec21f7bd3670cb68af2c98508cec9a9e9a4bc48e2fa90",
+    "CHG_PMID": "8822b46482774d78bc35891d4a8508b0316f81246318486ffe9bfad9d04aa0f4",
+    "CHG_REGN": "7d1222b0fb200b023f06dbd71bc475b28b6c9eb8d98150e2b14b52e297f42fa9",
+    "CHG_STAT_N": "0a46fbec4be771c84f188a4b0ded3b2ffa60af24a4df089b5b386bad6f17e2c0",
+    "CHG_SW": "4b7df68ef288c7db9c651e452ffb418e2c54647361230c4d4d20c22e68e6ef38",
+    "CHG_TS": "19878f674bd50c347cf0276a77d2fad648e28f1025e2c4fe1d2a8580504229ac",
+    "DC_DM": "867ac70403ed1b056c3c64457f7f8331722517c46b1bca1216f8f6a25442d026",
+    "DC_DP": "20d26e8cfc865e3a757c7342cb08bebf44208a3321fdeba905cf7a8a4ca0cdd8",
+    "DC_ISET": "5b87c296a418629c9e5346bc0262fa4eb085fb76289c9bb29ade2b745043149b",
+    "DC_VSET": "f90175dfcc0d42b2715ebdf3de811d6a14aaef842b5e6178520f86b6e5ba03ae",
+    "DISP_CMD": "1e0e1f57abb5326bbee4ca24b93d50305bf1605fedfa2830c2288792e3efe597",
+    "EXT_ILIM": "1ecdfdaa3889fb71964c6be1b701f4027c5c204006ae4c00596431a5bdd7ea4d",
+    "EXT_SELECTED": "0ce3fb5790d11dab64c268afd751a40a4b3a8a4cde90c525daf41ee210bb2c31",
+    "GND": "26a155c00f513fe47ac1620c7a1c6ecc8bde3b7a6717af63f235c535b20434d5",
+    "HOST_5V": "5f1240c46ed307ebd62707d21324fb9c207658607fd70195704ab017da64a370",
+    "ILIM_SW": "361593cbe3476bdc391982377924795d07b8e7e5b1677ee17e4e5990c06b8a6c",
+    "KEY_N": "a36eb8ef5cad245ec6f90ca5cb9848031713d7e41417fa5e591e6fa49542c937",
+    "LCD_COM": "318068069e61e7cfd6c6747c85bb8de398a0a2a14ee5d60b450dcbb280b7dc30",
+    "MIC_SD": "e4a08661fed53d0ede162f07d4a92a3e4a8ecb606512efa5be3b1607e5a1cea1",
+    "MUX_ILIM": "91f35882ac2e3757a6a9cc1a5c1173eede5e9a751b67835e4cfed14196670f65",
+    "MUX_SS": "6bc736b09fdbe474cfc3576986e5451de0b8e00530e75e69c52826261877a44b",
+    "NRST": "faea8c8f9be7dc602147c9409ca2ec4564285cd816093b19eaacf457dae8e0a6",
+    "OUTN": "a7fbd43cd3a15b6de8433063dec208395e0cb9adbfaab4211f6e3e1a1319622e",
+    "OUTP": "81962540ee58a6e76aacc9a5f9dd223a12137af7541041388d84d83be8b5b8c4",
+    "PD_INHIBIT": "e85a68bf03208ad6b9ed73b3862c7974f467dcd14ab3364a8c9003ae0129e87d",
+    "PD_SENSE": "d98895a4bc2acfcce79c232a214468a28f310b1c274b7cb1473d3f78259f3e23",
+    "RDY": "bae6082b91a2ae4dc86edfdc19fd333e67efb2ab719bd23e10589763dfc44243",
+    "REAR_CC1": "d8923519984cb0d7896befdd6f41d29de702f96dc67418d95b45fdf23d086b93",
+    "REAR_CC2": "836727a0f77065b444e5aa7678e159f84970bcb7b0417261a7a0c913f228f618",
+    "REAR_VBUS": "7cbdc8a921cb08a60fbdf9d177924fc1f35559fde17ac931db12c10c7b4a9e59",
+    "SCL": "8f46fe2c667ca07791385ce5151ce43c80f086269bb59c40582f0b4df3a81759",
+    "SDA": "3c2546a2211644fb6eeb5685cd3db5cb9701f92720bf1cf77666f57da97799d1",
+    "SPI3_CLK": "0cebbd042ddd359fde1ba46f692756697b5776194cfc9460d290b21144706f71",
+    "SPI3_CS0": "179cd63f953826911778b8c1b04e6ea1ef19e7e96e3af092acd25a20c4e9e22f",
+    "SPI3_MOSI": "f073970518f7e0970e11b4449a5575ee17774720d9d1c06b8129b60481b7bb95",
+    "SPK_N": "7334d432e1de9240f33270a385b075442510fd94c7124738bc106b8a03f44f56",
+    "SPK_P": "fcfde3f1864e3c6980f388542a9dd60cb4f6c418f9206bef566566fb1625c5ed",
+    "SYS_BOOT1": "73bd393c80a252258e577b3455d0f2f771f088b6727c53c91784b4bc8fb1205d",
+    "SYS_BOOT2": "3b15f2732e1a2b3eace886a2dfa8c12c32c66d61923732400e9d3334eb2862a5",
+    "SYS_COMP": "a1927adaceea0327bda4a80270a7ef248a626f0160b2413df678b4f4a134e852",
+    "SYS_COMP_RC": "3dd839a897e029285d0a99c546b8e28ea0cb35f65740d6d58875a2c32687420d",
+    "SYS_FB": "e0a3c008f25555a113f147cf25b79411ad66fd7e251e6b69173baf6c8a125c0b",
+    "SYS_FSW": "725920b4636022e8a5a0125a84d8da34de956ecfe327a1e8a86fda6400347e6e",
+    "SYS_IN": "84b3f1766a7c4c421914f537ebc0e73873da550ceccf0ab326d77a2d80eb21b5",
+    "SYS_PG": "0d3ed89cd8a4c8a0f6966fd0ed561db309f9ed983377d0f5f1c4f1661367432e",
+    "SYS_SW1": "a08e8dac262badcf4b307b841fc80d72648fb6bf647235d41be9d9668e925877",
+    "SYS_SW2": "ec4312d65d994b3d215e26a52ee944e09f40137bbaf8fb443c4ac69db3c13ea4",
+    "SYS_UVLO": "6b2cf0bcb521300ae6e4ac3d3cc09145cbbe66ccbd38e920ea23c6491ed6710a",
+    "SYS_VCC": "7d22967911635716f51b8b9b118c74d2107a8b51a991a9b3f8d5fa99ee375431",
+    "V3V3_PI": "ba77784db157e16ff64f644e64229a51e5c7c75c38b4173a2a29dfab9612bd99",
+    "WS": "0b13437d10aaadeb810cf9a5d9fc9ff49a365875de59f26b7a095c72a5eae388",
+    "unconnected-(J_DC_IN-SBU1-Pad9)": "48457c03bde2e9c822dfb4288862374ab4d3182502319cdab50b61e62002134a",
+    "unconnected-(J_DC_IN-SBU2-Pad3)": "e054a1224ce652b4b32e2ecbc8333b9a5f8d1724ab90ed548f0a3846474d3565",
+    "unconnected-(J_HOST-P10-Pad10)": "4259d09452fed4331121f2fefb6c6cd95d50064bbf84e28d29712b055e718c52",
+    "unconnected-(J_HOST-P21-Pad21)": "2d0dd3641c21e866113d4a03abcf5cd62a286a9ecd9e03e749b3fdb5ea168247",
+    "unconnected-(J_HOST-P26-Pad26)": "12f418fe83968c6f7207915c40f1272a632d73ed9446f26a62ac6b9affcd5b6a",
+    "unconnected-(J_HOST-P27-Pad27)": "f570da97e46d5b3e49e80bf1f22da0d583f355e4124b7b6516582842632f74ad",
+    "unconnected-(J_HOST-P28-Pad28)": "e2c815e7c84a0b5fe66d74dd360c440085074f2a72808953693cc88004f6266a",
+    "unconnected-(J_HOST-P29-Pad29)": "3453c942dfec69818737bef9514d54cb7d8cf5aaffd3231ba4f566ebf7cc1119",
+    "unconnected-(J_HOST-P31-Pad31)": "98caf37404f0033ee59a804507eb0457fe134c98864f7b89677cb7ab982c7ced",
+    "unconnected-(J_HOST-P32-Pad32)": "80fe23f4f7a2b03186667df47c315537f3bed4512c992b28da7b0e4ba981bae8",
+    "unconnected-(J_HOST-P33-Pad33)": "2e4a36e7424da8d9309fd8cb7bee068d8669513b292d14f98b074c575053d883",
+    "unconnected-(J_HOST-P7-Pad7)": "08f3cdc1b44fc618a6fe65a5f0e7ebac5e9ba2a5c0aed7813fa069445a24f248",
+    "unconnected-(J_HOST-P8-Pad8)": "1ece2a6b1cbeff12504a3ab6f43cc0cf796557baad02e00694ba5a725dd1d2e1",
+    "unconnected-(J_LCD-Pad11)": "8c8186bc58c075c32694ba1e2bce16d75feadb1e53588aedbcbf8d0610dfdda3",
+    "unconnected-(J_LCD-Pad12)": "59dfe580b9fcf0c31057f3fdc36be476509b2c174e61dca1ce909447a578667b",
+    "unconnected-(U_AMP-NC12-Pad12)": "efd2fd65d0e15e3dcbe5286d8d9c289c1419feab7b3a639ceac9015f3129914f",
+    "unconnected-(U_AMP-NC13-Pad13)": "a17c02af917a3f3444eef877514e50b263c3d4e61958ddad3465248d5d7be3ea",
+    "unconnected-(U_AMP-NC5-Pad5)": "f4fcca490398380a52b248144ea99eeb451baf9be0046e2155f9eb1791145070",
+    "unconnected-(U_AMP-NC6-Pad6)": "36ee78b953db9cf50e1f8f29f37d4fa50946794e2008bb1f0077fdfdb9b05ba3",
+    "unconnected-(U_CHG-NC-Pad8)": "4fb215904d1d740c664e06e9bc90897a94ad540deac42d5e05d4b8de5086c973",
+    "unconnected-(U_CHG-POL-Pad5)": "d13532a8394e4a0c7492174bf6357f76bbc425989fddd8933e7331282245d57d",
+    "unconnected-(U_DC_PD-GATE-Pad10)": "d873262743019a8863e700b82362e9bddf5dc9507f53c6a9a752370062515fd3",
+    "unconnected-(U_DC_PD-SCL-Pad7)": "1d221f5374dbd2636857e43f7c27974ed7e8bd845772a1b19683c2d4f983ef36",
+    "unconnected-(U_DC_PD-SDA-Pad6)": "110f5ed675672ad8a34db8262b17093fea04d4b8e5d5874e108001c5da89daab",
+    "unconnected-(U_SYS-CC-Pad4)": "77aef4c46ff53aba36dc9492acdc839e9bc7fe03d36c2246a97a7334e41b579e",
+    "unconnected-(U_SYS-CDC-Pad16)": "135377c9f646aaa89ea8b375e92b781f7c0ff6ade704f27376bca12264af1ffe",
+    "unconnected-(U_SYS-EXTVCC-Pad21)": "6fb6fdb6ac8101042017fdcb7d477dbceabdd1c21231b5fa31c35e9f570ea9ec"
+  },
+  "netRulesHash": {
+    "AMP_DIN": "8130b9b0e2b9f86d113780fea70a8339e4d7e2b038c612ca4cbd654645b4a2a7",
+    "AMP_GAIN": "8130b9b0e2b9f86d113780fea70a8339e4d7e2b038c612ca4cbd654645b4a2a7",
+    "BAT_RAW": "8e54105eaf4f2ab855ed4038820a9d6760f1fe3861b4cd7664cd4c13b7c534c3",
+    "BCLK": "8130b9b0e2b9f86d113780fea70a8339e4d7e2b038c612ca4cbd654645b4a2a7",
+    "CHG_BOOT": "8130b9b0e2b9f86d113780fea70a8339e4d7e2b038c612ca4cbd654645b4a2a7",
+    "CHG_ISET": "8130b9b0e2b9f86d113780fea70a8339e4d7e2b038c612ca4cbd654645b4a2a7",
+    "CHG_PMID": "5007989730221876e2ea15e7eee23fcc61b19a73b01c90af6395b7a3e451ea8a",
+    "CHG_REGN": "5007989730221876e2ea15e7eee23fcc61b19a73b01c90af6395b7a3e451ea8a",
+    "CHG_STAT_N": "8130b9b0e2b9f86d113780fea70a8339e4d7e2b038c612ca4cbd654645b4a2a7",
+    "CHG_SW": "12e8f60d296264926ae304e16b29270da55804d6f01199dc5342d2792dde69ee",
+    "CHG_TS": "8130b9b0e2b9f86d113780fea70a8339e4d7e2b038c612ca4cbd654645b4a2a7",
+    "DC_DM": "8130b9b0e2b9f86d113780fea70a8339e4d7e2b038c612ca4cbd654645b4a2a7",
+    "DC_DP": "8130b9b0e2b9f86d113780fea70a8339e4d7e2b038c612ca4cbd654645b4a2a7",
+    "DC_ISET": "8130b9b0e2b9f86d113780fea70a8339e4d7e2b038c612ca4cbd654645b4a2a7",
+    "DC_VSET": "8130b9b0e2b9f86d113780fea70a8339e4d7e2b038c612ca4cbd654645b4a2a7",
+    "DISP_CMD": "8130b9b0e2b9f86d113780fea70a8339e4d7e2b038c612ca4cbd654645b4a2a7",
+    "EXT_ILIM": "8130b9b0e2b9f86d113780fea70a8339e4d7e2b038c612ca4cbd654645b4a2a7",
+    "EXT_SELECTED": "8130b9b0e2b9f86d113780fea70a8339e4d7e2b038c612ca4cbd654645b4a2a7",
+    "GND": "2e5b293913332041168f7138c46ec2a7888b9dbe19dcde3d80cfb1e49a3ca0ec",
+    "HOST_5V": "db675daccdb5d1f919d02d1ca34d7f0849c2546f3281de497c8b3df51c6a7a79",
+    "ILIM_SW": "8130b9b0e2b9f86d113780fea70a8339e4d7e2b038c612ca4cbd654645b4a2a7",
+    "KEY_N": "8130b9b0e2b9f86d113780fea70a8339e4d7e2b038c612ca4cbd654645b4a2a7",
+    "LCD_COM": "8130b9b0e2b9f86d113780fea70a8339e4d7e2b038c612ca4cbd654645b4a2a7",
+    "MIC_SD": "8130b9b0e2b9f86d113780fea70a8339e4d7e2b038c612ca4cbd654645b4a2a7",
+    "MUX_ILIM": "8130b9b0e2b9f86d113780fea70a8339e4d7e2b038c612ca4cbd654645b4a2a7",
+    "MUX_SS": "8130b9b0e2b9f86d113780fea70a8339e4d7e2b038c612ca4cbd654645b4a2a7",
+    "NRST": "8130b9b0e2b9f86d113780fea70a8339e4d7e2b038c612ca4cbd654645b4a2a7",
+    "OUTN": "8130b9b0e2b9f86d113780fea70a8339e4d7e2b038c612ca4cbd654645b4a2a7",
+    "OUTP": "8130b9b0e2b9f86d113780fea70a8339e4d7e2b038c612ca4cbd654645b4a2a7",
+    "PD_INHIBIT": "8130b9b0e2b9f86d113780fea70a8339e4d7e2b038c612ca4cbd654645b4a2a7",
+    "PD_SENSE": "833445291d30bd01dedee4fe81541e07f3b98d4a0271b1552fe5e431abfd0b2a",
+    "RDY": "8130b9b0e2b9f86d113780fea70a8339e4d7e2b038c612ca4cbd654645b4a2a7",
+    "REAR_CC1": "8130b9b0e2b9f86d113780fea70a8339e4d7e2b038c612ca4cbd654645b4a2a7",
+    "REAR_CC2": "8130b9b0e2b9f86d113780fea70a8339e4d7e2b038c612ca4cbd654645b4a2a7",
+    "REAR_VBUS": "973a5b8e372b1629d1a54cf0d0b614db122d8aa63c407d4c355b37ad1d2bf971",
+    "SCL": "8130b9b0e2b9f86d113780fea70a8339e4d7e2b038c612ca4cbd654645b4a2a7",
+    "SDA": "8130b9b0e2b9f86d113780fea70a8339e4d7e2b038c612ca4cbd654645b4a2a7",
+    "SPI3_CLK": "8130b9b0e2b9f86d113780fea70a8339e4d7e2b038c612ca4cbd654645b4a2a7",
+    "SPI3_CS0": "8130b9b0e2b9f86d113780fea70a8339e4d7e2b038c612ca4cbd654645b4a2a7",
+    "SPI3_MOSI": "8130b9b0e2b9f86d113780fea70a8339e4d7e2b038c612ca4cbd654645b4a2a7",
+    "SPK_N": "8130b9b0e2b9f86d113780fea70a8339e4d7e2b038c612ca4cbd654645b4a2a7",
+    "SPK_P": "8130b9b0e2b9f86d113780fea70a8339e4d7e2b038c612ca4cbd654645b4a2a7",
+    "SYS_BOOT1": "8130b9b0e2b9f86d113780fea70a8339e4d7e2b038c612ca4cbd654645b4a2a7",
+    "SYS_BOOT2": "8130b9b0e2b9f86d113780fea70a8339e4d7e2b038c612ca4cbd654645b4a2a7",
+    "SYS_COMP": "8130b9b0e2b9f86d113780fea70a8339e4d7e2b038c612ca4cbd654645b4a2a7",
+    "SYS_COMP_RC": "8130b9b0e2b9f86d113780fea70a8339e4d7e2b038c612ca4cbd654645b4a2a7",
+    "SYS_FB": "8130b9b0e2b9f86d113780fea70a8339e4d7e2b038c612ca4cbd654645b4a2a7",
+    "SYS_FSW": "8130b9b0e2b9f86d113780fea70a8339e4d7e2b038c612ca4cbd654645b4a2a7",
+    "SYS_IN": "b251230412ddba904f9f9b9f1b8a7d162def241e888d798f1183718dd4c8e629",
+    "SYS_PG": "8130b9b0e2b9f86d113780fea70a8339e4d7e2b038c612ca4cbd654645b4a2a7",
+    "SYS_SW1": "a59870688233d2b9f5da80899638847207966698213eb7038076a712eeec3ca9",
+    "SYS_SW2": "7109b33702d548a9b1e24ba709c56b7060a9cfa22754b741c9919094eea99e4e",
+    "SYS_UVLO": "8130b9b0e2b9f86d113780fea70a8339e4d7e2b038c612ca4cbd654645b4a2a7",
+    "SYS_VCC": "5007989730221876e2ea15e7eee23fcc61b19a73b01c90af6395b7a3e451ea8a",
+    "V3V3_PI": "5007989730221876e2ea15e7eee23fcc61b19a73b01c90af6395b7a3e451ea8a",
+    "WS": "8130b9b0e2b9f86d113780fea70a8339e4d7e2b038c612ca4cbd654645b4a2a7"
+  },
+  "nets": {
+    "AMP_DIN": {
+      "complete": true,
+      "sexpr": [
+        "(segment (start 78.5 75.9) (end 75.9 73.3) (width 0.2) (layer \"B.Cu\") (net \"AMP_DIN\"))",
+        "(segment (start 87.7 76.6) (end 88.4 75.9) (width 0.2) (layer \"F.Cu\") (net \"AMP_DIN\"))",
+        "(segment (start 88.4 75.9) (end 78.5 75.9) (width 0.2) (layer \"B.Cu\") (net \"AMP_DIN\"))",
+        "(via (at 88.4 75.9) (size 0.66) (drill 0.38) (layers \"F.Cu\" \"B.Cu\") (net \"AMP_DIN\"))"
+      ]
+    },
+    "AMP_GAIN": {
+      "complete": true,
+      "sexpr": [
+        "(segment (start 86.5 75.5) (end 86.5 74.7) (width 0.2) (layer \"F.Cu\") (net \"AMP_GAIN\"))",
+        "(segment (start 87.2 76.2) (end 86.5 75.5) (width 0.2) (layer \"F.Cu\") (net \"AMP_GAIN\"))",
+        "(segment (start 87.2 76.6) (end 87.2 76.2) (width 0.2) (layer \"F.Cu\") (net \"AMP_GAIN\"))"
+      ]
+    },
+    "BAT_RAW": {
+      "complete": true,
+      "sexpr": [
+        "(segment (start 103.25 58.2) (end 103.4 58.05) (width 0.28001) (layer \"F.Cu\") (net \"BAT_RAW\"))",
+        "(segment (start 103.4 58.05) (end 103.7 58.05) (width 0.28) (layer \"F.Cu\") (net \"BAT_RAW\"))",
+        "(segment (start 103.4 58.2) (end 103.2 58.2) (width 0.3) (layer \"F.Cu\") (net \"BAT_RAW\"))",
+        "(segment (start 103.445 58.245) (end 103.4 58.2) (width 0.3) (layer \"F.Cu\") (net \"BAT_RAW\"))",
+        "(segment (start 103.7 58.05) (end 103.95 57.8) (width 0.28) (layer \"F.Cu\") (net \"BAT_RAW\"))",
+        "(segment (start 103.75 57.05) (end 103.2 57.05) (width 0.28001) (layer \"F.Cu\") (net \"BAT_RAW\"))",
+        "(segment (start 103.9 49) (end 103.9 47.6) (width 0.3) (layer \"F.Cu\") (net \"BAT_RAW\"))",
+        "(segment (start 103.95 57.25) (end 103.75 57.05) (width 0.28001) (layer \"F.Cu\") (net \"BAT_RAW\"))",
+        "(segment (start 103.95 57.8) (end 103.95 57.25) (width 0.28) (layer \"F.Cu\") (net \"BAT_RAW\"))",
+        "(segment (start 103.955 58.245) (end 103.445 58.245) (width 0.3) (layer \"F.Cu\") (net \"BAT_RAW\"))",
+        "(segment (start 104.2 58) (end 103.955 58.245) (width 0.3) (layer \"F.Cu\") (net \"BAT_RAW\"))",
+        "(segment (start 105.8 58) (end 105.8 57.980002) (width 0.3) (layer \"F.Cu\") (net \"BAT_RAW\"))",
+        "(segment (start 107.1 58) (end 104.2 58) (width 0.3) (layer \"F.Cu\") (net \"BAT_RAW\"))",
+        "(segment (start 107.1 58) (end 105.8 58) (width 0.3) (layer \"F.Cu\") (net \"BAT_RAW\"))",
+        "(segment (start 108.3 60.1) (end 108.5 60.1) (width 0.3) (layer \"F.Cu\") (net \"BAT_RAW\"))",
+        "(segment (start 108.5 60.1) (end 109 60.6) (width 0.3) (layer \"F.Cu\") (net \"BAT_RAW\"))",
+        "(segment (start 109 60.6) (end 109 60.8) (width 0.3) (layer \"F.Cu\") (net \"BAT_RAW\"))",
+        "(segment (start 109 60.8) (end 109.000115 60.874995) (width 0.3) (layer \"F.Cu\") (net \"BAT_RAW\"))",
+        "(segment (start 109.6 58.9) (end 109.55 58.900024) (width 0.3) (layer \"F.Cu\") (net \"BAT_RAW\"))",
+        "(segment (start 110.6 58.9) (end 109.6 58.9) (width 0.3) (layer \"F.Cu\") (net \"BAT_RAW\"))",
+        "(via (at 103.25 58.2) (size 0.66) (drill 0.38) (layers \"F.Cu\" \"B.Cu\") (net \"BAT_RAW\"))",
+        "(via (at 103.9 49) (size 0.66) (drill 0.38) (layers \"F.Cu\" \"B.Cu\") (net \"BAT_RAW\"))",
+        "(via (at 107.1 58) (size 0.66) (drill 0.38) (layers \"F.Cu\" \"B.Cu\") (net \"BAT_RAW\"))",
+        "(via (at 108.3 60.1) (size 0.66) (drill 0.38) (layers \"F.Cu\" \"B.Cu\") (net \"BAT_RAW\"))",
+        "(via (at 110.6 58.9) (size 0.66) (drill 0.38) (layers \"F.Cu\" \"B.Cu\") (net \"BAT_RAW\"))"
+      ]
+    },
+    "BCLK": {
+      "complete": true,
+      "sexpr": [
+        "(segment (start 105.5 75.4) (end 108.8 75.4) (width 0.2) (layer \"B.Cu\") (net \"BCLK\"))",
+        "(segment (start 108.8 75.4) (end 111.4 72.8) (width 0.2) (layer \"B.Cu\") (net \"BCLK\"))",
+        "(segment (start 69.8 85.3) (end 69 84.5) (width 0.2) (layer \"F.Cu\") (net \"BCLK\"))",
+        "(segment (start 81.9 85.3) (end 69.8 85.3) (width 0.2) (layer \"B.Cu\") (net \"BCLK\"))",
+        "(segment (start 88.5 77.3) (end 90.3 75.5) (width 0.2) (layer \"F.Cu\") (net \"BCLK\"))",
+        "(segment (start 88.9 77.4) (end 88.8 77.3) (width 0.2) (layer \"F.Cu\") (net \"BCLK\"))",
+        "(segment (start 89 77.4) (end 88.9 77.4) (width 0.2) (layer \"F.Cu\") (net \"BCLK\"))",
+        "(segment (start 89.4 77.8) (end 81.9 85.3) (width 0.2) (layer \"B.Cu\") (net \"BCLK\"))",
+        "(segment (start 89.4 77.8) (end 89 77.4) (width 0.2) (layer \"F.Cu\") (net \"BCLK\"))",
+        "(segment (start 90.3 75.5) (end 105.4 75.5) (width 0.2) (layer \"F.Cu\") (net \"BCLK\"))",
+        "(via (at 105.5 75.4) (size 0.66) (drill 0.38) (layers \"F.Cu\" \"B.Cu\") (net \"BCLK\"))",
+        "(via (at 69.8 85.3) (size 0.66) (drill 0.38) (layers \"F.Cu\" \"B.Cu\") (net \"BCLK\"))",
+        "(via (at 89.4 77.8) (size 0.66) (drill 0.38) (layers \"F.Cu\" \"B.Cu\") (net \"BCLK\"))"
+      ]
+    },
+    "CHG_BOOT": {
+      "complete": true,
+      "sexpr": [
+        "(segment (start 101.4499 54.0501) (end 102.2 53.3) (width 0.2) (layer \"F.Cu\") (net \"CHG_BOOT\"))",
+        "(segment (start 101.449937 55.300003) (end 101.4499 54.0501) (width 0.2) (layer \"F.Cu\") (net \"CHG_BOOT\"))"
+      ]
+    },
+    "CHG_ISET": {
+      "complete": true,
+      "sexpr": [
+        "(segment (start 100.155003 57.549935) (end 99.750003 57.954935) (width 0.2) (layer \"F.Cu\") (net \"CHG_ISET\"))",
+        "(segment (start 100.200003 57.549935) (end 100.155003 57.549935) (width 0.2) (layer \"F.Cu\") (net \"CHG_ISET\"))",
+        "(segment (start 99.75 59.55) (end 98.7 60.6) (width 0.2) (layer \"F.Cu\") (net \"CHG_ISET\"))",
+        "(segment (start 99.750003 57.954935) (end 99.75 59.55) (width 0.2) (layer \"F.Cu\") (net \"CHG_ISET\"))"
+      ]
+    },
+    "CHG_PMID": {
+      "complete": true,
+      "sexpr": [
+        "(segment (start 100.4 52.669998) (end 100.4 54.3) (width 0.3) (layer \"F.Cu\") (net \"CHG_PMID\"))",
+        "(segment (start 100.4 54.3) (end 100.6 54.5) (width 0.3) (layer \"F.Cu\") (net \"CHG_PMID\"))",
+        "(segment (start 100.950065 54.850004) (end 100.6 54.5) (width 0.2) (layer \"F.Cu\") (net \"CHG_PMID\"))",
+        "(segment (start 100.950065 55.300003) (end 100.950065 54.850004) (width 0.2) (layer \"F.Cu\") (net \"CHG_PMID\"))"
+      ]
+    },
+    "CHG_REGN": {
+      "complete": true,
+      "sexpr": [
+        "(segment (start 100.200003 56.549937) (end 99.750004 56.549937) (width 0.2) (layer \"F.Cu\") (net \"CHG_REGN\"))",
+        "(segment (start 101.6 61.9) (end 102.4 61.9) (width 0.3) (layer \"F.Cu\") (net \"CHG_REGN\"))",
+        "(segment (start 94.4 55.8) (end 94.4 57.3) (width 0.3) (layer \"F.Cu\") (net \"CHG_REGN\"))",
+        "(segment (start 94.4 57.3) (end 95.7 58.6) (width 0.3) (layer \"F.Cu\") (net \"CHG_REGN\"))",
+        "(segment (start 95 55.2) (end 94.4 55.8) (width 0.3) (layer \"F.Cu\") (net \"CHG_REGN\"))",
+        "(segment (start 95.6 55.2) (end 95 55.2) (width 0.3) (layer \"F.Cu\") (net \"CHG_REGN\"))",
+        "(segment (start 95.7 58.6) (end 96.4 58.6) (width 0.3) (layer \"F.Cu\") (net \"CHG_REGN\"))",
+        "(segment (start 97.6 55.2) (end 95.6 55.2) (width 0.3) (layer \"B.Cu\") (net \"CHG_REGN\"))",
+        "(segment (start 99.1 56.7) (end 97.6 55.2) (width 0.3) (layer \"B.Cu\") (net \"CHG_REGN\"))",
+        "(segment (start 99.1 56.7) (end 99.1 59.4) (width 0.3) (layer \"B.Cu\") (net \"CHG_REGN\"))",
+        "(segment (start 99.1 59.4) (end 101.4 61.7) (width 0.3) (layer \"B.Cu\") (net \"CHG_REGN\"))",
+        "(segment (start 99.5 56.6) (end 99.4 56.7) (width 0.3) (layer \"F.Cu\") (net \"CHG_REGN\"))",
+        "(segment (start 99.6999 56.6) (end 99.5 56.6) (width 0.2) (layer \"F.Cu\") (net \"CHG_REGN\"))",
+        "(segment (start 99.750004 56.549937) (end 99.6999 56.6) (width 0.2) (layer \"F.Cu\") (net \"CHG_REGN\"))",
+        "(via (at 101.4 61.7) (size 0.66) (drill 0.38) (layers \"F.Cu\" \"B.Cu\") (net \"CHG_REGN\"))",
+        "(via (at 95.6 55.2) (size 0.66) (drill 0.38) (layers \"F.Cu\" \"B.Cu\") (net \"CHG_REGN\"))",
+        "(via (at 99.1 56.7) (size 0.66) (drill 0.38) (layers \"F.Cu\" \"B.Cu\") (net \"CHG_REGN\"))"
+      ]
+    },
+    "CHG_STAT_N": {
+      "complete": true,
+      "sexpr": [
+        "(segment (start 100.200003 57.050063) (end 99.750004 57.050063) (width 0.2) (layer \"F.Cu\") (net \"CHG_STAT_N\"))",
+        "(segment (start 78.4 68.2) (end 78.4 70.3) (width 0.2) (layer \"F.Cu\") (net \"CHG_STAT_N\"))",
+        "(segment (start 79.1 67.1) (end 78.2 68) (width 0.2) (layer \"F.Cu\") (net \"CHG_STAT_N\"))",
+        "(segment (start 79.1 67.1) (end 85.7 67.1) (width 0.2) (layer \"B.Cu\") (net \"CHG_STAT_N\"))",
+        "(segment (start 85.7 67.1) (end 93.7 59.1) (width 0.2) (layer \"B.Cu\") (net \"CHG_STAT_N\"))",
+        "(segment (start 93.7 59.1) (end 98.2 59.1) (width 0.2) (layer \"B.Cu\") (net \"CHG_STAT_N\"))",
+        "(segment (start 98.2 58.6001) (end 98.2 59.1) (width 0.2) (layer \"F.Cu\") (net \"CHG_STAT_N\"))",
+        "(segment (start 99.750004 57.050063) (end 98.2 58.6001) (width 0.2) (layer \"F.Cu\") (net \"CHG_STAT_N\"))",
+        "(via (at 79.1 67.1) (size 0.66) (drill 0.38) (layers \"F.Cu\" \"B.Cu\") (net \"CHG_STAT_N\"))",
+        "(via (at 98.2 59.1) (size 0.66) (drill 0.38) (layers \"F.Cu\" \"B.Cu\") (net \"CHG_STAT_N\"))"
+      ]
+    },
+    "CHG_SW": {
+      "complete": true,
+      "sexpr": [
+        "(segment (start 101.950063 54.850004) (end 102 54.7) (width 0.2) (layer \"F.Cu\") (net \"CHG_SW\"))",
+        "(segment (start 101.950063 55.300003) (end 101.950063 54.850004) (width 0.2) (layer \"F.Cu\") (net \"CHG_SW\"))",
+        "(segment (start 102.449935 54.850004) (end 102.8 54.5) (width 0.2) (layer \"F.Cu\") (net \"CHG_SW\"))",
+        "(segment (start 102.449935 55.300003) (end 102.449935 54.850004) (width 0.2) (layer \"F.Cu\") (net \"CHG_SW\"))",
+        "(segment (start 102.6 52.1) (end 102.610058 52.079947) (width 0.3) (layer \"F.Cu\") (net \"CHG_SW\"))",
+        "(segment (start 102.610058 53.759947) (end 102.8401 53.7599) (width 0.3) (layer \"F.Cu\") (net \"CHG_SW\"))",
+        "(segment (start 102.8401 53.7599) (end 103.7 52.9) (width 0.3) (layer \"F.Cu\") (net \"CHG_SW\"))",
+        "(segment (start 102.9 52.1) (end 102.6 52.1) (width 0.3) (layer \"F.Cu\") (net \"CHG_SW\"))",
+        "(segment (start 103.2 52.4) (end 102.9 52.1) (width 0.3) (layer \"F.Cu\") (net \"CHG_SW\"))",
+        "(segment (start 103.5 52.4) (end 103.2 52.4) (width 0.3) (layer \"F.Cu\") (net \"CHG_SW\"))",
+        "(segment (start 103.7 52.6) (end 103.5 52.4) (width 0.3) (layer \"F.Cu\") (net \"CHG_SW\"))",
+        "(segment (start 103.7 52.9) (end 103.650024 52.91) (width 0.3) (layer \"F.Cu\") (net \"CHG_SW\"))",
+        "(segment (start 103.7 52.9) (end 103.7 52.6) (width 0.3) (layer \"F.Cu\") (net \"CHG_SW\"))"
+      ]
+    },
+    "CHG_TS": {
+      "complete": true,
+      "sexpr": [
+        "(segment (start 101.8 59.4) (end 102.1 59.7) (width 0.2) (layer \"B.Cu\") (net \"CHG_TS\"))",
+        "(segment (start 101.8 59.4) (end 102.1 59.7) (width 0.2) (layer \"F.Cu\") (net \"CHG_TS\"))",
+        "(segment (start 101.950063 58.299997) (end 101.9501 59.1499) (width 0.2) (layer \"F.Cu\") (net \"CHG_TS\"))",
+        "(segment (start 102.1 59.7) (end 102.1 59.8) (width 0.2) (layer \"F.Cu\") (net \"CHG_TS\"))",
+        "(segment (start 102.1 59.7) (end 102.6 59.7) (width 0.2) (layer \"B.Cu\") (net \"CHG_TS\"))",
+        "(segment (start 102.1 59.8) (end 102.4 60.1) (width 0.2) (layer \"F.Cu\") (net \"CHG_TS\"))",
+        "(segment (start 102.4 60.4) (end 103.8 61.8) (width 0.2) (layer \"F.Cu\") (net \"CHG_TS\"))",
+        "(segment (start 102.6 59.7) (end 106.8 55.5) (width 0.2) (layer \"B.Cu\") (net \"CHG_TS\"))",
+        "(via (at 101.8 59.4) (size 0.66) (drill 0.38) (layers \"F.Cu\" \"B.Cu\") (net \"CHG_TS\"))"
+      ]
+    },
+    "DC_DM": {
+      "complete": true,
+      "sexpr": [
+        "(segment (start 90.6652 51.8348) (end 90.6652 52.3652) (width 0.2) (layer \"F.Cu\") (net \"DC_DM\"))",
+        "(segment (start 90.6652 52.3652) (end 90.8 52.5) (width 0.2) (layer \"F.Cu\") (net \"DC_DM\"))",
+        "(segment (start 90.8 50.8) (end 90.8 50.2) (width 0.2) (layer \"F.Cu\") (net \"DC_DM\"))",
+        "(segment (start 90.8 50.8) (end 90.8 51.7) (width 0.2) (layer \"F.Cu\") (net \"DC_DM\"))",
+        "(segment (start 90.8 51.7) (end 90.6652 51.8348) (width 0.2) (layer \"F.Cu\") (net \"DC_DM\"))",
+        "(segment (start 90.8 52.5) (end 90.8 53) (width 0.2) (layer \"F.Cu\") (net \"DC_DM\"))",
+        "(segment (start 91.061351 49.938649) (end 90.8 50.2) (width 0.2) (layer \"F.Cu\") (net \"DC_DM\"))",
+        "(segment (start 91.538649 49.938649) (end 91.061351 49.938649) (width 0.2) (layer \"F.Cu\") (net \"DC_DM\"))",
+        "(segment (start 91.8 50.2) (end 91.538649 49.938649) (width 0.2) (layer \"F.Cu\") (net \"DC_DM\"))",
+        "(segment (start 91.8 50.2) (end 91.8 50.8) (width 0.2) (layer \"F.Cu\") (net \"DC_DM\"))"
+      ]
+    },
+    "DC_DP": {
+      "complete": true,
+      "sexpr": [
+        "(segment (start 90.3 49.7) (end 90.3 50.7) (width 0.2) (layer \"F.Cu\") (net \"DC_DP\"))",
+        "(segment (start 90.7 49.3) (end 90.3 49.7) (width 0.2) (layer \"F.Cu\") (net \"DC_DP\"))",
+        "(segment (start 90.7 51.5) (end 90.7 49.3) (width 0.2) (layer \"B.Cu\") (net \"DC_DP\"))",
+        "(segment (start 91.2 50.8) (end 91.2 53) (width 0.2) (layer \"F.Cu\") (net \"DC_DP\"))",
+        "(segment (start 91.3 52.1) (end 90.7 51.5) (width 0.2) (layer \"B.Cu\") (net \"DC_DP\"))",
+        "(via (at 90.7 49.3) (size 0.66) (drill 0.38) (layers \"F.Cu\" \"B.Cu\") (net \"DC_DP\"))",
+        "(via (at 91.3 52.1) (size 0.66) (drill 0.38) (layers \"F.Cu\" \"B.Cu\") (net \"DC_DP\"))"
+      ]
+    },
+    "DC_ISET": {
+      "complete": true,
+      "sexpr": [
+        "(segment (start 91.2 56.3) (end 91.2 55.8) (width 0.2) (layer \"F.Cu\") (net \"DC_ISET\"))",
+        "(segment (start 91.5 56.6) (end 91.2 56.3) (width 0.2) (layer \"F.Cu\") (net \"DC_ISET\"))",
+        "(segment (start 91.5 57.4) (end 91.5 56.6) (width 0.2) (layer \"F.Cu\") (net \"DC_ISET\"))",
+        "(segment (start 92 57.9) (end 91.5 57.4) (width 0.2) (layer \"F.Cu\") (net \"DC_ISET\"))"
+      ]
+    },
+    "DC_VSET": {
+      "complete": true,
+      "sexpr": [
+        "(segment (start 90.7 55.9) (end 90.7 57.3) (width 0.2) (layer \"F.Cu\") (net \"DC_VSET\"))",
+        "(segment (start 90.7 57.3) (end 90.1 57.9) (width 0.2) (layer \"F.Cu\") (net \"DC_VSET\"))"
+      ]
+    },
+    "DISP_CMD": {
+      "complete": true,
+      "sexpr": [
+        "(segment (start 100 77.4) (end 99.6 77.8) (width 0.2) (layer \"F.Cu\") (net \"DISP_CMD\"))",
+        "(segment (start 100.1 74.4) (end 100.1 77.3) (width 0.2) (layer \"B.Cu\") (net \"DISP_CMD\"))",
+        "(segment (start 100.2 87.4) (end 100.2 87.9) (width 0.2) (layer \"F.Cu\") (net \"DISP_CMD\"))",
+        "(segment (start 100.2 87.9) (end 100.4 88.1) (width 0.2) (layer \"F.Cu\") (net \"DISP_CMD\"))",
+        "(segment (start 100.2 89.9) (end 100.2 90.3) (width 0.2) (layer \"F.Cu\") (net \"DISP_CMD\"))",
+        "(segment (start 100.4 88.1) (end 100.4 89.7) (width 0.2) (layer \"F.Cu\") (net \"DISP_CMD\"))",
+        "(segment (start 100.4 89.7) (end 100.2 89.9) (width 0.2) (layer \"F.Cu\") (net \"DISP_CMD\"))",
+        "(segment (start 99.2 84.3) (end 99.2 86.4) (width 0.2) (layer \"F.Cu\") (net \"DISP_CMD\"))",
+        "(segment (start 99.2 86.4) (end 100.2 87.4) (width 0.2) (layer \"F.Cu\") (net \"DISP_CMD\"))",
+        "(segment (start 99.3 73.4) (end 99.3 73.6) (width 0.2) (layer \"B.Cu\") (net \"DISP_CMD\"))",
+        "(segment (start 99.3 73.6) (end 100.1 74.4) (width 0.2) (layer \"B.Cu\") (net \"DISP_CMD\"))",
+        "(segment (start 99.6 77.8) (end 99.6 83.8) (width 0.2) (layer \"F.Cu\") (net \"DISP_CMD\"))",
+        "(via (at 100 77.4) (size 0.66) (drill 0.38) (layers \"F.Cu\" \"B.Cu\") (net \"DISP_CMD\"))"
+      ]
+    },
+    "EXT_ILIM": {
+      "complete": true,
+      "sexpr": [
+        "(segment (start 100.9 64.2) (end 101.7 65) (width 0.2) (layer \"F.Cu\") (net \"EXT_ILIM\"))",
+        "(segment (start 101.7 65) (end 102.4 64.3) (width 0.2) (layer \"F.Cu\") (net \"EXT_ILIM\"))",
+        "(segment (start 102.4 64.3) (end 102.5 64.3) (width 0.2) (layer \"F.Cu\") (net \"EXT_ILIM\"))",
+        "(segment (start 102.5 64.3) (end 103.1 63.7) (width 0.2) (layer \"F.Cu\") (net \"EXT_ILIM\"))",
+        "(segment (start 83.796447 60.403553) (end 82.9 61.3) (width 0.2) (layer \"F.Cu\") (net \"EXT_ILIM\"))",
+        "(segment (start 84.503553 60.403553) (end 83.796447 60.403553) (width 0.2) (layer \"F.Cu\") (net \"EXT_ILIM\"))",
+        "(segment (start 85.3 61.2) (end 84.503553 60.403553) (width 0.2) (layer \"F.Cu\") (net \"EXT_ILIM\"))",
+        "(segment (start 85.3 61.2) (end 86.4 62.3) (width 0.2) (layer \"F.Cu\") (net \"EXT_ILIM\"))",
+        "(segment (start 86.4 62.3) (end 89.2 62.3) (width 0.2) (layer \"F.Cu\") (net \"EXT_ILIM\"))",
+        "(segment (start 89.2 62.3) (end 89.8 62.9) (width 0.2) (layer \"F.Cu\") (net \"EXT_ILIM\"))",
+        "(segment (start 89.8 62.9) (end 94.5 62.9) (width 0.2) (layer \"F.Cu\") (net \"EXT_ILIM\"))",
+        "(segment (start 94.6 63) (end 96 64.4) (width 0.2) (layer \"B.Cu\") (net \"EXT_ILIM\"))",
+        "(segment (start 96 64.4) (end 99.2 64.4) (width 0.2) (layer \"B.Cu\") (net \"EXT_ILIM\"))",
+        "(segment (start 99.4 64.2) (end 100.9 64.2) (width 0.2) (layer \"F.Cu\") (net \"EXT_ILIM\"))",
+        "(via (at 94.6 63) (size 0.66) (drill 0.38) (layers \"F.Cu\" \"B.Cu\") (net \"EXT_ILIM\"))",
+        "(via (at 99.2 64.4) (size 0.66) (drill 0.38) (layers \"F.Cu\" \"B.Cu\") (net \"EXT_ILIM\"))"
+      ]
+    },
+    "EXT_SELECTED": {
+      "complete": true,
+      "sexpr": [
+        "(segment (start 105.1 68.6) (end 105.1 71) (width 0.2) (layer \"F.Cu\") (net \"EXT_SELECTED\"))",
+        "(segment (start 105.1 71) (end 103.8 72.3) (width 0.2) (layer \"F.Cu\") (net \"EXT_SELECTED\"))",
+        "(segment (start 106.4 67.3) (end 105.1 68.6) (width 0.2) (layer \"F.Cu\") (net \"EXT_SELECTED\"))",
+        "(segment (start 106.4 67.3) (end 106.9 66.8) (width 0.2) (layer \"F.Cu\") (net \"EXT_SELECTED\"))",
+        "(segment (start 107.2 66.8) (end 106.9 66.8) (width 0.2) (layer \"F.Cu\") (net \"EXT_SELECTED\"))",
+        "(segment (start 110.499985 62.299935) (end 110.534985 62.299935) (width 0.2) (layer \"F.Cu\") (net \"EXT_SELECTED\"))",
+        "(segment (start 110.534985 62.299935) (end 110.84999 62.61494) (width 0.2) (layer \"F.Cu\") (net \"EXT_SELECTED\"))",
+        "(segment (start 110.84999 62.61494) (end 110.85 63.15) (width 0.2) (layer \"F.Cu\") (net \"EXT_SELECTED\"))",
+        "(segment (start 110.85 63.15) (end 107.2 66.8) (width 0.2) (layer \"F.Cu\") (net \"EXT_SELECTED\"))"
+      ]
+    },
+    "HOST_5V": {
+      "complete": true,
+      "sexpr": [
+        "(segment (start 124.5 78.2) (end 125.9 78.2) (width 0.3) (layer \"F.Cu\") (net \"HOST_5V\"))",
+        "(segment (start 125.5 72.2) (end 125.7 72.4) (width 0.3) (layer \"F.Cu\") (net \"HOST_5V\"))",
+        "(segment (start 125.7 72.4) (end 126.9 72.4) (width 0.3) (layer \"F.Cu\") (net \"HOST_5V\"))",
+        "(segment (start 125.9 78.2) (end 125.917396 78.25) (width 0.3) (layer \"F.Cu\") (net \"HOST_5V\"))",
+        "(segment (start 126.9 72.4) (end 126.932604 72.35) (width 0.3) (layer \"F.Cu\") (net \"HOST_5V\"))",
+        "(segment (start 128.7 76.8) (end 128.632604 76.85) (width 0.3) (layer \"F.Cu\") (net \"HOST_5V\"))",
+        "(segment (start 129.2 62.6) (end 128.203364 62.6) (width 0.3) (layer \"F.Cu\") (net \"HOST_5V\"))",
+        "(segment (start 130.1 76.8) (end 128.7 76.8) (width 0.3) (layer \"F.Cu\") (net \"HOST_5V\"))",
+        "(segment (start 130.2 66.5) (end 128.782604 66.5) (width 0.3) (layer \"F.Cu\") (net \"HOST_5V\"))",
+        "(segment (start 75.2 75) (end 74.5 75) (width 0.3) (layer \"F.Cu\") (net \"HOST_5V\"))",
+        "(segment (start 77.9 77.7) (end 75.2 75) (width 0.3) (layer \"F.Cu\") (net \"HOST_5V\"))",
+        "(segment (start 77.9 78.5) (end 77.9 77.7) (width 0.3) (layer \"F.Cu\") (net \"HOST_5V\"))",
+        "(segment (start 79.8 79) (end 79.84258 78.95) (width 0.3) (layer \"F.Cu\") (net \"HOST_5V\"))",
+        "(segment (start 79.8 80.4) (end 77.9 78.5) (width 0.3) (layer \"F.Cu\") (net \"HOST_5V\"))",
+        "(segment (start 79.8 80.4) (end 79.8 79) (width 0.3) (layer \"F.Cu\") (net \"HOST_5V\"))",
+        "(segment (start 83.2 79) (end 83.200024 78.95) (width 0.3) (layer \"F.Cu\") (net \"HOST_5V\"))",
+        "(segment (start 83.9 79) (end 83.2 79) (width 0.3) (layer \"F.Cu\") (net \"HOST_5V\"))",
+        "(segment (start 84 74.7) (end 84.996636 74.7) (width 0.3) (layer \"F.Cu\") (net \"HOST_5V\"))",
+        "(segment (start 84.6 78.3) (end 83.9 79) (width 0.3) (layer \"F.Cu\") (net \"HOST_5V\"))",
+        "(segment (start 84.6 78.3) (end 85 78.3) (width 0.3) (layer \"F.Cu\") (net \"HOST_5V\"))",
+        "(segment (start 84.6 78.3) (end 85.1 78.8) (width 0.3) (layer \"F.Cu\") (net \"HOST_5V\"))",
+        "(segment (start 85 78.3) (end 85.1 78.4) (width 0.3) (layer \"F.Cu\") (net \"HOST_5V\"))",
+        "(segment (start 85.1 78.4) (end 85.2 78.4) (width 0.3) (layer \"F.Cu\") (net \"HOST_5V\"))",
+        "(segment (start 85.1 78.8) (end 85.5 78.8) (width 0.3) (layer \"F.Cu\") (net \"HOST_5V\"))",
+        "(segment (start 85.2 78.4) (end 85.3 78.3) (width 0.3) (layer \"F.Cu\") (net \"HOST_5V\"))",
+        "(segment (start 85.3 78.3) (end 85.5 78.3) (width 0.3) (layer \"F.Cu\") (net \"HOST_5V\"))",
+        "(segment (start 85.5 76.6) (end 86.2 76.6) (width 0.3) (layer \"F.Cu\") (net \"HOST_5V\"))",
+        "(segment (start 85.5 78.3) (end 85.500003 78.302095) (width 0.3) (layer \"F.Cu\") (net \"HOST_5V\"))",
+        "(segment (start 85.5 78.8) (end 85.500003 78.801967) (width 0.3) (layer \"F.Cu\") (net \"HOST_5V\"))",
+        "(segment (start 86.2 76.6) (end 86.248541 76.550003) (width 0.3) (layer \"F.Cu\") (net \"HOST_5V\"))",
+        "(segment (start 95 88) (end 96.3 88) (width 0.3) (layer \"F.Cu\") (net \"HOST_5V\"))",
+        "(segment (start 96.3 88) (end 96.35 88.049998) (width 0.3) (layer \"F.Cu\") (net \"HOST_5V\"))",
+        "(segment (start 98.5 87.8) (end 98.45 87.750024) (width 0.3) (layer \"F.Cu\") (net \"HOST_5V\"))",
+        "(segment (start 98.7 89.4) (end 98.7 89.7) (width 0.3) (layer \"F.Cu\") (net \"HOST_5V\"))",
+        "(segment (start 98.7 89.4) (end 99.3 90) (width 0.3) (layer \"F.Cu\") (net \"HOST_5V\"))",
+        "(segment (start 98.7 89.7) (end 98.8 89.8) (width 0.3) (layer \"F.Cu\") (net \"HOST_5V\"))",
+        "(segment (start 98.8 89.8) (end 98.8 89.9) (width 0.3) (layer \"F.Cu\") (net \"HOST_5V\"))",
+        "(segment (start 98.8 89.9) (end 98.9 90) (width 0.3) (layer \"F.Cu\") (net \"HOST_5V\"))",
+        "(segment (start 98.8 90.1) (end 98.8 90.8) (width 0.3) (layer \"F.Cu\") (net \"HOST_5V\"))",
+        "(segment (start 98.8 90.8) (end 98.749939 90.890041) (width 0.3) (layer \"F.Cu\") (net \"HOST_5V\"))",
+        "(segment (start 98.9 90) (end 98.8 90.1) (width 0.3) (layer \"F.Cu\") (net \"HOST_5V\"))",
+        "(segment (start 99.3 90) (end 99.3 90.8) (width 0.3) (layer \"F.Cu\") (net \"HOST_5V\"))",
+        "(segment (start 99.3 90.8) (end 99.250065 90.890041) (width 0.3) (layer \"F.Cu\") (net \"HOST_5V\"))",
+        "(segment (start 99.5 87.8) (end 98.5 87.8) (width 0.3) (layer \"F.Cu\") (net \"HOST_5V\"))",
+        "(segment (start 99.7 89.4) (end 99.7 90.8) (width 0.3) (layer \"F.Cu\") (net \"HOST_5V\"))",
+        "(segment (start 99.7 90.8) (end 99.749937 90.890041) (width 0.3) (layer \"F.Cu\") (net \"HOST_5V\"))",
+        "(via (at 124.5 78.2) (size 0.66) (drill 0.38) (layers \"F.Cu\" \"B.Cu\") (net \"HOST_5V\"))",
+        "(via (at 125.5 72.2) (size 0.66) (drill 0.38) (layers \"F.Cu\" \"B.Cu\") (net \"HOST_5V\"))",
+        "(via (at 129.2 62.6) (size 0.66) (drill 0.38) (layers \"F.Cu\" \"B.Cu\") (net \"HOST_5V\"))",
+        "(via (at 130.1 76.8) (size 0.66) (drill 0.38) (layers \"F.Cu\" \"B.Cu\") (net \"HOST_5V\"))",
+        "(via (at 130.2 66.5) (size 0.66) (drill 0.38) (layers \"F.Cu\" \"B.Cu\") (net \"HOST_5V\"))",
+        "(via (at 74.5 75) (size 0.66) (drill 0.38) (layers \"F.Cu\" \"B.Cu\") (net \"HOST_5V\"))",
+        "(via (at 79.8 80.4) (size 0.66) (drill 0.38) (layers \"F.Cu\" \"B.Cu\") (net \"HOST_5V\"))",
+        "(via (at 84 74.7) (size 0.66) (drill 0.38) (layers \"F.Cu\" \"B.Cu\") (net \"HOST_5V\"))",
+        "(via (at 84.6 78.3) (size 0.66) (drill 0.38) (layers \"F.Cu\" \"B.Cu\") (net \"HOST_5V\"))",
+        "(via (at 85.5 76.6) (size 0.66) (drill 0.38) (layers \"F.Cu\" \"B.Cu\") (net \"HOST_5V\"))",
+        "(via (at 95 88) (size 0.66) (drill 0.38) (layers \"F.Cu\" \"B.Cu\") (net \"HOST_5V\"))",
+        "(via (at 98.7 89.4) (size 0.66) (drill 0.38) (layers \"F.Cu\" \"B.Cu\") (net \"HOST_5V\"))",
+        "(via (at 99.5 87.8) (size 0.66) (drill 0.38) (layers \"F.Cu\" \"B.Cu\") (net \"HOST_5V\"))",
+        "(via (at 99.7 89.4) (size 0.66) (drill 0.38) (layers \"F.Cu\" \"B.Cu\") (net \"HOST_5V\"))"
+      ]
+    },
+    "ILIM_SW": {
+      "complete": true,
+      "sexpr": [
+        "(segment (start 106.4 65.2) (end 105.8 64.6) (width 0.2) (layer \"F.Cu\") (net \"ILIM_SW\"))",
+        "(segment (start 109.7 65.2) (end 106.4 65.2) (width 0.2) (layer \"B.Cu\") (net \"ILIM_SW\"))",
+        "(segment (start 110.1 64.8) (end 109.7 65.2) (width 0.2) (layer \"B.Cu\") (net \"ILIM_SW\"))",
+        "(segment (start 111.1 65.8) (end 110.1 64.8) (width 0.2) (layer \"F.Cu\") (net \"ILIM_SW\"))",
+        "(via (at 106.4 65.2) (size 0.66) (drill 0.38) (layers \"F.Cu\" \"B.Cu\") (net \"ILIM_SW\"))",
+        "(via (at 110.1 64.8) (size 0.66) (drill 0.38) (layers \"F.Cu\" \"B.Cu\") (net \"ILIM_SW\"))"
+      ]
+    },
+    "KEY_N": {
+      "complete": true,
+      "sexpr": [
+        "(segment (start 108.6 68.7) (end 107 70.3) (width 0.2) (layer \"B.Cu\") (net \"KEY_N\"))",
+        "(segment (start 109.8 52.8) (end 119.181802 62.181802) (width 0.2) (layer \"B.Cu\") (net \"KEY_N\"))",
+        "(segment (start 113.3 68.7) (end 108.6 68.7) (width 0.2) (layer \"B.Cu\") (net \"KEY_N\"))",
+        "(segment (start 119.181802 62.181802) (end 119.181802 62.818198) (width 0.2) (layer \"B.Cu\") (net \"KEY_N\"))",
+        "(segment (start 119.181802 62.818198) (end 113.3 68.7) (width 0.2) (layer \"B.Cu\") (net \"KEY_N\"))",
+        "(segment (start 76.4 56.6) (end 78 55) (width 0.2) (layer \"F.Cu\") (net \"KEY_N\"))",
+        "(segment (start 76.4 57.2) (end 76.4 56.6) (width 0.2) (layer \"F.Cu\") (net \"KEY_N\"))",
+        "(segment (start 76.8 57.9) (end 84.8 57.9) (width 0.2) (layer \"F.Cu\") (net \"KEY_N\"))",
+        "(segment (start 84.8 57.9) (end 90.4 57.9) (width 0.2) (layer \"B.Cu\") (net \"KEY_N\"))",
+        "(segment (start 90.4 57.9) (end 95.5 52.8) (width 0.2) (layer \"B.Cu\") (net \"KEY_N\"))",
+        "(segment (start 95.5 52.8) (end 109.8 52.8) (width 0.2) (layer \"B.Cu\") (net \"KEY_N\"))",
+        "(via (at 84.8 57.9) (size 0.66) (drill 0.38) (layers \"F.Cu\" \"B.Cu\") (net \"KEY_N\"))"
+      ]
+    },
+    "LCD_COM": {
+      "complete": true,
+      "sexpr": [
+        "(segment (start 100 85.6) (end 105.4 80.2) (width 0.2) (layer \"B.Cu\") (net \"LCD_COM\"))",
+        "(segment (start 100.8 89.8) (end 100.8 90.5) (width 0.2) (layer \"F.Cu\") (net \"LCD_COM\"))",
+        "(segment (start 100.8 89.8) (end 101.281802 89.318198) (width 0.2) (layer \"F.Cu\") (net \"LCD_COM\"))",
+        "(segment (start 101 87.3) (end 99.9 86.2) (width 0.2) (layer \"F.Cu\") (net \"LCD_COM\"))",
+        "(segment (start 101 87.6) (end 101.2 87.8) (width 0.2) (layer \"F.Cu\") (net \"LCD_COM\"))",
+        "(segment (start 101.2 87.8) (end 101.2 88.6) (width 0.2) (layer \"F.Cu\") (net \"LCD_COM\"))",
+        "(segment (start 101.281802 88.681802) (end 101.2 88.6) (width 0.2) (layer \"F.Cu\") (net \"LCD_COM\"))",
+        "(segment (start 101.281802 89.318198) (end 101.281802 88.681802) (width 0.2) (layer \"F.Cu\") (net \"LCD_COM\"))",
+        "(segment (start 106.4 72.8) (end 106.4 79) (width 0.2) (layer \"F.Cu\") (net \"LCD_COM\"))",
+        "(segment (start 106.4 79) (end 105.4 80) (width 0.2) (layer \"F.Cu\") (net \"LCD_COM\"))",
+        "(segment (start 99.9 86.2) (end 99.9 85.7) (width 0.2) (layer \"F.Cu\") (net \"LCD_COM\"))",
+        "(via (at 100 85.6) (size 0.66) (drill 0.38) (layers \"F.Cu\" \"B.Cu\") (net \"LCD_COM\"))",
+        "(via (at 105.4 80) (size 0.66) (drill 0.38) (layers \"F.Cu\" \"B.Cu\") (net \"LCD_COM\"))"
+      ]
+    },
+    "MIC_SD": {
+      "complete": true,
+      "sexpr": [
+        "(segment (start 67.8 81) (end 71.5 77.3) (width 0.2) (layer \"F.Cu\") (net \"MIC_SD\"))",
+        "(segment (start 68 81.2) (end 68 83.636) (width 0.2) (layer \"F.Cu\") (net \"MIC_SD\"))",
+        "(segment (start 71.5 77.3) (end 74.9 77.3) (width 0.2) (layer \"F.Cu\") (net \"MIC_SD\"))",
+        "(segment (start 74.9 77.3) (end 76.8 75.4) (width 0.2) (layer \"B.Cu\") (net \"MIC_SD\"))",
+        "(segment (start 76.8 74.9) (end 78.4 73.3) (width 0.2) (layer \"F.Cu\") (net \"MIC_SD\"))",
+        "(via (at 74.9 77.3) (size 0.66) (drill 0.38) (layers \"F.Cu\" \"B.Cu\") (net \"MIC_SD\"))",
+        "(via (at 76.8 75.1) (size 0.66) (drill 0.38) (layers \"F.Cu\" \"B.Cu\") (net \"MIC_SD\"))"
+      ]
+    },
+    "MUX_ILIM": {
+      "complete": true,
+      "sexpr": [
+        "(segment (start 109.5 65.8) (end 109.5 67.6) (width 0.2) (layer \"F.Cu\") (net \"MUX_ILIM\"))",
+        "(segment (start 109.7 65.8) (end 110.8 66.9) (width 0.2) (layer \"F.Cu\") (net \"MUX_ILIM\"))",
+        "(segment (start 110.499985 61.799809) (end 110.849984 61.799809) (width 0.2) (layer \"F.Cu\") (net \"MUX_ILIM\"))",
+        "(segment (start 110.849984 61.799809) (end 112.3 63.2498) (width 0.2) (layer \"F.Cu\") (net \"MUX_ILIM\"))",
+        "(segment (start 111.6 66.9) (end 110.8 66.9) (width 0.2) (layer \"F.Cu\") (net \"MUX_ILIM\"))",
+        "(segment (start 112.3 63.2498) (end 112.3 66.2) (width 0.2) (layer \"F.Cu\") (net \"MUX_ILIM\"))",
+        "(segment (start 112.3 66.2) (end 111.6 66.9) (width 0.2) (layer \"F.Cu\") (net \"MUX_ILIM\"))"
+      ]
+    },
+    "MUX_SS": {
+      "complete": true,
+      "sexpr": [
+        "(segment (start 111.3 61.3) (end 110.499985 61.299937) (width 0.2) (layer \"F.Cu\") (net \"MUX_SS\"))",
+        "(segment (start 111.3 61.3) (end 112.4 60.2) (width 0.2) (layer \"F.Cu\") (net \"MUX_SS\"))",
+        "(segment (start 112.4 60.2) (end 112.4 59.8) (width 0.2) (layer \"F.Cu\") (net \"MUX_SS\"))"
+      ]
+    },
+    "NRST": {
+      "complete": true,
+      "sexpr": [
+        "(segment (start 100.5 99.3) (end 108.9 90.9) (width 0.2) (layer \"B.Cu\") (net \"NRST\"))",
+        "(segment (start 107.7 72) (end 108.9 70.8) (width 0.2) (layer \"F.Cu\") (net \"NRST\"))",
+        "(segment (start 107.7 89.7) (end 107.7 72) (width 0.2) (layer \"F.Cu\") (net \"NRST\"))",
+        "(segment (start 108.9 90.9) (end 107.7 89.7) (width 0.2) (layer \"F.Cu\") (net \"NRST\"))",
+        "(segment (start 78.318198 92.281802) (end 78.318198 92.918198) (width 0.2) (layer \"B.Cu\") (net \"NRST\"))",
+        "(segment (start 78.318198 92.918198) (end 84.7 99.3) (width 0.2) (layer \"B.Cu\") (net \"NRST\"))",
+        "(segment (start 79.418198 85.281802) (end 79.418198 85.918198) (width 0.2) (layer \"F.Cu\") (net \"NRST\"))",
+        "(segment (start 79.418198 85.918198) (end 79.9 86.4) (width 0.2) (layer \"F.Cu\") (net \"NRST\"))",
+        "(segment (start 79.6 85.1) (end 79.418198 85.281802) (width 0.2) (layer \"F.Cu\") (net \"NRST\"))",
+        "(segment (start 79.8 87.5) (end 79.8 88.4) (width 0.2) (layer \"F.Cu\") (net \"NRST\"))",
+        "(segment (start 79.8 88.4) (end 79.8 89.7) (width 0.2) (layer \"F.Cu\") (net \"NRST\"))",
+        "(segment (start 79.8 89.7) (end 80.3 90.2) (width 0.2) (layer \"F.Cu\") (net \"NRST\"))",
+        "(segment (start 79.9 86.4) (end 79.9 87.4) (width 0.2) (layer \"F.Cu\") (net \"NRST\"))",
+        "(segment (start 79.9 87.4) (end 79.8 87.5) (width 0.2) (layer \"F.Cu\") (net \"NRST\"))",
+        "(segment (start 80.3 90.3) (end 78.318198 92.281802) (width 0.2) (layer \"B.Cu\") (net \"NRST\"))",
+        "(segment (start 84.7 99.3) (end 100.5 99.3) (width 0.2) (layer \"B.Cu\") (net \"NRST\"))",
+        "(via (at 108.9 90.9) (size 0.66) (drill 0.38) (layers \"F.Cu\" \"B.Cu\") (net \"NRST\"))",
+        "(via (at 80.3 90.3) (size 0.66) (drill 0.38) (layers \"F.Cu\" \"B.Cu\") (net \"NRST\"))"
+      ]
+    },
+    "OUTN": {
+      "complete": true,
+      "sexpr": [
+        "(segment (start 86.749937 79.549997) (end 86.749937 79.899997) (width 0.2) (layer \"F.Cu\") (net \"OUTN\"))",
+        "(segment (start 86.749937 79.899997) (end 88.0499 81.2) (width 0.2) (layer \"F.Cu\") (net \"OUTN\"))",
+        "(segment (start 88.0499 81.2) (end 90 81.2) (width 0.2) (layer \"F.Cu\") (net \"OUTN\"))",
+        "(segment (start 90 81.2) (end 91.1 82.3) (width 0.2) (layer \"F.Cu\") (net \"OUTN\"))"
+      ]
+    },
+    "OUTP": {
+      "complete": true,
+      "sexpr": [
+        "(segment (start 86.250065 79.549997) (end 86.2501 80.7501) (width 0.2) (layer \"F.Cu\") (net \"OUTP\"))",
+        "(segment (start 86.2501 80.7501) (end 87.8 82.3) (width 0.2) (layer \"F.Cu\") (net \"OUTP\"))"
+      ]
+    },
+    "PD_INHIBIT": {
+      "complete": true,
+      "sexpr": [
+        "(segment (start 101.449937 58.299997) (end 101.449937 58.749996) (width 0.2) (layer \"F.Cu\") (net \"PD_INHIBIT\"))",
+        "(segment (start 101.449937 58.749996) (end 99.7 60.4999) (width 0.2) (layer \"F.Cu\") (net \"PD_INHIBIT\"))",
+        "(segment (start 106 62.3) (end 106.4 62.7) (width 0.2) (layer \"B.Cu\") (net \"PD_INHIBIT\"))",
+        "(segment (start 106.9498 62.7) (end 106.4 62.7) (width 0.2) (layer \"F.Cu\") (net \"PD_INHIBIT\"))",
+        "(segment (start 107.850015 61.799809) (end 106.9498 62.7) (width 0.2) (layer \"F.Cu\") (net \"PD_INHIBIT\"))",
+        "(segment (start 108.200015 61.799809) (end 107.850015 61.799809) (width 0.2) (layer \"F.Cu\") (net \"PD_INHIBIT\"))",
+        "(segment (start 83.6 63.8) (end 82.9 63.8) (width 0.2) (layer \"F.Cu\") (net \"PD_INHIBIT\"))",
+        "(segment (start 84.4 62.15) (end 84.85 61.7) (width 0.2) (layer \"B.Cu\") (net \"PD_INHIBIT\"))",
+        "(segment (start 84.4 63) (end 83.6 63.8) (width 0.2) (layer \"F.Cu\") (net \"PD_INHIBIT\"))",
+        "(segment (start 84.4 63) (end 84.4 62.15) (width 0.2) (layer \"B.Cu\") (net \"PD_INHIBIT\"))",
+        "(segment (start 84.85 61.7) (end 88.8 61.7) (width 0.2) (layer \"B.Cu\") (net \"PD_INHIBIT\"))",
+        "(segment (start 85.3 64) (end 84.4 63.1) (width 0.2) (layer \"F.Cu\") (net \"PD_INHIBIT\"))",
+        "(segment (start 85.3 64) (end 85.3 65.8) (width 0.2) (layer \"F.Cu\") (net \"PD_INHIBIT\"))",
+        "(segment (start 88.8 61.7) (end 90.1 60.4) (width 0.2) (layer \"B.Cu\") (net \"PD_INHIBIT\"))",
+        "(segment (start 90.2 60.5) (end 90.2 60.8) (width 0.2) (layer \"F.Cu\") (net \"PD_INHIBIT\"))",
+        "(segment (start 90.2 60.8) (end 91.7 62.3) (width 0.2) (layer \"F.Cu\") (net \"PD_INHIBIT\"))",
+        "(segment (start 90.3 60.6) (end 94.5 60.6) (width 0.2) (layer \"F.Cu\") (net \"PD_INHIBIT\"))",
+        "(segment (start 91.7 62.3) (end 106 62.3) (width 0.2) (layer \"B.Cu\") (net \"PD_INHIBIT\"))",
+        "(segment (start 96.9 63) (end 94.5 60.6) (width 0.2) (layer \"F.Cu\") (net \"PD_INHIBIT\"))",
+        "(segment (start 99.3 63) (end 96.9 63) (width 0.2) (layer \"F.Cu\") (net \"PD_INHIBIT\"))",
+        "(segment (start 99.7 60.4999) (end 99.7 62.6) (width 0.2) (layer \"F.Cu\") (net \"PD_INHIBIT\"))",
+        "(segment (start 99.7 62.6) (end 99.3 63) (width 0.2) (layer \"F.Cu\") (net \"PD_INHIBIT\"))",
+        "(via (at 106.4 62.7) (size 0.66) (drill 0.38) (layers \"F.Cu\" \"B.Cu\") (net \"PD_INHIBIT\"))",
+        "(via (at 84.4 63) (size 0.66) (drill 0.38) (layers \"F.Cu\" \"B.Cu\") (net \"PD_INHIBIT\"))",
+        "(via (at 90.1 60.4) (size 0.66) (drill 0.38) (layers \"F.Cu\" \"B.Cu\") (net \"PD_INHIBIT\"))",
+        "(via (at 91.7 62.3) (size 0.66) (drill 0.38) (layers \"F.Cu\" \"B.Cu\") (net \"PD_INHIBIT\"))"
+      ]
+    },
+    "PD_SENSE": {
+      "complete": true,
+      "sexpr": [
+        "(segment (start 80.8 61.2) (end 78.6 61.2) (width 0.2) (layer \"F.Cu\") (net \"PD_SENSE\"))",
+        "(segment (start 80.8 64) (end 78.6 64) (width 0.2) (layer \"F.Cu\") (net \"PD_SENSE\"))",
+        "(segment (start 81 63.8) (end 81 61.4) (width 0.2) (layer \"F.Cu\") (net \"PD_SENSE\"))"
+      ]
+    },
+    "RDY": {
+      "complete": true,
+      "sexpr": [
+        "(segment (start 107.7 94.8) (end 112.7 89.8) (width 0.2) (layer \"F.Cu\") (net \"RDY\"))",
+        "(segment (start 112.7 71.8) (end 111.4 70.5) (width 0.2) (layer \"F.Cu\") (net \"RDY\"))",
+        "(segment (start 112.7 89.8) (end 112.7 71.8) (width 0.2) (layer \"F.Cu\") (net \"RDY\"))",
+        "(segment (start 80.2 88.4) (end 81.4 87.2) (width 0.2) (layer \"F.Cu\") (net \"RDY\"))",
+        "(segment (start 81.4 85.1) (end 82.5 86.2) (width 0.2) (layer \"F.Cu\") (net \"RDY\"))",
+        "(segment (start 81.4 87.2) (end 81.4 85.1) (width 0.2) (layer \"F.Cu\") (net \"RDY\"))",
+        "(segment (start 82.5 86.2) (end 90 86.2) (width 0.2) (layer \"F.Cu\") (net \"RDY\"))",
+        "(segment (start 87.5 88.7) (end 87.5 91) (width 0.2) (layer \"B.Cu\") (net \"RDY\"))",
+        "(segment (start 87.5 91) (end 88.7 92.2) (width 0.2) (layer \"F.Cu\") (net \"RDY\"))",
+        "(segment (start 88.7 92.2) (end 89.3 92.2) (width 0.2) (layer \"F.Cu\") (net \"RDY\"))",
+        "(segment (start 89.3 92.2) (end 91.9 94.8) (width 0.2) (layer \"B.Cu\") (net \"RDY\"))",
+        "(segment (start 90 86.2) (end 87.5 88.7) (width 0.2) (layer \"B.Cu\") (net \"RDY\"))",
+        "(segment (start 91.9 94.8) (end 92.6 94.8) (width 0.2) (layer \"B.Cu\") (net \"RDY\"))",
+        "(segment (start 92.6 94.8) (end 107.7 94.8) (width 0.2) (layer \"F.Cu\") (net \"RDY\"))",
+        "(via (at 87.5 91) (size 0.66) (drill 0.38) (layers \"F.Cu\" \"B.Cu\") (net \"RDY\"))",
+        "(via (at 89.3 92.2) (size 0.66) (drill 0.38) (layers \"F.Cu\" \"B.Cu\") (net \"RDY\"))",
+        "(via (at 90 86.2) (size 0.66) (drill 0.38) (layers \"F.Cu\" \"B.Cu\") (net \"RDY\"))",
+        "(via (at 92.6 94.8) (size 0.66) (drill 0.38) (layers \"F.Cu\" \"B.Cu\") (net \"RDY\"))"
+      ]
+    },
+    "REAR_CC1": {
+      "complete": true,
+      "sexpr": [
+        "(segment (start 85.8 48.4) (end 85.8 52) (width 0.2) (layer \"F.Cu\") (net \"REAR_CC1\"))",
+        "(segment (start 86.9 47.3) (end 85.8 48.4) (width 0.2) (layer \"F.Cu\") (net \"REAR_CC1\"))",
+        "(segment (start 87.481802 53.681802) (end 85.8 52) (width 0.2) (layer \"F.Cu\") (net \"REAR_CC1\"))",
+        "(segment (start 88.118198 53.681802) (end 87.481802 53.681802) (width 0.2) (layer \"F.Cu\") (net \"REAR_CC1\"))",
+        "(segment (start 89.5 52.3) (end 88.118198 53.681802) (width 0.2) (layer \"F.Cu\") (net \"REAR_CC1\"))",
+        "(segment (start 89.5 52.3) (end 90 52.3) (width 0.2) (layer \"F.Cu\") (net \"REAR_CC1\"))",
+        "(segment (start 89.9 47.3) (end 86.9 47.3) (width 0.2) (layer \"F.Cu\") (net \"REAR_CC1\"))",
+        "(segment (start 90 52.3) (end 90.2 52.5) (width 0.2) (layer \"F.Cu\") (net \"REAR_CC1\"))",
+        "(segment (start 90.2 52.5) (end 90.2 53) (width 0.2) (layer \"F.Cu\") (net \"REAR_CC1\"))",
+        "(segment (start 92.2 49.6) (end 89.9 47.3) (width 0.2) (layer \"F.Cu\") (net \"REAR_CC1\"))",
+        "(segment (start 92.2 50.8) (end 92.2 49.6) (width 0.2) (layer \"F.Cu\") (net \"REAR_CC1\"))"
+      ]
+    },
+    "REAR_CC2": {
+      "complete": true,
+      "sexpr": [
+        "(segment (start 85.8 49.4) (end 85.8 51.3) (width 0.2) (layer \"B.Cu\") (net \"REAR_CC2\"))",
+        "(segment (start 85.8 51.3) (end 88.9 54.4) (width 0.2) (layer \"B.Cu\") (net \"REAR_CC2\"))",
+        "(segment (start 86.7 48.5) (end 85.8 49.4) (width 0.2) (layer \"B.Cu\") (net \"REAR_CC2\"))",
+        "(segment (start 87.8 48.5) (end 86.7 48.5) (width 0.2) (layer \"F.Cu\") (net \"REAR_CC2\"))",
+        "(segment (start 88.8 49.5) (end 87.8 48.5) (width 0.2) (layer \"F.Cu\") (net \"REAR_CC2\"))",
+        "(segment (start 88.8 49.7) (end 88.8 49.5) (width 0.2) (layer \"F.Cu\") (net \"REAR_CC2\"))",
+        "(segment (start 88.9 53.8) (end 89.7 53) (width 0.2) (layer \"F.Cu\") (net \"REAR_CC2\"))",
+        "(segment (start 88.9 54.4) (end 88.9 53.8) (width 0.2) (layer \"F.Cu\") (net \"REAR_CC2\"))",
+        "(segment (start 89.2 50.1) (end 88.8 49.7) (width 0.2) (layer \"F.Cu\") (net \"REAR_CC2\"))",
+        "(segment (start 89.2 50.8) (end 89.2 50.1) (width 0.2) (layer \"F.Cu\") (net \"REAR_CC2\"))",
+        "(via (at 86.7 48.5) (size 0.66) (drill 0.38) (layers \"F.Cu\" \"B.Cu\") (net \"REAR_CC2\"))",
+        "(via (at 88.9 54.4) (size 0.66) (drill 0.38) (layers \"F.Cu\" \"B.Cu\") (net \"REAR_CC2\"))"
+      ]
+    },
+    "REAR_VBUS": {
+      "complete": true,
+      "sexpr": [
+        "(segment (start 100.2 55.3) (end 100.2 56) (width 0.3) (layer \"F.Cu\") (net \"REAR_VBUS\"))",
+        "(segment (start 100.2 56) (end 100.200003 56.050065) (width 0.3) (layer \"F.Cu\") (net \"REAR_VBUS\"))",
+        "(segment (start 108.3 63) (end 108.4 63.1) (width 0.3) (layer \"F.Cu\") (net \"REAR_VBUS\"))",
+        "(segment (start 108.3 63) (end 108.5 62.8) (width 0.3) (layer \"F.Cu\") (net \"REAR_VBUS\"))",
+        "(segment (start 108.4 63.1) (end 108.4 63.4) (width 0.3) (layer \"F.Cu\") (net \"REAR_VBUS\"))",
+        "(segment (start 108.4 63.4) (end 108.5 63.5) (width 0.3) (layer \"F.Cu\") (net \"REAR_VBUS\"))",
+        "(segment (start 108.5 62.8) (end 108.6 62.8) (width 0.3) (layer \"F.Cu\") (net \"REAR_VBUS\"))",
+        "(segment (start 108.5 63.5) (end 108.5 64.2) (width 0.3) (layer \"F.Cu\") (net \"REAR_VBUS\"))",
+        "(segment (start 108.5 64.2) (end 108.520024 64.15) (width 0.3) (layer \"F.Cu\") (net \"REAR_VBUS\"))",
+        "(segment (start 108.6 62.8) (end 109 62.4) (width 0.3) (layer \"F.Cu\") (net \"REAR_VBUS\"))",
+        "(segment (start 109 62.3) (end 109.000115 62.225005) (width 0.3) (layer \"F.Cu\") (net \"REAR_VBUS\"))",
+        "(segment (start 109 62.4) (end 109 62.3) (width 0.3) (layer \"F.Cu\") (net \"REAR_VBUS\"))",
+        "(segment (start 77.1 60.4) (end 77.1 61.2) (width 0.3) (layer \"F.Cu\") (net \"REAR_VBUS\"))",
+        "(segment (start 77.1 61.2) (end 77.096636 61.2) (width 0.3) (layer \"F.Cu\") (net \"REAR_VBUS\"))",
+        "(segment (start 77.4 60.1) (end 77.1 60.4) (width 0.3) (layer \"F.Cu\") (net \"REAR_VBUS\"))",
+        "(segment (start 82 62.8) (end 82 63.7) (width 0.3) (layer \"F.Cu\") (net \"REAR_VBUS\"))",
+        "(segment (start 82 63.7) (end 81.95 63.780023) (width 0.3) (layer \"F.Cu\") (net \"REAR_VBUS\"))",
+        "(segment (start 82 64.8) (end 82 65.8) (width 0.3) (layer \"F.Cu\") (net \"REAR_VBUS\"))",
+        "(segment (start 82 65.8) (end 81.95 65.799976) (width 0.3) (layer \"F.Cu\") (net \"REAR_VBUS\"))",
+        "(segment (start 86.9 60.2) (end 86.9 61.2) (width 0.3) (layer \"F.Cu\") (net \"REAR_VBUS\"))",
+        "(segment (start 86.9 61.2) (end 86.853364 61.25) (width 0.3) (layer \"F.Cu\") (net \"REAR_VBUS\"))",
+        "(segment (start 86.9 63) (end 86.9 64) (width 0.3) (layer \"F.Cu\") (net \"REAR_VBUS\"))",
+        "(segment (start 86.9 64) (end 86.853364 64.05) (width 0.3) (layer \"F.Cu\") (net \"REAR_VBUS\"))",
+        "(segment (start 88.6 50.835) (end 88.6 52) (width 0.3) (layer \"F.Cu\") (net \"REAR_VBUS\"))",
+        "(segment (start 91.8 52.7) (end 91.8 52.9) (width 0.3) (layer \"F.Cu\") (net \"REAR_VBUS\"))",
+        "(segment (start 91.8 52.9) (end 91.749998 52.992586) (width 0.3) (layer \"F.Cu\") (net \"REAR_VBUS\"))",
+        "(segment (start 92.5 52) (end 91.8 52.7) (width 0.3) (layer \"F.Cu\") (net \"REAR_VBUS\"))",
+        "(segment (start 92.5 52) (end 92.7 51.8) (width 0.3) (layer \"F.Cu\") (net \"REAR_VBUS\"))",
+        "(segment (start 92.5 52) (end 93.3 52.8) (width 0.3) (layer \"F.Cu\") (net \"REAR_VBUS\"))",
+        "(segment (start 92.7 51.8) (end 93.1 51.8) (width 0.3) (layer \"F.Cu\") (net \"REAR_VBUS\"))",
+        "(segment (start 93.1 51.8) (end 93.4 51.5) (width 0.3) (layer \"F.Cu\") (net \"REAR_VBUS\"))",
+        "(segment (start 93.3 52.8) (end 93.5 52.8) (width 0.3) (layer \"F.Cu\") (net \"REAR_VBUS\"))",
+        "(segment (start 93.4 51.5) (end 93.4 50.835) (width 0.3) (layer \"F.Cu\") (net \"REAR_VBUS\"))",
+        "(segment (start 93.5 52.8) (end 93.549976 52.75) (width 0.3) (layer \"F.Cu\") (net \"REAR_VBUS\"))",
+        "(segment (start 97.5 56.6) (end 97.549998 56.55) (width 0.3) (layer \"F.Cu\") (net \"REAR_VBUS\"))",
+        "(segment (start 97.5 57.7) (end 97.5 56.6) (width 0.3) (layer \"F.Cu\") (net \"REAR_VBUS\"))",
+        "(segment (start 97.7 57.9) (end 97.5 57.7) (width 0.3) (layer \"F.Cu\") (net \"REAR_VBUS\"))",
+        "(via (at 100.2 55.3) (size 0.66) (drill 0.38) (layers \"F.Cu\" \"B.Cu\") (net \"REAR_VBUS\"))",
+        "(via (at 108.3 63) (size 0.66) (drill 0.38) (layers \"F.Cu\" \"B.Cu\") (net \"REAR_VBUS\"))",
+        "(via (at 77.4 60.1) (size 0.66) (drill 0.38) (layers \"F.Cu\" \"B.Cu\") (net \"REAR_VBUS\"))",
+        "(via (at 82 62.8) (size 0.66) (drill 0.38) (layers \"F.Cu\" \"B.Cu\") (net \"REAR_VBUS\"))",
+        "(via (at 82 64.8) (size 0.66) (drill 0.38) (layers \"F.Cu\" \"B.Cu\") (net \"REAR_VBUS\"))",
+        "(via (at 86.9 60.2) (size 0.66) (drill 0.38) (layers \"F.Cu\" \"B.Cu\") (net \"REAR_VBUS\"))",
+        "(via (at 86.9 63) (size 0.66) (drill 0.38) (layers \"F.Cu\" \"B.Cu\") (net \"REAR_VBUS\"))",
+        "(via (at 88.6 52) (size 0.66) (drill 0.38) (layers \"F.Cu\" \"B.Cu\") (net \"REAR_VBUS\"))",
+        "(via (at 92.5 52) (size 0.66) (drill 0.38) (layers \"F.Cu\" \"B.Cu\") (net \"REAR_VBUS\"))",
+        "(via (at 97.7 57.9) (size 0.66) (drill 0.38) (layers \"F.Cu\" \"B.Cu\") (net \"REAR_VBUS\"))"
+      ]
+    },
+    "SCL": {
+      "complete": true,
+      "sexpr": [
+        "(segment (start 100.5 97.1) (end 117.7 79.9) (width 0.2) (layer \"B.Cu\") (net \"SCL\"))",
+        "(segment (start 117.7 72.2) (end 119 70.9) (width 0.2) (layer \"F.Cu\") (net \"SCL\"))",
+        "(segment (start 117.7 79.9) (end 117.7 72.2) (width 0.2) (layer \"F.Cu\") (net \"SCL\"))",
+        "(segment (start 77.7 85.1) (end 78.2 85.6) (width 0.2) (layer \"F.Cu\") (net \"SCL\"))",
+        "(segment (start 78.2 85.6) (end 78.2 88.4) (width 0.2) (layer \"F.Cu\") (net \"SCL\"))",
+        "(segment (start 78.3 88.5) (end 78.3 89.2) (width 0.2) (layer \"F.Cu\") (net \"SCL\"))",
+        "(segment (start 78.3 89.2) (end 80.2 91.1) (width 0.2) (layer \"F.Cu\") (net \"SCL\"))",
+        "(segment (start 80.2 91.1) (end 80.2 91.6) (width 0.2) (layer \"F.Cu\") (net \"SCL\"))",
+        "(segment (start 80.2 91.6) (end 85.7 97.1) (width 0.2) (layer \"B.Cu\") (net \"SCL\"))",
+        "(segment (start 85.7 97.1) (end 100.5 97.1) (width 0.2) (layer \"B.Cu\") (net \"SCL\"))",
+        "(via (at 117.7 79.9) (size 0.66) (drill 0.38) (layers \"F.Cu\" \"B.Cu\") (net \"SCL\"))",
+        "(via (at 80.2 91.6) (size 0.66) (drill 0.38) (layers \"F.Cu\" \"B.Cu\") (net \"SCL\"))"
+      ]
+    },
+    "SDA": {
+      "complete": true,
+      "sexpr": [
+        "(segment (start 102.1 77.7) (end 122.2 77.7) (width 0.2) (layer \"B.Cu\") (net \"SDA\"))",
+        "(segment (start 122.2 77.7) (end 126.7 73.2) (width 0.2) (layer \"B.Cu\") (net \"SDA\"))",
+        "(segment (start 122.6 68.8) (end 121.6 69.8) (width 0.2) (layer \"B.Cu\") (net \"SDA\"))",
+        "(segment (start 126.25 68.8) (end 122.6 68.8) (width 0.2) (layer \"B.Cu\") (net \"SDA\"))",
+        "(segment (start 126.7 69.25) (end 126.25 68.8) (width 0.2) (layer \"B.Cu\") (net \"SDA\"))",
+        "(segment (start 126.7 73.2) (end 126.7 69.25) (width 0.2) (layer \"B.Cu\") (net \"SDA\"))",
+        "(segment (start 75.9 85.1) (end 77.8 87) (width 0.2) (layer \"F.Cu\") (net \"SDA\"))",
+        "(segment (start 77.8 87) (end 77.8 87.9) (width 0.2) (layer \"F.Cu\") (net \"SDA\"))",
+        "(segment (start 77.8 87.9) (end 77.8 91.6) (width 0.2) (layer \"F.Cu\") (net \"SDA\"))",
+        "(segment (start 77.8 91.6) (end 80.9 94.7) (width 0.2) (layer \"F.Cu\") (net \"SDA\"))",
+        "(segment (start 80.9 94.7) (end 85.1 94.7) (width 0.2) (layer \"F.Cu\") (net \"SDA\"))",
+        "(segment (start 85.1 94.7) (end 102.1 77.7) (width 0.2) (layer \"B.Cu\") (net \"SDA\"))",
+        "(via (at 85.1 94.7) (size 0.66) (drill 0.38) (layers \"F.Cu\" \"B.Cu\") (net \"SDA\"))"
+      ]
+    },
+    "SPI3_CLK": {
+      "complete": true,
+      "sexpr": [
+        "(segment (start 100.118198 93.781802) (end 104.3 89.6) (width 0.2) (layer \"B.Cu\") (net \"SPI3_CLK\"))",
+        "(segment (start 102.8 90.9) (end 102.3 90.9) (width 0.2) (layer \"F.Cu\") (net \"SPI3_CLK\"))",
+        "(segment (start 103.3 88.4) (end 103.3 87.3) (width 0.2) (layer \"F.Cu\") (net \"SPI3_CLK\"))",
+        "(segment (start 104.3 89.4) (end 102.8 90.9) (width 0.2) (layer \"F.Cu\") (net \"SPI3_CLK\"))",
+        "(segment (start 104.3 89.4) (end 103.3 88.4) (width 0.2) (layer \"F.Cu\") (net \"SPI3_CLK\"))",
+        "(segment (start 92.8 84.6) (end 94.3 86.1) (width 0.2) (layer \"F.Cu\") (net \"SPI3_CLK\"))",
+        "(segment (start 94.3 86.1) (end 94.3 86.8) (width 0.2) (layer \"F.Cu\") (net \"SPI3_CLK\"))",
+        "(segment (start 94.3 86.9) (end 94.3 88.6) (width 0.2) (layer \"B.Cu\") (net \"SPI3_CLK\"))",
+        "(segment (start 94.3 88.6) (end 99.481802 93.781802) (width 0.2) (layer \"B.Cu\") (net \"SPI3_CLK\"))",
+        "(segment (start 94.9 72.1) (end 94.9 82.5) (width 0.2) (layer \"B.Cu\") (net \"SPI3_CLK\"))",
+        "(segment (start 94.9 82.5) (end 92.8 84.6) (width 0.2) (layer \"B.Cu\") (net \"SPI3_CLK\"))",
+        "(segment (start 96 71) (end 94.9 72.1) (width 0.2) (layer \"B.Cu\") (net \"SPI3_CLK\"))",
+        "(segment (start 99.481802 93.781802) (end 100.118198 93.781802) (width 0.2) (layer \"B.Cu\") (net \"SPI3_CLK\"))",
+        "(via (at 104.3 89.4) (size 0.66) (drill 0.38) (layers \"F.Cu\" \"B.Cu\") (net \"SPI3_CLK\"))",
+        "(via (at 92.8 84.6) (size 0.66) (drill 0.38) (layers \"F.Cu\" \"B.Cu\") (net \"SPI3_CLK\"))",
+        "(via (at 94.3 86.9) (size 0.66) (drill 0.38) (layers \"F.Cu\" \"B.Cu\") (net \"SPI3_CLK\"))"
+      ]
+    },
+    "SPI3_CS0": {
+      "complete": true,
+      "sexpr": [
+        "(segment (start 101.2 89.9) (end 101.2 90) (width 0.2) (layer \"F.Cu\") (net \"SPI3_CS0\"))",
+        "(segment (start 101.7 88.1) (end 101.7 87.3) (width 0.2) (layer \"F.Cu\") (net \"SPI3_CS0\"))",
+        "(segment (start 102 88.6) (end 102 89.1) (width 0.2) (layer \"F.Cu\") (net \"SPI3_CS0\"))",
+        "(segment (start 102 89.1) (end 101.2 89.9) (width 0.2) (layer \"F.Cu\") (net \"SPI3_CS0\"))",
+        "(segment (start 96.2 72.8) (end 97.5 74.1) (width 0.2) (layer \"B.Cu\") (net \"SPI3_CS0\"))",
+        "(segment (start 97.3 77.6) (end 97.3 84.8) (width 0.2) (layer \"F.Cu\") (net \"SPI3_CS0\"))",
+        "(segment (start 97.3 84.8) (end 97.3 88.75) (width 0.2) (layer \"B.Cu\") (net \"SPI3_CS0\"))",
+        "(segment (start 97.3 88.75) (end 97.3225 88.7725) (width 0.2) (layer \"B.Cu\") (net \"SPI3_CS0\"))",
+        "(segment (start 97.3225 88.7725) (end 97.7275 88.7725) (width 0.2) (layer \"B.Cu\") (net \"SPI3_CS0\"))",
+        "(segment (start 97.5 74.1) (end 97.5 77.4) (width 0.2) (layer \"B.Cu\") (net \"SPI3_CS0\"))",
+        "(segment (start 97.7275 88.7725) (end 98.1 88.4) (width 0.2) (layer \"B.Cu\") (net \"SPI3_CS0\"))",
+        "(segment (start 98.1 88.4) (end 102 88.4) (width 0.2) (layer \"B.Cu\") (net \"SPI3_CS0\"))",
+        "(via (at 101.9 88.3) (size 0.66) (drill 0.38) (layers \"F.Cu\" \"B.Cu\") (net \"SPI3_CS0\"))",
+        "(via (at 97.3 84.8) (size 0.66) (drill 0.38) (layers \"F.Cu\" \"B.Cu\") (net \"SPI3_CS0\"))",
+        "(via (at 97.5 77.4) (size 0.66) (drill 0.38) (layers \"F.Cu\" \"B.Cu\") (net \"SPI3_CS0\"))"
+      ]
+    },
+    "SPI3_MOSI": {
+      "complete": true,
+      "sexpr": [
+        "(segment (start 101.6 76.9) (end 104.6 79.9) (width 0.2) (layer \"F.Cu\") (net \"SPI3_MOSI\"))",
+        "(segment (start 101.8 70.8) (end 101.8 71) (width 0.2) (layer \"B.Cu\") (net \"SPI3_MOSI\"))",
+        "(segment (start 101.8 71) (end 102.6 71.8) (width 0.2) (layer \"B.Cu\") (net \"SPI3_MOSI\"))",
+        "(segment (start 101.8 89.8) (end 101.8 90) (width 0.2) (layer \"F.Cu\") (net \"SPI3_MOSI\"))",
+        "(segment (start 102.5 87.4) (end 102.5 89.1) (width 0.2) (layer \"F.Cu\") (net \"SPI3_MOSI\"))",
+        "(segment (start 102.5 89.1) (end 101.8 89.8) (width 0.2) (layer \"F.Cu\") (net \"SPI3_MOSI\"))",
+        "(segment (start 102.6 71.8) (end 102.6 75.9) (width 0.2) (layer \"B.Cu\") (net \"SPI3_MOSI\"))",
+        "(segment (start 102.6 75.9) (end 101.6 76.9) (width 0.2) (layer \"B.Cu\") (net \"SPI3_MOSI\"))",
+        "(segment (start 103.1 86.4) (end 102.6 86.9) (width 0.2) (layer \"F.Cu\") (net \"SPI3_MOSI\"))",
+        "(segment (start 103.8 86.4) (end 103.1 86.4) (width 0.2) (layer \"F.Cu\") (net \"SPI3_MOSI\"))",
+        "(segment (start 104.6 79.9) (end 104.6 85.6) (width 0.2) (layer \"F.Cu\") (net \"SPI3_MOSI\"))",
+        "(segment (start 104.6 85.6) (end 103.8 86.4) (width 0.2) (layer \"F.Cu\") (net \"SPI3_MOSI\"))",
+        "(via (at 101.6 76.9) (size 0.66) (drill 0.38) (layers \"F.Cu\" \"B.Cu\") (net \"SPI3_MOSI\"))"
+      ]
+    },
+    "SPK_N": {
+      "complete": true,
+      "sexpr": [
+        "(segment (start 88.5 94.4) (end 91.1 91.8) (width 0.2) (layer \"F.Cu\") (net \"SPK_N\"))",
+        "(segment (start 91.1 91.8) (end 91.1 88.4) (width 0.2) (layer \"F.Cu\") (net \"SPK_N\"))"
+      ]
+    },
+    "SPK_P": {
+      "complete": true,
+      "sexpr": [
+        "(segment (start 86.8 93.2) (end 86.8 88.4) (width 0.2) (layer \"F.Cu\") (net \"SPK_P\"))",
+        "(segment (start 87.7 94.1) (end 86.8 93.2) (width 0.2) (layer \"F.Cu\") (net \"SPK_P\"))"
+      ]
+    },
+    "SYS_BOOT1": {
+      "complete": true,
+      "sexpr": [
+        "(segment (start 120.2 59.1901) (end 120.2 57.6) (width 0.2) (layer \"F.Cu\") (net \"SYS_BOOT1\"))",
+        "(segment (start 120.459871 59.450003) (end 120.2 59.1901) (width 0.2) (layer \"F.Cu\") (net \"SYS_BOOT1\"))",
+        "(segment (start 120.459871 59.800003) (end 120.459871 59.450003) (width 0.2) (layer \"F.Cu\") (net \"SYS_BOOT1\"))"
+      ]
+    },
+    "SYS_BOOT2": {
+      "complete": true,
+      "sexpr": [
+        "(segment (start 123.540129 59.450003) (end 123.8 59.1901) (width 0.2) (layer \"F.Cu\") (net \"SYS_BOOT2\"))",
+        "(segment (start 123.540129 59.800003) (end 123.540129 59.450003) (width 0.2) (layer \"F.Cu\") (net \"SYS_BOOT2\"))",
+        "(segment (start 123.8 59.1901) (end 123.8 57.6) (width 0.2) (layer \"F.Cu\") (net \"SYS_BOOT2\"))"
+      ]
+    },
+    "SYS_COMP": {
+      "complete": true,
+      "sexpr": [
+        "(segment (start 124.399995 61.449936) (end 124.749994 61.449936) (width 0.2) (layer \"F.Cu\") (net \"SYS_COMP\"))",
+        "(segment (start 124.749994 61.449936) (end 124.8999 61.3) (width 0.2) (layer \"F.Cu\") (net \"SYS_COMP\"))",
+        "(segment (start 124.8999 61.3) (end 126.2 61.3) (width 0.2) (layer \"F.Cu\") (net \"SYS_COMP\"))",
+        "(segment (start 126.5 61) (end 127.3 60.2) (width 0.2) (layer \"F.Cu\") (net \"SYS_COMP\"))",
+        "(segment (start 127.3 60.2) (end 129.1 60.2) (width 0.2) (layer \"F.Cu\") (net \"SYS_COMP\"))",
+        "(segment (start 129.1 60.2) (end 129.8 60.9) (width 0.2) (layer \"F.Cu\") (net \"SYS_COMP\"))"
+      ]
+    },
+    "SYS_COMP_RC": {
+      "complete": true,
+      "sexpr": [
+        "(segment (start 131.3 61) (end 132.6 59.7) (width 0.2) (layer \"F.Cu\") (net \"SYS_COMP_RC\"))",
+        "(segment (start 132.6 59.7) (end 132.6 58.9) (width 0.2) (layer \"F.Cu\") (net \"SYS_COMP_RC\"))"
+      ]
+    },
+    "SYS_IN": {
+      "complete": true,
+      "sexpr": [
+        "(segment (start 109.7 60.6) (end 110.6 59.7) (width 0.3) (layer \"F.Cu\") (net \"SYS_IN\"))",
+        "(segment (start 109.7 60.8) (end 109.7 60.6) (width 0.3) (layer \"F.Cu\") (net \"SYS_IN\"))",
+        "(segment (start 109.700139 60.874995) (end 109.7 60.8) (width 0.3) (layer \"F.Cu\") (net \"SYS_IN\"))",
+        "(segment (start 110.6 59.7) (end 111.3 59.7) (width 0.3) (layer \"F.Cu\") (net \"SYS_IN\"))",
+        "(segment (start 113.8 54.9) (end 114.7 54) (width 0.3) (layer \"F.Cu\") (net \"SYS_IN\"))",
+        "(segment (start 113.8 55.7) (end 113.8 54.9) (width 0.3) (layer \"F.Cu\") (net \"SYS_IN\"))",
+        "(segment (start 114.7 53.8) (end 114.746636 53.75) (width 0.3) (layer \"F.Cu\") (net \"SYS_IN\"))",
+        "(segment (start 114.7 54) (end 114.7 53.8) (width 0.3) (layer \"F.Cu\") (net \"SYS_IN\"))",
+        "(segment (start 115.2 60.5) (end 115.2 59.082604) (width 0.3) (layer \"F.Cu\") (net \"SYS_IN\"))",
+        "(segment (start 116.8 64.3) (end 117.8 65.3) (width 0.3) (layer \"F.Cu\") (net \"SYS_IN\"))",
+        "(segment (start 117.8 65.3) (end 118.2 65.3) (width 0.3) (layer \"F.Cu\") (net \"SYS_IN\"))",
+        "(segment (start 118.2 65.3) (end 118.217396 65.28) (width 0.3) (layer \"F.Cu\") (net \"SYS_IN\"))",
+        "(segment (start 119.2 64.4) (end 119.2 66.9) (width 0.3) (layer \"F.Cu\") (net \"SYS_IN\"))",
+        "(segment (start 119.2 66.9) (end 119.5 67.2) (width 0.3) (layer \"F.Cu\") (net \"SYS_IN\"))",
+        "(segment (start 119.5 63.5) (end 119.5 64.1) (width 0.3) (layer \"F.Cu\") (net \"SYS_IN\"))",
+        "(segment (start 119.5 64.1) (end 119.2 64.4) (width 0.3) (layer \"F.Cu\") (net \"SYS_IN\"))",
+        "(segment (start 119.5 67.2) (end 121.1 67.2) (width 0.3) (layer \"F.Cu\") (net \"SYS_IN\"))",
+        "(segment (start 120.8 63.5) (end 120.95 63.35) (width 0.250012) (layer \"F.Cu\") (net \"SYS_IN\"))",
+        "(segment (start 120.95 63.35) (end 120.95 61.2) (width 0.250012) (layer \"F.Cu\") (net \"SYS_IN\"))",
+        "(segment (start 121.1 67.2) (end 122.2 66.1) (width 0.3) (layer \"F.Cu\") (net \"SYS_IN\"))",
+        "(segment (start 121.5 65) (end 121.47 64.979884) (width 0.3) (layer \"F.Cu\") (net \"SYS_IN\"))",
+        "(segment (start 121.8 65) (end 121.5 65) (width 0.3) (layer \"F.Cu\") (net \"SYS_IN\"))",
+        "(segment (start 122.2 65.4) (end 121.8 65) (width 0.3) (layer \"F.Cu\") (net \"SYS_IN\"))",
+        "(segment (start 122.2 66.1) (end 122.2 65.4) (width 0.3) (layer \"F.Cu\") (net \"SYS_IN\"))",
+        "(via (at 111.3 59.7) (size 0.66) (drill 0.38) (layers \"F.Cu\" \"B.Cu\") (net \"SYS_IN\"))",
+        "(via (at 113.8 55.7) (size 0.66) (drill 0.38) (layers \"F.Cu\" \"B.Cu\") (net \"SYS_IN\"))",
+        "(via (at 115.2 60.5) (size 0.66) (drill 0.38) (layers \"F.Cu\" \"B.Cu\") (net \"SYS_IN\"))",
+        "(via (at 116.8 64.3) (size 0.66) (drill 0.38) (layers \"F.Cu\" \"B.Cu\") (net \"SYS_IN\"))",
+        "(via (at 119.5 63.5) (size 0.66) (drill 0.38) (layers \"F.Cu\" \"B.Cu\") (net \"SYS_IN\"))",
+        "(via (at 120.8 63.5) (size 0.66) (drill 0.38) (layers \"F.Cu\" \"B.Cu\") (net \"SYS_IN\"))"
+      ]
+    },
+    "SYS_PG": {
+      "complete": true,
+      "sexpr": [
+        "(segment (start 104.1 66.5) (end 113.7 66.5) (width 0.2) (layer \"B.Cu\") (net \"SYS_PG\"))",
+        "(segment (start 113.7 66.5) (end 117.9 62.3) (width 0.2) (layer \"B.Cu\") (net \"SYS_PG\"))",
+        "(segment (start 118.3999 62.3) (end 117.9 62.3) (width 0.2) (layer \"F.Cu\") (net \"SYS_PG\"))",
+        "(segment (start 119.250006 61.449936) (end 118.3999 62.3) (width 0.2) (layer \"F.Cu\") (net \"SYS_PG\"))",
+        "(segment (start 119.600005 61.449936) (end 119.250006 61.449936) (width 0.2) (layer \"F.Cu\") (net \"SYS_PG\"))",
+        "(segment (start 82.2 68.85) (end 82.65 68.4) (width 0.2) (layer \"F.Cu\") (net \"SYS_PG\"))",
+        "(segment (start 82.2 71.3) (end 81 72.5) (width 0.2) (layer \"F.Cu\") (net \"SYS_PG\"))",
+        "(segment (start 82.2 71.3) (end 82.2 68.85) (width 0.2) (layer \"F.Cu\") (net \"SYS_PG\"))",
+        "(segment (start 82.65 68.4) (end 84.6 68.4) (width 0.2) (layer \"F.Cu\") (net \"SYS_PG\"))",
+        "(segment (start 85.6 67.4) (end 84.6 68.4) (width 0.2) (layer \"F.Cu\") (net \"SYS_PG\"))",
+        "(segment (start 85.6 67.4) (end 86.5 66.5) (width 0.2) (layer \"F.Cu\") (net \"SYS_PG\"))",
+        "(segment (start 86.5 66.5) (end 104.1 66.5) (width 0.2) (layer \"F.Cu\") (net \"SYS_PG\"))",
+        "(via (at 104.1 66.5) (size 0.66) (drill 0.38) (layers \"F.Cu\" \"B.Cu\") (net \"SYS_PG\"))",
+        "(via (at 117.9 62.3) (size 0.66) (drill 0.38) (layers \"F.Cu\" \"B.Cu\") (net \"SYS_PG\"))"
+      ]
+    },
+    "SYS_SW1": {
+      "complete": true,
+      "sexpr": [
+        "(segment (start 120.2 56.7) (end 120.15 56.749884) (width 0.545) (layer \"F.Cu\") (net \"SYS_SW1\"))",
+        "(segment (start 121.3801 56.7) (end 120.2 56.7) (width 0.545) (layer \"F.Cu\") (net \"SYS_SW1\"))",
+        "(segment (start 121.400108 56.680002) (end 121.3801 56.7) (width 0.545) (layer \"F.Cu\") (net \"SYS_SW1\"))"
+      ]
+    },
+    "SYS_SW2": {
+      "complete": true,
+      "sexpr": [
+        "(segment (start 122.535125 56.680002) (end 122.5551 56.7) (width 0.545) (layer \"F.Cu\") (net \"SYS_SW2\"))",
+        "(segment (start 122.5551 56.7) (end 123.8 56.7) (width 0.545) (layer \"F.Cu\") (net \"SYS_SW2\"))",
+        "(segment (start 123.8 56.7) (end 123.85 56.749884) (width 0.545) (layer \"F.Cu\") (net \"SYS_SW2\"))"
+      ]
+    },
+    "SYS_UVLO": {
+      "complete": true,
+      "sexpr": [
+        "(segment (start 116.3 55.4) (end 116.3 53.8) (width 0.2) (layer \"F.Cu\") (net \"SYS_UVLO\"))",
+        "(segment (start 116.3 55.4) (end 117.1 56.2) (width 0.2) (layer \"F.Cu\") (net \"SYS_UVLO\"))",
+        "(segment (start 117.1 56.2) (end 117.3 56.2) (width 0.2) (layer \"F.Cu\") (net \"SYS_UVLO\"))",
+        "(segment (start 117.3 56.2) (end 118.1 57) (width 0.2) (layer \"F.Cu\") (net \"SYS_UVLO\"))",
+        "(segment (start 118.3 59.4999) (end 118.3 57) (width 0.2) (layer \"F.Cu\") (net \"SYS_UVLO\"))",
+        "(segment (start 119.250006 60.449938) (end 118.3 59.4999) (width 0.2) (layer \"F.Cu\") (net \"SYS_UVLO\"))",
+        "(segment (start 119.600005 60.449938) (end 119.250006 60.449938) (width 0.2) (layer \"F.Cu\") (net \"SYS_UVLO\"))"
+      ]
+    },
+    "SYS_VCC": {
+      "complete": true,
+      "sexpr": [
+        "(segment (start 124.040001 59.44999) (end 124.727155 58.77) (width 0.2) (layer \"F.Cu\") (net \"SYS_VCC\"))",
+        "(segment (start 124.040001 59.824996) (end 124.040001 59.44999) (width 0.2) (layer \"F.Cu\") (net \"SYS_VCC\"))",
+        "(segment (start 124.727155 58.77) (end 125.27 58.77) (width 0.2) (layer \"F.Cu\") (net \"SYS_VCC\"))",
+        "(segment (start 125.27 58.77) (end 125.3 58.8) (width 0.3) (layer \"F.Cu\") (net \"SYS_VCC\"))",
+        "(segment (start 125.3 58.8) (end 127.3 58.8) (width 0.3) (layer \"F.Cu\") (net \"SYS_VCC\"))"
+      ]
+    },
+    "V3V3_PI": {
+      "complete": true,
+      "sexpr": [
+        "(segment (start 108 67.3) (end 107.953364 67.28) (width 0.3) (layer \"F.Cu\") (net \"V3V3_PI\"))",
+        "(segment (start 108 68.3) (end 108 67.3) (width 0.3) (layer \"F.Cu\") (net \"V3V3_PI\"))",
+        "(segment (start 68.9 82.3) (end 68.9 83.636) (width 0.3) (layer \"F.Cu\") (net \"V3V3_PI\"))",
+        "(segment (start 69 82.2) (end 68.9 82.3) (width 0.3) (layer \"F.Cu\") (net \"V3V3_PI\"))",
+        "(segment (start 69 82.2) (end 70 82.2) (width 0.3) (layer \"F.Cu\") (net \"V3V3_PI\"))",
+        "(segment (start 70 82.2) (end 70.049976 82.15) (width 0.3) (layer \"F.Cu\") (net \"V3V3_PI\"))",
+        "(segment (start 75.7 68) (end 76.696636 68) (width 0.3) (layer \"F.Cu\") (net \"V3V3_PI\"))",
+        "(segment (start 75.8 82.6) (end 75.8 83.6) (width 0.3) (layer \"F.Cu\") (net \"V3V3_PI\"))",
+        "(segment (start 75.8 83.6) (end 75.85 83.596636) (width 0.3) (layer \"F.Cu\") (net \"V3V3_PI\"))",
+        "(segment (start 76.4 59) (end 76.35 59.003364) (width 0.3) (layer \"F.Cu\") (net \"V3V3_PI\"))",
+        "(segment (start 77.4 59) (end 76.4 59) (width 0.3) (layer \"F.Cu\") (net \"V3V3_PI\"))",
+        "(segment (start 77.7 82.6) (end 77.7 83.596636) (width 0.3) (layer \"F.Cu\") (net \"V3V3_PI\"))",
+        "(segment (start 78.65 84.5) (end 78.65 87.25) (width 0.3) (layer \"F.Cu\") (net \"V3V3_PI\"))",
+        "(segment (start 78.65 87.25) (end 78.75 87.35) (width 0.3) (layer \"F.Cu\") (net \"V3V3_PI\"))",
+        "(segment (start 78.75 87.35) (end 78.75 88.4) (width 0.3) (layer \"F.Cu\") (net \"V3V3_PI\"))",
+        "(segment (start 79.55 83.6) (end 78.65 84.5) (width 0.3) (layer \"F.Cu\") (net \"V3V3_PI\"))",
+        "(segment (start 79.6 82.6) (end 79.6 83.6) (width 0.3) (layer \"F.Cu\") (net \"V3V3_PI\"))",
+        "(segment (start 79.6 83.6) (end 79.55 83.596636) (width 0.3) (layer \"F.Cu\") (net \"V3V3_PI\"))",
+        "(segment (start 81.4 82.6) (end 81.4 83.596636) (width 0.3) (layer \"F.Cu\") (net \"V3V3_PI\"))",
+        "(segment (start 87.2 67.4) (end 87.153364 67.45) (width 0.3) (layer \"F.Cu\") (net \"V3V3_PI\"))",
+        "(segment (start 88.2 67.4) (end 87.2 67.4) (width 0.3) (layer \"F.Cu\") (net \"V3V3_PI\"))",
+        "(via (at 108 68.3) (size 0.66) (drill 0.38) (layers \"F.Cu\" \"B.Cu\") (net \"V3V3_PI\"))",
+        "(via (at 69 82.2) (size 0.66) (drill 0.38) (layers \"F.Cu\" \"B.Cu\") (net \"V3V3_PI\"))",
+        "(via (at 75.7 68) (size 0.66) (drill 0.38) (layers \"F.Cu\" \"B.Cu\") (net \"V3V3_PI\"))",
+        "(via (at 75.8 82.6) (size 0.66) (drill 0.38) (layers \"F.Cu\" \"B.Cu\") (net \"V3V3_PI\"))",
+        "(via (at 77.4 59) (size 0.66) (drill 0.38) (layers \"F.Cu\" \"B.Cu\") (net \"V3V3_PI\"))",
+        "(via (at 77.7 82.6) (size 0.66) (drill 0.38) (layers \"F.Cu\" \"B.Cu\") (net \"V3V3_PI\"))",
+        "(via (at 79.6 82.6) (size 0.66) (drill 0.38) (layers \"F.Cu\" \"B.Cu\") (net \"V3V3_PI\"))",
+        "(via (at 81.4 82.6) (size 0.66) (drill 0.38) (layers \"F.Cu\" \"B.Cu\") (net \"V3V3_PI\"))",
+        "(via (at 88.2 67.4) (size 0.66) (drill 0.38) (layers \"F.Cu\" \"B.Cu\") (net \"V3V3_PI\"))"
+      ]
+    },
+    "WS": {
+      "complete": true,
+      "sexpr": [
+        "(segment (start 65.518198 84.981802) (end 65.518198 85.618198) (width 0.2) (layer \"F.Cu\") (net \"WS\"))",
+        "(segment (start 65.518198 85.618198) (end 67.6 87.7) (width 0.2) (layer \"F.Cu\") (net \"WS\"))",
+        "(segment (start 66.3 82.9) (end 67.6 81.6) (width 0.2) (layer \"B.Cu\") (net \"WS\"))",
+        "(segment (start 66.7 83.3) (end 66.3 82.9) (width 0.2) (layer \"F.Cu\") (net \"WS\"))",
+        "(segment (start 66.8 83.3) (end 66.7 83.3) (width 0.2) (layer \"F.Cu\") (net \"WS\"))",
+        "(segment (start 66.9 83.6) (end 65.518198 84.981802) (width 0.2) (layer \"F.Cu\") (net \"WS\"))",
+        "(segment (start 67.1 83.6) (end 66.8 83.3) (width 0.2) (layer \"F.Cu\") (net \"WS\"))",
+        "(segment (start 67.6 81.6) (end 67.6 78.4) (width 0.2) (layer \"B.Cu\") (net \"WS\"))",
+        "(segment (start 67.6 87.7) (end 75.5 87.7) (width 0.2) (layer \"F.Cu\") (net \"WS\"))",
+        "(segment (start 67.7 78.3) (end 72.8 73.2) (width 0.2) (layer \"F.Cu\") (net \"WS\"))",
+        "(segment (start 72.8 70.1) (end 75.9 67) (width 0.2) (layer \"B.Cu\") (net \"WS\"))",
+        "(segment (start 72.8 73.2) (end 72.8 70.1) (width 0.2) (layer \"F.Cu\") (net \"WS\"))",
+        "(segment (start 75.5 87.7) (end 83.3 87.7) (width 0.2) (layer \"B.Cu\") (net \"WS\"))",
+        "(segment (start 75.9 67) (end 77.5 67) (width 0.2) (layer \"B.Cu\") (net \"WS\"))",
+        "(segment (start 77.5 67) (end 80.8 70.3) (width 0.2) (layer \"B.Cu\") (net \"WS\"))",
+        "(segment (start 83.3 87.7) (end 90.9 80.1) (width 0.2) (layer \"B.Cu\") (net \"WS\"))",
+        "(segment (start 88.499997 78.302095) (end 88.849996 78.302095) (width 0.2) (layer \"F.Cu\") (net \"WS\"))",
+        "(segment (start 88.849996 78.302095) (end 90.6479 80.1) (width 0.2) (layer \"F.Cu\") (net \"WS\"))",
+        "(via (at 66.3 82.9) (size 0.66) (drill 0.38) (layers \"F.Cu\" \"B.Cu\") (net \"WS\"))",
+        "(via (at 67.7 78.3) (size 0.66) (drill 0.38) (layers \"F.Cu\" \"B.Cu\") (net \"WS\"))",
+        "(via (at 72.8 70.1) (size 0.66) (drill 0.38) (layers \"F.Cu\" \"B.Cu\") (net \"WS\"))",
+        "(via (at 75.5 87.7) (size 0.66) (drill 0.38) (layers \"F.Cu\" \"B.Cu\") (net \"WS\"))",
+        "(via (at 90.9 80.1) (size 0.66) (drill 0.38) (layers \"F.Cu\" \"B.Cu\") (net \"WS\"))"
+      ]
+    }
+  }
+}

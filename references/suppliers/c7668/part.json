@@ -1,0 +1,91 @@
+{
+  "source": "LCSC",
+  "looked_up_at": "2026-11-29T20:01:45.267Z",
+  "lcsc_code": "C7668",
+  "manufacturer": "TI(德州仪器)",
+  "manufacturer_part_number": "SN74LVC244APWR",
+  "description": "三态输出,八路缓冲器/驱动器",
+  "category": "缓冲器/驱动器/收发器",
+  "package": "TSSOP-20",
+  "jlcpcb_part_class": "extended",
+  "parameters": {
+    "Voltage - Supply": "1.65V~3.6V",
+    "Output Type": "Tri-State",
+    "Operating Temperature": "-40°C~+125°C",
+    "Quiescent Supply Current": "40uA",
+    "Function": "Level shifting;Power-off isolation;Output enable",
+    "Current - Output High(IOH)": "24mA",
+    "Series": "74LVC",
+    "Current - Output Low(IOL)": "24mA",
+    "Number of Bits per Element": "4",
+    "Channel Type": "Unidirectional",
+    "Number of Elements": "2",
+    "Propagation Delay": "3.9ns@3.3V,50pF"
+  },
+  "lcsc_stock": 19232,
+  "price_breaks": [
+    {
+      "quantity": 5,
+      "unitPrice": 1.5877,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 50,
+      "unitPrice": 1.2084,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 150,
+      "unitPrice": 1.0232,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 500,
+      "unitPrice": 0.858,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 2000,
+      "unitPrice": 0.8126,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 4000,
+      "unitPrice": 0.7854,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 5,
+      "unitPrice": 0.2617,
+      "currency": "USD"
+    },
+    {
+      "quantity": 50,
+      "unitPrice": 0.1992,
+      "currency": "USD"
+    },
+    {
+      "quantity": 150,
+      "unitPrice": 0.1687,
+      "currency": "USD"
+    },
+    {
+      "quantity": 500,
+      "unitPrice": 0.1415,
+      "currency": "USD"
+    },
+    {
+      "quantity": 2000,
+      "unitPrice": 0.134,
+      "currency": "USD"
+    },
+    {
+      "quantity": 4000,
+      "unitPrice": 0.1295,
+      "currency": "USD"
+    }
+  ],
+  "product_url": "https://item.szlcsc.com/8145.html",
+  "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/84ae70e891d44d1b9c83c88280c66b34.pdf?productCode=C7668",
+  "datasheet_file": "references/suppliers/c7668/c7668-datasheet.pdf"
+}

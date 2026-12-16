@@ -1,0 +1,89 @@
+{
+  "source": "LCSC",
+  "looked_up_at": "2026-11-30T18:50:57.641Z",
+  "lcsc_code": "C77014",
+  "manufacturer": "muRata(村田)",
+  "manufacturer_part_number": "GRM155R71E104KE14D",
+  "description": "100nF ±10% 25V Ceramic Capacitor X7R 0402",
+  "category": "贴片电容(MLCC)",
+  "package": "0402",
+  "jlcpcb_part_class": "extended",
+  "parameters": {
+    "Capacitance": "100nF",
+    "Temperature Coefficient": "X7R",
+    "Tolerance": "±10%",
+    "Voltage Rating": "25V"
+  },
+  "lcsc_stock": 3457,
+  "price_breaks": [
+    {
+      "quantity": 100,
+      "unitPrice": 0.0355,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 1000,
+      "unitPrice": 0.0274,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 3000,
+      "unitPrice": 0.0238,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 10000,
+      "unitPrice": 0.0211,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 50000,
+      "unitPrice": 0.0201,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 100000,
+      "unitPrice": 0.0193,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 100,
+      "unitPrice": 0.0059,
+      "currency": "USD"
+    },
+    {
+      "quantity": 1000,
+      "unitPrice": 0.0046,
+      "currency": "USD"
+    },
+    {
+      "quantity": 3000,
+      "unitPrice": 0.004,
+      "currency": "USD"
+    },
+    {
+      "quantity": 10000,
+      "unitPrice": 0.0035,
+      "currency": "USD"
+    },
+    {
+      "quantity": 50000,
+      "unitPrice": 0.0034,
+      "currency": "USD"
+    },
+    {
+      "quantity": 100000,
+      "unitPrice": 0.0032,
+      "currency": "USD"
+    }
+  ],
+  "product_url": "https://item.szlcsc.com/78141.html",
+  "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/389e846363f32ada4da76899b0f650b3.pdf?productCode=C77014",
+  "datasheet_file": "references/suppliers/c77014/c77014-datasheet.pdf",
+  "datasheet_markdown": "references/suppliers/c77014/c77014-datasheet.md",
+  "datasheet_sha256": "a8e99a68df20c7017c9ea6247fee896cfa18469342f5f6e2ced121fcd8194689",
+  "datasheet_language": "en",
+  "datasheet_pages": 30,
+  "datasheet_scanned": false,
+  "datasheet_parser": "poppler-layout@1.1"
+}

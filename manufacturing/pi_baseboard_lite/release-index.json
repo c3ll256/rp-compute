@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "releases": [
     {
-      "releaseId": "6d55045e23f2a47891f3c201e65706b24b49aaa16ed987ab99bb53cbfe7cf693",
+      "releaseId": "a649c479307f18267e1afead0d098ff7d0b81c76b78330cea1f79824e3e231a3",
       "designId": "pi_baseboard_lite",
-      "buildId": "51609da52479143d8b8eed8e13725a0878b42f86d64ef879a96611476daf488c",
-      "candidateId": "3daaacd6f10143ccc9d4b0344c31207d18a72d14f86da1a21a3e633895000103",
-      "approvedAt": "2026-11-23T21:14:26.408Z"
+      "buildId": "f828cb7726afd19c0fa82793b47bd761c6e4ca9f34a83a5467242d39d6907cb3",
+      "candidateId": "259c7304c7d6fc6ef26bf6b78b1ae9d9be7e7f4b8ecd21c85066d1b10a6981dd",
+      "approvedAt": "2026-11-24T07:47:11.180Z"
     }
   ]
 }

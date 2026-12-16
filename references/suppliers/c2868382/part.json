@@ -1,0 +1,88 @@
+{
+  "source": "LCSC",
+  "looked_up_at": "2026-11-29T21:08:42.087Z",
+  "lcsc_code": "C2868382",
+  "manufacturer": "TI(德州仪器)",
+  "manufacturer_part_number": "TLV6700DDCR",
+  "description": "具有400mV基准电压的微功耗、18V窗口比较器",
+  "category": "比较器",
+  "package": "TSOT-23-6",
+  "jlcpcb_part_class": "extended",
+  "parameters": {
+    "Number of Channels": "2",
+    "Operating Temperature": "-40°C~+125°C",
+    "Ib - Input Bias Current": "1nA",
+    "Output Type": "Open-drain",
+    "Propagation Delay(tpd)": "18us;29us",
+    "Input Hysteresis Voltage (Vhys)": "12mV",
+    "Quiescent Current(Iq)": "13uA",
+    "Maximum Power Supply Range (Vdd-Vss)": "18V",
+    "Single Supply": "1.8V~18V"
+  },
+  "lcsc_stock": 1132,
+  "price_breaks": [
+    {
+      "quantity": 1,
+      "unitPrice": 11.81,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 10,
+      "unitPrice": 10.62,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 30,
+      "unitPrice": 9.89,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 100,
+      "unitPrice": 9.13,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 500,
+      "unitPrice": 8.79,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 1000,
+      "unitPrice": 8.64,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 1,
+      "unitPrice": 1.9491,
+      "currency": "USD"
+    },
+    {
+      "quantity": 10,
+      "unitPrice": 1.7527,
+      "currency": "USD"
+    },
+    {
+      "quantity": 30,
+      "unitPrice": 1.6322,
+      "currency": "USD"
+    },
+    {
+      "quantity": 100,
+      "unitPrice": 1.5068,
+      "currency": "USD"
+    },
+    {
+      "quantity": 500,
+      "unitPrice": 1.4507,
+      "currency": "USD"
+    },
+    {
+      "quantity": 1000,
+      "unitPrice": 1.4259,
+      "currency": "USD"
+    }
+  ],
+  "product_url": "https://item.szlcsc.com/3073059.html",
+  "datasheet_url": "https://www.ti.com/cn/lit/ds/symlink/tlv6700.pdf",
+  "datasheet_file": null
+}

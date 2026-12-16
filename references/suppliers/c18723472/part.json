@@ -1,0 +1,44 @@
+{
+  "source": "LCSC",
+  "looked_up_at": "2026-12-14T16:36:58.925Z",
+  "lcsc_code": "C18723472",
+  "manufacturer": "FLYOUNG(远阳)",
+  "manufacturer_part_number": "FLY.553759.1500",
+  "description": "FLYOUNG(远阳) 聚合物锂电池 3.7V 1500mAh 1个",
+  "category": "聚合物锂电池",
+  "package": "-",
+  "jlcpcb_part_class": "unknown",
+  "parameters": {},
+  "lcsc_stock": 14,
+  "price_breaks": [
+    {
+      "quantity": 1,
+      "unitPrice": 23.98,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 10,
+      "unitPrice": 22.53,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 100,
+      "unitPrice": 17.41,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 300,
+      "unitPrice": 16.69,
+      "currency": "CNY"
+    }
+  ],
+  "product_url": "https://item.szlcsc.com/19916593.html",
+  "datasheet_url": "https://atta.szlcsc.com/upload/public/pdf/source/20231019/4140540BC2641115AF342718D51CF060.pdf",
+  "datasheet_file": "references/suppliers/c18723472/c18723472-datasheet.pdf",
+  "datasheet_markdown": "references/suppliers/c18723472/c18723472-datasheet.md",
+  "datasheet_sha256": "63a50019f1295b2db95febfe3dd1d1a8f1361e086588d3ebc0a430c8baa294d9",
+  "datasheet_language": "zh",
+  "datasheet_pages": 13,
+  "datasheet_scanned": false,
+  "datasheet_parser": "poppler-layout@1.1"
+}

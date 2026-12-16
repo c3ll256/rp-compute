@@ -1,0 +1,91 @@
+{
+  "source": "LCSC",
+  "looked_up_at": "2026-11-27T18:56:50.254Z",
+  "lcsc_code": "C54529",
+  "manufacturer": "TI(德州仪器)",
+  "manufacturer_part_number": "SN74AHC125PWR",
+  "description": "三态输出,四路总线缓冲门",
+  "category": "缓冲器/驱动器/收发器",
+  "package": "TSSOP-14",
+  "jlcpcb_part_class": "extended",
+  "parameters": {
+    "Function": "Output enable",
+    "Current - Output High(IOH)": "8mA",
+    "Voltage - Supply": "2V~5.5V",
+    "Series": "74AHC",
+    "Output Type": "Tri-State",
+    "Current - Output Low(IOL)": "8mA",
+    "Number of Bits per Element": "1",
+    "Channel Type": "Unidirectional",
+    "Number of Elements": "4",
+    "Operating Temperature": "-40°C~+125°C",
+    "Quiescent Supply Current": "40uA",
+    "Propagation Delay": "5.3ns@5V,50pF"
+  },
+  "lcsc_stock": 938,
+  "price_breaks": [
+    {
+      "quantity": 5,
+      "unitPrice": 2.1222,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 50,
+      "unitPrice": 1.6514,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 150,
+      "unitPrice": 1.4496,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 500,
+      "unitPrice": 1.1978,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 2000,
+      "unitPrice": 1.0857,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 4000,
+      "unitPrice": 1.0184,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 5,
+      "unitPrice": 0.3508,
+      "currency": "USD"
+    },
+    {
+      "quantity": 50,
+      "unitPrice": 0.273,
+      "currency": "USD"
+    },
+    {
+      "quantity": 150,
+      "unitPrice": 0.2396,
+      "currency": "USD"
+    },
+    {
+      "quantity": 500,
+      "unitPrice": 0.198,
+      "currency": "USD"
+    },
+    {
+      "quantity": 2000,
+      "unitPrice": 0.1795,
+      "currency": "USD"
+    },
+    {
+      "quantity": 4000,
+      "unitPrice": 0.1683,
+      "currency": "USD"
+    }
+  ],
+  "product_url": "https://item.szlcsc.com/55547.html",
+  "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/d6c1b8037659418b9b8b9c5355db3cda.pdf?productCode=C54529",
+  "datasheet_file": null
+}

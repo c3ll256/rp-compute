@@ -1,0 +1,239 @@
+{
+  "designId": "zero3w_handheld",
+  "revision": "ce5db097b2371ec3fefd4384f8ac27c5e94c898abb89b69a4627877554647fb6",
+  "schemaVersion": 3,
+  "exportId": "export-4a3f6e5d362f512639f6ff7135d3c43e",
+  "generatedAt": "2026-12-01T08:47:24.669Z",
+  "designSha256": "35ace27b6660390ed56452339a91b5434a09d0dba6bbd0d493cae154589109d6",
+  "role": "computer_enclosure",
+  "stateHash": "a29c7ba68a7c9c1cd24e036baedde4f11f363a996f4b0479d579a8a17cd47a6b",
+  "stateManifest": {
+    "schemaVersion": 5,
+    "designId": "zero3w_handheld",
+    "role": "computer_enclosure",
+    "design": {
+      "revision": "ce5db097b2371ec3fefd4384f8ac27c5e94c898abb89b69a4627877554647fb6",
+      "designSha256": "840c5c67dd579e840908be0f36a2f6dc979030a4a0d7f9d8acfa72562c471087",
+      "manifestSha256": "129ea2841b7ee37f56b4e7bb9e32ab0c3d8a9b9293ca09b07837bcdb569b45fb",
+      "modelSha256": "a30b9630acb9c54f6a1cfbbfbd81a69c159f708a51f542eb8ff68f11f8711ed6",
+      "pcbReleases": []
+    },
+    "brief": {
+      "path": "design/zero3w_handheld/README.md",
+      "sha256": "104a87e91e47cf827daab4996802952c3b552d6eacacad86d46852ab81204d98"
+    },
+    "requirement": {
+      "artifactContractPath": "product/contract.json",
+      "artifactContractSha256": "343be791c050c6b9a72d9fbe1d9bbda0e950642f6e2ea04c6dfaaa04e7b7a11e",
+      "designRequirementSha256": "c6302a54c89b9e0a8c65616e114039630bb6e24fe758ece647c332160038dc35",
+      "inputs": [
+        {
+          "role": "external-reference",
+          "id": "correction_reference_1",
+          "path": "product/references/uploads/20260921T125420119Z-1-cleanshot-2026-09-21-at-21-53-40-2x.png",
+          "sha256": "5b816571a1d03f9ccf44cc8807905be7877af222f3ded8e8d3c042eb08038ac7",
+          "sizeBytes": 438116
+        },
+        {
+          "role": "external-reference",
+          "id": "correction_reference_2",
+          "path": "product/references/uploads/20260921T125420119Z-2-cleanshot-2026-09-21-at-21-54-09-2x.png",
+          "sha256": "1e97a706bb92a25a388cdd51ef75435ada9f0441946ecc0988e96fef16e84420",
+          "sizeBytes": 594496
+        },
+        {
+          "role": "external-reference",
+          "id": "front_gpio_module_markup",
+          "path": "product/references/uploads/20260923T073703116Z-1-mark.png",
+          "sha256": "0826315b422b0c75b3868c80468b9f9b2f83c91ecdd548cd9d39f2efc329b23c",
+          "sizeBytes": 686944
+        },
+        {
+          "role": "external-reference",
+          "id": "front_touch_mark",
+          "path": "product/references/uploads/20261123T095003696Z-1-mark-1.png",
+          "sha256": "244f57da496c0989a51f0f3c51b23eb0e12913a7f5ae24d5337d29e482a426a8",
+          "sizeBytes": 777751
+        },
+        {
+          "role": "external-reference",
+          "id": "reference_photo_angled",
+          "path": "product/references/uploads/20260920T083508002Z-1-cleanshot-2026-09-20-at-17-32-32-2x.png",
+          "sha256": "56e0b78d601e99279211bbf50b95178de03664ff0698e26a46e0403f26f11c04",
+          "sizeBytes": 789421
+        },
+        {
+          "role": "external-reference",
+          "id": "reference_photo_front",
+          "path": "product/references/uploads/20260920T083508002Z-2-cleanshot-2026-09-20-at-17-34-41-2x.png",
+          "sha256": "5d703f4fab13516c1b40f6fd674a65fa50d0822f253e2f110fea983e4064d8ad",
+          "sizeBytes": 1516484
+        },
+        {
+          "role": "external-reference",
+          "id": "screen_front_1mm_markup",
+          "path": "product/references/uploads/20260922T122038436Z-1-mark.png",
+          "sha256": "913ed45a89ad1d9bbecb51a323fd7039d54d9e6d03b44cda57034c4c9f2d62d1",
+          "sizeBytes": 611733
+        },
+        {
+          "role": "external-reference",
+          "id": "shallow_angle_markup",
+          "path": "product/references/uploads/20260922T052150882Z-1-mark.png",
+          "sha256": "285f59de9d212fbf3e3797e7e0f970c223027ba70cd09f9d6543ce65df0e6bae",
+          "sizeBytes": 94975
+        },
+        {
+          "role": "external-reference",
+          "id": "sharp_datasheet",
+          "path": "product/references/LS027B7DH01-sharp-2010.pdf",
+          "sha256": "997ecbcb7f020fbe077632dc90f6bf82d9e0e49ccf2211484093dec348965d98",
+          "sizeBytes": 790088
+        },
+        {
+          "role": "external-reference",
+          "id": "sharp_datasheet_alternative_a",
+          "path": "product/references/LS027B7DH01A-sharp-2012.pdf",
+          "sha256": "ec5b7f8f0a85a69a9b4fa495a7c6adb3ec794dd686afffc03df3dd22539f01ac",
+          "sizeBytes": 487238
+        },
+        {
+          "role": "external-reference",
+          "id": "zero3w_board",
+          "path": "product/references/opi-zero3w-27.webp",
+          "sha256": "1c038ba7f9dfc6cb30e27aea13374d72fdf7563d6b58238c05309c2575708b9e",
+          "sizeBytes": 75654
+        }
+      ]
+    },
+    "delivery": {
+      "target": "visual_review"
+    },
+    "stateHash": "a29c7ba68a7c9c1cd24e036baedde4f11f363a996f4b0479d579a8a17cd47a6b"
+  },
+  "buildArtifacts": {
+    "manifestSha256": "129ea2841b7ee37f56b4e7bb9e32ab0c3d8a9b9293ca09b07837bcdb569b45fb",
+    "modelSha256": "a30b9630acb9c54f6a1cfbbfbd81a69c159f708a51f542eb8ff68f11f8711ed6"
+  },
+  "exportAlgorithm": {
+    "version": 1,
+    "bootstrapSha256": "dcac3a56d93c7f97956917b42564ed09be61c29c0862f106bb3a1c2f2ab6ab37"
+  },
+  "sourceHashes": {
+    "body/body": "5c7e3d74ebf4be90cf0173b42231a9fbd75110820c70fedbee7abf59e7ee6d15",
+    "bottom/bottom": "6eca98b2c11320c2991663bf9409544ddc1c4c5fc87863a7375a615d27008047",
+    "compute_reference/compute_reference": "73695755b654d0faee435323e964b9e4e4f87c710df5a38e274ff874dd30b8cd",
+    "cpu_cooler/cpu_cooler": "5014ca7f20e29dead2deb42c7360cdc478ffeed834f489248be8ec8a24b48ab5",
+    "display/display": "6863fb646ccd033c81389b592484600950372f87a5f1bf70bd7a47844823e0ab",
+    "front_bar/front_bar": "c0f8d0596bcb8d7bbb04afc5d68e3ab4793a1bf9d6e231ae85f5d4ea4bf9bb4c",
+    "pack_fit_gauge/pack_fit_gauge": "065fd256e22faeb181456c86105566539603c5ac2ffe816eb46ba23bca664b8d",
+    "pcb_package_fit/pcb_package_fit": "0597de04140a70fa9b8df353075bf405e91cec25e20efcd1d3df574a3ea30af0",
+    "pod/pod": "c9f2d7cf2a098c3b724928f5a6cb133ae65945a083c526103f0e6db72a160a0c",
+    "rear_bar/rear_bar": "579c80b38f79d14b595ece6c86d5fb0a9212809d0454a21834271ca37faf4fca",
+    "release_board/release_board": "17a7ab230c3f92331769a251b35c62e8131bb0fee5fe102a0f31686d0614cf7f",
+    "screen_foam/screen_foam": "089c6d906bbb1120d6e0d77f9c1ecf32bd1a9b994284facfd03a88240a0a0ead",
+    "screen_retainer/screen_retainer": "61a8b26ccf2e50d673530d4a447500c79535c945aa661335c8af9cf941f4a5a0",
+    "screen_tail/screen_tail": "474f1c15d481f02aa7a297eeb0ed84e3ff3292f2dc24a24666456e575dbee8f9",
+    "speaker_fit/speaker_fit": "159043918baaf5f6cf57f74e1c13f302eda58433700d8cc6c756efa96254ee86",
+    "touch_fit/touch_fit": "2b46676ea23622bcf1bb602891bfa0c6780abbb4e401e4f32a1cdbbff1b43fbd",
+    "xt_reference/xt_reference": "f8ddb6d9a4046aa2c7de167dcac34ec603fd12cb855708ed2c0522ec8cca9fc4"
+  },
+  "assetHashes": {
+    "raw_lcd_socket": "504b9584227db6e9942faceadb3f6e21c08d76d2b1e142ccfa9dea79109cca87",
+    "upper_pcb_e77531c4": "4b061ebb598b2194e6e88167bc18b7b2f66f550c0d5410d30e8e4aa4520c6a9a"
+  },
+  "shapeHashes": {
+    "badge": "468f190b36cd8e6ae9e05c90fb0208f84f51ed58b1dd53f37dc3904abf48037e",
+    "base": "3e5b65d2fd5ff7ef4b6b8804352d4e65c633f10b69b7d2acf5b3b18b42847fcf",
+    "border": "4dc88b528c77e31ccb7f0ab477e5a4965bcdd82495c1945aebf5f08c875a6c39",
+    "cooler": "68373e5ab764811d77c388f5b028bd6a5ba3c5e20a73449e67b21b57dfc84911",
+    "floor_screw_1": "7143c226b7273a76a7e949cc87d7da3745070c05420b0ebea6bece926b174a46",
+    "floor_screw_2": "0bb291330eea07685abac4401ce94852a74a450b38ff55fe08c567688ae269c0",
+    "floor_screw_3": "7ef594027d65a1dd5617d5009e80492a0e6fda1ff4f87a725b420061f074ffec",
+    "floor_screw_4": "20548271a249dc0cf8e035f5cd1c9abb4ff17959a062e1e2b1e6e1b5eb140cef",
+    "glass": "b8ed0deb8f7d265e818f62fd5f7d5d1562d33c7256681ca179931f5adaa34e5a",
+    "glass_tail": "57657bab473289dc8862dfd12006e2a143064f3afe4cee75585f1f3a2b779349",
+    "hood": "8dbab5247fd99839bc72668eada4df68e39ef75c0fb89d7680fbb5873e56a6ca",
+    "host_front_bar": "861b956e97c28d13eef9ad8576f4cb97549a067d2b6a18b0a3aa9d3eeb55ea23",
+    "host_rear_bar": "ead8a9b8cd3ad01b5f3f53ff0f7b8ca8e937d78a74935b54545de2b240c3ef9b",
+    "opi_cpu": "1afcb3e2cf53e8e591d5a9e71219f11c02c62458495725da161948b078c21922",
+    "opi_gpio": "656f6453f9d18a6a0ad3931a47a3c0f5b5dd0d0c1ed948600007bc1b91582bdb",
+    "opi_hdmi": "9d7529296740055d602c17e6dc5348e175925d50b7324fc13a6afb35a6604acf",
+    "opi_pcb": "f6796ef833d60f2ad152cc6d6afc5e0829f243765c4f5e5c4799925ac2832156",
+    "opi_ram": "6ded431fbdb3c1d5c957288ab5e0e7e5a0edec0e097592651c70d7f5275f71a8",
+    "opi_usb": "8a9f839ae531426d3e66a07783e28d90cfbe8838aead21e4d4f17372063c486d",
+    "pack_gauge": "361c0c3c31f3595004e522df503d9abc3cb816ab2b936cd8cc7766ec44f10d11",
+    "pcb_front_fix_0": "c30382ca92909a004e9beb5527b86a493c40eb7fb950c311a2a50b21f267e854",
+    "pcb_front_fix_1": "12b520e08c67a3b720c5a31456fb6d8a9f0c46737dc34fac0b7ca0fe52237146",
+    "rear_pcb_left_fix": "f5e26a38c40f03544c00b95b17f111c73e8e347e293dea039c18887cc3c2acca",
+    "rear_pcb_right_fix": "ce9fda4e14a73840de36816e7607989e0f97307e7f100feeb5cfeeaf9c5da170",
+    "regulator_envelope": "94391995854e107128f4732087dfd7763dc375194bf1e3d6349edf09b03c2b70",
+    "released_upper_board": "03b02d7bafdc0c14c120ec8e147e58928b1268abc426fb44c2c84fe5a65e6f6c",
+    "ret_screw_l": "acf49e638b87587803cd1f085dcb07eba9347645c06a69890997b0c51712a9e0",
+    "ret_screw_r": "f986ccc9a3ffd49835aa6c38e5e2ecb977abf08b0a66b1045ef344f4870f55b4",
+    "screen_foam_front": "eebd0d45a913412eda6f10c35e3ff9ab021e9c6c58390f5c172adeead00f02a7",
+    "screen_foam_rear": "6e5af1a997e96423da74c991499bd47a2a86f569180e559b200aa0c5ea7c9a5b",
+    "screen_retainer": "d5a465773499f7c6fb32aa9f5f8959a1ef03e912a3a771f600833eaf68308206",
+    "speaker": "26081e1d87c08c030a3e3f8fc45383594a5a1f364b07b1fbd145859fac6f45d4",
+    "speaker_seal": "fb811b1e0946724303de7f910761fb08d1e280e52160953a86a469b0545fca6f",
+    "stack_fix_l0": "c7f6cc657a0d1ab141191e9e5ef8daf02216a5e85682ddf3927fe93880a2e04c",
+    "stack_fix_l1": "a6eeab972b8814159e810a955b269e1e7906804a261845f599c7998ece52d294",
+    "stack_fix_r0": "844f5770e6a49ff7c9e3fffaec81b57414a3d4909a953d8c3ff696acc2deee21",
+    "stack_fix_r1": "f06f618bc4d5c8999d5c27a61275c7baba92edc81cc244a546e825fdeba6899c",
+    "thermal_tape": "591c4849b30882f6638101819843369ea7f3d9707271990971f4c9639c648e40",
+    "touch_module": "4ec7e91ae4ba3664ac58eb6a278193f06d095cfd2ba121a4b1ca279d18af2f95",
+    "upper": "245db111644109d06ba390f456290f0b9d7d3931ac5712d84cc84b3bee8d7b4a",
+    "xt_pair": "6cf63bf0f1954ccbf98826c6e6f69e173674add27884257136b56a997f4548a4"
+  },
+  "runtime": {
+    "manifestHash": "1c4316b479b14dbe876549f5f20b0bf753082185d86056311bbee307eb3705fe",
+    "pythonVersion": "3.12.13",
+    "build123dVersion": "0.10.0",
+    "ocpVersion": "7.8.1.1.post1",
+    "cadpyHash": "206c1d5f4b62889874ba26e7df99be17e7b8a4e77fe1c8efabe0b0a223462e83"
+  },
+  "artifacts": [
+    {
+      "path": "manufacturing/zero3w_handheld/releases/export-4a3f6e5d362f512639f6ff7135d3c43e/model.step",
+      "role": "model/step",
+      "sha256": "eafc0717317880ada87bf32536933241f69b50bec15e38f5859b964ad2c9c060",
+      "sizeBytes": 95459287
+    }
+  ],
+  "interference": {
+    "summary": "1 interfering pair",
+    "counts": {
+      "objects": 41,
+      "pairs": 820,
+      "exact": 0,
+      "mesh": 0,
+      "cached": 134,
+      "interference": 1,
+      "undeclared": 0,
+      "over_budget": 0,
+      "undetermined": 0
+    },
+    "overlaps": [
+      {
+        "a": "glass_tail",
+        "b": "released_upper_board",
+        "verdict": "declared",
+        "kind": "nominal_contact",
+        "reason": "屏幕尾线按名义插深进入 J_LCD。发布 STEP 将部分插槽建为实心，模型在此处重叠，实际锁紧和插深待试装。",
+        "maxDepthMm": 1.0208,
+        "volumeMm3": 2.887524,
+        "budgetMm": 1.75
+      }
+    ]
+  },
+  "authority": {
+    "version": 1,
+    "algorithm": "hmac-sha256",
+    "keyId": "170dbfcb2d2fb358c3f534507d863491",
+    "projectId": "e3185296-d6e3-4f6c-b6ba-b9f8cbebe2cd",
+    "receiptPath": "manufacturing/zero3w_handheld/releases/export-4a3f6e5d362f512639f6ff7135d3c43e/receipt.json",
+    "payloadSha256": "af050543f7451a7b297bcbb2104cc18d2fb1fcd1374c7f27a38706d13fe834e1",
+    "mac": "712368908dae4a7d5f6cc70d747ddd623e9a76e6fde6831f25ca2fe7d52b55f6"
+  },
+  "status": "handoff"
+}

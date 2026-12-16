@@ -1,0 +1,90 @@
+{
+  "source": "LCSC",
+  "looked_up_at": "2026-11-27T18:56:53.297Z",
+  "lcsc_code": "C5373447",
+  "manufacturer": "SHOU HAN(首韩)",
+  "manufacturer_part_number": "0.5-10P CTSJ-H2.0 119",
+  "description": "FFC/FPC Connector 10 Position 0.5mm Pitch Top Contact Surface Mount, Right Angle -55°C~+85°C",
+  "category": "FFC/FPC连接器",
+  "package": "SMD,P=0.5mm,Surface Mount,Right Angle",
+  "jlcpcb_part_class": "extended",
+  "parameters": {
+    "Locking Feature": "Slide Lock",
+    "Operating Temperature": "-25°C~+85°C",
+    "Number of Contacts": "10P",
+    "Pitch": "0.5mm",
+    "Current Rating": "500mA",
+    "Voltage Rating (Max)": "50V",
+    "Contact Plating": "Tin",
+    "Contact Type": "Top Contact",
+    "Mounting Type": "Surface Mount, Right Angle",
+    "FFC, FCB Thickness": "0.3mm",
+    "Contact Material": "Phosphor Bronze"
+  },
+  "lcsc_stock": 350,
+  "price_breaks": [
+    {
+      "quantity": 5,
+      "unitPrice": 0.6667,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 50,
+      "unitPrice": 0.5271,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 150,
+      "unitPrice": 0.4572,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 500,
+      "unitPrice": 0.4048,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 2000,
+      "unitPrice": 0.3629,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 4000,
+      "unitPrice": 0.342,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 5,
+      "unitPrice": 0.1067,
+      "currency": "USD"
+    },
+    {
+      "quantity": 50,
+      "unitPrice": 0.0844,
+      "currency": "USD"
+    },
+    {
+      "quantity": 150,
+      "unitPrice": 0.0732,
+      "currency": "USD"
+    },
+    {
+      "quantity": 500,
+      "unitPrice": 0.0648,
+      "currency": "USD"
+    },
+    {
+      "quantity": 2000,
+      "unitPrice": 0.0581,
+      "currency": "USD"
+    },
+    {
+      "quantity": 4000,
+      "unitPrice": 0.0548,
+      "currency": "USD"
+    }
+  ],
+  "product_url": "https://item.szlcsc.com/6227364.html",
+  "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/69ea55b2f475cc5eb2c564bc81a8e61a.pdf?productCode=C5373447",
+  "datasheet_file": null
+}

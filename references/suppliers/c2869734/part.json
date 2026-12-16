@@ -1,0 +1,87 @@
+{
+  "source": "LCSC",
+  "looked_up_at": "2026-11-27T18:49:23.581Z",
+  "lcsc_code": "C2869734",
+  "manufacturer": "TI(德州仪器)",
+  "manufacturer_part_number": "LM66100DCKR",
+  "description": "5.5-V, 1.5-A 79-mΩ, 低静态电流理想二极管,带输入极性保护",
+  "category": "理想二极管/ORing控制器",
+  "package": "SC-70-6",
+  "jlcpcb_part_class": "extended",
+  "parameters": {
+    "Input Voltage (Vin)": "1.5V~5.5V",
+    "Quiescent Current": "150nA",
+    "Operating temperature": "-40°C~+125°C",
+    "Continuous Current (Imax)": "1.5A",
+    "FET Type": "Integrated FET",
+    "RDS(on)": "95mΩ",
+    "Function": "Reverse current blocking;Reverse polarity protection;With enable",
+    "Number of Channels": "1"
+  },
+  "lcsc_stock": 8868,
+  "price_breaks": [
+    {
+      "quantity": 5,
+      "unitPrice": 1.2142,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 50,
+      "unitPrice": 0.9373,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 150,
+      "unitPrice": 0.8021,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 500,
+      "unitPrice": 0.6814,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 3000,
+      "unitPrice": 0.6483,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 6000,
+      "unitPrice": 0.6284,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 5,
+      "unitPrice": 0.2007,
+      "currency": "USD"
+    },
+    {
+      "quantity": 50,
+      "unitPrice": 0.1549,
+      "currency": "USD"
+    },
+    {
+      "quantity": 150,
+      "unitPrice": 0.1326,
+      "currency": "USD"
+    },
+    {
+      "quantity": 500,
+      "unitPrice": 0.1126,
+      "currency": "USD"
+    },
+    {
+      "quantity": 3000,
+      "unitPrice": 0.1072,
+      "currency": "USD"
+    },
+    {
+      "quantity": 6000,
+      "unitPrice": 0.1039,
+      "currency": "USD"
+    }
+  ],
+  "product_url": "https://item.szlcsc.com/3074411.html",
+  "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/39b83f23e3c09cbb1160ebe5b0150c11.pdf?productCode=C2869734",
+  "datasheet_file": "references/suppliers/c2869734/c2869734-datasheet.pdf"
+}

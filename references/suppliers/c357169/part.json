@@ -1,0 +1,81 @@
+{
+  "source": "LCSC",
+  "looked_up_at": "2026-12-11T21:58:38.805Z",
+  "lcsc_code": "C357169",
+  "manufacturer": "TAI-TECH(台庆)",
+  "manufacturer_part_number": "TMPC0503H-4R7MG-D",
+  "description": "4.7uH ±20% 6A",
+  "category": "功率电感",
+  "package": "2220",
+  "jlcpcb_part_class": "extended",
+  "parameters": {
+    "Current Rating": "5.5A",
+    "Inductance": "4.7uH",
+    "Tolerance": "±20%",
+    "Current - Saturation(Isat)": "6A",
+    "DC Resistance(DCR)": "48mΩ",
+    "Application Grade": "Consumer grade"
+  },
+  "lcsc_stock": 1065,
+  "price_breaks": [
+    {
+      "quantity": 5,
+      "unitPrice": 1.7021,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 50,
+      "unitPrice": 1.3493,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 150,
+      "unitPrice": 1.1981,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 500,
+      "unitPrice": 1.0095,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 5,
+      "unitPrice": 0.2799,
+      "currency": "USD"
+    },
+    {
+      "quantity": 50,
+      "unitPrice": 0.2219,
+      "currency": "USD"
+    },
+    {
+      "quantity": 150,
+      "unitPrice": 0.197,
+      "currency": "USD"
+    },
+    {
+      "quantity": 500,
+      "unitPrice": 0.166,
+      "currency": "USD"
+    },
+    {
+      "quantity": 2000,
+      "unitPrice": 0.1522,
+      "currency": "USD"
+    },
+    {
+      "quantity": 4000,
+      "unitPrice": 0.1439,
+      "currency": "USD"
+    }
+  ],
+  "product_url": "https://item.szlcsc.com/332274.html",
+  "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/806eb3df1caf80a58800e19685b23660.pdf?productCode=C357169",
+  "datasheet_file": "references/suppliers/c357169/c357169-datasheet.pdf",
+  "datasheet_markdown": "references/suppliers/c357169/c357169-datasheet.md",
+  "datasheet_sha256": "fd6f2028b846f8ad988d6a26e8a6c7b2f7ddc3ba68cdcf3ab5f69f915ee85ea5",
+  "datasheet_language": "en",
+  "datasheet_pages": 3,
+  "datasheet_scanned": false,
+  "datasheet_parser": "poppler-layout@1.1"
+}

@@ -1,0 +1,91 @@
+{
+  "source": "LCSC",
+  "looked_up_at": "2026-11-27T18:59:18.531Z",
+  "lcsc_code": "C93157",
+  "manufacturer": "OMRON(欧姆龙)",
+  "manufacturer_part_number": "B3F-1000",
+  "description": "Tactile Switch SPST 4.3mm 6mm x 6mm",
+  "category": "轻触开关",
+  "package": "Through Hole-4P,6x6mm",
+  "jlcpcb_part_class": "extended",
+  "parameters": {
+    "Voltage Rating": "24V",
+    "Switching Life": "1,000,000 cycles",
+    "Operating Temperature": "-25°C~+70°C",
+    "Width": "6mm",
+    "Termination Style": "PC Pin",
+    "Actuator Style": "Round Button",
+    "Mounting Type": "Through Hole",
+    "Length": "6mm",
+    "Circuit": "SPST - Normally Open",
+    "Operating Force": "1N",
+    "Height": "4.3mm",
+    "Contact Current": "50mA"
+  },
+  "lcsc_stock": 1777,
+  "price_breaks": [
+    {
+      "quantity": 5,
+      "unitPrice": 0.7819,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 50,
+      "unitPrice": 0.6102,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 200,
+      "unitPrice": 0.5244,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 500,
+      "unitPrice": 0.46,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 2500,
+      "unitPrice": 0.4085,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 5000,
+      "unitPrice": 0.3828,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 5,
+      "unitPrice": 0.1293,
+      "currency": "USD"
+    },
+    {
+      "quantity": 50,
+      "unitPrice": 0.1009,
+      "currency": "USD"
+    },
+    {
+      "quantity": 200,
+      "unitPrice": 0.0868,
+      "currency": "USD"
+    },
+    {
+      "quantity": 500,
+      "unitPrice": 0.0761,
+      "currency": "USD"
+    },
+    {
+      "quantity": 2500,
+      "unitPrice": 0.0676,
+      "currency": "USD"
+    },
+    {
+      "quantity": 5000,
+      "unitPrice": 0.0633,
+      "currency": "USD"
+    }
+  ],
+  "product_url": "https://item.szlcsc.com/94352.html",
+  "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/9be52e592702e0fadbb2cd2dc347ed83.pdf?productCode=C93157",
+  "datasheet_file": null
+}

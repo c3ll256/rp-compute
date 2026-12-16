@@ -1,6 +1,6 @@
 {
   "source": "LCSC",
-  "looked_up_at": "2026-11-23T09:51:55.774Z",
+  "looked_up_at": "2026-12-11T07:48:20.644Z",
   "lcsc_code": "C910544",
   "manufacturer": "ADI(亚德诺)/MAXIM(美信)",
   "manufacturer_part_number": "MAX98357AETE+T",
@@ -19,11 +19,11 @@
     "Class": "Class D",
     "Power Supply Rejection Ratio (PSRR)": "77dB"
   },
-  "lcsc_stock": 23834,
+  "lcsc_stock": 25086,
   "price_breaks": [
     {
       "quantity": 1,
-      "unitPrice": 7.61,
+      "unitPrice": 7.62,
       "currency": "CNY"
     },
     {
@@ -53,36 +53,42 @@
     },
     {
       "quantity": 1,
-      "unitPrice": 1.2575,
+      "unitPrice": 1.2585,
       "currency": "USD"
     },
     {
       "quantity": 10,
-      "unitPrice": 1.0922,
+      "unitPrice": 1.0917,
       "currency": "USD"
     },
     {
       "quantity": 30,
-      "unitPrice": 0.9353,
+      "unitPrice": 0.9348,
       "currency": "USD"
     },
     {
       "quantity": 100,
-      "unitPrice": 0.8179,
+      "unitPrice": 0.8176,
       "currency": "USD"
     },
     {
       "quantity": 500,
-      "unitPrice": 0.77,
+      "unitPrice": 0.7697,
       "currency": "USD"
     },
     {
       "quantity": 1000,
-      "unitPrice": 0.7469,
+      "unitPrice": 0.7465,
       "currency": "USD"
     }
   ],
   "product_url": "https://item.szlcsc.com/978950.html",
   "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/9dd365a93d191d8d6f09766b0e3ea172.pdf?productCode=C910544",
-  "datasheet_file": "references/suppliers/c910544/c910544-datasheet.pdf"
+  "datasheet_file": "references/suppliers/c910544/c910544-datasheet.pdf",
+  "datasheet_markdown": "references/suppliers/c910544/c910544-datasheet.md",
+  "datasheet_sha256": "1509d795a016246625d8614df332b18ad85943c9c6cd1bf009291220d4b0d5c3",
+  "datasheet_language": "en",
+  "datasheet_pages": 38,
+  "datasheet_scanned": false,
+  "datasheet_parser": "poppler-layout@1.1"
 }

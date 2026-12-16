@@ -1,0 +1,85 @@
+{
+  "source": "LCSC",
+  "looked_up_at": "2026-11-29T20:04:35.659Z",
+  "lcsc_code": "C2983086",
+  "manufacturer": "PROD(谱罗德)",
+  "manufacturer_part_number": "PSPMAA0605H-1R0M-ANP",
+  "description": "1uH ±20% 18A",
+  "category": "一体成型电感",
+  "package": "SMD,7.1x6.6mm",
+  "jlcpcb_part_class": "extended",
+  "parameters": {
+    "Current Rating": "11A",
+    "Inductance": "1uH",
+    "Tolerance": "±20%",
+    "Current - Saturation(Isat)": "18A",
+    "DC Resistance(DCR)": "6.7mΩ",
+    "Application Grade": "Consumer grade"
+  },
+  "lcsc_stock": 213,
+  "price_breaks": [
+    {
+      "quantity": 5,
+      "unitPrice": 1.0762,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 50,
+      "unitPrice": 0.8494,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 150,
+      "unitPrice": 0.7522,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 1000,
+      "unitPrice": 0.604,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 2000,
+      "unitPrice": 0.55,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 5000,
+      "unitPrice": 0.5175,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 5,
+      "unitPrice": 0.1764,
+      "currency": "USD"
+    },
+    {
+      "quantity": 50,
+      "unitPrice": 0.1393,
+      "currency": "USD"
+    },
+    {
+      "quantity": 150,
+      "unitPrice": 0.1233,
+      "currency": "USD"
+    },
+    {
+      "quantity": 1000,
+      "unitPrice": 0.099,
+      "currency": "USD"
+    },
+    {
+      "quantity": 2000,
+      "unitPrice": 0.0902,
+      "currency": "USD"
+    },
+    {
+      "quantity": 5000,
+      "unitPrice": 0.0849,
+      "currency": "USD"
+    }
+  ],
+  "product_url": "https://item.szlcsc.com/3416338.html",
+  "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/2b06524d8217630c9de93c845230e3af.pdf?productCode=C2983086",
+  "datasheet_file": "references/suppliers/c2983086/c2983086-datasheet.pdf"
+}

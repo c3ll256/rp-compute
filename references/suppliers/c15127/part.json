@@ -1,0 +1,88 @@
+{
+  "source": "LCSC",
+  "looked_up_at": "2026-11-24T09:42:06.954Z",
+  "lcsc_code": "C15127",
+  "manufacturer": "AOS",
+  "manufacturer_part_number": "AO3401A",
+  "description": "30V 4A Surface Mount SOT-23",
+  "category": "场效应管(MOSFET)",
+  "package": "SOT-23",
+  "jlcpcb_part_class": "basic",
+  "parameters": {
+    "Drain to Source Voltage": "30V",
+    "Output Capacitance(Coss)": "80pF",
+    "Current - Continuous Drain(Id)": "4A",
+    "Ciss-Input Capacitance": "645pF",
+    "Reverse Transfer Capacitance (Crss)": "55pF",
+    "RDS(on)": "47mΩ@10V;60mΩ@4.5V;85mΩ@2.5V",
+    "Number": "1 P-Channel",
+    "Gate Charge(Qg)": "14nC@10V",
+    "Gate Threshold Voltage (Vgs(th))": "900mV"
+  },
+  "lcsc_stock": 122594,
+  "price_breaks": [
+    {
+      "quantity": 5,
+      "unitPrice": 0.5005,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 50,
+      "unitPrice": 0.3949,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 150,
+      "unitPrice": 0.3407,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 500,
+      "unitPrice": 0.2959,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 3000,
+      "unitPrice": 0.2803,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 6000,
+      "unitPrice": 0.2698,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 5,
+      "unitPrice": 0.0827,
+      "currency": "USD"
+    },
+    {
+      "quantity": 50,
+      "unitPrice": 0.0653,
+      "currency": "USD"
+    },
+    {
+      "quantity": 150,
+      "unitPrice": 0.0563,
+      "currency": "USD"
+    },
+    {
+      "quantity": 500,
+      "unitPrice": 0.0489,
+      "currency": "USD"
+    },
+    {
+      "quantity": 3000,
+      "unitPrice": 0.0464,
+      "currency": "USD"
+    },
+    {
+      "quantity": 6000,
+      "unitPrice": 0.0446,
+      "currency": "USD"
+    }
+  ],
+  "product_url": "https://item.szlcsc.com/15801.html",
+  "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/fee353dd1e9e0bc90b295f14f381aa4c.pdf?productCode=C15127",
+  "datasheet_file": "references/suppliers/c15127/c15127-datasheet.pdf"
+}

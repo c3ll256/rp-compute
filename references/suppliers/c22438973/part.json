@@ -1,0 +1,82 @@
+{
+  "source": "LCSC",
+  "looked_up_at": "2026-11-29T19:38:14.016Z",
+  "lcsc_code": "C22438973",
+  "manufacturer": "TI(德州仪器)",
+  "manufacturer_part_number": "TPS25730DREFR",
+  "description": "USB Type-C 和 USB PD 控制器,集成电源开关,优化用于电源应用",
+  "category": "快充协议芯片",
+  "package": "QFN-38(4x6)",
+  "jlcpcb_part_class": "extended",
+  "parameters": {
+    "Type": "Power Receiver Controller",
+    "Features": "Soft-start;Overvoltage Protection;Under-voltage lockout;Thermal Protection;Reverse current protection",
+    "Number of Lines": "1C",
+    "Protocol": "PD 3.1",
+    "Operating Temperature": "-40°C~+125°C",
+    "Output Power": "100W",
+    "Voltage - Supply": "3V~3.6V;4V~22V",
+    "Output Voltage": "5V;9V;12V;15V;20V"
+  },
+  "lcsc_stock": 901,
+  "price_breaks": [
+    {
+      "quantity": 1,
+      "unitPrice": 20.74,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 10,
+      "unitPrice": 18.04,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 30,
+      "unitPrice": 16.35,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 100,
+      "unitPrice": 14.62,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 500,
+      "unitPrice": 13.84,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 1,
+      "unitPrice": 3.4277,
+      "currency": "USD"
+    },
+    {
+      "quantity": 10,
+      "unitPrice": 2.9815,
+      "currency": "USD"
+    },
+    {
+      "quantity": 30,
+      "unitPrice": 2.7022,
+      "currency": "USD"
+    },
+    {
+      "quantity": 100,
+      "unitPrice": 2.4163,
+      "currency": "USD"
+    },
+    {
+      "quantity": 500,
+      "unitPrice": 2.2874,
+      "currency": "USD"
+    },
+    {
+      "quantity": 1000,
+      "unitPrice": 2.2312,
+      "currency": "USD"
+    }
+  ],
+  "product_url": "https://item.szlcsc.com/24080701.html",
+  "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/ec4c4b0aa80cee6b3143c4c7ea7eaabd.pdf?productCode=C22438973",
+  "datasheet_file": "references/suppliers/c22438973/c22438973-datasheet.pdf"
+}

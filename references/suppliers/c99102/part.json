@@ -1,0 +1,62 @@
+{
+  "source": "LCSC",
+  "looked_up_at": "2026-11-27T18:59:21.704Z",
+  "lcsc_code": "C99102",
+  "manufacturer": "AMASS(艾迈斯)",
+  "manufacturer_part_number": "XT30U-F",
+  "description": "Connector XT30U-F Female Plug Lightweight",
+  "category": "电源连接器/插头",
+  "package": "-",
+  "jlcpcb_part_class": "extended",
+  "parameters": {
+    "colour": "Yellow",
+    "Connector type": "Plug",
+    "interface form": "Female"
+  },
+  "lcsc_stock": 6969,
+  "price_breaks": [
+    {
+      "quantity": 5,
+      "unitPrice": 1.2613,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 50,
+      "unitPrice": 1.1773,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 1000,
+      "unitPrice": 0.9674,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 5000,
+      "unitPrice": 0.9254,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 5,
+      "unitPrice": 0.2087,
+      "currency": "USD"
+    },
+    {
+      "quantity": 50,
+      "unitPrice": 0.1948,
+      "currency": "USD"
+    },
+    {
+      "quantity": 1000,
+      "unitPrice": 0.1601,
+      "currency": "USD"
+    },
+    {
+      "quantity": 5000,
+      "unitPrice": 0.1531,
+      "currency": "USD"
+    }
+  ],
+  "product_url": "https://item.szlcsc.com/100315.html",
+  "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/4a91eda3c9be8a4f16823f5142a3e025.pdf?productCode=C99102",
+  "datasheet_file": null
+}

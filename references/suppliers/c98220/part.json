@@ -1,0 +1,82 @@
+{
+  "source": "LCSC",
+  "looked_up_at": "2026-12-01T21:18:05.783Z",
+  "lcsc_code": "C98220",
+  "manufacturer": "YAGEO(国巨)",
+  "manufacturer_part_number": "RC0603FR-0710KL",
+  "description": "厚膜电阻 10kΩ ±1% 100mW",
+  "category": "贴片电阻",
+  "package": "0603",
+  "jlcpcb_part_class": "extended",
+  "parameters": {
+    "Power(Watts)": "100mW",
+    "Resistance": "10kΩ",
+    "Voltage Rating": "75V",
+    "Type": "Thick Film Resistor",
+    "Temperature Coefficient": "±100ppm/°C",
+    "Tolerance": "±1%",
+    "Operating Temperature": "-55°C~+155°C"
+  },
+  "lcsc_stock": 1006900,
+  "price_breaks": [
+    {
+      "quantity": 100,
+      "unitPrice": 0.0135,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 1000,
+      "unitPrice": 0.0103,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 5000,
+      "unitPrice": 0.0086,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 10000,
+      "unitPrice": 0.0076,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 50000,
+      "unitPrice": 0.0065,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 100,
+      "unitPrice": 0.0023,
+      "currency": "USD"
+    },
+    {
+      "quantity": 1000,
+      "unitPrice": 0.0018,
+      "currency": "USD"
+    },
+    {
+      "quantity": 5000,
+      "unitPrice": 0.0015,
+      "currency": "USD"
+    },
+    {
+      "quantity": 10000,
+      "unitPrice": 0.0013,
+      "currency": "USD"
+    },
+    {
+      "quantity": 50000,
+      "unitPrice": 0.0011,
+      "currency": "USD"
+    }
+  ],
+  "product_url": "https://item.szlcsc.com/99429.html",
+  "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/b426be3ce22c6de3e0c3a2248e49159e.pdf?productCode=C98220",
+  "datasheet_file": "references/suppliers/c98220/c98220-datasheet.pdf",
+  "datasheet_markdown": "references/suppliers/c98220/c98220-datasheet.md",
+  "datasheet_sha256": "e7dbabb0611925227ccfc429c14c8833a7b1f2c755684444124446f20b22a229",
+  "datasheet_language": "en",
+  "datasheet_pages": 11,
+  "datasheet_scanned": false,
+  "datasheet_parser": "poppler-layout@1.1"
+}

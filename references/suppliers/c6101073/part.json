@@ -1,0 +1,38 @@
+{
+  "source": "LCSC",
+  "looked_up_at": "2026-11-27T18:57:33.182Z",
+  "lcsc_code": "C6101073",
+  "manufacturer": "Wurth(伍尔特)",
+  "manufacturer_part_number": "74437349022",
+  "description": "2.2uH ±20% 14A",
+  "category": "功率电感",
+  "package": "SMD,7.3x6.6mm",
+  "jlcpcb_part_class": "unknown",
+  "parameters": {},
+  "lcsc_stock": null,
+  "price_breaks": [
+    {
+      "quantity": 1,
+      "unitPrice": 20.63,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 200,
+      "unitPrice": 8.24,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 500,
+      "unitPrice": 7.96,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 800,
+      "unitPrice": 7.83,
+      "currency": "CNY"
+    }
+  ],
+  "product_url": "https://item.szlcsc.com/7043047.html",
+  "datasheet_url": "https://atta.szlcsc.comhttps//www.we-online.com/components/products/datasheet/74437349022.pdf",
+  "datasheet_file": null
+}

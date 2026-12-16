@@ -1,0 +1,93 @@
+{
+  "source": "LCSC",
+  "looked_up_at": "2026-12-01T21:19:21.002Z",
+  "lcsc_code": "C22383468",
+  "manufacturer": "SHOU HAN(首韩)",
+  "manufacturer_part_number": "SH-U262-161N-4BVC11",
+  "description": "USB-C (USB TYPE-C) Receptacle Connector 16 Position Surface Mount, Right Angle",
+  "category": "USB连接器",
+  "package": "SMD",
+  "jlcpcb_part_class": "extended",
+  "parameters": {
+    "Number of Ports": "1",
+    "Number of Contacts": "16P",
+    "Connector Type": "Type-C",
+    "Voltage Rating": "5V",
+    "Operating Temperature": "-25°C~+85°C",
+    "Length": "7.35mm",
+    "Gender": "Female",
+    "Mounting Type": "Surface Mount, Right Angle"
+  },
+  "lcsc_stock": 21410,
+  "price_breaks": [
+    {
+      "quantity": 5,
+      "unitPrice": 0.5085,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 50,
+      "unitPrice": 0.4029,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 150,
+      "unitPrice": 0.3501,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 1000,
+      "unitPrice": 0.3105,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 2000,
+      "unitPrice": 0.2788,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 5000,
+      "unitPrice": 0.2629,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 5,
+      "unitPrice": 0.0842,
+      "currency": "USD"
+    },
+    {
+      "quantity": 50,
+      "unitPrice": 0.0667,
+      "currency": "USD"
+    },
+    {
+      "quantity": 150,
+      "unitPrice": 0.058,
+      "currency": "USD"
+    },
+    {
+      "quantity": 1000,
+      "unitPrice": 0.0514,
+      "currency": "USD"
+    },
+    {
+      "quantity": 2000,
+      "unitPrice": 0.0462,
+      "currency": "USD"
+    },
+    {
+      "quantity": 5000,
+      "unitPrice": 0.0435,
+      "currency": "USD"
+    }
+  ],
+  "product_url": "https://item.szlcsc.com/23926532.html",
+  "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/24f4c4b83f1a70553389e459ce4cc036.pdf?productCode=C22383468",
+  "datasheet_file": "references/suppliers/c22383468/c22383468-datasheet.pdf",
+  "datasheet_markdown": "references/suppliers/c22383468/c22383468-datasheet.md",
+  "datasheet_sha256": "162f0a1633f80d42cadcfbb7d01c48eda07875f7a9469c2138f726d6668c1838",
+  "datasheet_language": "mixed",
+  "datasheet_pages": 6,
+  "datasheet_scanned": false,
+  "datasheet_parser": "poppler-layout@1.1"
+}

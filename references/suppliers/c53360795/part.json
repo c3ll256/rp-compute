@@ -1,0 +1,85 @@
+{
+  "source": "LCSC",
+  "looked_up_at": "2026-11-24T09:48:55.494Z",
+  "lcsc_code": "C53360795",
+  "manufacturer": "Bossie(博锡)",
+  "manufacturer_part_number": "BX-TYPE-C-169",
+  "description": "Type-C 公 焊线式",
+  "category": "USB连接器",
+  "package": "SMD",
+  "jlcpcb_part_class": "unknown",
+  "parameters": {
+    "Mounting Type": "Wire Soldering",
+    "Connector Type": "Type-C",
+    "Voltage Rating": "20V",
+    "Gender": "Male",
+    "Connect-Disconnect Life": "10,000 cycles",
+    "Number of Ports": "1"
+  },
+  "lcsc_stock": 1071,
+  "price_breaks": [
+    {
+      "quantity": 1,
+      "unitPrice": 2.54,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 10,
+      "unitPrice": 1.99,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 56,
+      "unitPrice": 1.76,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 112,
+      "unitPrice": 1.46,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 504,
+      "unitPrice": 1.33,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 1008,
+      "unitPrice": 1.25,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 1,
+      "unitPrice": 0.4132,
+      "currency": "USD"
+    },
+    {
+      "quantity": 10,
+      "unitPrice": 0.3237,
+      "currency": "USD"
+    },
+    {
+      "quantity": 56,
+      "unitPrice": 0.2863,
+      "currency": "USD"
+    },
+    {
+      "quantity": 112,
+      "unitPrice": 0.2375,
+      "currency": "USD"
+    },
+    {
+      "quantity": 504,
+      "unitPrice": 0.2164,
+      "currency": "USD"
+    },
+    {
+      "quantity": 1008,
+      "unitPrice": 0.2034,
+      "currency": "USD"
+    }
+  ],
+  "product_url": "https://item.szlcsc.com/56468046.html",
+  "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/207be7aacf1b58bbad27ba427e3515b4.pdf?productCode=C53360795",
+  "datasheet_file": "references/suppliers/c53360795/c53360795-datasheet.pdf"
+}

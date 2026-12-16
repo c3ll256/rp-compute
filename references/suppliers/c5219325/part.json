@@ -1,0 +1,58 @@
+{
+  "source": "LCSC",
+  "looked_up_at": "2026-11-27T18:02:55.524Z",
+  "lcsc_code": "C5219325",
+  "manufacturer": "TI(德州仪器)",
+  "manufacturer_part_number": "TPSM63606RDLR",
+  "description": "Buck Switching Regulator IC Adjustable 1V~16V 1 Output 6A B3QFN-20(5x5.5)",
+  "category": "DC-DC电源模块",
+  "package": "B3QFN-20(5x5.5)",
+  "jlcpcb_part_class": "extended",
+  "parameters": {},
+  "lcsc_stock": 2016,
+  "price_breaks": [
+    {
+      "quantity": 1,
+      "unitPrice": 102.55,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 10,
+      "unitPrice": 98.2,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 30,
+      "unitPrice": 90.67,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 100,
+      "unitPrice": 84.09,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 1,
+      "unitPrice": 16.9612,
+      "currency": "USD"
+    },
+    {
+      "quantity": 10,
+      "unitPrice": 16.2417,
+      "currency": "USD"
+    },
+    {
+      "quantity": 30,
+      "unitPrice": 14.9963,
+      "currency": "USD"
+    },
+    {
+      "quantity": 100,
+      "unitPrice": 13.908,
+      "currency": "USD"
+    }
+  ],
+  "product_url": "https://item.szlcsc.com/5915066.html",
+  "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/65ab1768e68085febff0e342c57d2fb5.pdf?productCode=C5219325",
+  "datasheet_file": null
+}

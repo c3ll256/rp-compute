@@ -1,0 +1,92 @@
+{
+  "source": "LCSC",
+  "looked_up_at": "2026-11-27T18:49:13.779Z",
+  "lcsc_code": "C269266",
+  "manufacturer": "AOS",
+  "manufacturer_part_number": "AON7410",
+  "description": "N-Channel 30V 50A Surface Mount DFN-8(3x3)",
+  "category": "场效应管(MOSFET)",
+  "package": "DFN-8(3x3)",
+  "jlcpcb_part_class": "extended",
+  "parameters": {
+    "Output Capacitance(Coss)": "143pF",
+    "Ciss-Input Capacitance": "660pF",
+    "Pd - Power Dissipation": "20W",
+    "Operating Temperature": "-55°C~+150°C",
+    "Drain to Source Voltage": "30V",
+    "Current - Continuous Drain(Id)": "50A",
+    "Reverse Transfer Capacitance (Crss)": "77pF",
+    "RDS(on)": "20mΩ@10V",
+    "Number": "1 N-channel",
+    "Gate Charge(Qg)": "12nC@10V",
+    "Vgs": "±20V",
+    "Gate Threshold Voltage (Vgs(th))": "2.5V",
+    "Type": "N-Channel"
+  },
+  "lcsc_stock": 1875,
+  "price_breaks": [
+    {
+      "quantity": 5,
+      "unitPrice": 0.5712,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 50,
+      "unitPrice": 0.4512,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 150,
+      "unitPrice": 0.3912,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 500,
+      "unitPrice": 0.3462,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 2500,
+      "unitPrice": 0.2665,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 5000,
+      "unitPrice": 0.2485,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 5,
+      "unitPrice": 0.0939,
+      "currency": "USD"
+    },
+    {
+      "quantity": 50,
+      "unitPrice": 0.0742,
+      "currency": "USD"
+    },
+    {
+      "quantity": 150,
+      "unitPrice": 0.0643,
+      "currency": "USD"
+    },
+    {
+      "quantity": 500,
+      "unitPrice": 0.0569,
+      "currency": "USD"
+    },
+    {
+      "quantity": 2500,
+      "unitPrice": 0.0438,
+      "currency": "USD"
+    },
+    {
+      "quantity": 5000,
+      "unitPrice": 0.0409,
+      "currency": "USD"
+    }
+  ],
+  "product_url": "https://item.szlcsc.com/258729.html",
+  "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/4b7d54954d4c3ad63c6a43bd4902ecd7.pdf?productCode=C269266",
+  "datasheet_file": "references/suppliers/c269266/c269266-datasheet.pdf"
+}

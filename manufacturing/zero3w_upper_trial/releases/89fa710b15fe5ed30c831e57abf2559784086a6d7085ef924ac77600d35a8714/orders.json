@@ -1,0 +1,107 @@
+{
+  "schemaVersion": 1,
+  "orders": [],
+  "lastQuote": {
+    "quoteId": "d329b3c5-8631-418d-b045-355868cfd33a",
+    "quotedAt": "2026-12-15T11:57:12.054Z",
+    "board": {
+      "designId": "zero3w_upper_trial",
+      "releaseId": "89fa710b15fe5ed30c831e57abf2559784086a6d7085ef924ac77600d35a8714",
+      "buildId": "5fc1a20cb29ccaef815edca8c99627e3b06f109320bbd805e650c9d108562aa9",
+      "approvedAt": "2026-12-14T16:23:12.312Z",
+      "boardName": "Zero 3W  /  Upper carrier  ·  Rev E",
+      "dimensionsMm": {
+        "width": 71.2,
+        "height": 59.9
+      },
+      "layers": 4,
+      "thicknessMm": 1,
+      "copperWeightOz": 1,
+      "surfaceFinish": "HASL_LF",
+      "solderMaskColor": "Green",
+      "silkscreenColor": "White",
+      "hasSmtData": true,
+      "defaultAssemblySide": "top",
+      "uniqueBomParts": 63,
+      "placementsCount": 89,
+      "extendedPartsCount": 33,
+      "readyForFabrication": true,
+      "readyForAssembly": true
+    },
+    "quantity": 5,
+    "assemblySide": "top",
+    "surfaceFinish": "HASL_LF",
+    "solderMaskColor": "Green",
+    "shippingCountry": "JP",
+    "advisories": [
+      {
+        "code": "extended_feeder_parts",
+        "severity": "info",
+        "supplier": "jlcpcb",
+        "title": "33 extended library parts in BOM (~$99 feeder setup)",
+        "summary": "JLCPCB charges a feeder loading fee (~$3 per unique extended part). Swapping to Basic parts during layout reduces prototype cost."
+      }
+    ],
+    "quotes": [
+      {
+        "supplier": "jlcpcb",
+        "supplierLabel": "JLCPCB",
+        "priceStatus": "unavailable",
+        "checkoutSupported": false,
+        "currency": "USD",
+        "total": 0,
+        "boardTotal": 0,
+        "assemblyTotal": 0,
+        "componentsTotal": 0,
+        "shippingTotal": 0,
+        "componentsStatus": "not_included",
+        "breakdown": [],
+        "unmatchedParts": [],
+        "error": "JLCPCB Gerber upload returned HTTP 500.",
+        "errorCode": "parse_error"
+      },
+      {
+        "supplier": "pcbway",
+        "supplierLabel": "PCBWay",
+        "priceStatus": "pending_review",
+        "checkoutSupported": false,
+        "currency": "USD",
+        "total": 66.31,
+        "listTotal": 159.79,
+        "boardTotal": 32.2,
+        "assemblyTotal": 29,
+        "componentsTotal": 0,
+        "shippingTotal": 5.11,
+        "componentsStatus": "not_included",
+        "shippingMethod": "Global Standard Shipping",
+        "leadTimeText": "5-6 days",
+        "estimatedDeliveryText": "6-8 days transit",
+        "breakdown": [
+          {
+            "kind": "bare_board",
+            "label": "Bare PCB fabrication (5 pcs)",
+            "amount": 32.2,
+            "currency": "USD",
+            "detail": "4-5 days build"
+          },
+          {
+            "kind": "assembly",
+            "label": "SMT assembly (promo rate)",
+            "amount": 29,
+            "currency": "USD",
+            "detail": "Standard $122.48 before promotion"
+          },
+          {
+            "kind": "shipping",
+            "label": "Shipping (Global Standard Shipping)",
+            "amount": 5.11,
+            "currency": "USD",
+            "detail": "Est. 6-8 days transit"
+          }
+        ],
+        "unmatchedParts": [],
+        "quoteUrl": "https://www.pcbway.com/quotesmt.aspx"
+      }
+    ]
+  }
+}

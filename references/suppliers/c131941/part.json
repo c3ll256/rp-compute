@@ -1,0 +1,87 @@
+{
+  "source": "LCSC",
+  "looked_up_at": "2026-11-29T20:01:52.614Z",
+  "lcsc_code": "C131941",
+  "manufacturer": "TI(德州仪器)",
+  "manufacturer_part_number": "TPS22918DBVR",
+  "description": "5.5V、2A、导通电阻的负载开关",
+  "category": "功率电子开关",
+  "package": "SOT-23-6",
+  "jlcpcb_part_class": "extended",
+  "parameters": {
+    "Operating Temperature": "-40°C~+105°C",
+    "Features": "Output discharge function;Soft-start;Integrated charge pump",
+    "number of channels": "1",
+    "Control Input Logic": "Active High",
+    "Maximum Continuous Current": "2A",
+    "Operating Voltage": "1V~5.5V",
+    "RDS(on)": "53mΩ",
+    "Type": "Load Switch"
+  },
+  "lcsc_stock": 9202,
+  "price_breaks": [
+    {
+      "quantity": 5,
+      "unitPrice": 2.0812,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 50,
+      "unitPrice": 1.5303,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 150,
+      "unitPrice": 1.2614,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 500,
+      "unitPrice": 0.924,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 3000,
+      "unitPrice": 0.8581,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 6000,
+      "unitPrice": 0.8185,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 5,
+      "unitPrice": 0.3443,
+      "currency": "USD"
+    },
+    {
+      "quantity": 50,
+      "unitPrice": 0.2532,
+      "currency": "USD"
+    },
+    {
+      "quantity": 150,
+      "unitPrice": 0.2087,
+      "currency": "USD"
+    },
+    {
+      "quantity": 500,
+      "unitPrice": 0.1529,
+      "currency": "USD"
+    },
+    {
+      "quantity": 3000,
+      "unitPrice": 0.142,
+      "currency": "USD"
+    },
+    {
+      "quantity": 6000,
+      "unitPrice": 0.1354,
+      "currency": "USD"
+    }
+  ],
+  "product_url": "https://item.szlcsc.com/143237.html",
+  "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/a6e81dbcd7e3513b1038fbe37550c0c2.pdf?productCode=C131941",
+  "datasheet_file": "references/suppliers/c131941/c131941-datasheet.pdf"
+}

@@ -1,0 +1,50 @@
+{
+  "source": "LCSC",
+  "looked_up_at": "2026-11-25T10:01:03.605Z",
+  "lcsc_code": "C30169739",
+  "manufacturer": "TI(德州仪器)",
+  "manufacturer_part_number": "TPS25751DREFR",
+  "description": "USB Type-C和USB PD控制器,集成电源开关,适用于电源应用",
+  "category": "USB集线器",
+  "package": "WQFN-38(6x4)",
+  "jlcpcb_part_class": "extended",
+  "parameters": {
+    "Type": "Controller",
+    "Features": "PD protocol support;BC1.2 protocol support;Port power switch control;Downstream port power switch;Error detection and recovery;Internal regulator;ESD Protection;Overcurrent Protection",
+    "Operating Temperature": "-40°C~+125°C",
+    "Voltage - Supply": "3V~3.6V",
+    "Supply Current": "6mA",
+    "Quiescent Supply Current": "56uA"
+  },
+  "lcsc_stock": null,
+  "price_breaks": [
+    {
+      "quantity": 3000,
+      "unitPrice": 12.257,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 1,
+      "unitPrice": 2.3406,
+      "currency": "USD"
+    },
+    {
+      "quantity": 10,
+      "unitPrice": 2.2976,
+      "currency": "USD"
+    },
+    {
+      "quantity": 30,
+      "unitPrice": 2.2679,
+      "currency": "USD"
+    },
+    {
+      "quantity": 100,
+      "unitPrice": 2.2382,
+      "currency": "USD"
+    }
+  ],
+  "product_url": "https://item.szlcsc.com/31899966.html",
+  "datasheet_url": "https://www.ti.com/lit/ds/symlink/tps25751.pdf",
+  "datasheet_file": null
+}

@@ -1,0 +1,48 @@
+{
+  "source": "LCSC",
+  "looked_up_at": "2026-11-24T10:22:28.078Z",
+  "lcsc_code": "C2874233",
+  "manufacturer": "TDK",
+  "manufacturer_part_number": "CGA6P3X7S1H106K250AB",
+  "description": "10uF ±10% 50V Ceramic Capacitor X7S 1210",
+  "category": "Ceramic Capacitors",
+  "package": "1210",
+  "jlcpcb_part_class": "extended",
+  "parameters": {
+    "Capacitance": "10uF",
+    "Temperature Coefficient": "X7S",
+    "Tolerance": "±10%",
+    "Voltage Rating": "50V"
+  },
+  "lcsc_stock": null,
+  "price_breaks": [
+    {
+      "quantity": 1,
+      "unitPrice": 0.8767,
+      "currency": "USD"
+    },
+    {
+      "quantity": 10,
+      "unitPrice": 0.8553,
+      "currency": "USD"
+    },
+    {
+      "quantity": 30,
+      "unitPrice": 0.8414,
+      "currency": "USD"
+    },
+    {
+      "quantity": 100,
+      "unitPrice": 0.8276,
+      "currency": "USD"
+    },
+    {
+      "quantity": 104,
+      "unitPrice": 0.7831,
+      "currency": "USD"
+    }
+  ],
+  "product_url": "https://www.lcsc.com/product-detail/C2874233.html",
+  "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/4fb65a6126b9f2a326f0af53083e3e4f.pdf?productCode=C2874233",
+  "datasheet_file": null
+}

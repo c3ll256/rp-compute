@@ -1,0 +1,91 @@
+{
+  "source": "LCSC",
+  "looked_up_at": "2026-11-24T09:45:39.471Z",
+  "lcsc_code": "C7420321",
+  "manufacturer": "R+O(宏嘉诚)",
+  "manufacturer_part_number": "2N7002",
+  "description": "N-Channel 60V 115mA 225mW Surface Mount SOT-23",
+  "category": "场效应管(MOSFET)",
+  "package": "SOT-23",
+  "jlcpcb_part_class": "extended",
+  "parameters": {
+    "Drain to Source Voltage": "60V",
+    "Operating Temperature": "-55°C~+150°C",
+    "Output Capacitance(Coss)": "25pF",
+    "Current - Continuous Drain(Id)": "115mA",
+    "Ciss-Input Capacitance": "50pF",
+    "Pd - Power Dissipation": "225mW",
+    "Reverse Transfer Capacitance (Crss)": "5pF",
+    "RDS(on)": "900mΩ@10V",
+    "Number": "1 N-channel",
+    "Gate Charge(Qg)": "1.6nC@10V",
+    "Gate Threshold Voltage (Vgs(th))": "1.6V",
+    "Type": "N-Channel"
+  },
+  "lcsc_stock": 18729,
+  "price_breaks": [
+    {
+      "quantity": 50,
+      "unitPrice": 0.1021,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 500,
+      "unitPrice": 0.082,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 3000,
+      "unitPrice": 0.0731,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 6000,
+      "unitPrice": 0.0664,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 24000,
+      "unitPrice": 0.0637,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 51000,
+      "unitPrice": 0.0619,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 50,
+      "unitPrice": 0.0169,
+      "currency": "USD"
+    },
+    {
+      "quantity": 500,
+      "unitPrice": 0.0136,
+      "currency": "USD"
+    },
+    {
+      "quantity": 3000,
+      "unitPrice": 0.0121,
+      "currency": "USD"
+    },
+    {
+      "quantity": 6000,
+      "unitPrice": 0.011,
+      "currency": "USD"
+    },
+    {
+      "quantity": 24000,
+      "unitPrice": 0.0106,
+      "currency": "USD"
+    },
+    {
+      "quantity": 51000,
+      "unitPrice": 0.0103,
+      "currency": "USD"
+    }
+  ],
+  "product_url": "https://item.szlcsc.com/8397143.html",
+  "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/ee9c3f6fbed80ffd70ecaec0eec4608b.pdf?productCode=C7420321",
+  "datasheet_file": "references/suppliers/c7420321/c7420321-datasheet.pdf"
+}

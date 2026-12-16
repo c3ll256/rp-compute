@@ -1,6 +1,6 @@
 {
   "source": "LCSC",
-  "looked_up_at": "2026-11-23T17:45:25.127Z",
+  "looked_up_at": "2026-11-27T18:59:36.916Z",
   "lcsc_code": "C25489",
   "manufacturer": "UNI-ROYAL(厚声)",
   "manufacturer_part_number": "25121WJ047JT4E",
@@ -17,7 +17,7 @@
     "Temperature Coefficient": "±200ppm/°C",
     "Operating Temperature": "-55°C~+155°C"
   },
-  "lcsc_stock": 19013,
+  "lcsc_stock": 18828,
   "price_breaks": [
     {
       "quantity": 10,
@@ -77,5 +77,5 @@
   ],
   "product_url": "https://item.szlcsc.com/26232.html",
   "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/0a975aaa49b7c97f38a963127be4a823.pdf?productCode=C25489",
-  "datasheet_file": "references/suppliers/c25489/c25489-datasheet.pdf"
+  "datasheet_file": null
 }

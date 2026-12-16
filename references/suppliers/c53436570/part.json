@@ -1,0 +1,87 @@
+{
+  "source": "LCSC",
+  "looked_up_at": "2026-11-24T09:36:27.874Z",
+  "lcsc_code": "C53436570",
+  "manufacturer": "HOAUC(华宇创)",
+  "manufacturer_part_number": "HYCW655-USBC12-133B",
+  "description": "符合RoHS环保要求的Type-C公头",
+  "category": "USB连接器",
+  "package": "SMD",
+  "jlcpcb_part_class": "unknown",
+  "parameters": {
+    "Protocol Standard": "USB 3.1",
+    "Mounting Type": "Recessed",
+    "Connector Type": "Type-C",
+    "Detection color": "Black",
+    "Voltage Rating": "100V",
+    "Gender": "Male",
+    "Connect-Disconnect Life": "10,000 cycles",
+    "Number of Ports": "1"
+  },
+  "lcsc_stock": 197,
+  "price_breaks": [
+    {
+      "quantity": 5,
+      "unitPrice": 1.978,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 50,
+      "unitPrice": 1.5647,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 150,
+      "unitPrice": 1.3876,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 1200,
+      "unitPrice": 1.1666,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 2400,
+      "unitPrice": 1.0682,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 4800,
+      "unitPrice": 1.0091,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 5,
+      "unitPrice": 0.3242,
+      "currency": "USD"
+    },
+    {
+      "quantity": 50,
+      "unitPrice": 0.2565,
+      "currency": "USD"
+    },
+    {
+      "quantity": 150,
+      "unitPrice": 0.2275,
+      "currency": "USD"
+    },
+    {
+      "quantity": 1200,
+      "unitPrice": 0.1912,
+      "currency": "USD"
+    },
+    {
+      "quantity": 2400,
+      "unitPrice": 0.1751,
+      "currency": "USD"
+    },
+    {
+      "quantity": 4800,
+      "unitPrice": 0.1654,
+      "currency": "USD"
+    }
+  ],
+  "product_url": "https://item.szlcsc.com/56584520.html",
+  "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/125829b73e9ead796ce7314fb89f213f.pdf?productCode=C53436570",
+  "datasheet_file": "references/suppliers/c53436570/c53436570-datasheet.pdf"
+}

@@ -1,0 +1,97 @@
+{
+  "source": "LCSC",
+  "looked_up_at": "2026-12-14T16:36:54.372Z",
+  "lcsc_code": "C81080",
+  "manufacturer": "TI(德州仪器)",
+  "manufacturer_part_number": "BQ24040DSQR",
+  "description": "1A单输入单节锂离子和锂聚合物电池充电器",
+  "category": "电池管理",
+  "package": "WSON-10-EP(2x2)",
+  "jlcpcb_part_class": "extended",
+  "parameters": {
+    "End-Off Voltage": "800mV",
+    "Voltage - Supply": "3.5V~28V",
+    "Quiescent Current": "1mA",
+    "Operating Temperature": "0°C~+125°C",
+    "Number of Cells": "1",
+    "Features": "Constant current charging;Constant voltage charging;Trickle charging;Automatic recharge;Charge termination;Programmable charging current;Overcurrent Protection;Short-Circuit Protection;Overvoltage Protection;Under-voltage lockout",
+    "Battery Temperature Detection": "Support",
+    "0V Battery Charge": "Support",
+    "Type of Battery": "Lithium Battery",
+    "The Chip Type": "Charging IC",
+    "Charge Current - Max": "1A",
+    "Charging Saturation Voltage": "4.2V"
+  },
+  "lcsc_stock": 130254,
+  "price_breaks": [
+    {
+      "quantity": 1,
+      "unitPrice": 2.46,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 10,
+      "unitPrice": 1.94,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 30,
+      "unitPrice": 1.71,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 100,
+      "unitPrice": 1.44,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 500,
+      "unitPrice": 1.18,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 1000,
+      "unitPrice": 1.11,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 1,
+      "unitPrice": 0.4057,
+      "currency": "USD"
+    },
+    {
+      "quantity": 10,
+      "unitPrice": 0.3199,
+      "currency": "USD"
+    },
+    {
+      "quantity": 30,
+      "unitPrice": 0.282,
+      "currency": "USD"
+    },
+    {
+      "quantity": 100,
+      "unitPrice": 0.2375,
+      "currency": "USD"
+    },
+    {
+      "quantity": 500,
+      "unitPrice": 0.1946,
+      "currency": "USD"
+    },
+    {
+      "quantity": 1000,
+      "unitPrice": 0.1831,
+      "currency": "USD"
+    }
+  ],
+  "product_url": "https://item.szlcsc.com/82230.html",
+  "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/28e662cf247f470ea72f4b130b2c8a46.pdf?productCode=C81080",
+  "datasheet_file": "references/suppliers/c81080/c81080-datasheet.pdf",
+  "datasheet_markdown": "references/suppliers/c81080/c81080-datasheet.md",
+  "datasheet_sha256": "d051858b3c8b9b5854b5e43c7282002f21f1eeadcbb8f014a8957f0dee063ae2",
+  "datasheet_language": "en",
+  "datasheet_pages": 38,
+  "datasheet_scanned": false,
+  "datasheet_parser": "poppler-layout@1.1"
+}

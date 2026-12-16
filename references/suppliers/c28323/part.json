@@ -1,0 +1,68 @@
+{
+  "source": "LCSC",
+  "looked_up_at": "2026-11-24T10:22:36.635Z",
+  "lcsc_code": "C28323",
+  "manufacturer": "SAMSUNG(三星)",
+  "manufacturer_part_number": "CL21B105KBFNNNE",
+  "description": "1uF ±10% 50V Ceramic Capacitor X7R 0805",
+  "category": "贴片电容(MLCC)",
+  "package": "0805",
+  "jlcpcb_part_class": "basic",
+  "parameters": {
+    "Capacitance": "1uF",
+    "Temperature Coefficient": "X7R",
+    "Tolerance": "±10%",
+    "Voltage Rating": "50V"
+  },
+  "lcsc_stock": 1,
+  "price_breaks": [
+    {
+      "quantity": 10,
+      "unitPrice": 0.1694,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 100,
+      "unitPrice": 0.1262,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 300,
+      "unitPrice": 0.107,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 10,
+      "unitPrice": 0.0281,
+      "currency": "USD"
+    },
+    {
+      "quantity": 100,
+      "unitPrice": 0.0209,
+      "currency": "USD"
+    },
+    {
+      "quantity": 300,
+      "unitPrice": 0.0177,
+      "currency": "USD"
+    },
+    {
+      "quantity": 2000,
+      "unitPrice": 0.0154,
+      "currency": "USD"
+    },
+    {
+      "quantity": 4000,
+      "unitPrice": 0.0144,
+      "currency": "USD"
+    },
+    {
+      "quantity": 10000,
+      "unitPrice": 0.0138,
+      "currency": "USD"
+    }
+  ],
+  "product_url": "https://item.szlcsc.com/29074.html",
+  "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/02336ea48ea44ca18c72517dd3cb7b47.pdf?productCode=C28323",
+  "datasheet_file": null
+}

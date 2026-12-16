@@ -1,0 +1,86 @@
+{
+  "source": "LCSC",
+  "looked_up_at": "2026-11-27T18:51:29.392Z",
+  "lcsc_code": "C82470",
+  "manufacturer": "onsemi(安森美)",
+  "manufacturer_part_number": "BZX84C6V2LT1G",
+  "description": "Zener Diode Independent 6.2V 250mW Surface Mount SOT-23",
+  "category": "稳压二极管",
+  "package": "SOT-23",
+  "jlcpcb_part_class": "extended",
+  "parameters": {
+    "Diode Configuration": "1 Independent",
+    "Operating Junction Temperature Range": "-65°C~+150°C",
+    "Pd - Power Dissipation": "250mW",
+    "Reverse Leakage Current (Ir)": "3uA",
+    "Impedance(Zzt)": "10Ω",
+    "Zener Voltage(Range)": "5.8V~6.6V",
+    "Zener Voltage(Nom)": "6.2V"
+  },
+  "lcsc_stock": 4450,
+  "price_breaks": [
+    {
+      "quantity": 10,
+      "unitPrice": 0.2597,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 100,
+      "unitPrice": 0.2039,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 300,
+      "unitPrice": 0.176,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 3000,
+      "unitPrice": 0.1551,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 6000,
+      "unitPrice": 0.1384,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 9000,
+      "unitPrice": 0.13,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 10,
+      "unitPrice": 0.0428,
+      "currency": "USD"
+    },
+    {
+      "quantity": 100,
+      "unitPrice": 0.0336,
+      "currency": "USD"
+    },
+    {
+      "quantity": 300,
+      "unitPrice": 0.029,
+      "currency": "USD"
+    },
+    {
+      "quantity": 3000,
+      "unitPrice": 0.0256,
+      "currency": "USD"
+    },
+    {
+      "quantity": 6000,
+      "unitPrice": 0.0228,
+      "currency": "USD"
+    },
+    {
+      "quantity": 9000,
+      "unitPrice": 0.0214,
+      "currency": "USD"
+    }
+  ],
+  "product_url": "https://item.szlcsc.com/83627.html",
+  "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/9acbfbe7a0574aba9cc030127a4780a4.pdf?productCode=C82470",
+  "datasheet_file": "references/suppliers/c82470/c82470-datasheet.pdf"
+}

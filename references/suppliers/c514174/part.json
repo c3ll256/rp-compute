@@ -1,0 +1,90 @@
+{
+  "source": "LCSC",
+  "looked_up_at": "2026-11-23T17:47:45.281Z",
+  "lcsc_code": "C514174",
+  "manufacturer": "JST",
+  "manufacturer_part_number": "SHR-05V-S",
+  "description": "Connector Housing 5 Position 1mm Pitch Single Row SH Series PBT -25°C~+85°C",
+  "category": "胶壳(线对板/线对线)",
+  "package": "P=1mm",
+  "jlcpcb_part_class": "unknown",
+  "parameters": {
+    "Pitch": "1mm",
+    "Flame Retardant Rating": "UL94V-0",
+    "Number of Rows": "1",
+    "With Wings": "Without Fins",
+    "Operating Temperature": "-25°C~+85°C",
+    "Reference Series": "SH",
+    "Holes Structure": "1x5P",
+    "Color": "White",
+    "Plastic Material": "PBT",
+    "Number of PINs Per Row": "5",
+    "With Locker": "Non-Latching"
+  },
+  "lcsc_stock": 9995,
+  "price_breaks": [
+    {
+      "quantity": 5,
+      "unitPrice": 0.4918,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 50,
+      "unitPrice": 0.393,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 150,
+      "unitPrice": 0.3436,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 500,
+      "unitPrice": 0.3066,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 2000,
+      "unitPrice": 0.2769,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 4000,
+      "unitPrice": 0.2621,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 5,
+      "unitPrice": 0.0813,
+      "currency": "USD"
+    },
+    {
+      "quantity": 50,
+      "unitPrice": 0.065,
+      "currency": "USD"
+    },
+    {
+      "quantity": 150,
+      "unitPrice": 0.0568,
+      "currency": "USD"
+    },
+    {
+      "quantity": 500,
+      "unitPrice": 0.0507,
+      "currency": "USD"
+    },
+    {
+      "quantity": 2000,
+      "unitPrice": 0.0458,
+      "currency": "USD"
+    },
+    {
+      "quantity": 4000,
+      "unitPrice": 0.0433,
+      "currency": "USD"
+    }
+  ],
+  "product_url": "https://item.szlcsc.com/529630.html",
+  "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/5f1bcb7d9ea1a5f028ff6c31a2258495.pdf?productCode=C514174",
+  "datasheet_file": "references/suppliers/c514174/c514174-datasheet.pdf"
+}

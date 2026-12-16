@@ -561,7 +561,7 @@
     "2026-09-21 native web search returned no results. Samtec product page accessible; suddendocs catalog URL403, hostnotretried. UsedLCSCcachedSamteccatalog, fullseriesproductionprintgapretained.",
     "EEMBsiteHTTP500 andlipobattery.netDNSfailure; no batteryidentityinferred. LiPolmanufacturerpagesaccessible andsaved. LP446598cataloglookup noexactLCSCmatch; manufactureridentity retained aslead only."
   ],
-  "current_application_status": "Functional selection ready for electrical implementation against user-supplied battery interface.28rows incl2 external user-supplied references; no fabrication/thermal/fit qualification.",
+  "current_application_status": "当前上置板按产品供电设计说明及新 BOM 实施。以下既有来源条目为器件和历史试版研究，板级验证以当前布线和实物测试为准。",
   "board_model_references": [
     {
       "id": "raspberry_pi_4_model_b",

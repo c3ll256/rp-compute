@@ -1,0 +1,97 @@
+{
+  "source": "LCSC",
+  "looked_up_at": "2026-12-14T12:49:21.496Z",
+  "lcsc_code": "C18198068",
+  "manufacturer": "XKB Connection(中国星坤)",
+  "manufacturer_part_number": "X6521FRS-2x04-C59D11",
+  "description": "2x4P 间距:2.54mm 卧贴",
+  "category": "排母",
+  "package": "SMD,P=2.54mm",
+  "jlcpcb_part_class": "extended",
+  "parameters": {
+    "Voltage Rating": "250V",
+    "Operating Temperature": "-40°C~+105°C",
+    "Mounting Type": "Surface Mount, Right Angle",
+    "Current Rating": "3A",
+    "Number of Pins": "8P",
+    "Insulation Height": "5.9mm",
+    "Holes Structure": "2x4P",
+    "Holes Direction": "Side",
+    "Pitch": "2.54mm",
+    "Number of Rows": "2",
+    "Circular Hole / Square Hole": "Square Hole",
+    "Contact Material": "Brass"
+  },
+  "lcsc_stock": 6782,
+  "price_breaks": [
+    {
+      "quantity": 1,
+      "unitPrice": 2.66,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 10,
+      "unitPrice": 2.37,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 59,
+      "unitPrice": 2.22,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 118,
+      "unitPrice": 2.08,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 472,
+      "unitPrice": 2,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 1003,
+      "unitPrice": 1.95,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 1,
+      "unitPrice": 0.4309,
+      "currency": "USD"
+    },
+    {
+      "quantity": 10,
+      "unitPrice": 0.3839,
+      "currency": "USD"
+    },
+    {
+      "quantity": 59,
+      "unitPrice": 0.3596,
+      "currency": "USD"
+    },
+    {
+      "quantity": 118,
+      "unitPrice": 0.337,
+      "currency": "USD"
+    },
+    {
+      "quantity": 472,
+      "unitPrice": 0.324,
+      "currency": "USD"
+    },
+    {
+      "quantity": 1003,
+      "unitPrice": 0.3159,
+      "currency": "USD"
+    }
+  ],
+  "product_url": "https://item.szlcsc.com/19348384.html",
+  "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/923ee2068c23f02d3abc08cf1df3733d.pdf?productCode=C18198068",
+  "datasheet_file": "references/suppliers/c18198068/c18198068-datasheet.pdf",
+  "datasheet_markdown": "references/suppliers/c18198068/c18198068-datasheet.md",
+  "datasheet_sha256": "875dc9d76b2c870afc2088eef4dc4745082f0ebfe396d9bcbd129f53232c2303",
+  "datasheet_language": "mixed",
+  "datasheet_pages": 1,
+  "datasheet_scanned": false,
+  "datasheet_parser": "poppler-layout@1.1"
+}

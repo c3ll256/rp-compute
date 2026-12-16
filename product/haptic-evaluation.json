@@ -1,0 +1,208 @@
+{
+  "title": "Zero 3W 整机 · Rev E 触控单击反馈评估",
+  "scope": "历史评估，双 Grove 已替换为一个 Grove 和一个八位杜邦口。以当前整机约束和电路图为准。",
+  "request": {
+    "value": "点击振感干脆，保留两个 Grove 的空间",
+    "source": "user"
+  },
+  "checked_on": "2026-12-14",
+  "candidates": [
+    {
+      "lcsc": "C2682305",
+      "mpn": "LD0832AA-0099F",
+      "role": "primary_motor",
+      "stock": 822,
+      "cny_each": 7.11,
+      "source": "research",
+      "datasheet": "https://datasheet.lcsc.com/datasheet/pdf/580d59942d9a20ef68cfb57a79ad50f2.pdf?productCode=C2682305"
+    },
+    {
+      "lcsc": "C7472498",
+      "mpn": "LD0832BC-0187F",
+      "role": "alternate_motor",
+      "stock": 23,
+      "cny_each": 7.25,
+      "source": "research",
+      "datasheet": "https://atta.szlcsc.com/upload/public/pdf/source/20251110/3E38593BC3270257F87EDE567379AB1B.pdf"
+    },
+    {
+      "lcsc": "C5632412",
+      "mpn": "LD0825BC-0169F",
+      "role": "thin_option",
+      "stock": 10,
+      "cny_each": 7.4,
+      "source": "research",
+      "datasheet": "https://atta.szlcsc.com/upload/public/pdf/source/20251110/6E118F690D75AED7753E9B4827C7B8CF.pdf"
+    },
+    {
+      "lcsc": "C527464",
+      "mpn": "DRV2605LDGSR",
+      "role": "primary_driver",
+      "stock": 9741,
+      "cny_each": 7.53,
+      "source": "research",
+      "datasheet": "https://datasheet.lcsc.com/datasheet/pdf/120722fa6d357888573ab9e919a5c364.pdf?productCode=C527464"
+    },
+    {
+      "lcsc": "C425927",
+      "mpn": "DRV2605LDGST",
+      "role": "alternate_reel",
+      "stock": 269,
+      "cny_each": 14.33,
+      "source": "research",
+      "datasheet": "https://www.ti.com/lit/ds/symlink/drv2605l.pdf"
+    }
+  ],
+  "selection": {
+    "source": "default",
+    "motor": "LD0832AA-0099F",
+    "driver": "DRV2605LDGSR",
+    "rationale": "优先采用有引线和背胶的 Z 轴 0832。100 g 夹具的最低加速度为 1.0 Grms，0825 为 0.65 Grms。后者可在电池间隙不够时试用，须按额定 1.2 Vrms 另行配置。BC 0832 备选的阻抗、引线和极性需重新核对。驱动的备选仅更换卷带规格，仍依赖同一芯片。"
+  },
+  "motor_evidence": {
+    "source": "research",
+    "pages": [
+      4,
+      5,
+      13
+    ],
+    "axis": "Z",
+    "frequency_hz": [
+      225,
+      245
+    ],
+    "rated_Vrms": 1.8,
+    "operating_Vrms": [
+      0.1,
+      1.9
+    ],
+    "rated_mA_rms_max": 90,
+    "rise_to_half_ms_max": 50,
+    "fall_to_half_ms_max": 80,
+    "condition": "100 g 夹具、谐振频率下正弦激励；不代表整机闭环响应。",
+    "body_mm": {
+      "diameter": 8,
+      "thickness": 3.25,
+      "foam": 0.3,
+      "tape": 0.15
+    },
+    "wire_mm": "27 ± 2"
+  },
+  "driver_evidence": {
+    "source": "research",
+    "url": "https://www.ti.com/lit/ds/symlink/drv2605l.pdf",
+    "sections": [
+      "6.3",
+      "6.7",
+      "8.3.5",
+      "9.2",
+      "11.2",
+      "12.1"
+    ],
+    "VDD_V": [
+      2,
+      5.2
+    ],
+    "supported_hz": [
+      125,
+      300
+    ],
+    "i2c_7bit": "0x5A",
+    "command_to_output_ms_typ": 0.7,
+    "package": "VSSOP-10",
+    "pins": [
+      "REG 1 µF",
+      "SCL",
+      "SDA",
+      "IN/TRIG 未使用时接地",
+      "EN",
+      "VDD/NC",
+      "OUT+",
+      "GND",
+      "OUT−",
+      "VDD 1 µF"
+    ]
+  },
+  "integration": {
+    "source": "default",
+    "event": "TPS43 单击在抬手周期确认。触控读取完成后由一个事件源触发，禁止用 RDY 直接触发。排除滑动、滚动、长按和重复上报。",
+    "bus": "共用内部触控 TWI0（排座 3/5 脚）。IQS572 默认 0x74，实测确认地址与通信窗口。保留 21/26、8/10 给外设候选。",
+    "power": "优先评估独立 3.3 V 稳压支路，输入取系统电源。核算双 Grove 并用、低电量、电源瞬态和静态功耗。系统标称 5.08 V，未验证上限前不直供驱动。",
+    "control": "装机后校准谐振跟踪和刹车，按马达规格限制驱动与过驱，未给出可额外超压的依据。优先试库 6 单次 Sharp Click 6 和 5。Linux 需要适配 GO 触发，避免两个驱动同时写寄存器。",
+    "references": [
+      "https://www.azoteq.com/images/stories/pdf/iqs5xx-b000_trackpad_datasheet.pdf#page=23",
+      "https://www.azoteq.com/images/stories/pdf/iqs5xx-b000_trackpad_datasheet.pdf#page=28",
+      "https://github.com/torvalds/linux/blob/master/drivers/input/misc/drv260x.c"
+    ]
+  },
+  "fit": {
+    "design_id": "zero3w_rev_e",
+    "revision": "b803eb0ec89985ecc52839248be471dd236d57bd80f407712009e7fbf2e28fa9",
+    "mesh_tolerance_mm": 0.02,
+    "method": "临时几何包络静态检查，坐标为中心，长度单位 mm。马达未取得精确 CAD，包络不含线尾、接头及装配路径。",
+    "motor": {
+      "center": [
+        29,
+        -16,
+        14
+      ],
+      "diameter": 8.4,
+      "height": 4,
+      "gap_to_cell": 1.2,
+      "gap_to_touch": 3.069
+    },
+    "fallback": {
+      "center": [
+        16,
+        5,
+        2
+      ],
+      "diameter": 8.4,
+      "height": 4,
+      "gap_to_cell": 10.4048
+    },
+    "driver_budget": {
+      "center": [
+        14,
+        8,
+        15.87
+      ],
+      "size": [
+        7,
+        7,
+        1.4
+      ],
+      "gap_to_display_retainer": 1.1856,
+      "limits": "仅驱动区试放，未验证焊盘、稳压支路、插座和走线。"
+    },
+    "grove_keepouts": {
+      "center": [
+        [
+          -30,
+          14.5,
+          11.41
+        ],
+        [
+          30,
+          14.5,
+          11.41
+        ]
+      ],
+      "size_each": [
+        11.8,
+        12.4,
+        5.3
+      ],
+      "motor_gap_y_min": 20.1,
+      "limits": "不占用两侧预留体积。仍须解决左侧拾音通道、插头和拆装。"
+    }
+  },
+  "prototype_tests": {
+    "source": "default",
+    "targets": [
+      "测量抬手、触控事件、GO、输出与上壳加速度。建议从确认单击至首次达到本次峰值 10% 的延时 P95 ≤ 20 ms，峰后 40 ms 内包络降至 10% 以下。",
+      "手持与桌放各测 100 次单击，检查双击分离、滑动不误振、睡眠唤醒和录音噪声。",
+      "核对电池最大包络、胶层与上壳变形，保留拆盖线束余量。检查引线出口、双口插拔、供电掉压和触控丢包。"
+    ]
+  }
+}

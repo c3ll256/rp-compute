@@ -1,0 +1,84 @@
+{
+  "source": "LCSC",
+  "looked_up_at": "2026-11-24T19:21:17.004Z",
+  "lcsc_code": "C5124691",
+  "manufacturer": "kinghelm(金航标)",
+  "manufacturer_part_number": "KH-FFC-A0.5-10P-120MM",
+  "description": "10 Position FFC, FPC Cable 0.5mm 120mm",
+  "category": "FFC连接线(柔性扁平线缆)",
+  "package": "P=0.5mm",
+  "jlcpcb_part_class": "unknown",
+  "parameters": {
+    "Insert Thickness": "0.3mm",
+    "Number of Pins": "10P",
+    "Pitch": "0.5mm",
+    "Contact Location": "Same Side",
+    "Total Length": "12cm"
+  },
+  "lcsc_stock": 20,
+  "price_breaks": [
+    {
+      "quantity": 5,
+      "unitPrice": 0.5123,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 50,
+      "unitPrice": 0.4067,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 200,
+      "unitPrice": 0.3457,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 500,
+      "unitPrice": 0.3061,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 2500,
+      "unitPrice": 0.2744,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 5000,
+      "unitPrice": 0.2585,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 5,
+      "unitPrice": 0.0846,
+      "currency": "USD"
+    },
+    {
+      "quantity": 50,
+      "unitPrice": 0.0672,
+      "currency": "USD"
+    },
+    {
+      "quantity": 200,
+      "unitPrice": 0.0571,
+      "currency": "USD"
+    },
+    {
+      "quantity": 500,
+      "unitPrice": 0.0506,
+      "currency": "USD"
+    },
+    {
+      "quantity": 2500,
+      "unitPrice": 0.0453,
+      "currency": "USD"
+    },
+    {
+      "quantity": 5000,
+      "unitPrice": 0.0427,
+      "currency": "USD"
+    }
+  ],
+  "product_url": "https://item.szlcsc.com/5720783.html",
+  "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/d15e86fa3302aa52a973dd831bbeb6cb.pdf?productCode=C5124691",
+  "datasheet_file": "references/suppliers/c5124691/c5124691-datasheet.pdf"
+}

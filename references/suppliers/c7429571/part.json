@@ -1,0 +1,101 @@
+{
+  "source": "LCSC",
+  "looked_up_at": "2026-12-14T12:49:12.724Z",
+  "lcsc_code": "C7429571",
+  "manufacturer": "Megastar(兆星)",
+  "manufacturer_part_number": "ZX-HY2.0-4PWT",
+  "description": "Connector Header 4 position 2mm Pitch 2A Surface Mount, Right Angle -25°C~+85°C",
+  "category": "线对板针座",
+  "package": "SMD,P=2mm,Surface Mount,Right Angle",
+  "jlcpcb_part_class": "extended",
+  "parameters": {
+    "Connector Type": "Surface Mount, Right Angle",
+    "Reference Series": "HY",
+    "Voltage Rating (Max)": "250V",
+    "Contact Material": "Brass",
+    "Number of PINs Per Row": "4",
+    "Number of Rows": "1",
+    "Pitch": "2mm",
+    "Current Rating": "2A",
+    "Supplementary Features": "Auxiliary Solder Pin",
+    "Number of PINs": "4P",
+    "Operating Temperature": "-25°C~+85°C",
+    "Contact Plating": "Tin",
+    "Plastic Material": "LCP",
+    "Color": "Beige",
+    "X-Length of Bottom Edge on Board (Spacing Line)": "12mm",
+    "Pin Structure": "1x4P"
+  },
+  "lcsc_stock": 45540,
+  "price_breaks": [
+    {
+      "quantity": 5,
+      "unitPrice": 0.4706,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 50,
+      "unitPrice": 0.3957,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 150,
+      "unitPrice": 0.3582,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 800,
+      "unitPrice": 0.325,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 2400,
+      "unitPrice": 0.3025,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 4800,
+      "unitPrice": 0.2913,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 5,
+      "unitPrice": 0.0776,
+      "currency": "USD"
+    },
+    {
+      "quantity": 50,
+      "unitPrice": 0.0653,
+      "currency": "USD"
+    },
+    {
+      "quantity": 150,
+      "unitPrice": 0.0591,
+      "currency": "USD"
+    },
+    {
+      "quantity": 800,
+      "unitPrice": 0.0536,
+      "currency": "USD"
+    },
+    {
+      "quantity": 2400,
+      "unitPrice": 0.0499,
+      "currency": "USD"
+    },
+    {
+      "quantity": 4800,
+      "unitPrice": 0.0481,
+      "currency": "USD"
+    }
+  ],
+  "product_url": "https://item.szlcsc.com/8427488.html",
+  "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/e46d54a94fecda2645bf71cedac5ff20.pdf?productCode=C7429571",
+  "datasheet_file": "references/suppliers/c7429571/c7429571-datasheet.pdf",
+  "datasheet_markdown": "references/suppliers/c7429571/c7429571-datasheet.md",
+  "datasheet_sha256": "70fd7bc4e16c44bb177d188d811acb7380d1d757bd2dc50bb88a75a849764953",
+  "datasheet_language": "mixed",
+  "datasheet_pages": 1,
+  "datasheet_scanned": false,
+  "datasheet_parser": "poppler-layout@1.1"
+}

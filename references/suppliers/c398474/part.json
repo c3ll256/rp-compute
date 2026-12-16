@@ -1,0 +1,90 @@
+{
+  "source": "LCSC",
+  "looked_up_at": "2026-11-24T09:46:29.083Z",
+  "lcsc_code": "C398474",
+  "manufacturer": "JST",
+  "manufacturer_part_number": "SHR-10V-S",
+  "description": "Connector Housing 10 Position 1mm Pitch Single Row SH Series PBT -25°C~+85°C",
+  "category": "胶壳(线对板/线对线)",
+  "package": "P=1mm",
+  "jlcpcb_part_class": "unknown",
+  "parameters": {
+    "Pitch": "1mm",
+    "Flame Retardant Rating": "UL94V-0",
+    "Number of Rows": "1",
+    "With Wings": "Without Fins",
+    "Operating Temperature": "-25°C~+85°C",
+    "Reference Series": "SH",
+    "Holes Structure": "1x10P",
+    "Color": "White",
+    "Plastic Material": "PBT",
+    "Number of PINs Per Row": "10",
+    "With Locker": "Non-Latching"
+  },
+  "lcsc_stock": 9968,
+  "price_breaks": [
+    {
+      "quantity": 5,
+      "unitPrice": 0.5643,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 50,
+      "unitPrice": 0.4544,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 150,
+      "unitPrice": 0.3995,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 500,
+      "unitPrice": 0.3583,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 2000,
+      "unitPrice": 0.3254,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 4000,
+      "unitPrice": 0.3089,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 5,
+      "unitPrice": 0.0932,
+      "currency": "USD"
+    },
+    {
+      "quantity": 50,
+      "unitPrice": 0.0751,
+      "currency": "USD"
+    },
+    {
+      "quantity": 150,
+      "unitPrice": 0.066,
+      "currency": "USD"
+    },
+    {
+      "quantity": 500,
+      "unitPrice": 0.0592,
+      "currency": "USD"
+    },
+    {
+      "quantity": 2000,
+      "unitPrice": 0.0538,
+      "currency": "USD"
+    },
+    {
+      "quantity": 4000,
+      "unitPrice": 0.051,
+      "currency": "USD"
+    }
+  ],
+  "product_url": "https://item.szlcsc.com/380812.html",
+  "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/cb7531f4f37d84abaa65f3bf67531786.pdf?productCode=C398474",
+  "datasheet_file": null
+}

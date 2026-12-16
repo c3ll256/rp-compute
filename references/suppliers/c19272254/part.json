@@ -1,0 +1,77 @@
+{
+  "source": "LCSC",
+  "looked_up_at": "2026-12-11T22:00:45.232Z",
+  "lcsc_code": "C19272254",
+  "manufacturer": "TI(德州仪器)",
+  "manufacturer_part_number": "TPS552892RYQR",
+  "description": "Buck-Boost Switching Regulator IC Adjustable 0.8V~22V 1 Output 8A VQFN-21(3x5)",
+  "category": "DC-DC电源芯片",
+  "package": "VQFN-21(3x5)",
+  "jlcpcb_part_class": "extended",
+  "parameters": {
+    "Operating Temperature": "-40°C~+125°C@(TJ)",
+    "Function": "Buck-Boost",
+    "Number of Outputs": "1",
+    "Frequency - Switching": "200kHz~2.2MHz",
+    "Topology": "Buck-Boost",
+    "Output Type": "Adjustable",
+    "Operating Voltage": "3V~36V",
+    "Switch tube (built-in/external)": "Built-in",
+    "Output Current": "8A",
+    "Output Voltage": "800mV~22V",
+    "Quiescent Current": "760uA"
+  },
+  "lcsc_stock": 2903,
+  "price_breaks": [
+    {
+      "quantity": 1,
+      "unitPrice": 43.74,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 10,
+      "unitPrice": 40.31,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 30,
+      "unitPrice": 38.12,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 100,
+      "unitPrice": 36,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 1,
+      "unitPrice": 7.2243,
+      "currency": "USD"
+    },
+    {
+      "quantity": 10,
+      "unitPrice": 6.6578,
+      "currency": "USD"
+    },
+    {
+      "quantity": 30,
+      "unitPrice": 6.2961,
+      "currency": "USD"
+    },
+    {
+      "quantity": 100,
+      "unitPrice": 5.9459,
+      "currency": "USD"
+    }
+  ],
+  "product_url": "https://item.szlcsc.com/20549092.html",
+  "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/ae736178c7132d4dce7fe81a98a91290.pdf?productCode=C19272254",
+  "datasheet_file": "references/suppliers/c19272254/c19272254-datasheet.pdf",
+  "datasheet_markdown": "references/suppliers/c19272254/c19272254-datasheet.md",
+  "datasheet_sha256": "d69be60fe8982c97285654fd14d91b391a982edbf9e3f94067fadd32360c271a",
+  "datasheet_language": "zh",
+  "datasheet_pages": 38,
+  "datasheet_scanned": false,
+  "datasheet_parser": "docling@2.154.0",
+  "datasheet_figures_dir": "references/suppliers/c19272254/c19272254-datasheet-figures"
+}

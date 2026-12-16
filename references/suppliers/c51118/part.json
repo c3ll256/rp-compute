@@ -1,0 +1,89 @@
+{
+  "source": "LCSC",
+  "looked_up_at": "2026-12-14T12:49:23.401Z",
+  "lcsc_code": "C51118",
+  "manufacturer": "DIODES(美台)",
+  "manufacturer_part_number": "AP2112K-3.3TRG1",
+  "description": "3.3V 600mA 6V",
+  "category": "线性稳压器(LDO)",
+  "package": "SOT-25-5",
+  "jlcpcb_part_class": "extended",
+  "parameters": {
+    "Output Voltage": "3.3V",
+    "Number of Outputs": "1",
+    "Operating Temperature": "-40°C~+85°C@(Ta)",
+    "Supply Current (Iq)": "55uA",
+    "Output Configuration": "Positive",
+    "Operating Voltage": "6V",
+    "Output Current": "600mA",
+    "Features": "Enable control;Output discharge;Short Circuit Protection;Thermal shutdown;Over Current Protection",
+    "Output Type": "Fixed"
+  },
+  "lcsc_stock": 4815,
+  "price_breaks": [
+    {
+      "quantity": 5,
+      "unitPrice": 1.0184,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 50,
+      "unitPrice": 0.7865,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 150,
+      "unitPrice": 0.6734,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 500,
+      "unitPrice": 0.5724,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 3000,
+      "unitPrice": 0.5152,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 5,
+      "unitPrice": 0.1685,
+      "currency": "USD"
+    },
+    {
+      "quantity": 50,
+      "unitPrice": 0.1301,
+      "currency": "USD"
+    },
+    {
+      "quantity": 150,
+      "unitPrice": 0.1114,
+      "currency": "USD"
+    },
+    {
+      "quantity": 500,
+      "unitPrice": 0.0947,
+      "currency": "USD"
+    },
+    {
+      "quantity": 3000,
+      "unitPrice": 0.0853,
+      "currency": "USD"
+    },
+    {
+      "quantity": 6000,
+      "unitPrice": 0.0825,
+      "currency": "USD"
+    }
+  ],
+  "product_url": "https://item.szlcsc.com/52131.html",
+  "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/5b29baebdc4332b382a530ff21092301.pdf?productCode=C51118",
+  "datasheet_file": "references/suppliers/c51118/c51118-datasheet.pdf",
+  "datasheet_markdown": "references/suppliers/c51118/c51118-datasheet.md",
+  "datasheet_sha256": "ef8d376f2ec356e29172eb9e053819a0ebdcc576dba7fc9ab0505c568427920f",
+  "datasheet_language": "en",
+  "datasheet_pages": 18,
+  "datasheet_scanned": false,
+  "datasheet_parser": "poppler-layout@1.1"
+}

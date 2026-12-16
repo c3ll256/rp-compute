@@ -1,0 +1,94 @@
+{
+  "source": "LCSC",
+  "looked_up_at": "2026-12-14T12:49:23.399Z",
+  "lcsc_code": "C404027",
+  "manufacturer": "TI(德州仪器)",
+  "manufacturer_part_number": "TLV75533PDBVR",
+  "description": "3.3V 500mA 5.5V",
+  "category": "线性稳压器(LDO)",
+  "package": "SOT-23-5",
+  "jlcpcb_part_class": "extended",
+  "parameters": {
+    "Output Voltage": "3.3V",
+    "Number of Outputs": "1",
+    "Operating Temperature": "-40°C~+125°C@(Tj)",
+    "Supply Current (Iq)": "25uA",
+    "Output Configuration": "Positive",
+    "Operating Voltage": "5.5V",
+    "Output Current": "500mA",
+    "Features": "Enable control;Built-in soft-start;Output discharge;Input under-voltage protection;Short Circuit Protection;Over Current Protection;Thermal shutdown",
+    "Output Type": "Fixed"
+  },
+  "lcsc_stock": 23635,
+  "price_breaks": [
+    {
+      "quantity": 5,
+      "unitPrice": 0.7441,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 50,
+      "unitPrice": 0.5861,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 150,
+      "unitPrice": 0.5048,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 500,
+      "unitPrice": 0.4379,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 3000,
+      "unitPrice": 0.4146,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 6000,
+      "unitPrice": 0.3988,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 5,
+      "unitPrice": 0.123,
+      "currency": "USD"
+    },
+    {
+      "quantity": 50,
+      "unitPrice": 0.0969,
+      "currency": "USD"
+    },
+    {
+      "quantity": 150,
+      "unitPrice": 0.0835,
+      "currency": "USD"
+    },
+    {
+      "quantity": 500,
+      "unitPrice": 0.0724,
+      "currency": "USD"
+    },
+    {
+      "quantity": 3000,
+      "unitPrice": 0.0686,
+      "currency": "USD"
+    },
+    {
+      "quantity": 6000,
+      "unitPrice": 0.0659,
+      "currency": "USD"
+    }
+  ],
+  "product_url": "https://item.szlcsc.com/391018.html",
+  "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/107eeb995f1c91f292b91a59221db472.pdf?productCode=C404027",
+  "datasheet_file": "references/suppliers/c404027/c404027-datasheet.pdf",
+  "datasheet_markdown": "references/suppliers/c404027/c404027-datasheet.md",
+  "datasheet_sha256": "9ccbfd00ee962133f392375383b65ec69ae563a8538ef065a74654c1fbb4f36e",
+  "datasheet_language": "mixed",
+  "datasheet_pages": 51,
+  "datasheet_scanned": false,
+  "datasheet_parser": "poppler-layout@1.1"
+}

@@ -1,0 +1,83 @@
+{
+  "source": "LCSC",
+  "looked_up_at": "2026-11-27T19:00:27.106Z",
+  "lcsc_code": "C76680",
+  "manufacturer": "TDK",
+  "manufacturer_part_number": "C3225X5R1A476MT000E",
+  "description": "47uF ±20% 10V Ceramic Capacitor X5R 1210",
+  "category": "贴片电容(MLCC)",
+  "package": "1210",
+  "jlcpcb_part_class": "extended",
+  "parameters": {
+    "Capacitance": "47uF",
+    "Temperature Coefficient": "X5R",
+    "Tolerance": "±20%",
+    "Voltage Rating": "10V"
+  },
+  "lcsc_stock": 12400,
+  "price_breaks": [
+    {
+      "quantity": 1,
+      "unitPrice": 1.7238,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 10,
+      "unitPrice": 1.3651,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 30,
+      "unitPrice": 1.2113,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 100,
+      "unitPrice": 1.0195,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 500,
+      "unitPrice": 0.9341,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 1000,
+      "unitPrice": 0.8186,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 1,
+      "unitPrice": 0.2849,
+      "currency": "USD"
+    },
+    {
+      "quantity": 10,
+      "unitPrice": 0.2256,
+      "currency": "USD"
+    },
+    {
+      "quantity": 30,
+      "unitPrice": 0.2002,
+      "currency": "USD"
+    },
+    {
+      "quantity": 100,
+      "unitPrice": 0.1685,
+      "currency": "USD"
+    },
+    {
+      "quantity": 500,
+      "unitPrice": 0.1544,
+      "currency": "USD"
+    },
+    {
+      "quantity": 1000,
+      "unitPrice": 0.1353,
+      "currency": "USD"
+    }
+  ],
+  "product_url": "https://item.szlcsc.com/77807.html",
+  "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/38af89a3abb50324a7de8b759d1fdf7e.pdf?productCode=C76680",
+  "datasheet_file": null
+}

@@ -1,0 +1,91 @@
+{
+  "source": "LCSC",
+  "looked_up_at": "2026-11-29T20:39:12.613Z",
+  "lcsc_code": "C130295",
+  "manufacturer": "TI(德州仪器)",
+  "manufacturer_part_number": "TPS61236PRWLR",
+  "description": "升压型 6.5A 2.3V~4.9V",
+  "category": "DC-DC电源芯片",
+  "package": "VQFN-9(2.5x2.5)",
+  "jlcpcb_part_class": "extended",
+  "parameters": {
+    "Operating Temperature": "-40°C~+125°C@(TJ)",
+    "Frequency - Switching": "1MHz",
+    "Function": "Boost",
+    "Number of Outputs": "1",
+    "Features": "Adjustable current limiting;Cycle-by-cycle current limiting;Light load efficient mode;Operating status indication;Overcurrent Protection;Load disconnect",
+    "Output Type": "Adjustable",
+    "Topology": "Boost",
+    "Operating Voltage": "2.3V~4.9V",
+    "Switch tube (built-in/external)": "Built-in",
+    "Output Voltage": "2.9V~5.5V",
+    "Output Current": "6.5A",
+    "Quiescent Current": "10uA"
+  },
+  "lcsc_stock": 1017,
+  "price_breaks": [
+    {
+      "quantity": 1,
+      "unitPrice": 15.47,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 10,
+      "unitPrice": 13.46,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 30,
+      "unitPrice": 12.2,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 100,
+      "unitPrice": 9.98,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 500,
+      "unitPrice": 9.4,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 1000,
+      "unitPrice": 9.14,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 1,
+      "unitPrice": 2.5497,
+      "currency": "USD"
+    },
+    {
+      "quantity": 10,
+      "unitPrice": 2.2184,
+      "currency": "USD"
+    },
+    {
+      "quantity": 30,
+      "unitPrice": 2.0107,
+      "currency": "USD"
+    },
+    {
+      "quantity": 100,
+      "unitPrice": 1.6449,
+      "currency": "USD"
+    },
+    {
+      "quantity": 500,
+      "unitPrice": 1.5493,
+      "currency": "USD"
+    },
+    {
+      "quantity": 1000,
+      "unitPrice": 1.5064,
+      "currency": "USD"
+    }
+  ],
+  "product_url": "https://item.szlcsc.com/141582.html",
+  "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/ad3d33afe2324f098c1c44305919e29e.pdf?productCode=C130295",
+  "datasheet_file": "references/suppliers/c130295/c130295-datasheet.pdf"
+}

@@ -1,0 +1,91 @@
+{
+  "source": "LCSC",
+  "looked_up_at": "2026-11-29T19:35:19.174Z",
+  "lcsc_code": "C17702457",
+  "manufacturer": "TI(德州仪器)",
+  "manufacturer_part_number": "BQ25622ERYKR",
+  "description": "I2C控制的单节3A、最大18V输入降压电池充电器,具备NVDc电源路径管理功能",
+  "category": "电池管理",
+  "package": "WQFN-18(3x2.5)",
+  "jlcpcb_part_class": "extended",
+  "parameters": {
+    "End-Off Voltage": "2.2V",
+    "Voltage - Supply": "3.9V~18V",
+    "Quiescent Current": "1.5uA",
+    "Operating Temperature": "-40°C~+125°C",
+    "Number of Cells": "1",
+    "Interface": "I2C",
+    "Battery Temperature Detection": "Support",
+    "0V Battery Charge": "Support",
+    "Type of Battery": "Lithium Battery",
+    "The Chip Type": "Charging IC",
+    "Charge Current - Max": "3A",
+    "Charging Saturation Voltage": "4.8V"
+  },
+  "lcsc_stock": 5893,
+  "price_breaks": [
+    {
+      "quantity": 1,
+      "unitPrice": 32.2,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 10,
+      "unitPrice": 29.71,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 30,
+      "unitPrice": 28.15,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 100,
+      "unitPrice": 26.56,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 500,
+      "unitPrice": 25.84,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 1000,
+      "unitPrice": 25.52,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 1,
+      "unitPrice": 5.3264,
+      "currency": "USD"
+    },
+    {
+      "quantity": 10,
+      "unitPrice": 4.9145,
+      "currency": "USD"
+    },
+    {
+      "quantity": 30,
+      "unitPrice": 4.6564,
+      "currency": "USD"
+    },
+    {
+      "quantity": 100,
+      "unitPrice": 4.3934,
+      "currency": "USD"
+    },
+    {
+      "quantity": 500,
+      "unitPrice": 4.2743,
+      "currency": "USD"
+    },
+    {
+      "quantity": 1000,
+      "unitPrice": 4.2214,
+      "currency": "USD"
+    }
+  ],
+  "product_url": "https://item.szlcsc.com/18840342.html",
+  "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/edfacb2b0c804dbb46db9d2d3e9cd5a9.pdf?productCode=C17702457",
+  "datasheet_file": "references/suppliers/c17702457/c17702457-datasheet.pdf"
+}

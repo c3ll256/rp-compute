@@ -1,0 +1,92 @@
+{
+  "source": "LCSC",
+  "looked_up_at": "2026-12-14T06:58:30.072Z",
+  "lcsc_code": "C527464",
+  "manufacturer": "TI(德州仪器)",
+  "manufacturer_part_number": "DRV2605LDGSR",
+  "description": "5.5V电机驱动芯片",
+  "category": "有刷直流电机驱动芯片",
+  "package": "VSSOP-10-0.5mm",
+  "jlcpcb_part_class": "extended",
+  "parameters": {
+    "Number of H-bridges": "1",
+    "Features": "Active braking function;Soft switching",
+    "Technology": "Yes",
+    "Voltage - Supply": "2V~5.2V",
+    "Interface": "I2C",
+    "Operating Temperature": "-40°C~+85°C",
+    "Supply Current (Iq)": "500uA"
+  },
+  "lcsc_stock": 9741,
+  "price_breaks": [
+    {
+      "quantity": 1,
+      "unitPrice": 7.53,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 10,
+      "unitPrice": 6.57,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 30,
+      "unitPrice": 5.66,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 100,
+      "unitPrice": 5.04,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 500,
+      "unitPrice": 4.76,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 1000,
+      "unitPrice": 4.63,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 1,
+      "unitPrice": 1.2442,
+      "currency": "USD"
+    },
+    {
+      "quantity": 10,
+      "unitPrice": 1.0856,
+      "currency": "USD"
+    },
+    {
+      "quantity": 30,
+      "unitPrice": 0.9353,
+      "currency": "USD"
+    },
+    {
+      "quantity": 100,
+      "unitPrice": 0.8328,
+      "currency": "USD"
+    },
+    {
+      "quantity": 500,
+      "unitPrice": 0.7866,
+      "currency": "USD"
+    },
+    {
+      "quantity": 1000,
+      "unitPrice": 0.7651,
+      "currency": "USD"
+    }
+  ],
+  "product_url": "https://item.szlcsc.com/545760.html",
+  "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/120722fa6d357888573ab9e919a5c364.pdf?productCode=C527464",
+  "datasheet_file": "references/suppliers/c527464/c527464-datasheet.pdf",
+  "datasheet_markdown": "references/suppliers/c527464/c527464-datasheet.md",
+  "datasheet_sha256": "8835d8c32a1e974da26b54d5da066124ce2de588ad048f19ea52a4346aae5eb2",
+  "datasheet_language": "en",
+  "datasheet_pages": 76,
+  "datasheet_scanned": false,
+  "datasheet_parser": "poppler-layout@1.1"
+}

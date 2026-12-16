@@ -1,0 +1,91 @@
+{
+  "source": "LCSC",
+  "looked_up_at": "2026-11-27T15:39:37.416Z",
+  "lcsc_code": "C485522",
+  "manufacturer": "TI(德州仪器)",
+  "manufacturer_part_number": "TPS56628DDAR",
+  "description": "Buck Switching Regulator IC Adjustable 0.765V~5.5V 1 Output 6A SOIC-8-EP",
+  "category": "DC-DC电源芯片",
+  "package": "SOIC-8-EP",
+  "jlcpcb_part_class": "extended",
+  "parameters": {
+    "Operating Temperature": "-40°C~+85°C@(TA)",
+    "Frequency - Switching": "650kHz",
+    "Function": "Step-down type",
+    "Number of Outputs": "1",
+    "Features": "Cycle-by-cycle current limiting;Light load efficient mode;Operating status indication;Overcurrent Protection;Hiccup current limiting",
+    "Output Type": "Adjustable",
+    "Topology": "Buck",
+    "Operating Voltage": "4.5V~18V",
+    "Switch tube (built-in/external)": "Built-in",
+    "Output Voltage": "765mV~5.5V",
+    "Output Current": "6A",
+    "Quiescent Current": "950uA"
+  },
+  "lcsc_stock": 6392,
+  "price_breaks": [
+    {
+      "quantity": 1,
+      "unitPrice": 6.15,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 10,
+      "unitPrice": 5.06,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 30,
+      "unitPrice": 4.46,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 100,
+      "unitPrice": 3.78,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 500,
+      "unitPrice": 3.48,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 1000,
+      "unitPrice": 3.34,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 1,
+      "unitPrice": 1.0159,
+      "currency": "USD"
+    },
+    {
+      "quantity": 10,
+      "unitPrice": 0.8359,
+      "currency": "USD"
+    },
+    {
+      "quantity": 30,
+      "unitPrice": 0.7368,
+      "currency": "USD"
+    },
+    {
+      "quantity": 100,
+      "unitPrice": 0.6244,
+      "currency": "USD"
+    },
+    {
+      "quantity": 500,
+      "unitPrice": 0.5749,
+      "currency": "USD"
+    },
+    {
+      "quantity": 1000,
+      "unitPrice": 0.5518,
+      "currency": "USD"
+    }
+  ],
+  "product_url": "https://item.szlcsc.com/493908.html",
+  "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/1de7b94fe044148f0f2b3a895683b882.pdf?productCode=C485522",
+  "datasheet_file": "references/suppliers/c485522/c485522-datasheet.pdf"
+}

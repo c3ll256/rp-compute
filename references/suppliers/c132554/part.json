@@ -1,0 +1,78 @@
+{
+  "source": "LCSC",
+  "looked_up_at": "2026-11-25T12:11:48.299Z",
+  "lcsc_code": "C132554",
+  "manufacturer": "TI(德州仪器)",
+  "manufacturer_part_number": "TUSB320LAIRWBR",
+  "description": "USB Type-C 配置通道逻辑和端口控制器",
+  "category": "USB转换芯片",
+  "package": "X2-QFN-12(1.6x1.6)",
+  "jlcpcb_part_class": "extended",
+  "parameters": {},
+  "lcsc_stock": 4776,
+  "price_breaks": [
+    {
+      "quantity": 1,
+      "unitPrice": 7.98,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 10,
+      "unitPrice": 6.74,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 30,
+      "unitPrice": 6.06,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 100,
+      "unitPrice": 5.29,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 500,
+      "unitPrice": 4.31,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 1000,
+      "unitPrice": 4.15,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 1,
+      "unitPrice": 1.3194,
+      "currency": "USD"
+    },
+    {
+      "quantity": 10,
+      "unitPrice": 1.1144,
+      "currency": "USD"
+    },
+    {
+      "quantity": 30,
+      "unitPrice": 1.002,
+      "currency": "USD"
+    },
+    {
+      "quantity": 100,
+      "unitPrice": 0.8747,
+      "currency": "USD"
+    },
+    {
+      "quantity": 500,
+      "unitPrice": 0.7126,
+      "currency": "USD"
+    },
+    {
+      "quantity": 1000,
+      "unitPrice": 0.6862,
+      "currency": "USD"
+    }
+  ],
+  "product_url": "https://item.szlcsc.com/143853.html",
+  "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/bbafd4ae3fee05814f63c083f5ffde65.pdf?productCode=C132554",
+  "datasheet_file": "references/suppliers/c132554/c132554-datasheet.pdf"
+}

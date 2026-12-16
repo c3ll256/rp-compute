@@ -1,0 +1,90 @@
+{
+  "source": "LCSC",
+  "looked_up_at": "2026-11-24T19:55:50.217Z",
+  "lcsc_code": "C144401",
+  "manufacturer": "JST",
+  "manufacturer_part_number": "XHP-2",
+  "description": "Connector Housing 2 Position 2.5mm Pitch Single Row XH Series PA6 -25°C~+85°C",
+  "category": "胶壳(线对板/线对线)",
+  "package": "P=2.5mm",
+  "jlcpcb_part_class": "unknown",
+  "parameters": {
+    "Pitch": "2.5mm",
+    "Flame Retardant Rating": "UL94V-0",
+    "Number of Rows": "1",
+    "With Wings": "Without Fins",
+    "Operating Temperature": "-25°C~+85°C",
+    "Reference Series": "XH",
+    "Holes Structure": "1x2P",
+    "Color": "White",
+    "Plastic Material": "PA6",
+    "Number of PINs Per Row": "2",
+    "With Locker": "Non-Latching"
+  },
+  "lcsc_stock": 1594,
+  "price_breaks": [
+    {
+      "quantity": 50,
+      "unitPrice": 0.1482,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 500,
+      "unitPrice": 0.1233,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 2000,
+      "unitPrice": 0.1039,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 5000,
+      "unitPrice": 0.0956,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 25000,
+      "unitPrice": 0.0884,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 50000,
+      "unitPrice": 0.0845,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 50,
+      "unitPrice": 0.0246,
+      "currency": "USD"
+    },
+    {
+      "quantity": 500,
+      "unitPrice": 0.0204,
+      "currency": "USD"
+    },
+    {
+      "quantity": 2000,
+      "unitPrice": 0.0172,
+      "currency": "USD"
+    },
+    {
+      "quantity": 5000,
+      "unitPrice": 0.0159,
+      "currency": "USD"
+    },
+    {
+      "quantity": 25000,
+      "unitPrice": 0.0147,
+      "currency": "USD"
+    },
+    {
+      "quantity": 50000,
+      "unitPrice": 0.014,
+      "currency": "USD"
+    }
+  ],
+  "product_url": "https://item.szlcsc.com/155733.html",
+  "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/51bbcb0476af7caf7f697437212da775.pdf?productCode=C144401",
+  "datasheet_file": "references/suppliers/c144401/c144401-datasheet.pdf"
+}

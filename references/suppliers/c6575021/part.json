@@ -1,0 +1,84 @@
+{
+  "source": "LCSC",
+  "looked_up_at": "2026-11-24T10:44:05.894Z",
+  "lcsc_code": "C6575021",
+  "manufacturer": "HCTL(华灿天禄)",
+  "manufacturer_part_number": "HC-FFC05-10P-100-A-01",
+  "description": "10 Position FFC, FPC Cable 0.5mm 100mm",
+  "category": "FFC连接线(柔性扁平线缆)",
+  "package": "P=0.5mm",
+  "jlcpcb_part_class": "extended",
+  "parameters": {
+    "Insert Thickness": "0.3mm",
+    "Number of Pins": "10P",
+    "Pitch": "0.5mm",
+    "Contact Location": "Same Side",
+    "Total Length": "10cm"
+  },
+  "lcsc_stock": 96,
+  "price_breaks": [
+    {
+      "quantity": 5,
+      "unitPrice": 0.57,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 50,
+      "unitPrice": 0.4506,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 200,
+      "unitPrice": 0.3909,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 500,
+      "unitPrice": 0.3461,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 2500,
+      "unitPrice": 0.3103,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 5000,
+      "unitPrice": 0.2923,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 5,
+      "unitPrice": 0.0943,
+      "currency": "USD"
+    },
+    {
+      "quantity": 50,
+      "unitPrice": 0.0745,
+      "currency": "USD"
+    },
+    {
+      "quantity": 200,
+      "unitPrice": 0.0647,
+      "currency": "USD"
+    },
+    {
+      "quantity": 500,
+      "unitPrice": 0.0573,
+      "currency": "USD"
+    },
+    {
+      "quantity": 2500,
+      "unitPrice": 0.0514,
+      "currency": "USD"
+    },
+    {
+      "quantity": 5000,
+      "unitPrice": 0.0484,
+      "currency": "USD"
+    }
+  ],
+  "product_url": "https://item.szlcsc.com/7529434.html",
+  "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/f373006fd085d69867d62672021a8b25.pdf?productCode=C6575021",
+  "datasheet_file": "references/suppliers/c6575021/c6575021-datasheet.pdf"
+}

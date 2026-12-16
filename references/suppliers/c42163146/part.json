@@ -1,0 +1,99 @@
+{
+  "source": "LCSC",
+  "looked_up_at": "2026-12-14T12:49:21.498Z",
+  "lcsc_code": "C42163146",
+  "manufacturer": "HC(虹成电子)",
+  "manufacturer_part_number": "HC-PM254-8.5H-2x4PW-02A",
+  "description": "Female Header 8 Position 2.54mm Pitch Dual Row Through Hole, Right Angle -40°C~+105°C",
+  "category": "排母",
+  "package": "Through Hole,Right Angle,P=2.54mm",
+  "jlcpcb_part_class": "extended",
+  "parameters": {
+    "Current Rating": "3A",
+    "Number of Pins": "8P",
+    "PIN Length": "3mm",
+    "Operating Temperature": "-40°C~+105°C",
+    "Mounting Type": "Right Angle",
+    "Insulation Height": "5mm",
+    "Holes Structure": "2x4P",
+    "Pitch": "2.54mm",
+    "Holes Direction": "Side",
+    "Number of Rows": "2",
+    "Contact Plating": "Gold",
+    "Row Spacing": "2.54mm",
+    "Circular Hole / Square Hole": "Square Hole",
+    "Contact Material": "Brass"
+  },
+  "lcsc_stock": 8975,
+  "price_breaks": [
+    {
+      "quantity": 5,
+      "unitPrice": 0.7956,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 50,
+      "unitPrice": 0.6247,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 200,
+      "unitPrice": 0.5393,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 400,
+      "unitPrice": 0.4752,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 2400,
+      "unitPrice": 0.4239,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 5000,
+      "unitPrice": 0.3983,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 5,
+      "unitPrice": 0.1315,
+      "currency": "USD"
+    },
+    {
+      "quantity": 50,
+      "unitPrice": 0.1032,
+      "currency": "USD"
+    },
+    {
+      "quantity": 200,
+      "unitPrice": 0.0891,
+      "currency": "USD"
+    },
+    {
+      "quantity": 400,
+      "unitPrice": 0.0785,
+      "currency": "USD"
+    },
+    {
+      "quantity": 2400,
+      "unitPrice": 0.0701,
+      "currency": "USD"
+    },
+    {
+      "quantity": 5000,
+      "unitPrice": 0.0658,
+      "currency": "USD"
+    }
+  ],
+  "product_url": "https://item.szlcsc.com/44033135.html",
+  "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/cc698d49ef8c9eedfc30e28d4664521c.pdf?productCode=C42163146",
+  "datasheet_file": "references/suppliers/c42163146/c42163146-datasheet.pdf",
+  "datasheet_markdown": "references/suppliers/c42163146/c42163146-datasheet.md",
+  "datasheet_sha256": "7dc82893323f47c34723211025026b4f57d873402d05c396a42d70d0653145e3",
+  "datasheet_language": "zh",
+  "datasheet_pages": 1,
+  "datasheet_scanned": false,
+  "datasheet_parser": "poppler-layout@1.1"
+}

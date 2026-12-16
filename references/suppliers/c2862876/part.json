@@ -1,0 +1,89 @@
+{
+  "source": "LCSC",
+  "looked_up_at": "2026-11-29T20:22:09.528Z",
+  "lcsc_code": "C2862876",
+  "manufacturer": "TI(德州仪器)",
+  "manufacturer_part_number": "BQ25792RQMR",
+  "description": "带双输入选择器和USB PD 3.0 OTG输出的I2C控制、1 - 4节、5A降压/升压电池充电器",
+  "category": "电池管理",
+  "package": "QFN-29(4x4)",
+  "jlcpcb_part_class": "extended",
+  "parameters": {
+    "Interface": "I2C",
+    "Voltage - Supply": "3.6V~24V",
+    "Quiescent Current": "21uA",
+    "Battery Temperature Detection": "Support",
+    "Operating Temperature": "-40°C~+85°C",
+    "Type of Battery": "Lithium Battery",
+    "The Chip Type": "Charging IC",
+    "Number of Cells": "1~4",
+    "Charge Current - Max": "5A",
+    "Charging Saturation Voltage": "16.8V"
+  },
+  "lcsc_stock": 6216,
+  "price_breaks": [
+    {
+      "quantity": 1,
+      "unitPrice": 12.87,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 10,
+      "unitPrice": 10.94,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 30,
+      "unitPrice": 9.73,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 100,
+      "unitPrice": 8.49,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 500,
+      "unitPrice": 7.93,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 1000,
+      "unitPrice": 7.69,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 1,
+      "unitPrice": 2.1161,
+      "currency": "USD"
+    },
+    {
+      "quantity": 10,
+      "unitPrice": 1.7988,
+      "currency": "USD"
+    },
+    {
+      "quantity": 30,
+      "unitPrice": 1.5998,
+      "currency": "USD"
+    },
+    {
+      "quantity": 100,
+      "unitPrice": 1.396,
+      "currency": "USD"
+    },
+    {
+      "quantity": 500,
+      "unitPrice": 1.3039,
+      "currency": "USD"
+    },
+    {
+      "quantity": 1000,
+      "unitPrice": 1.2644,
+      "currency": "USD"
+    }
+  ],
+  "product_url": "https://item.szlcsc.com/3067553.html",
+  "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/a17d59ca5f17f1eaf73a05474fc586d8.pdf?productCode=C2862876",
+  "datasheet_file": "references/suppliers/c2862876/c2862876-datasheet.pdf"
+}
